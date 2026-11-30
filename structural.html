@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Structural · Mamenas–Visser experiments</title>
+<style>:root {
+  color-scheme: light;
+  color: #172e2c;
+  background: #fbfcfa;
+  font: 15px/1.5 system-ui, sans-serif;
+  --accent: #06594e;
+  --muted: #4b6265;
+  --line: #d5e1db;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1160px, calc(100% - 32px)); margin: auto; padding-bottom: 3rem; }
+a { color: var(--accent); text-underline-offset: 3px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(1.55rem, 4vw, 2.3rem); line-height: 1.12; letter-spacing: -.035em; }
+h2 { font-size: 1.3rem; }
+h3 { font-size: .95rem; }
+section { margin-top: 1.7rem; }
+:target { scroll-margin-top: 1rem; }
+[tabindex]:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+header, .plan-title, .plan-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .35rem 1rem;
+}
+header { padding: .65rem 0; border-bottom: 1px solid var(--line); }
+nav { display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-size: .9rem; }
+nav [aria-current="page"] { font-weight: 700; text-decoration-thickness: 2px; }
+.plan-title { margin: .85rem 0 .4rem; }
+.plan-summary { margin-bottom: .65rem; color: var(--muted); font-size: .9rem; }
+.plan-grade {
+  display: inline-block;
+  padding: .04rem .32rem;
+  border-radius: 3px;
+  font-size: .77rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.plan-grade-demonstrated { color: #00604d; background: #def3e9; }
+.plan-grade-partial { color: #80521b; background: #f9ebd3; }
+.plan-grade-open { color: #4b626b; background: #e8eef0; }
+.plan-scroll { overflow: auto; border: 1px solid var(--line); border-radius: 6px; }
+.plan-scroll svg { display: block; width: 100%; min-width: 940px; height: auto; }
+
+.plan-section-heading output { color: var(--muted); font-variant-numeric: tabular-nums; }
+.plan-note, summary { color: var(--muted); font-size: .84rem; }
+summary { cursor: pointer; }
+.plan-checklist { margin: .3rem 0 .85rem; padding-inline-start: 1.8rem; }
+#checklist h3 { margin-top: .85rem; }
+.plan-checklist > li { padding: .45rem 0; border-top: 1px solid var(--line); }
+.plan-checklist > li::marker { color: var(--accent); font-weight: 650; }
+.plan-check-item {
+  display: grid;
+  grid-template-columns: 1.05rem minmax(0, 1fr);
+  align-items: start;
+  gap: .55rem;
+}
+.plan-check-item input { width: 1rem; height: 1rem; margin: .23rem 0 0; accent-color: var(--accent); cursor: pointer; }
+.plan-check-item input:checked + div label { text-decoration: line-through; }
+.plan-check-item input:disabled, .plan-check-item input:disabled + div label { cursor: default; }
+.plan-check-item label { font-weight: 650; cursor: pointer; }
+.plan-check-item label + .plan-grade { margin-inline-start: .25rem; }
+.plan-check-item p { margin-top: .12rem; max-width: 91ch; }
+.plan-checklist > li:target, .plan-issues details:has(:target) { background: #edf6f0; }
+
+.plan-issues { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem 1.5rem; margin-top: .65rem; }
+.plan-issues section { margin: 0; }
+.plan-issues details { border-bottom: 1px solid var(--line); padding: .3rem 0; }
+.plan-issues details > p { padding: .3rem 0; }
+.plan-issues summary > span:first-child { color: #172e2c; margin-inline-end: .3rem; }
+
+@media (max-width: 670px) {
+  .plan-issues { grid-template-columns: 1fr; }
+}
+
+/* Structural route and research hold */
+.plan-hold {
+  padding: .8rem 1rem;
+  margin-top: .85rem;
+  border: 1px solid #d7b982;
+  border-inline-start: 4px solid #99601c;
+  border-radius: 5px;
+  background: #fff6e6;
+  font-size: 16px;
+}
+.plan-hold h2 { color: #633c10; font-size: 1.1rem; }
+.plan-hold p { margin-top: .2rem; }
+.structural-intro { margin-top: .8rem; max-width: 84ch; }
+.structural-index ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .25rem 1.8rem;
+  padding-inline-start: 1.4rem;
+  margin: .4rem 0 .85rem;
+}
+.structural-gates { margin: .4rem 0 0; padding-inline-start: 1.65rem; }
+.structural-gates > li { padding: .7rem 0; border-top: 1px solid var(--line); }
+.structural-gates > li::marker { font-weight: 650; color: var(--accent); }
+.structural-gates > li:target { background: #edf6f0; }
+.structural-gates h3 { font-size: 1.08rem; }
+.structural-gates dl { margin: .4rem 0; }
+.structural-gates dl > div { display: grid; grid-template-columns: minmax(8rem, 10rem) 1fr; gap: .4rem; }
+.structural-gates dt { font-weight: 600; }
+.structural-gates dd { margin: 0 0 .25rem; }
+.structural-evidence, .structural-gates .plan-note, .structural-gates .plan-grade { font-size: .875rem; }
+
+@media (max-width: 540px) {
+  .structural-index ol { grid-template-columns: 1fr; }
+  .structural-gates dl > div { display: block; }
+}
+/* End Structural route and research hold */
+</style></head>
+<body><main>
+<header>
+  <strong>Mamenas–Visser</strong>
+  <nav aria-label="Routes"><a href="structural.html" aria-current="page">Structural</a><a href="index.html">Smart</a><a href="showy.html">Showy</a></nav>
+</header>
+<div class="plan-title">
+  <h1 id="goal">Structural research route</h1>
+  <nav aria-label="Page"><a href="#next-experiments">Research hold</a><a href="#gates">Review gates</a></nav>
+</div>
+
+<!-- atlas:plan start -->
+<section id="next-experiments" class="plan-hold" aria-labelledby="hold-title"><h2 id="hold-title">Smart and Showy are on hold</h2><p>An explicit review can release specified work on its named construction once its applicable gates are discharged. Give a reason for every gate the work can proceed without. <a href="#gates">Review the Structural gates</a>.</p></section><p class="structural-intro">For each claim, identify what observers measure, compare and record as shared facts. Find the finite implication and test its first unresolved premise on the same construction and domain. The dependencies show what a completed claim uses. Begin a component test as soon as its own source and instrument are fixed. When the records establish every hypothesis, credit the conclusion with propagated uncertainty. The conclusion may fall below direct detector sensitivity.</p><section id="gates" aria-labelledby="gates-title"><h2 id="gates-title">Stopping points</h2><nav class="structural-index" aria-label="Structural gates"><ol><li><a href="#construction">Freeze the construction and observer records</a></li><li><a href="#repair">Test repair and shared agreement</a></li><li><a href="#gauge">Verify the gauge response and matter lift</a></li><li><a href="#transport">Test what crosses an owner boundary</a></li><li><a href="#identity">Identify the same mobile defect by charge and spin</a></li><li><a href="#families">Distinguish families independently of mass</a></li><li><a href="#refinement">Establish physical units and refinement</a></li><li><a href="#review">Audit the chain and decide whether to resume</a></li></ol></nav><ol class="structural-gates"><li id="construction">
+<h3>Freeze the construction and observer records <span class="plan-grade plan-grade-open">Unresolved</span></h3>
+<dl><div><dt>Scope</dt><dd>The registered Mamenas–Visser law uses Qₚ = 0. Treat the paper-Qₚ product service, its traceless control, and any coherent reference or retained comparison as distinct tested constructions or instruments with their own scope. Interval Echo has separate evidence.</dd></div><div><dt>Observer records</dt><dd>Bind the law, carrier, booking order, preparation, local clocks, instruments and allowed references to an immutable revision. Specify each observer&#x27;s complete outcome alphabet and what two observers compare.</dd></div><div><dt>Finite implication</dt><dd>The source and record map fix which measurement can discharge each finite hypothesis. Carrier, code, repair, schedule and readout may be declared primitives of the complete native construction. A claim that a narrower source supplies one needs an implementation proof.</dd></div><div><dt>Pass condition</dt><dd>Record the replayable specification, a trace from each premise to its readout, and the declared choices, calibrations, uncertainty and falsifying outcomes.</dd></div><div><dt>Stop condition</dt><dd>Stop if the claim depends on an unspecified operation, a simulator-only reading, or a measurement on another source without a proved connection on the claimed domain.</dd></div></dl><p class="structural-evidence"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/AGENTS.md#closing-a-physical-premise">OPH proof instructions</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/SPEC.md">Registered Mamenas–Visser specification</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/CANDIDATE.md">Candidate law definitions</a></p></li><li id="repair">
+<h3>Test repair and shared agreement <span class="plan-grade plan-grade-partial">Blocked</span></h3>
+<p class="plan-note">Requires <a href="#construction">Freeze the construction and observer records</a></p><dl><div><dt>Scope</dt><dd>Ordinary Mamenas–Visser service keeps sharp opposite sectors opposite at every contrast. The finite proof decides that test without a fresh run. A common turn preserves within-sector mismatch for both Qₚ settings. Pinching can remove between-sector coherence. A retained or changed repair must establish its own contract.</dd></div><div><dt>Observer records</dt><dd>Enroll a representable disagreement. Compare both readings before and after a booked repair and after competing orders of overlapping repairs. Keep failed and idle outcomes.</dd></div><div><dt>Finite implication</dt><dd>For the PR-01 contract, strict descent in a well-founded order and local confluence imply termination and a common normal form on the protected record quotient.</dd></div><div><dt>Pass condition</dt><dd>Establish descent and the required overlap diamonds on that quotient for every covered repair, and verify that its normal form has the stated shared readings.</dd></div><div><dt>Stop condition</dt><dd>Start with the existing PR-01 counterexample. It stops the ordinary repair claim at a fixed covered disagreement. Stop a changed repair if it likewise fixes a covered disagreement or gives incompatible terminal records.</dd></div></dl><p class="structural-evidence"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/EVALUATION.json">Candidate premise assessment</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser/README.md">Exact mismatch identity and exchange control</a></p></li><li id="gauge">
+<h3>Verify the gauge response and matter lift <span class="plan-grade plan-grade-open">Unresolved</span></h3>
+<p class="plan-note">Requires <a href="#construction">Freeze the construction and observer records</a></p><dl><div><dt>Scope</dt><dd>Qₚ = 0 gives six ordinary responses. Paper Qₚ gives twelve matrix directions and eleven ordinary responses. The coherent bypass resolves the central direction on its apparatus. The six-level representation acts as U(3) × SO(3) and the five-level matter lift is a separate implementation.</dd></div><div><dt>Observer records</dt><dd>Compare independent signed current responses, a phase reference for the central direction, composed controls and actual overlap rechartings. Measure the protected code&#x27;s centre action, weak doublet and colour response against resolving standards.</dd></div><div><dt>Finite implication</dt><dd>The compact Lie-type theorem uses the exact A1 response and A2 endogenous recharting hypotheses on the derived A₅ carrier module, with rechartings acting through the same response. The separate trace-balanced five-level action has a Z₆ kernel and its declared exterior powers give the matter multiplets.</dd></div><div><dt>Pass condition</dt><dd>Establish the response premises on the declared native menu and prove that the same process implements the matter action and preserves its readout.</dd></div><div><dt>Stop condition</dt><dd>First compare the existing full-Qₚ and traceless-Qₚ records under ordinary delivery and with the coherent bypass. Ordinary delivery erases the difference exactly. Stop a claimed complete response at an invisible current or an unimplemented recharting. Test the matter action on its own protected code.</dd></div></dl><p class="structural-evidence"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md">Gauge response and reference controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex">Gauge premises and matter action</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/claims/axiom_registry.yaml">A1 and A2 realization boundaries</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_02/BranchPhase.lean">Branch phase identity</a></p></li><li id="transport">
+<h3>Test what crosses an owner boundary <span class="plan-grade plan-grade-open">Unresolved</span></h3>
+<p class="plan-note">Requires <a href="#construction">Freeze the construction and observer records</a></p><dl><div><dt>Scope</dt><dd>On the registered 10M cut, ordinary material influence stays within the active owner pair. The archive probe resolves shared-sign changes two hops away and rejects the tested free nearest-neighbour wave recurrence. Paper Qₚ can turn clear stocks at an antipodal gateway while preserving the marked identity turn and both addressed sector labels. For pure stocks at angle d, the SWAP minus probability is sin²(d)/2. It is even about a matched pair and has a signed linear response at offsets with nonzero slope. The formation archive records booking settings. A separate retained preparation joins donor and collector records with calibrated current and two-lag flight readings of the product.</dd></div><div><dt>Observer records</dt><dd>Enroll blind source changes. Compare signed flux, source and receiver records, local work and all missed arrivals. For a wave claim, compare phase and frequency on independently ranged paths with calibrated clocks. For a neutral-product claim, enroll parent transitions by an independent source clock and read the current and flight of the retained daughter.</dd></div><div><dt>Finite implication</dt><dd>A same-source transfer map connects the measured launch to the received material or field record. A volume or wavelength claim also needs the hypotheses of its propagation or refinement theorem.</dd></div><div><dt>Pass condition</dt><dd>The complete records or a finite proof establish the claimed transfer and distinguish it from shared-setting replies and local receiver work. Test the claimed mode on the smallest carrier that resolves the distinction.</dd></div><div><dt>Stop condition</dt><dd>Stop the same mechanism if its complete record is source-independent or an exact reachability bound excludes its claimed range. A shared-sign reply supports its own signal claim.</dd></div></dl><p class="structural-evidence"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/boson_search/photon_routes.md">Material and shared-sign route controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/SPEC.md#a-booked-seam">SWAP calibration and contrast</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_09/booking_census/README.md">Archived settings and retained-product protocol</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_09/current_attachment/README.md">Same-product current calibration</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_09/weak_inertia/README.md">Same-product flight clocks and inertia</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/Screen/LightSignalMaxwellComposition.lean">Light-signal finite premises</a></p></li><li id="identity">
+<h3>Identify the same mobile defect by charge and spin <span class="plan-grade plan-grade-open">Unresolved</span></h3>
+<p class="plan-note">Requires <a href="#gauge">Verify the gauge response and matter lift</a>, <a href="#transport">Test what crosses an owner boundary</a></p><dl><div><dt>Scope</dt><dd>The X charge readout equals the finite marked-sector projector. A collective addressed half-spin turns with a negative fringe while the measured whole spatial frame returns +1. These tests establish distinct observer readings.</dd></div><div><dt>Observer records</dt><dd>Compare calibrated electric and gauge records, a whole-object spin fringe or whole-core exchange, and the same identity readings after transfer. Calibrate the colour-null test on a responsive preparation.</dd></div><div><dt>Finite implication</dt><dd>The exterior labels classify the measured matter multiplet. The spin and occupation theorem also requires the physical spin action and its Gauss-sector lift to the same defect.</dd></div><div><dt>Pass condition</dt><dd>Establish the charge and required spin representation on the transported preparation. Test full-object exchange or prove its sign from established hypotheses when the claim includes statistics. Keep reference, uncertainty and preparation failures.</dd></div><div><dt>Stop condition</dt><dd>Stop a species assignment if the tested record identifies only a sector, or if a competing full-object identity gives the same record at the claimed resolution.</dd></div></dl><p class="structural-evidence"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/lepton_search/electron_spin_charge.md">X charge readout and finite identity</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_06/field_readout_closure/README.md">Addressed and whole-frame spin controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/defect_particle_classes/PROOF.md">Exterior matter and occupation premises</a></p></li><li id="families">
+<h3>Distinguish families independently of mass <span class="plan-grade plan-grade-open">Unresolved</span></h3>
+<p class="plan-note">Requires <a href="#identity">Identify the same mobile defect by charge and spin</a></p><dl><div><dt>Scope</dt><dd>An operator commuting with A₅ is scalar on a single irreducible triplet. A real symmetric C₃ gateway compression has a degenerate pair. The tested paper-Qₚ clock lines are narrower than the registered lines. Extended defects and other native family operators need their own theory and records.</dd></div><div><dt>Observer records</dt><dd>Identify the mobile flavours with independent interaction or decay records. On those same preparations, compare native phase, rest-energy or recoil records under one clock and momentum calibration.</dd></div><div><dt>Finite implication</dt><dd>A proved attachment of the measured family operator to the energy or recoil record gives the spectrum of the identified excitations. If the positive square roots of the masses are eigenvalues of the declared balanced circulant, their Koide quotient is 2/3. The phase and the attachment to physical masses need independent evidence.</dd></div><div><dt>Pass condition</dt><dd>Distinguish the competing family assignments before comparing with the target spectrum. Freeze the law and calibration, hold out target masses and propagate the complete measurement errors into the predicted readings.</dd></div><div><dt>Stop condition</dt><dd>Stop the held-out spectrum claim if the proposed labels are degenerate, the native line span excludes the mass assignment, or the discriminatory ratio selected the operator or reader.</dd></div></dl><p class="structural-evidence"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser_family_measurements/charged_leptons/mass/README.md">Charged-family intensities, clocks and controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md">Both current settings and measured line spans</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/screen_microphysics_and_observer_synchronization.tex">Face-corner fibres and family attachment</a></p></li><li id="refinement">
+<h3>Establish physical units and refinement <span class="plan-grade plan-grade-open">Unresolved</span></h3>
+<p class="plan-note">Requires <a href="#construction">Freeze the construction and observer records</a></p><dl><div><dt>Scope</dt><dd>Apply this gate to claims using physical scales or a refinement limit. The registered relay rods fail the tested Euclidean and common-round-sphere interpretations. The level-202 index is an observation-selected input. A larger cut cannot supply a scale map.</dd></div><div><dt>Observer records</dt><dd>Compare independent clock, rod and energy records on the same preparations at enrolled scales. Identify the physical preparation and readout for any laboratory comparison and reserve independent observations.</dd></div><div><dt>Finite implication</dt><dd>A proved scale map and the measured local antecedent imply the stated macroscopic records when the refinement, calibration and any applicable transport hypotheses are established. For gravity, carry the measured overlap normalization into the theorem for clock and trajectory records.</dd></div><div><dt>Pass condition</dt><dd>Bind the units, refinement estimates and complete uncertainty to the declared observable domain. Show which records fixed the calibration and which test the implication.</dd></div><div><dt>Stop condition</dt><dd>Stop a physical identification at incompatible ruler or clock readings, an unproved transfer from chart units, or an error bound outside the claimed resolution.</dd></div></dl><p class="structural-evidence"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_20/independent_rod/README.md">Independent rod and held range tests</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/OPH_EXECUTABLE_HYPOTHESIS.md">Executable and physical refinement premises</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/registers/README.md#statuses">Inference and evidence grades</a></p></li><li id="review">
+<h3>Audit the chain and decide whether to resume <span class="plan-grade plan-grade-open">Unresolved</span></h3>
+<p class="plan-note">Reviews <a href="#construction">Freeze the construction and observer records</a>, <a href="#repair">Test repair and shared agreement</a>, <a href="#gauge">Verify the gauge response and matter lift</a>, <a href="#transport">Test what crosses an owner boundary</a>, <a href="#identity">Identify the same mobile defect by charge and spin</a>, <a href="#families">Distinguish families independently of mass</a>, <a href="#refinement">Establish physical units and refinement</a></p><dl><div><dt>Scope</dt><dd>Local route release and OpenWave filing are separate decisions. Each filed row requires its own exact-version audit, criterion assessment and authorization.</dd></div><div><dt>Observer records</dt><dd>Bind each premise, shared readout, negative control, proof and uncertainty budget to one immutable source and exact evidence version. Record each applicable gate and why the claim does not depend on any gate left out.</dd></div><div><dt>Finite implication</dt><dd>Once every premise is discharged, the chain establishes the supported observer consequence on its stated domain. A scoped result retains its own evidence grade.</dd></div><div><dt>Pass condition</dt><dd>An independent review verifies the applicable gates for the named construction and records an explicit decision to resume the specified work.</dd></div><div><dt>Stop condition</dt><dd>Keep Smart and Showy on hold unless the review clears the applicable gates and explicitly releases the work. Checklist marks track work only.</dd></div></dl><p class="structural-evidence"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/registers/README.md#statuses">Evidence grades and exact premise closure</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/OPENWAVE_SUBMISSION_GUIDELINES.md">OpenWave exact-version review and filing</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/openwave/README.md">OpenWave package archive</a></p></li></ol></section>
+<!-- atlas:plan end -->
+</main><script id="atlas-planning-script">(() => {
+  const checklist = document.querySelector("#checklist");
+  if (!checklist || checklist.dataset.held !== "false") return;
+
+  const checks = [...checklist.querySelectorAll('input[type="checkbox"]:not(:disabled)')];
+  const progress = checklist.querySelector("output");
+  const storageKey = "mv-atlas-checklist:" + checklist.dataset.route;
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || "[]");
+    if (Array.isArray(saved)) {
+      for (const check of checks) check.checked = check.defaultChecked || saved.includes(check.value);
+    }
+  } catch {
+    // Checks remain usable when browser storage is unavailable.
+  }
+
+  function updateProgress() {
+    const checked = checks.filter(check => check.checked).map(check => check.value);
+    progress.textContent = checked.length + " of " + checks.length + " checked";
+    return checked;
+  }
+
+  updateProgress();
+  progress.hidden = false;
+  checklist.addEventListener("change", () => {
+    const checked = updateProgress();
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(checked));
+    } catch {
+      // Keep the current checks visible.
+    }
+  });
+})();
+</script></body></html>
