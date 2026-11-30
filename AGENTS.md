@@ -1,4 +1,4 @@
-# Observer Atlas research order
+# Observer Patch Holography experiment atlas
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
@@ -21,6 +21,10 @@ readout, the five-level code and spin/statistics as separate obligations.
 
 Planning source lives in the sibling `reverse-engineering-reality` repository
 at `model/candidate_laws/mamenas_visser/openwave/observer_atlas/`. Keep the
-generator and exported pages consistent. Preserve page anchors, navigation and
+generator and exported pages consistent. Update `dist/atlas-theme.css` there
+and export it as `atlas-theme.css` here. Keep the public masthead consistent
+across research, simulation and archive pages and follow the [FloatingPragma
+OPH design](https://floatingpragma.ai/oph/). Name each repair law where its
+construction or evidence is discussed. Preserve page anchors, navigation and
 research sections outside the generated plan. GitHub Pages publishes this
-repository's `main` branch from its root; preserve the existing hosting.
+repository's `main` branch from its root.

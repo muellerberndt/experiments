@@ -1,55 +1,28 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Structural · Mamenas–Visser experiments</title>
-<style>:root {
-  color-scheme: light;
-  color: #172e2c;
-  background: #fbfcfa;
-  font: 16px/1.5 system-ui, sans-serif;
-  --accent: #06594e;
-  --muted: #4b6265;
-  --line: #d5e1db;
-}
+<title>Structural · Observer Patch Holography</title>
+<link rel="stylesheet" href="atlas-theme.css">
+<style>.atlas-page :where(h2, h3, p) { margin: 0; }
 
-* { box-sizing: border-box; }
-body { margin: 0; }
-main { width: min(1160px, calc(100% - 32px)); margin: auto; padding-bottom: 3rem; }
-a { color: var(--accent); text-underline-offset: 3px; }
-h1, h2, h3, p { margin: 0; }
-h1 { font-size: clamp(1.55rem, 4vw, 2.3rem); line-height: 1.12; letter-spacing: -.035em; }
-h2 { font-size: 1.3rem; }
-h3 { font-size: .95rem; }
-section { margin-top: 1.7rem; }
-:target { scroll-margin-top: 1rem; }
-[tabindex]:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-header, .plan-title, .plan-section-heading {
+.plan-section-heading {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
   gap: .35rem 1rem;
 }
-header { padding: .65rem 0; border-bottom: 1px solid var(--line); }
-nav { display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-size: .9rem; }
-nav [aria-current="page"] { font-weight: 700; text-decoration-thickness: 2px; }
-.plan-title { margin: .85rem 0 .4rem; }
 .plan-summary { margin-bottom: .65rem; color: var(--muted); font-size: .9rem; }
 .plan-grade {
   display: inline-block;
   padding: .04rem .32rem;
-  border-radius: 3px;
-  font-size: .77rem;
+  font-size: .875rem;
   font-weight: 650;
   white-space: nowrap;
 }
-.plan-grade-demonstrated { color: #00604d; background: #def3e9; }
-.plan-grade-partial { color: #80521b; background: #f9ebd3; }
-.plan-grade-open { color: #4b626b; background: #e8eef0; }
-.plan-scroll { overflow: auto; border: 1px solid var(--line); border-radius: 6px; }
+.plan-grade-demonstrated { color: #92e8b9; background: #102719; }
+.plan-grade-partial { color: var(--warning); background: var(--warning-surface); }
+.plan-grade-open { color: var(--muted); background: var(--tint); }
+.plan-scroll { overflow: auto; border: 1px solid var(--line); }
 .plan-scroll svg { display: block; width: 100%; min-width: 940px; height: auto; }
 
 .plan-section-heading output { color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -71,13 +44,13 @@ summary { cursor: pointer; }
 .plan-check-item label { font-weight: 650; cursor: pointer; }
 .plan-check-item label + .plan-grade { margin-inline-start: .25rem; }
 .plan-check-item p { margin-top: .12rem; max-width: 91ch; }
-.plan-checklist > li:target, .plan-issues details:has(:target) { background: #edf6f0; }
+.plan-checklist > li:target, .plan-issues details:has(:target) { background: var(--tint); }
 
 .plan-issues { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem 1.5rem; margin-top: .65rem; }
 .plan-issues section { margin: 0; }
 .plan-issues details { border-bottom: 1px solid var(--line); padding: .3rem 0; }
 .plan-issues details > p { padding: .3rem 0; }
-.plan-issues summary > span:first-child { color: #172e2c; margin-inline-end: .3rem; }
+.plan-issues summary > span:first-child { color: var(--ink); margin-inline-end: .3rem; }
 
 @media (max-width: 670px) {
   .plan-issues { grid-template-columns: 1fr; }
@@ -87,13 +60,12 @@ summary { cursor: pointer; }
 .plan-hold {
   padding: .8rem 1rem;
   margin-top: .85rem;
-  border: 1px solid #d7b982;
-  border-inline-start: 4px solid #99601c;
-  border-radius: 5px;
-  background: #fff6e6;
+  border: 1px solid #6b4a21;
+  border-inline-start: 3px solid var(--warning);
+  background: var(--warning-surface);
   font-size: 16px;
 }
-.plan-hold h2 { color: #633c10; font-size: 1.1rem; }
+.plan-hold h2 { color: var(--warning); font-size: 1.1rem; }
 .plan-hold p { margin-top: .2rem; }
 .structural-intro { margin-top: .8rem; max-width: 84ch; }
 .structural-programme > p { margin-top: .35rem; max-width: 84ch; }
@@ -106,14 +78,14 @@ summary { cursor: pointer; }
   text-align: start;
   vertical-align: top;
 }
-.programme-variants th { background: #edf6f0; }
+.programme-variants th { background: var(--tint); }
 .programme-rules { margin: .65rem 0; padding-inline-start: 1.35rem; max-width: 90ch; }
 .programme-rules li { padding: .15rem 0; }
 .programme-packages { margin: .6rem 0 0; padding-inline-start: 1.65rem; }
 .programme-packages > li { padding: .5rem 0; border-top: 1px solid var(--line); }
 .programme-packages > li::marker { font-weight: 650; color: var(--accent); }
-.programme-packages > li:target { background: #edf6f0; }
-.programme-packages summary { color: #172e2c; font-size: 1rem; font-weight: 650; }
+.programme-packages > li:target { background: var(--tint); }
+.programme-packages summary { color: var(--ink); font-size: 1rem; font-weight: 650; }
 .programme-packages .plan-note { margin-top: .25rem; }
 .structural-index ol {
   display: grid;
@@ -125,7 +97,7 @@ summary { cursor: pointer; }
 .structural-gates { margin: .4rem 0 0; padding-inline-start: 1.65rem; }
 .structural-gates > li { padding: .7rem 0; border-top: 1px solid var(--line); }
 .structural-gates > li::marker { font-weight: 650; color: var(--accent); }
-.structural-gates > li:target { background: #edf6f0; }
+.structural-gates > li:target { background: var(--tint); }
 .structural-gates h3 { font-size: 1.08rem; }
 .structural-gates dl, .programme-packages dl { margin: .4rem 0; }
 .structural-gates dl > div, .programme-packages dl > div {
@@ -144,17 +116,26 @@ summary { cursor: pointer; }
 }
 /* End Structural route and research hold */
 </style></head>
-<body><main>
-<header>
-  <strong>Mamenas–Visser</strong>
-  <nav aria-label="Routes"><a href="structural.html" aria-current="page">Structural</a><a href="index.html">Smart</a><a href="showy.html">Showy</a><a href="sphere.html">Sphere capacity</a><a href="lss202-data.html">Simulation data</a></nav>
+<body class="atlas-page"><main>
+<header class="atlas-masthead">
+  <div class="atlas-brand">
+    <a href="structural.html">
+      <svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges">
+        <path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/>
+      </svg>
+      Observer Patch Holography
+    </a>
+    <p>Repair Law Experiments and Simulations</p>
+  </div>
+  <nav aria-label="Atlas pages"><a href="structural.html" aria-current="page">Structural</a><a href="index.html">Smart</a><a href="showy.html">Showy</a><a href="sphere.html">Sphere capacity</a><a href="lss202-data.html">Simulation data</a><a href="lss202-files.html">Archive files</a></nav>
 </header>
-<div class="plan-title">
+<div class="atlas-page-heading">
   <h1 id="goal">Structural research route</h1>
   <nav aria-label="Page"><a href="#programme">Work programme</a><a href="#gates">Stopping points</a></nav>
 </div>
 
 <!-- atlas:plan start -->
+<p class="atlas-method">IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.</p>
 <section id="next-experiments" class="plan-hold" aria-labelledby="hold-title"><h2 id="hold-title">Smart and Showy are on hold</h2><p>An explicit review can release specified work on its named construction once its applicable gates are discharged. Give a reason for every gate the work can proceed without. <a href="#gates">Review the Structural gates</a>.</p></section><p class="structural-intro">For each claim, identify what observers measure, compare and record as shared facts. Find the finite implication and test its first unresolved premise on the same construction and domain. The dependencies show what a completed claim uses. Begin a component test as soon as its own source and instrument are fixed. When the records establish every hypothesis, credit the conclusion with propagated uncertainty. The conclusion may fall below direct detector sensitivity.</p><section id="programme" class="structural-programme" aria-labelledby="programme-title">
 <h2 id="programme-title">Work programme</h2><p>Start with the complete local operations and the records they preserve. Compare delivery and the quadrupole independently, then test a joined construction only for a claim that needs both. These packages are proposed work. They adopt no candidate, confer no evidence grade and release neither deferred route. A component test may begin when its own source and instrument are fixed; the dependencies state what the completed package consumes.</p>
 <div class="programme-variants" tabindex="0" role="region" aria-labelledby="variants-title">

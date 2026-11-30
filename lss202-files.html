@@ -1,17 +1,34 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Public simulation archive files · OPH Experiment Atlas</title>
+<title>Public simulation archive files · Observer Patch Holography</title>
+<link rel="stylesheet" href="atlas-theme.css">
 <style>
-body{font:16px/1.55 system-ui,sans-serif;color:#182332;background:#f6f8fb;margin:0}
-main{max-width:72rem;margin:auto;padding:1.5rem}a{color:#1456a0;overflow-wrap:anywhere}
-nav ul{columns:2;padding-left:1.3rem}section{margin:2rem 0}h2{margin-bottom:.4rem;font-size:1.2rem}
-summary{cursor:pointer}table{width:100%;border-collapse:collapse;margin:.7rem 0;background:white}
-th,td{text-align:left;padding:.2rem .65rem;border-bottom:1px solid #dbe2ee}
-th:last-child,td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-@media(max-width:42rem){nav ul{columns:1}}
-</style></head><body><main>
+nav[aria-label="Archives"] ul { columns: 2; padding-left: 1.3rem; }
+nav[aria-label="Archives"] li { break-inside: avoid; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; margin: .7rem 0; background: var(--surface); }
+thead { background: var(--tint); }
+th, td { text-align: left; vertical-align: top; padding: .3rem .65rem; border-bottom: 1px solid var(--line); }
+td:first-child { overflow-wrap: anywhere; }
+th:last-child, td:last-child { width: 10rem; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 42rem) {
+  nav[aria-label="Archives"] ul { columns: 1; }
+  th:last-child, td:last-child { width: 9rem; }
+}
+</style></head><body class="atlas-page"><main>
+<header class="atlas-masthead">
+  <div class="atlas-brand">
+    <a href="structural.html">
+      <svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges">
+        <path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/>
+      </svg>
+      Observer Patch Holography
+    </a>
+    <p>Repair Law Experiments and Simulations</p>
+  </div>
+  <nav aria-label="Atlas pages"><a href="structural.html">Structural</a><a href="index.html">Smart</a><a href="showy.html">Showy</a><a href="sphere.html">Sphere capacity</a><a href="lss202-data.html">Simulation data</a><a href="lss202-files.html" aria-current="page">Archive files</a></nav>
+</header>
 <p><a href="lss202-data.html">Simulation data</a></p>
-<h1>Public simulation archive files</h1>
+<div class="atlas-page-heading"><h1>Public simulation archive files</h1></div>
 <nav aria-label="Archives"><ul>
 <li><a href="#strict">Interval Echo · Level 13 whole-sphere strict repair</a></li>
 <li><a href="#20261130-interval-echo-10m-1000sweep-e4d9a8">Interval Echo · Level 202 strict repair, 1,000 rounds</a></li>
