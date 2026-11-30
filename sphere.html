@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Level 202 and the settled level 13 sphere · Experiment Atlas</title>
+<style>
+:root { color-scheme: light; color: #172e2c; background: #fbfcfa; font: 15px/1.55 system-ui, sans-serif; --accent: #06594e; --muted: #4b6265; --line: #d5e1db; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1160px, calc(100% - 32px)); margin: auto; padding-bottom: 3rem; }
+header, nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .9rem; }
+header { justify-content: space-between; padding: .65rem 0; border-bottom: 1px solid var(--line); }
+nav { font-size: .9rem; }
+nav [aria-current="page"] { font-weight: 700; text-decoration-thickness: 2px; }
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: clamp(1.55rem, 4vw, 2.3rem); letter-spacing: -.035em; margin: 1.1rem 0 .45rem; }
+h2 { font-size: 1.3rem; }
+h3 { font-size: 1rem; }
+section { margin-block: 1.7rem; }
+:target { scroll-margin-top: 1rem; }
+a { color: var(--accent); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+p, li { max-width: 94ch; }
+p { margin: .55rem 0; }
+.intro { margin-bottom: .8rem; }
+.sources { color: var(--muted); font-size: .88rem; }
+.table-scroll { max-width: 100%; overflow: auto; border: 1px solid var(--line); border-radius: 6px; margin: .7rem 0; }
+table { width: 100%; min-width: 34rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+caption { text-align: left; padding: .6rem .75rem; font-weight: 700; background: #edf6f0; }
+th, td { text-align: left; vertical-align: top; padding: .42rem .75rem; border-top: 1px solid var(--line); }
+thead { background: #f5f8f5; }
+tbody th { font-weight: 600; width: 40%; }
+td { width: 30%; }
+.numbers td { white-space: nowrap; }
+li { margin-bottom: .55rem; }
+code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body><main>
+<header>
+  <strong>Mamenas–Visser Experiment Atlas</strong>
+  <nav aria-label="Atlas pages"><a href="index.html">Smart</a><a href="showy.html">Showy</a><a href="sphere.html" aria-current="page">Sphere capacity</a></nav>
+</header>
+<h1>Level 202 and the settled level 13 sphere</h1>
+<p class="intro">Level 202 is the cosmological screen selected on the stated OPH horizon branch. Level 13 supplies a complete settled strict repair archive and a separate Mamenas–Visser formation archive. These runs let us compare what a sphere can hold with what particular observers can write, compare and recover.</p>
+<nav aria-label="On this page"><a href="#carrier">Carrier</a><a href="#capacity">Capacity</a><a href="#cosmology">Cosmology</a><a href="#records">Observer records</a><a href="#experiment">Capacity experiment</a></nav>
+
+<section id="carrier" aria-labelledby="carrier-title">
+<h2 id="carrier-title">Carrier size and geometry</h2>
+<p>Subdivision level <var>L</var> replaces each of 20 base faces with 4<sup><var>L</var></sup> triangles. Every triangle owns one echosahedron with 12 ports, 30 internal seams and 3 gateway ports. Two owners share each intercell gateway. Increasing the level from 13 to 202 multiplies the cell count by 4<sup>189</sup> ≈ 6.15656 × 10<sup>113</sup>.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Carrier counts"><table class="numbers">
+<caption>Exact count rules and their values</caption>
+<thead><tr><th scope="col">Property</th><th scope="col">Level 13</th><th scope="col">Level 202</th></tr></thead>
+<tbody>
+<tr><th scope="row">Echosahedrons <var>C</var> = 20 × 4<sup><var>L</var></sup></th><td>1,342,177,280</td><td>≈ 8.26320 × 10<sup>122</sup></td></tr>
+<tr><th scope="row">Ports, 12<var>C</var></th><td>16,106,127,360</td><td>≈ 9.91584 × 10<sup>123</sup></td></tr>
+<tr><th scope="row">Internal seams, 30<var>C</var></th><td>40,265,318,400</td><td>≈ 2.47896 × 10<sup>124</sup></td></tr>
+<tr><th scope="row">Shared gateways, 3<var>C</var>/2</th><td>2,013,265,920</td><td>≈ 1.23948 × 10<sup>123</sup></td></tr>
+<tr><th scope="row">Triangulation vertices, <var>C</var>/2 + 2</th><td>671,088,642</td><td>≈ 4.13160 × 10<sup>122</sup></td></tr>
+<tr><th scope="row">Nearest fivefold corners along a base edge, in links</th><td>8,192 measured</td><td>2<sup>202</sup> by the refinement theorem</td></tr>
+</tbody></table></div>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/model/experiments/mamenas_visser_formation/README.md#carrier-and-finite-implementation">Carrier and formation</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/full_credit/README.md">Measured subdivision ruler and finite link-count theorem</a></p>
+</section>
+
+<section id="capacity" aria-labelledby="capacity-title">
+<h2 id="capacity-title">Entropy and information</h2>
+<p>The area-law calculation assigns each cell proper area 1.6309682414 ℓ<sub>P</sub><sup>2</sup>. Under the horizon identification, entropy <var>N</var> = <var>A</var>/(4ℓ<sub>P</sub><sup>2</sup>) = 0.40774206035<var>C</var> nats. Dividing by ln 2 gives 0.58824744843 bits per cell. The same calibration is applied to both columns.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Entropy and information by level"><table class="numbers">
+<caption>Area allocation and preparation alphabet</caption>
+<thead><tr><th scope="col">Quantity</th><th scope="col">Level 13</th><th scope="col">Level 202</th></tr></thead>
+<tbody>
+<tr><th scope="row">Assigned proper area</th><td>5.71841 × 10<sup>−61</sup> m²</td><td>3.52057 × 10<sup>53</sup> m²</td></tr>
+<tr><th scope="row">Area-law entropy</th><td>5.472621295 × 10<sup>8</sup> nats</td><td><strong>3.369254034 × 10<sup>122</sup> nats</strong></td></tr>
+<tr><th scope="row">Same entropy expressed in bits</th><td>7.895323603 × 10<sup>8</sup> bits</td><td><strong>4.860806086 × 10<sup>122</sup> bits</strong></td></tr>
+<tr><th scope="row">Independent binary preparation labels, one per port</th><td>16,106,127,360 bits</td><td>9.91584 × 10<sup>123</sup> bits</td></tr>
+<tr><th scope="row">Entropy of those labels under independent fair preparations</th><td>1.11639 × 10<sup>10</sup> nats</td><td>6.87314 × 10<sup>123</sup> nats</td></tr>
+</tbody></table></div>
+<p><strong>Public capacity to measure.</strong> Let <var>M</var><sub>0</sub> be the largest number of messages the source can deliberately write and the enrolled observers can jointly distinguish without error across the allowed physical continuations. That apparatus has capacity ln <var>M</var><sub>0</sub> nats, or log<sub>2</sub> <var>M</var><sub>0</sub> bits. The whole-horizon value of <var>M</var><sub>0</sub> remains open at both levels. A fixed archive is one history. Its decoded bytes measure storage, and a Shannon entropy or mutual information describes a specified ensemble and readout.</p>
+<ul>
+<li><strong>Strict Interval Echo.</strong> Ten fair signed boundary writes at level 13 give 10 bits (6.93147 nats) of preparation entropy at observer zero’s settled component. The whole strict archive decodes to 64,424,509,440 bytes (48 per cell).</li>
+<li><strong>Mamenas–Visser.</strong> Jointly pooling every cell parity under freely writable preparations would give one bit per cell. Even allowing global simplicial relabelings leaves at least 0.4505457 nats per cell, above the assigned 0.4077421. Fixing the initial sectors leaves one possible payload on that parity alphabet since native bookings preserve them. The primary archive stores 25 bytes per cell. A separate distributed-sign instrument, under its own stock preparation, gives 0.156837 nats per cell at 8 comparisons and 0.391528 at 24. This duration dependence constrains which records a horizon capacity claim has to specify.</li>
+</ul>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex">Area-law calculation</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/code/cosmology/screen_coherence/observer_zero_capacity.json">Strict boundary receipt</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md#what-the-formation-observers-actually-record">Mamenas–Visser parity proof</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/distributed_records/README.md">Distributed sign readings</a></p>
+</section>
+
+<section id="cosmology" aria-labelledby="cosmology-title">
+<h2 id="cosmology-title">The conditional vacuum scale</h2>
+<p>Identify the calibrated whole-screen entropy with one de Sitter horizon, so Λℓ<sub>P</sub><sup>2</sup> = 3π/<var>N</var>. On the expanding spatially flat vacuum branch, <var>H</var><sub>Λ</sub> = <var>c</var>√(Λ/3), the horizon radius is <var>c</var>/<var>H</var><sub>Λ</sub>, and the proper-time acceleration ä/<var>a</var> = <var>H</var><sub>Λ</sub><sup>2</sup>. The level-13 column is the result of imposing that same formal horizon calibration on the small carrier.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Conditional vacuum quantities"><table class="numbers">
+<caption>Predictions on the stated horizon and vacuum branch</caption>
+<thead><tr><th scope="col">Quantity</th><th scope="col">Level 13</th><th scope="col">Level 202</th></tr></thead>
+<tbody>
+<tr><th scope="row">Λℓ<sub>P</sub><sup>2</sup></th><td>1.72217 × 10<sup>−8</sup></td><td>2.797289212 × 10<sup>−122</sup></td></tr>
+<tr><th scope="row">Cosmological constant Λ</th><td>6.59259 × 10<sup>61</sup> m⁻²</td><td><strong>1.070822795 × 10<sup>−52</sup> m⁻²</strong></td></tr>
+<tr><th scope="row">Vacuum expansion rate <var>H</var><sub>Λ</sub></th><td>1.40536 × 10<sup>39</sup> s⁻¹</td><td>1.79110 × 10<sup>−18</sup> s⁻¹</td></tr>
+<tr><th scope="row">Same vacuum rate in astronomical units</th><td>4.33649 × 10<sup>58</sup> km/s/Mpc</td><td><strong>55.26745 km/s/Mpc</strong></td></tr>
+<tr><th scope="row">Horizon radius</th><td>2.13321 × 10<sup>−31</sup> m</td><td>1.67379 × 10<sup>26</sup> m (17.692 Gly)</td></tr>
+<tr><th scope="row">Vacuum energy density Λ<var>c</var>⁴/(8π<var>G</var>)</th><td>3.17463 × 10<sup>104</sup> J/m³</td><td>5.15650 × 10<sup>−10</sup> J/m³</td></tr>
+<tr><th scope="row">Vacuum proper-time acceleration ä/<var>a</var></th><td>1.97504 × 10<sup>78</sup> s⁻²</td><td>3.20803 × 10<sup>−36</sup> s⁻²</td></tr>
+<tr><th scope="row">De Sitter temperature ℏ<var>H</var><sub>Λ</sub>/(2π<var>k</var><sub>B</sub>)</th><td>1.70845 × 10<sup>27</sup> K</td><td>2.17737 × 10<sup>−30</sup> K</td></tr>
+<tr><th scope="row">Vacuum time scale 1/<var>H</var><sub>Λ</sub></th><td>7.11561 × 10<sup>−40</sup> s</td><td>17.69201 Gyr</td></tr>
+<tr><th scope="row">Time for the scale factor to double</th><td>4.93216 × 10<sup>−40</sup> s</td><td>12.26317 Gyr</td></tr>
+<tr><th scope="row">Doubling interval at one Planck time per tick</th><td>≈ 9.14846 × 10³ ticks</td><td>≈ 7.17823 × 10<sup>60</sup> ticks</td></tr>
+</tbody></table></div>
+<p>At fixed pixel area, adding one level quadruples <var>N</var>, quarters Λ and halves <var>H</var><sub>Λ</sub>. Between levels 13 and 202, the conditional vacuum rate falls by 2<sup>189</sup> ≈ 7.84638 × 10<sup>56</sup>. The present-day astronomical rate <var>H</var><sub>0</sub> also depends on the matter content. On the flat dust-plus-constant-vacuum branch, <var>H</var>(<var>z</var>) = <var>H</var><sub>Λ</sub>√[1 + (<var>Ω</var><sub>m</sub>/<var>Ω</var><sub>Λ</sub>)(1 + <var>z</var>)³].</p>
+<p>If the effective vacuum density is proportional to 1/<var>N</var> and obeys the Friedmann continuity equation, then <var>w</var> = −1 + ⅓ d ln <var>N</var>/d ln <var>a</var>. At fixed <var>N</var>, this gives <var>w</var> = −1 while a comoving volume grows on the expanding solution. An epoch-dependent capacity would require measurements of the same public code at multiple scale-factor readings. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean">Finite continuity relation</a></p>
+<p>The Planck 2018 flat ΛCDM benchmark used to select level 202 gives <var>H</var><sub>0</sub> = 67.36 ± 0.54 km/s/Mpc and implies Λ ≈ 1.08914 × 10<sup>−52</sup> m⁻². The DESI DR2 BAO + CMB flat ΛCDM fit gives <var>H</var><sub>0</sub> = 68.17 ± 0.28 km/s/Mpc. The Atlas’s fixed-pixel level-202 Λ lies 4.28 posterior standard deviations below the mean of that joint fit. A separate distance-and-galaxy-clock comparison selects the same integer under its stated assumptions. The native level selector, physical area calibration of the joint records and a simulated cosmological <var>H</var>(<var>z</var>) remain open.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/README.md">Screen formula, integer selection and precision comparison</a> · <a href="https://arxiv.org/abs/1807.06209">Planck 2018 parameters</a> · <a href="https://arxiv.org/html/2503.14738v2#S6">DESI DR2 Table 5</a></p>
+</section>
+
+<section id="records" aria-labelledby="records-title">
+<h2 id="records-title">What observers actually recorded</h2>
+<h3>Strict Interval Echo · settlement and local clock replay</h3>
+<p>My Passport holds <code>strict-level13-seed20261126</code>, a complete census through round 96. The history records 6,018,296,558 committed repairs, zero remaining eligible seams and conserved total load of 16,106,049,786. Owner load variance falls from 12.000226 to 10.499817. Its settled nearest-neighbor correlation is +0.0476365 across all 2,013,265,920 gateways, versus −0.00002488 on noncontact controls. The level-202 receipts on My Passport come from the same strict repair protocol with seed 20261126 and a declared wide-address extension, evaluated in the neighborhoods needed for the queries.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Observed radar and clock comparison"><table>
+<caption>Observer zero, one relay tick per hop, 274 local beacons enrolled at each level</caption>
+<thead><tr><th scope="col">Shared record</th><th scope="col">Settled level-13 archive</th><th scope="col">Level-202 local replay</th></tr></thead>
+<tbody>
+<tr><th scope="row">Complete radar and clock pairs at sends 0, 4 and 96</th><td>156 / 144 / 144</td><td>96 / 95 / 95</td></tr>
+<tr><th scope="row">Pairs with a stretched pulse period at those sends</th><td>14 / 1 / 0</td><td>5 / 1 / 0</td></tr>
+<tr><th scope="row">Late paired radar range</th><td>2–15 light-ticks</td><td>2–19 light-ticks</td></tr>
+<tr><th scope="row">Complete settled material echo reach beyond home</th><td>156 remote ports on 13 owners</td><td>168 remote ports on 14 owners</td></tr>
+<tr><th scope="row">Late radar drift and four-tick pulse redshift on the enrolled service</th><td>Zero</td><td>Zero</td></tr>
+<tr><th scope="row">Cosmological Λ and <var>H</var>(<var>z</var>) inferred from these records</th><td>Unidentified</td><td>Unidentified</td></tr>
+</tbody></table></div>
+<p>On a fixed group of 156 level-13 beacons, mean radar range grows from 8.27244 to 8.89744 light-ticks between sends 0 and 8. The centered logarithmic rate at send 4 is +0.00910427 per tick, followed by a stationary range.</p>
+<p><strong>Doubling-interval comparison.</strong> Hold the settled relay contacts and one-tick service fixed. Starting with the complete pairs at send 96, translate each launch by its level’s vacuum doubling interval rounded up to a tick, using the trial one-Planck-time clock. The fixed relay translates each arrival by the same interval. Compare the late range and the interval excess with the comoving prediction at the same initial range.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Vacuum doubling interval comparison"><table>
+<caption>Effects after one conditional doubling interval</caption>
+<thead><tr><th scope="col">Comparison</th><th scope="col">Level 13</th><th scope="col">Level 202</th></tr></thead>
+<tbody>
+<tr><th scope="row">Waiting time in trial clock ticks</th><td>9,149</td><td>≈ 7.17823 × 10<sup>60</sup></td></tr>
+<tr><th scope="row">Fixed-relay range change and one-way interval excess</th><td>Exactly zero for all 144 complete pairs by settlement</td><td>Exactly zero for all 95 complete pairs in the sparse continuation</td></tr>
+<tr><th scope="row">Comoving prediction for increased range</th><td>2.00077–15.03539 light-ticks</td><td>Approximately 2–19 light-ticks</td></tr>
+<tr><th scope="row">Comoving prediction for extra receiver interval</th><td>2.00062–15.02683 ticks</td><td>Approximately 2–19 ticks</td></tr>
+</tbody></table></div>
+<p>The fixed-beacon relay fails that comoving interpretation at the trial calibration. The late level-202 radial transcripts fit both Minkowski and a positive-Λ Einstein static dust example, so these transcripts alone leave Λ ambiguous.</p>
+<p>One local observable has a level-independent law. With independent fair initial loads and eventual strict repair service, a two-tick direct echo survives at a gateway exactly when its initial endpoint readings agree. The three distinct gateway ports give probabilities (1, 3, 3, 1)/8 for zero, one, two and three direct replies at any level. This holds for the stated preparation ensemble. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/code/cosmology/screen_coherence/README.md#what-transfers-to-level-202">Finite direct-echo calculation and sampled receivers</a></p>
+<p>One level-202 probe does register a gravitational analogue in the settled exterior. The odd-minus-even acceleration from release counts is +0.01051 ± 0.00061 for unit loads and +0.00068 ± 0.00113 for doubles, in native radar lengths per squared exchange time. The corresponding finite calculations give +0.00995 and zero. Proper volume, stress and a composition-independent response still need calibration for a vacuum-density inference.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/code/cosmology/screen_coherence/README.md">Settled archive, load census and matched clock protocol</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/code/cosmology/screen_coherence/LEVEL202_DISTANCE_REDSHIFT.md">Late range, interval and static-geometry comparison</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/code/cosmology/screen_coherence/LEVEL202_GRAVIMETER.md">Local acceleration detector</a></p>
+
+<h3>Mamenas–Visser · native formation and clocks</h3>
+<p>My Passport’s <code>mamenas-visser-formation-20261129</code> uses the level-13 geometry and freshly generated sector heralds, bookings and detector clicks. It supplies the held lepton preparations. At level 202 the separate 32-gateway sample finds 21 silent and 11 nonantipodal gateways under its declared tests. On the silent registered antipodal example the material clock makes zero turns even though the comparison signs fluctuate. The two long 320-cell clock histories give route-dependent range changes that cannot share one expansion scale. Higher subdivisions in the formation archive are separate preparations at a common schedule depth.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/model/experiments/mamenas_visser_formation/README.md">Native formation documents</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/README.md">Sparse level-202 gateway checks</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/expansion_history/README.md">Mamenas–Visser expansion test</a></p>
+</section>
+
+<section id="experiment" aria-labelledby="experiment-title">
+<h2 id="experiment-title">Measure what changes when capacity changes</h2>
+<p>On a fixed Interval Echo screen the twelve-cell joint reader records 2,048 possible parity words with the boundary parked and 4,096 after a half swap, with every eleven-cell marginal exactly equal. A separate eight-cell checkpoint has 32, 2 or 1 zero-error messages on the same geometry as its allowed hidden continuations change. Another experiment keeps all 25 written seams and every three-site conditional distribution fixed while switching the jointly recoverable payload between 2<sup>19</sup> messages and one. Those comparisons establish changes to specified public records. They also give sham controls for a geometry or particle inference.</p>
+<ol>
+<li><strong>Vary extent with a matched local history.</strong> Couple the initial records, gateway settings and repair offers inside the backward dependency region of the detector. Vary the distant extent and add no shorter path back. Include the domain consulted by any adaptive scheduler. For a fixed finite local schedule the dependency-cone theorem predicts identical retained receiver records. Compare seeds, directions and horizons separately. For continuous flights report a certified bound from the omitted contacts.</li>
+<li><strong>Vary writable capacity at fixed geometry.</strong> Keep the charge inventory, local preparation, elapsed time and comparison apparatus fixed. Intervene on the physical write and read access of an enrolled set of senders and receivers. Use prespecified messages and held joint decoders, track the entire continuation menu, record misses and refusals and report ln <var>M</var><sub>0</sub>, decoding error and mutual information. Also mask the same records after acquisition as a reporting-only control. In Mamenas–Visser the native joint reader and silent-gateway checks supply starting instruments for a separate same-law intervention. An extensive information density gives the same per-cell ratio at every level, so selecting the physical horizon needs a size-dependent closure or independent boundary criterion.</li>
+<li><strong>Measure the same effective quantities in both arms.</strong> Compare proper-time readings, two-way ranges in several directions, spectral periods and independent emitted durations at held epochs. Record misses and both single-arm and shared scale fits. Measure local strain, proper volume and matter stress to distinguish the two static interpretations. Reweigh the same identified charged objects by resting lines and recoil, and join daughter, neutral-product and current readings on the same events. In common native clock and ruler units, compare mass ratios, thresholds and paths with the extent and capacity controls. Retain the match and uncertainty for each object across arms.</li>
+<li><strong>Close the precise premise.</strong> The horizon claim requires the measured ln <var>M</var><sub>0</sub> for the actual observer horizon and the independent proper-area, comoving-clock and Einstein-branch identifications. Cite the matching finite implication when these premises are established. It yields Λℓ<sub>P</sub><sup>2</sup> = 3π/<var>N</var> and ä/<var>a</var> = π<var>c</var>²/(<var>N</var>ℓ<sub>P</sub><sup>2</sup>) on the stated vacuum branch. If <var>N</var> quadruples on that same calibrated branch, the finite prediction is one-quarter Λ and one-half <var>H</var><sub>Λ</sub>. Independent radar, redshift and matter measurements test the physical identifications and the scope of the conclusion.</li>
+</ol>
+<p>The existing electroweak capacity-response calculation certifies a local slope for a specified formula branch and a small interval around its calibration. A measured capacity-to-electroweak attachment and a refinement theorem would be needed to apply it across the level-13 to level-202 gap. Rest masses, decay thresholds and gauge couplings belong in the held comparisons. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/code/cosmology/fixed_capacity_wlaw/README.md">Scope of the capacity-to-coupling certificate</a></p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/model/experiments/interval_echo_consensus/screen_count/README.md">Finite capacity controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/Lean/ObserverPatchHolography/Locality/DependencyCone.lean">Finite dependency theorem</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/Lean/ObserverPatchHolography/Locality/AdaptiveScheduler.lean">Adaptive scheduler domain</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/8f4daaade/cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L399">Writable capacity and finite vacuum implication</a> · <a href="showy.html#charged-species">Held charged-lepton comparison</a></p>
+</section>
+</main></body></html>
