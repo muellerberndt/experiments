@@ -14,6 +14,11 @@ discharged, even if the final consequence is below direct detector sensitivity.
 Exact proofs, small discriminating tests and evidence audits remain active.
 Reopening requires an evidence review and an explicit scope of release.
 
+The Structural work programme specifies bounded tests and required artifacts.
+Its product/retained and zero/paper-quadrupole variants are proposals, not
+adopted laws. Keep record repair, original-stock transport, central-phase
+readout, the five-level code and spin/statistics as separate obligations.
+
 Planning source lives in the sibling `reverse-engineering-reality` repository
 at `model/candidate_laws/mamenas_visser/openwave/observer_atlas/`. Keep the
 generator and exported pages consistent. Preserve page anchors, navigation and
