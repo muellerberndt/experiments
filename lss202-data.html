@@ -54,20 +54,20 @@ pre code { overflow-wrap: normal; }
   <nav aria-label="Atlas pages"><a href="index.html">Smart</a><a href="showy.html">Showy</a><a href="sphere.html">Sphere capacity</a><a href="lss202-data.html" aria-current="page">Simulation data</a></nav>
 </header>
 <h1>Simulation data</h1>
-<p>The Large Slice Simulator (LSS) reports a core cut of the level-202 sphere. The table counts observers in that core for a slice and across the entire sphere for a whole-sphere run. Private S3 requires authorized AWS credentials.</p>
+<p>The Large Slice Simulator (LSS) reports a core cut of the level-202 sphere. The table counts observers in that core for a slice and across the entire sphere for a whole-sphere run. All listed datasets can be downloaded over public HTTPS without an AWS account. <a href="lss202-files.html">Browse the file inventory</a>.</p>
 <div class="table-scroll" role="region" tabindex="0" aria-label="Main simulation archives">
 <table class="archive-index">
 <caption>Main simulation archives by repair law and sphere</caption>
 <thead><tr><th scope="col">Repair law</th><th scope="col">Sphere and coverage</th><th scope="col" class="number">Observers</th><th scope="col">Available records</th><th scope="col">Access</th></tr></thead>
 <tbody>
 <tr><th scope="row">Interval Echo, strict sharp repair</th><td>Level 13, whole sphere</td><td class="number">1,342,177,280</td><td>Complete histories through settlement at round 96</td><td><a href="#strict-level13">Public query and download</a></td></tr>
-<tr><th scope="row">Interval Echo, strict sharp repair</th><td>Level 202, LSS slice</td><td class="number">10,003,960</td><td>Per-observer histories through round 1,000. Last repair at round 81.</td><td><a href="#interval-echo-1000">Private S3</a></td></tr>
-<tr><th scope="row">Interval Echo, streamed run</th><td>Level 11, whole sphere</td><td class="number">83,886,080</td><td>Aggregate census over 12,287 services</td><td><a href="#interval-echo-level11">Private S3</a></td></tr>
+<tr><th scope="row">Interval Echo, strict sharp repair</th><td>Level 202, LSS slice</td><td class="number">10,003,960</td><td>Per-observer histories through round 1,000. Last repair at round 81.</td><td><a href="#interval-echo-1000">Public downloads</a></td></tr>
+<tr><th scope="row">Interval Echo, streamed run</th><td>Level 11, whole sphere</td><td class="number">83,886,080</td><td>Aggregate census over 12,287 services</td><td><a href="#interval-echo-level11">Public downloads</a></td></tr>
 </tbody>
 <tbody>
-<tr><th scope="row">Mamenas–Visser, native formation</th><td>Level 202, LSS slice</td><td class="number">79,268,446</td><td>Per-observer comparison and detector records for 48 booked sweeps</td><td><a href="#datasets">Private S3</a></td></tr>
-<tr><th scope="row">Mamenas–Visser, native formation</th><td>Level 202, LSS slice</td><td class="number">10,003,960</td><td>Per-observer comparison and detector records for 1,000 booked sweeps</td><td><a href="#long-run">Private S3</a></td></tr>
-<tr><th scope="row">Mamenas–Visser, native formation</th><td>Levels 0, 1, 2, 6, 12 and 13, whole spheres</td><td class="number">Up to 1,342,177,280</td><td>Formation records at the registered cuts</td><td><a href="#whole-sphere-formation">Private S3</a></td></tr>
+<tr><th scope="row">Mamenas–Visser, native formation</th><td>Level 202, LSS slice</td><td class="number">79,268,446</td><td>Per-observer comparison and detector records for 48 booked sweeps</td><td><a href="#datasets">Public downloads</a></td></tr>
+<tr><th scope="row">Mamenas–Visser, native formation</th><td>Level 202, LSS slice</td><td class="number">10,003,960</td><td>Per-observer comparison and detector records for 1,000 booked sweeps</td><td><a href="#long-run">Public downloads</a></td></tr>
+<tr><th scope="row">Mamenas–Visser, native formation</th><td>Levels 0, 1, 2, 6, 12 and 13, whole spheres</td><td class="number">Up to 1,342,177,280</td><td>Formation records at the registered cuts</td><td><a href="#whole-sphere-formation">Public downloads</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -84,7 +84,7 @@ pre code { overflow-wrap: normal; }
   <div><dt>Law and preparation</dt><dd>Interval Echo strict writes in the sharp sector. Each port independently starts at zero or two with equal probability. The archive fixes SplitMix64 seed 20261126 and a separate address domain for initial loads.</dd></div>
   <div><dt>Schedule and completion</dt><dd>Opposite extreme loads on a blank seam can become 11 when the seam has priority at both endpoints and a quarter-probability offer succeeds. External seams have first priority. The last of 6,018,296,558 commits is at round 96. A full scan finds zero eligible writes at that cut.</dd></div>
   <div><dt>Observer records</dt><dd>Initial and round-indexed local loads, signed successful writes, partner port addresses and the settled readings. The round index orders controller service. A calibrated clock or photon observation needs its own instrument.</dd></div>
-  <div><dt>Archive</dt><dd>1,280 packed shards with indexed zlib frames, containing 32,051,511,530 compressed record bytes. The S3 prefix has 1,309 objects totaling 32,053,150,875 bytes, including the manifest, replay source and observer analyses.</dd></div>
+  <div><dt>Archive</dt><dd>1,280 packed shards with indexed zlib frames, containing 32,051,511,530 compressed record bytes. The archive has 1,309 objects totaling 32,053,150,875 bytes, including the manifest, replay source and observer analyses.</dd></div>
 </dl>
 <p>The validator checks each recorded write at both endpoints, total load conservation and remaining eligible seams. Omitting <code>--round</code> returns the final local readings. The history and reader refer to this preparation and strict schedule.</p>
 <h4>Query one observer over HTTPS</h4>
@@ -99,11 +99,8 @@ python3 observer.py "$BASE" 0</code></pre>
 curl --fail --location "$BASE/mirror.py" --output mirror.py
 python3 mirror.py "$BASE" ./interval-echo-level13
 python3 ./interval-echo-level13/observer.py ./interval-echo-level13 0 --round 5</code></pre>
-<p>The private S3 prefix also holds the <code>analysis/</code> objects.</p>
-<pre tabindex="0"><code>STRICT='s3://oph-model-sim-universe-20261123/strict/level13-seed20261126-v1'
-aws s3 ls "$STRICT/analysis/"
-aws s3 cp "$STRICT/manifest.json" -</code></pre>
-<p class="sources"><a href="https://dovybzrnzxfo1.cloudfront.net/observer.py">Observer reader</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/mirror.py">Bulk downloader</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/manifest.json">Verified manifest</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/README.md">Archive and record format</a> · <a href="https://s3.console.aws.amazon.com/s3/buckets/oph-model-sim-universe-20261123?prefix=strict%2Flevel13-seed20261126-v1%2F">S3 object inventory</a></p>
+<p>The <a href="lss202-files.html#strict">file inventory</a> also links to the supplementary analysis.</p>
+<p class="sources"><a href="https://dovybzrnzxfo1.cloudfront.net/observer.py">Observer reader</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/mirror.py">Bulk downloader</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/manifest.json">Verified manifest</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/README.md">Archive and record format</a></p>
 </section>
 
 <section id="interval-echo-1000" aria-labelledby="interval-echo-1000-title">
@@ -117,34 +114,33 @@ aws s3 cp "$STRICT/manifest.json" -</code></pre>
   <div><dt>Archive</dt><dd><code>full.records.npz</code> contains 600,241,536 bytes of initial loads, signed repair records and gateway addresses. It reconstructs loads at any controller round. A material clock uses its own instrument.</dd></div>
 </dl>
 <h4>Query the LSS slice</h4>
-<p>Use an authorized AWS profile in <code>us-east-1</code>. The checksum inventory is <code>complete.json</code>. Download the center export directly or use the range reader from the source bundle.</p>
-<pre tabindex="0"><code>export AWS_DEFAULT_REGION=us-east-1
-IE1000='s3://oph-lss202-484819296236-us-east-1/runs/20261130-interval-echo-10m-1000sweep-e4d9a8'
-aws s3 cp "$IE1000/complete.json" ./ie-lss202-complete.json
-aws s3 cp "$IE1000/center.records.json" ./ie-lss202-center.json
-BUNDLE=$(jq -r .source_bundle.uri ie-lss202-complete.json)
-aws s3 cp "$BUNDLE" ./ie-lss202-source.tar.gz
-mkdir ie-lss202-src
+<p>Download the center export directly or query the archive with the <a href="lss202-query.py">HTTPS range reader</a> and the exact run source. The checksum inventory is <code>complete.json</code>. The range reader needs Python 3.11 or later, NumPy and SciPy.</p>
+<pre tabindex="0"><code>IE1000='https://dovybzrnzxfo1.cloudfront.net/runs/20261130-interval-echo-10m-1000sweep-e4d9a8'
+curl -fL "$IE1000/complete.json" -o ./ie-lss202-complete.json
+curl -fL "$IE1000/center.records.json" -o ./ie-lss202-center.json
+curl -fL "https://dovybzrnzxfo1.cloudfront.net/bootstrap/20261130-interval-echo-10m-1000sweep-e4d9a8/bundle.tar.gz" \
+  -o ie-lss202-source.tar.gz
+curl -fL https://floatingpragma.ai/experiments/lss202-query.py -o lss202-query.py
+mkdir -p ie-lss202-src
 tar -xzf ie-lss202-source.tar.gz -C ie-lss202-src
-cd ie-lss202-src
-python3 -m model.experiments.interval_echo_consensus.lss202 query \
+PYTHONPATH=ie-lss202-src python3 lss202-query.py interval-echo \
   "$IE1000/full.records.npz" --sweep 1 --sweep 81 --sweep 1000</code></pre>
-<p>Use Python with NumPy, SciPy and boto3. Pass <code>--owner</code> with a full decimal address to select another owner.</p>
+<p>Pass <code>--owner</code> with a full decimal address to select another owner.</p>
 <h4>Download the LSS slice</h4>
 <pre tabindex="0"><code>mkdir -p interval-echo-lss202
 for name in full.records.npz full.topology.npz full.run.json center.records.json archive.sha256; do
-  aws s3 cp "$IE1000/$name" "interval-echo-lss202/$name"
+  curl -fL "$IE1000/$name" -o "interval-echo-lss202/$name"
 done
 (cd interval-echo-lss202 &amp;&amp; sha256sum --check archive.sha256)</code></pre>
-<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2F20261130-interval-echo-10m-1000sweep-e4d9a8%2F">Open the private S3 prefix with authorized credentials</a></p>
+<p class="sources"><a href="lss202-files.html#20261130-interval-echo-10m-1000sweep-e4d9a8">Files and source bundle</a></p>
 </section>
 
 <section id="interval-echo-level11" aria-labelledby="interval-echo-level11-title">
 <h3 id="interval-echo-level11-title">Level 11 · Whole-sphere streamed census</h3>
 <p>The Interval Echo run streamed 83,886,080 observers over 12,287 services with seed 20261123. The retained aggregate JSON records 41,546,609,926 transfers across the sphere.</p>
-<pre tabindex="0"><code>IE11='s3://oph-lss202-484819296236-us-east-1/runs/interval-echo-workspace-20261130/interval-echo-gpu-census-l11'
-aws s3 cp "$IE11/census.json" ./census.json --region us-east-1
-aws s3 cp "$IE11/manifest.json" ./manifest.json --region us-east-1</code></pre>
+<pre tabindex="0"><code>IE11='https://dovybzrnzxfo1.cloudfront.net/runs/interval-echo-workspace-20261130/interval-echo-gpu-census-l11'
+curl -fL "$IE11/census.json" -o ./census.json
+curl -fL "$IE11/manifest.json" -o ./manifest.json</code></pre>
 </section>
 
 <section id="strict-surveys" aria-labelledby="strict-surveys-title">
@@ -162,14 +158,14 @@ aws s3 cp "$IE11/manifest.json" ./manifest.json --region us-east-1</code></pre>
 </table>
 </div>
 <p>The level-202 records apply to the enrolled relay, source and clock instruments. A cosmological reading requires the stated horizon, clock and tracer calibrations.</p>
-<pre tabindex="0"><code>SURVEYS='s3://oph-model-sim-universe-20261123/local-replays'
+<pre tabindex="0"><code>SURVEYS='https://dovybzrnzxfo1.cloudfront.net/local-replays'
 mkdir -p strict-surveys
-aws s3 cp "$SURVEYS/level12-seed20261126/clock-survey-v1.zip" strict-surveys/
+curl -fL "$SURVEYS/level12-seed20261126/clock-survey-v1.zip" -o strict-surveys/clock-survey-v1.zip
 for name in observer-survey-v1 cosmology-predictions-v1; do
-  aws s3 cp "$SURVEYS/level202-seed20261126/$name.zip" strict-surveys/
+  curl -fL "$SURVEYS/level202-seed20261126/$name.zip" -o "strict-surveys/$name.zip"
 done
 unzip -p strict-surveys/observer-survey-v1.zip README.md</code></pre>
-<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-model-sim-universe-20261123?region=us-east-1&amp;prefix=local-replays%2F">S3 survey inventory</a></p>
+<p class="sources"><a href="lss202-files.html#surveys">Survey downloads</a></p>
 </section>
 
 <section id="dressed-recoil" aria-labelledby="dressed-recoil-title">
@@ -183,13 +179,13 @@ unzip -p strict-surveys/observer-survey-v1.zip README.md</code></pre>
   <div><dt>Scope</dt><dd>The comparison uses prepared lines on declared periodic guides. A level-202 assignment requires a native carrier route, source map and calibrated readout on that route.</dd></div>
 </dl>
 <h4>Access the recoil records</h4>
-<p>Use authorized S3 credentials. The two tarballs total 965,559 bytes. <code>review.json</code> records their sizes and SHA-256 digests and gives shell bounds recalculated from the stored line intervals.</p>
-<pre tabindex="0"><code>RECOIL='s3://oph-lss202-484819296236-us-east-1/runs/20261130-dressed-recoil-ZYIBvx'
+<p>The two tarballs total 965,559 bytes. <code>review.json</code> records their sizes and SHA-256 digests and gives shell bounds recalculated from the stored line intervals.</p>
+<pre tabindex="0"><code>RECOIL='https://dovybzrnzxfo1.cloudfront.net/runs/20261130-dressed-recoil-ZYIBvx'
 mkdir -p ie-recoil
 for object in review.json records.tar.gz recovered-records.tar.gz; do
-  aws s3 cp "$RECOIL/$object" "ie-recoil/$object" --region us-east-1
+  curl -fL "$RECOIL/$object" -o "ie-recoil/$object"
 done</code></pre>
-<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2F20261130-dressed-recoil-ZYIBvx%2F">S3 object inventory</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md">RER data guide</a></p>
+<p class="sources"><a href="lss202-files.html#20261130-dressed-recoil-ZYIBvx">Recoil files</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md">RER data guide</a></p>
 </section>
 
 <section id="interval-replays" aria-labelledby="interval-replays-title">
@@ -211,12 +207,11 @@ done</code></pre>
 </tbody>
 </table>
 </div>
-<p>The S3 prefix has 41 objects including manifests. The stream inputs describe apparatus geometry and schedule, with per-service readouts streamed to the renderer. Open NumPy files with <code>allow_pickle=False</code>. The manifest gives the bit and hand decoders for the histories.</p>
-<pre tabindex="0"><code>IE_REPLAYS='s3://oph-lss202-484819296236-us-east-1/runs/interval-echo-workspace-20261130'
-aws s3 cp "$IE_REPLAYS/catalog.json" - --region us-east-1
-aws s3 sync "$IE_REPLAYS/interval-echo-observers-l2/" ./ie-l2/ --region us-east-1
-(cd ie-l2 &amp;&amp; sha256sum --check archive.sha256)</code></pre>
-<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2Finterval-echo-workspace-20261130%2F">S3 replay inventory</a></p>
+<p>The archive has 41 objects including manifests. The stream inputs describe apparatus geometry and schedule, with per-service readouts streamed to the renderer. Open NumPy files with <code>allow_pickle=False</code>. The manifest gives the bit and hand decoders for the histories.</p>
+<pre tabindex="0"><code>IE_REPLAYS='https://dovybzrnzxfo1.cloudfront.net/runs/interval-echo-workspace-20261130'
+curl -fL "$IE_REPLAYS/catalog.json"
+curl -fL "$IE_REPLAYS/interval-echo-observers-l2/manifest.json"</code></pre>
+<p class="sources"><a href="lss202-files.html#interval-echo-workspace-20261130">Replay files</a></p>
 </section>
 </section>
 
@@ -226,7 +221,6 @@ aws s3 sync "$IE_REPLAYS/interval-echo-observers-l2/" ./ie-l2/ --region us-east-
 
 <section id="datasets" aria-labelledby="datasets-title">
 <h3 id="datasets-title">Level 202 · LSS cuts at 48 booked sweeps</h3>
-<p><code>s3://oph-lss202-484819296236-us-east-1/runs/20261130-48sweep-iqYe4d-linear/</code></p>
 <dl class="simulation-card">
   <div><dt>Law and preparation</dt><dd>Mamenas–Visser native formation. The four stages use the same registered preparation and address-keyed draws as the 1,000-sweep cut.</dd></div>
   <div><dt>Schedule and records</dt><dd>48 booked sweeps with one halo ring per sweep. Each archive contains initial sector words and, for each reported cell and sweep, its comparison-bank bytes and both detector readings.</dd></div>
@@ -246,33 +240,35 @@ aws s3 sync "$IE_REPLAYS/interval-echo-observers-l2/" ./ie-l2/ --region us-east-
 <p id="slice-extent">The main run starts with 80,318,710 cells including the halo and reports 48 sweeps for 79,268,446 core observers. Radius counts gateway hops from the center.</p>
 <p id="main-run"><code>complete.json</code> names <code>full.records.npz</code> as the verified main archive. The 192-worker run computed 120,662,773,308 eight-shot banks. Evolution took 240.65 seconds on the prepared topology.</p>
 <p>Each dataset has matching <code>.topology.npz</code>, <code>.geometry.json</code> and <code>.run.json</code> objects. The run receipt records the topology digest, digests of the four record arrays, and the result of the archive comparison. The 409-cell reference overlap matched 409 initial sector words, 647,856 endpoint bank bytes and 471,168 detector bits on the verified runs.</p>
-<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2F20261130-48sweep-iqYe4d-linear%2F">Open the S3 prefix with authorized credentials</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md">RER data guide</a></p>
+<p class="sources"><a href="lss202-files.html#20261130-48sweep-iqYe4d-linear">Files and source bundle</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md">RER data guide</a></p>
 <h4>Other recorded launch stages</h4>
 <p>In the same bucket, <code>runs/20261130-48sweep-iqYe4d/</code> retains the one-worker pilot. <code>runs/20261130-48sweep-iqYe4d-parallel/</code> retains the 192-worker pilot and calibration. The four observation-array hashes match their counterparts in the linear prefix. Use each prefix’s same-stage topology and records together because the topology digests differ.</p>
-<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2F20261130-48sweep-iqYe4d%2F">One-worker pilot</a> · <a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2F20261130-48sweep-iqYe4d-parallel%2F">Parallel pilot and calibration</a></p>
+<p class="sources"><a href="lss202-files.html#20261130-48sweep-iqYe4d">One-worker pilot files</a> · <a href="lss202-files.html#20261130-48sweep-iqYe4d-parallel">Parallel pilot and calibration files</a></p>
 
 <section id="download" aria-labelledby="download-title">
 <h4 id="download-title">List or download a level-202 archive</h4>
-<p>Use the AWS CLI in <code>us-east-1</code> with credentials permitted to list the bucket prefix and read its objects. This reads the small receipts for the 145 GB main archive.</p>
-<pre tabindex="0"><code>export AWS_DEFAULT_REGION=us-east-1
-RUN='s3://oph-lss202-484819296236-us-east-1/runs/20261130-48sweep-iqYe4d-linear'
+<p>Browse the <a href="lss202-files.html#20261130-48sweep-iqYe4d-linear">full file inventory</a> or fetch the small receipts below. The complete main record file is 145 GB.</p>
+<pre tabindex="0"><code>RUN='https://dovybzrnzxfo1.cloudfront.net/runs/20261130-48sweep-iqYe4d-linear'
 STAGE=full
 
-aws s3 ls "$RUN/"
-aws s3 cp "$RUN/complete.json" -
-aws s3 cp "$RUN/$STAGE.run.json" -</code></pre>
+curl -fL "$RUN/complete.json"
+curl -fL "$RUN/$STAGE.run.json"</code></pre>
 <p>To download the selected archive and its matching topology and receipts, use this block in the same shell. Set <code>STAGE=pilot</code> for a 183 MB local copy.</p>
 <pre tabindex="0"><code>mkdir -p lss202-data
 for file in records.npz topology.npz geometry.json run.json; do
-  aws s3 cp "$RUN/$STAGE.$file" "lss202-data/$STAGE.$file"
+  curl -fL --continue-at - "$RUN/$STAGE.$file" -o "lss202-data/$STAGE.$file" || break
 done</code></pre>
 </section>
 
 <section id="query" aria-labelledby="query-title">
-<h4 id="query-title">Read selected level-202 cells and sweeps over S3</h4>
-<p>Run from the RER checkout using Python with NumPy and <code>boto3</code> installed. Use the full decimal owner address and one-based sweep numbers. This example uses <code>jq</code> to read the center address, then queries the first and last sweeps. The client fetches byte ranges and checks that the S3 object remains the same throughout the query.</p>
-<pre tabindex="0"><code>OWNER=$(aws s3 cp "$RUN/$STAGE.run.json" - | jq -r '.center')
-python -m model.experiments.mamenas_visser_formation.lss202_records \
+<h4 id="query-title">Read selected level-202 cells and sweeps over HTTPS</h4>
+<p>Use Python 3.11 or later with NumPy and the exact source bundle below. This example uses <code>jq</code> to read the center address, then queries the first and last sweeps. The client fetches byte ranges and checks that the object remains the same throughout the query.</p>
+<pre tabindex="0"><code>curl -fL "https://dovybzrnzxfo1.cloudfront.net/bootstrap/iqYe4d/linear-bundle.tar.gz" -o mv-lss202-source.tar.gz
+mkdir -p mv-lss202-src
+tar -xzf mv-lss202-source.tar.gz -C mv-lss202-src
+curl -fL https://floatingpragma.ai/experiments/lss202-query.py -o lss202-query.py
+OWNER=$(curl -fL "$RUN/$STAGE.run.json" | jq -r '.center')
+PYTHONPATH=mv-lss202-src python3 lss202-query.py mamenas-visser \
   "$RUN/$STAGE.records.npz" --owner "$OWNER" --sweep 1 --sweep 48</code></pre>
 <p>A live query of the main archive transferred 245,458 bytes for those two sweeps. Both sweeps matched the reference archive’s words. Use a local <code>.npz</code> path with the same command after downloading.</p>
 <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/experiments/mamenas_visser_formation/lss202_records">Range reader and Python examples</a></p>
@@ -302,21 +298,23 @@ python -m model.experiments.mamenas_visser_formation.lss202_records \
 <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/aws_1000_sweep_run.json">Run receipt and source bundle</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser_formation/LSS202.md#parallel-execution">Schedule and dependency bound</a></p>
 
 <h4 id="long-run-access">Access the 1,000-sweep archive</h4>
-<p>Use the AWS CLI with credentials authorized to read this private S3 prefix in <code>us-east-1</code>. Set <code>AWS_PROFILE</code> if you use a named profile. <code>complete.json</code> gives the verified object inventory, sizes and checksums.</p>
-<p><code>s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/</code></p>
+<p><code>complete.json</code> gives the verified object inventory, sizes and checksums.</p>
 <p>Download all 1,000 central sweeps in <code>center.records.json</code> (822 kB) and the central clock replay in <code>center.clock.json</code> (21 kB).</p>
-<pre tabindex="0"><code>export AWS_DEFAULT_REGION=us-east-1
-RUN1000='s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep'
-aws s3 cp "$RUN1000/complete.json" -
-aws s3 cp "$RUN1000/center.records.json" ./center.records.json
-aws s3 cp "$RUN1000/center.clock.json" ./center.clock.json</code></pre>
+<pre tabindex="0"><code>RUN1000='https://dovybzrnzxfo1.cloudfront.net/runs/20261130-c091c67393-visser-10m-1000sweep'
+curl -fL "$RUN1000/complete.json"
+curl -fL "$RUN1000/center.records.json" -o ./center.records.json
+curl -fL "$RUN1000/center.clock.json" -o ./center.clock.json</code></pre>
 
-<p>In the same shell, run the Python command from the RER checkout with NumPy and <code>boto3</code> installed. The example uses <code>jq</code> to read the center address from the receipt. Supply a full decimal owner address and sweep numbers from 1 to 1,000. A five-sweep verification query used 413,306 bytes.</p>
-<pre tabindex="0"><code>OWNER=$(aws s3 cp "$RUN1000/full.run.json" - | jq -r '.center')
-python3 -m model.experiments.mamenas_visser_formation.lss202_records \
+<p>In the same shell, use the HTTPS range reader linked above with Python 3.11 or later, NumPy and this run’s exact source bundle. The example uses <code>jq</code> to read the center address from the receipt. Supply a full decimal owner address and sweep numbers from 1 to 1,000. A five-sweep verification query used 413,306 bytes.</p>
+<pre tabindex="0"><code>curl -fL "https://dovybzrnzxfo1.cloudfront.net/bootstrap/20261130-c091c67393-visser-1000/bundle.tar.gz" -o mv1000-source.tar.gz
+mkdir -p mv1000-src
+tar -xzf mv1000-source.tar.gz -C mv1000-src
+curl -fL https://floatingpragma.ai/experiments/lss202-query.py -o lss202-query.py
+OWNER=$(curl -fL "$RUN1000/full.run.json" | jq -r '.center')
+PYTHONPATH=mv1000-src python3 lss202-query.py mamenas-visser \
   "$RUN1000/full.records.npz" --owner "$OWNER" --sweep 100 --sweep 500 --sweep 1000</code></pre>
 <p>For a full scan, use the <a href="#download">download loop</a> with <code>RUN="$RUN1000"</code> and <code>STAGE=full</code>. Keep <code>full.topology.npz</code> with the observer records and use <code>archive.sha256</code> to verify local copies. The run receipt links the exact source bundle and records the protocol, topology, kernel and archive digests.</p>
-<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2F20261130-c091c67393-visser-10m-1000sweep%2F">Open the S3 prefix with authorized credentials</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md#1000-sweep-archive">RER data guide</a></p>
+<p class="sources"><a href="lss202-files.html#20261130-c091c67393-visser-10m-1000sweep">Files and source bundle</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md#1000-sweep-archive">RER data guide</a></p>
 </section>
 
 <section id="whole-sphere-formation" aria-labelledby="whole-sphere-formation-title">
@@ -332,21 +330,20 @@ python3 -m model.experiments.mamenas_visser_formation.lss202_records \
 </dl>
 <p>Both readers record all 96 protected sector shapes on the three largest screens. At level 13, cell 31,807 yields two interior clicks at port 3 after its active gateway booking and the second internal pass. In the paired replay, holding that gateway turn at the identity keeps the local stocks aligned and forces zero contrast at subsequent internal bookings. Both readers record zero there. The comparison establishes the boundary-induced interior click for that cell and instrument. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser_formation/README.md">Formation experiment and paired replay</a></p>
 <h4>Access the formation records</h4>
-<p>Download the standalone reader, protocol and the five files for one level with authorized S3 credentials. This level-6 example needs about 2 MB of records. Python 3.11 or later decodes the native address and both passes.</p>
-<pre tabindex="0"><code>FORMATION='s3://oph-lss202-484819296236-us-east-1/runs/mamenas-visser-formation-20261129'
-aws s3 cp "$FORMATION/manifest.json" - --region us-east-1
+<p>Download the standalone reader, protocol and the five files for one level over HTTPS. This level-6 example needs about 2 MB of records. Python 3.11 or later decodes the native address and both passes.</p>
+<pre tabindex="0"><code>FORMATION='https://dovybzrnzxfo1.cloudfront.net/runs/mamenas-visser-formation-20261129'
+curl -fL "$FORMATION/manifest.json"
 mkdir -p mv-formation
 for name in reader.py protocol.json L6.gates L6.internal L6.external L6.internal2 L6.external2; do
-  aws s3 cp "$FORMATION/$name" "mv-formation/$name" --region us-east-1
+  curl -fL "$FORMATION/$name" -o "mv-formation/$name"
 done
 python3 mv-formation/reader.py mv-formation 6 31807</code></pre>
-<p>Use <code>aws s3 sync "$FORMATION/" mv-formation/ --region us-east-1</code> for all files, then <code>python3 mv-formation/reader.py mv-formation --verify</code> to check their SHA-256 digests. The manifest and README give the byte stride for direct range reads at larger levels. A compressed bulk copy is at <code>s3://oph-model-sim-universe-20261123/mamenas-visser/formation/mamenas-visser-formation-20261129.zip</code>.</p>
+<p>For all files, use the <a href="lss202-files.html#mamenas-visser-formation-20261129">file inventory</a> or the compressed bulk copy and its SHA-256 file. The manifest and README give the byte stride for direct range reads at larger levels. Download the <a href="https://dovybzrnzxfo1.cloudfront.net/mamenas-visser/formation/mamenas-visser-formation-20261129.zip">compressed bulk copy</a> and its <a href="https://dovybzrnzxfo1.cloudfront.net/mamenas-visser/formation/mamenas-visser-formation-20261129.zip.sha256">SHA-256 file</a>.</p>
 <p>For a larger level, request just one cell’s bytes. This command reads the seven-byte second internal record for level-13 cell 31,807.</p>
 <pre tabindex="0"><code>start=$((7 * 31807))
-aws s3api get-object --bucket oph-lss202-484819296236-us-east-1 \
-  --key runs/mamenas-visser-formation-20261129/L13.internal2 \
-  --range "bytes=$start-$((start + 6))" --region us-east-1 cell-31807.internal2</code></pre>
-<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2Fmamenas-visser-formation-20261129%2F">S3 formation inventory</a></p>
+curl -fL --range "$start-$((start + 6))" \
+  "$FORMATION/L13.internal2" -o cell-31807.internal2</code></pre>
+<p class="sources"><a href="lss202-files.html#mamenas-visser-formation-20261129">Formation files</a></p>
 </section>
 
 <section id="mv-research" aria-labelledby="mv-research-title">
@@ -359,11 +356,11 @@ aws s3api get-object --bucket oph-lss202-484819296236-us-east-1 \
   <div><dt>Electron studies</dt><dd>Two-observer transport and persistence records, controls, and versioned OpenWave review packets with scoped local assessments.</dd></div>
 </dl>
 <p>Use <code>catalog.json</code> to choose a packet by title and measurement. <code>archive.sha256</code> gives the hashes of the complete ZIPs. The selected packet retains its own README and replay commands.</p>
-<pre tabindex="0"><code>MV_REPLAYS='s3://oph-lss202-484819296236-us-east-1/runs/mamenas-visser-usb-research-20261129'
-aws s3 cp "$MV_REPLAYS/catalog.json" - --region us-east-1
-aws s3 cp "$MV_REPLAYS/archive.sha256" - --region us-east-1
-aws s3 cp "$MV_REPLAYS/mamenas-visser-family-measurements-20261129-eee49edb43ab.zip" . --region us-east-1</code></pre>
-<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2Fmamenas-visser-usb-research-20261129%2F">S3 research replay inventory</a></p>
+<pre tabindex="0"><code>MV_REPLAYS='https://dovybzrnzxfo1.cloudfront.net/runs/mamenas-visser-usb-research-20261129'
+curl -fL "$MV_REPLAYS/catalog.json"
+curl -fL "$MV_REPLAYS/archive.sha256"
+curl -fL "$MV_REPLAYS/mamenas-visser-family-measurements-20261129-eee49edb43ab.zip" -O</code></pre>
+<p class="sources"><a href="lss202-files.html#mamenas-visser-usb-research-20261129">Research replay files</a></p>
 </section>
 </section>
 
@@ -385,12 +382,12 @@ aws s3 cp "$MV_REPLAYS/mamenas-visser-family-measurements-20261129-eee49edb43ab.
 </tbody>
 </table>
 </div>
-<p>The S3 prefix has 82 objects including manifests. The sampled runs use seed 20261117. Read aggregate CCF-1 measurements in <code>stats.csv</code> or decode <code>frames.bin</code> alongside the carrier geometry with the exporter. For the CCF2 sampling pilot the per-appointment counts are in <code>t2/stats.csv</code>.</p>
-<pre tabindex="0"><code>CCF_RUNS='s3://oph-lss202-484819296236-us-east-1/runs/ccf-workspace-20261130'
-aws s3 cp "$CCF_RUNS/catalog.json" - --region us-east-1
-aws s3 cp "$CCF_RUNS/ccf1-pilot100/manifest.json" - --region us-east-1
-aws s3 cp "$CCF_RUNS/ccf1-pilot100/stats.csv" ./ccf1-pilot100-stats.csv --region us-east-1</code></pre>
-<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2Fccf-workspace-20261130%2F">S3 prototype inventory</a></p>
+<p>The archive has 82 objects including manifests. The sampled runs use seed 20261117. Read aggregate CCF-1 measurements in <code>stats.csv</code> or decode <code>frames.bin</code> alongside the carrier geometry with the exporter. For the CCF2 sampling pilot the per-appointment counts are in <code>t2/stats.csv</code>.</p>
+<pre tabindex="0"><code>CCF_RUNS='https://dovybzrnzxfo1.cloudfront.net/runs/ccf-workspace-20261130'
+curl -fL "$CCF_RUNS/catalog.json"
+curl -fL "$CCF_RUNS/ccf1-pilot100/manifest.json"
+curl -fL "$CCF_RUNS/ccf1-pilot100/stats.csv" -o ./ccf1-pilot100-stats.csv</code></pre>
+<p class="sources"><a href="lss202-files.html#ccf-workspace-20261130">Prototype files</a></p>
 </section>
 <section id="historical" aria-labelledby="historical-title">
 <h2 id="historical-title">Historical OPH simulation archives</h2>
@@ -398,22 +395,21 @@ aws s3 cp "$CCF_RUNS/ccf1-pilot100/stats.csv" ./ccf1-pilot100-stats.csv --region
 <div class="table-scroll" role="region" tabindex="0" aria-label="Historical OPH simulation archives">
 <table>
 <caption>Run collections and record contracts</caption>
-<thead><tr><th scope="col">Archive</th><th scope="col">Simulation and records</th><th scope="col">S3 location</th></tr></thead>
+<thead><tr><th scope="col">Archive</th><th scope="col">Simulation and records</th><th scope="col">Files</th></tr></thead>
 <tbody>
-<tr><th scope="row">Law C, levels 3–7</th><td>Five whole-sphere seeded integer-balancing runs with repair attempts, transferred load, observer readouts and a declared Z6 tracking register. The five run tarballs total 1,950,919,788 bytes.</td><td><code>s3://oph-particles-data-20261111/</code></td></tr>
-<tr><th scope="row">Settled tower, levels 8–10</th><td>Integer and mean-repair ensembles with manifold, refinement and spectral analyses. The level-10 receipt covers 20,971,520 cells and 31,457,280 gateways. It checks seed 919100 through 88 integer sweeps and 64 mean-control sweeps. The archive contains 633 objects totaling 20,118,894,096 bytes.</td><td><code>s3://oph-settled-tower-20260924/</code></td></tr>
-<tr><th scope="row">GPU working archive</th><td>Historical closed-loop, exact-federation level-5, series, twist, universe and viewer runs. Per-run summaries and source pins give each contract. The snapshot contains 1,692 objects totaling 32,507,988,199 bytes.</td><td><code>s3://oph-universe-runs-20261110/gpu-box/</code></td></tr>
-<tr><th scope="row">OPH physics simulator runs</th><td>3,656 archived files from levels 3–7 and closed-loop, Law C, Z6, icosahedral and E6 experiments. Run files identify their respective preparation and readouts. Compressed archive size is 2,657,400,036 bytes.</td><td><code>s3://cadence-advantage-20260928-09c6e2/local-archive-20261118/oph-physics-sim-runs-20261118.tar.zst</code></td></tr>
+<tr><th scope="row">Law C, levels 3–7</th><td>Five whole-sphere seeded integer-balancing runs with repair attempts, transferred load, observer readouts and a declared Z6 tracking register. The five run tarballs total 1,950,919,788 bytes.</td><td><a href="lss202-files.html#law-c">Law C files</a></td></tr>
+<tr><th scope="row">Settled tower, levels 8–10</th><td>Integer and mean-repair ensembles with manifold, refinement and spectral analyses. The level-10 receipt covers 20,971,520 cells and 31,457,280 gateways. It checks seed 919100 through 88 integer sweeps and 64 mean-control sweeps. The public archive contains 540 files totaling 20,118,744,592 bytes.</td><td><a href="lss202-files.html#settled-tower">Settled tower files</a></td></tr>
+<tr><th scope="row">GPU working archive</th><td>Historical closed-loop, exact-federation level-5, series, twist, universe and viewer runs. Per-run summaries and source pins give each contract. The public archive contains 1,674 files totaling 32,507,685,835 bytes.</td><td><a href="lss202-files.html#gpu">GPU archive files</a></td></tr>
+<tr><th scope="row">OPH physics simulator runs</th><td>3,656 archived files from levels 3–7 and closed-loop, Law C, Z6, icosahedral and E6 experiments. Run files identify their respective preparation and readouts. Compressed archive size is 2,657,400,036 bytes.</td><td><a href="https://dovybzrnzxfo1.cloudfront.net/local-archive-20261118/oph-physics-sim-runs-20261118.tar.zst">Download archive (2.66 GB)</a></td></tr>
 </tbody>
 </table>
 </div>
-<p>Read each small receipt with an authorized AWS profile before downloading a full run. The Law C dataset guide names its reader. The checksum inventories identify the recorded files and their hashes.</p>
-<pre tabindex="0"><code>export AWS_DEFAULT_REGION=us-east-1
-aws s3 cp s3://oph-particles-data-20261111/DATASET.md -
-aws s3 cp s3://oph-particles-data-20261111/runs/SHA256SUMS -
-aws s3 cp s3://oph-settled-tower-20260924/runs/L10/verify_0.json -
-aws s3 cp s3://oph-universe-runs-20261110/gpu-box/ARCHIVE_SHA256_gpu-box.txt -</code></pre>
-<p>The compressed physics simulator archive has full-object SHA-256 <code>273af296ca9882a5ed4f65965db31aae0dd2fdd26585caae429291b679b9a9bc</code>. Download its S3 object with <code>aws s3 cp</code>, then extract with <code>tar --zstd -xf oph-physics-sim-runs-20261118.tar.zst</code>.</p>
+<p>Read each small receipt before downloading a full run. The Law C dataset guide names its reader. The checksum inventories identify the recorded files and their hashes.</p>
+<pre tabindex="0"><code>curl -fL https://oph-particles-data-20261111.s3.us-east-1.amazonaws.com/DATASET.md
+curl -fL https://oph-particles-data-20261111.s3.us-east-1.amazonaws.com/runs/SHA256SUMS
+curl -fL https://dovybzrnzxfo1.cloudfront.net/settled-tower/runs/L10/verify_0.json
+curl -fL https://dovybzrnzxfo1.cloudfront.net/gpu-box/ARCHIVE_SHA256_gpu-box.txt</code></pre>
+<p>The compressed physics simulator archive has full-object SHA-256 <code>273af296ca9882a5ed4f65965db31aae0dd2fdd26585caae429291b679b9a9bc</code>. Download the archive from the table, then extract with <code>tar --zstd -xf oph-physics-sim-runs-20261118.tar.zst</code>.</p>
 </section>
 </main></body>
 </html>
