@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulation data · Experiment Atlas</title>
+<style>
+:root { color-scheme: light; color: #172e2c; background: #fbfcfa; font: 15px/1.55 system-ui, sans-serif; --accent: #06594e; --muted: #4b6265; --line: #d5e1db; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1160px, calc(100% - 32px)); margin: auto; padding-bottom: 3rem; }
+header, nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .9rem; }
+header { justify-content: space-between; padding: .65rem 0; border-bottom: 1px solid var(--line); }
+nav { font-size: .9rem; }
+nav [aria-current="page"] { font-weight: 700; text-decoration-thickness: 2px; }
+h1, h2, h3, h4 { line-height: 1.2; }
+h1 { font-size: clamp(1.55rem, 4vw, 2.3rem); letter-spacing: -.035em; margin: 1.1rem 0 .45rem; }
+h2 { font-size: 1.3rem; }
+h3 { font-size: 1.12rem; }
+h4 { font-size: 1rem; }
+section { margin-block: 1.7rem; }
+:target { scroll-margin-top: 1rem; }
+a { color: var(--accent); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+p, li { max-width: 94ch; }
+p { margin: .55rem 0; }
+.sources { color: var(--muted); font-size: .88rem; }
+.simulation-card { margin: .8rem 0; border: 1px solid var(--line); border-radius: 6px; }
+.simulation-card > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: .35rem 1rem; padding: .6rem .75rem; }
+.simulation-card > div + div { border-top: 1px solid var(--line); }
+.simulation-card dt { font-weight: 600; }
+.simulation-card dd { margin: 0; }
+@media (max-width: 38rem) {
+  .simulation-card > div { grid-template-columns: minmax(0, 1fr); gap: .12rem; }
+}
+.table-scroll, pre { max-width: 100%; overflow: auto; border: 1px solid var(--line); border-radius: 6px; margin: .7rem 0; }
+table { width: 100%; min-width: 41rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+caption { text-align: left; padding: .6rem .75rem; font-weight: 700; background: #edf6f0; }
+th, td { text-align: left; vertical-align: top; padding: .42rem .75rem; border-top: 1px solid var(--line); }
+thead { background: #f5f8f5; }
+tbody th { font-weight: 600; }
+.number { text-align: right; white-space: nowrap; }
+code { overflow-wrap: anywhere; }
+pre { background: #f5f8f5; padding: .75rem; font-size: .88rem; }
+pre code { overflow-wrap: normal; }
+</style>
+</head>
+<body><main>
+<header>
+  <strong>OPH Experiment Atlas</strong>
+  <nav aria-label="Atlas pages"><a href="index.html">Smart</a><a href="showy.html">Showy</a><a href="sphere.html">Sphere capacity</a><a href="lss202-data.html" aria-current="page">Simulation data</a></nav>
+</header>
+<h1>Simulation data</h1>
+<p>The cards give each run’s repair law, observer records and tested scope. The archive objects are available to authorized S3 readers.</p>
+<nav aria-label="On this page"><a href="#mamenas-visser">Mamenas–Visser</a><a href="#long-run">1,000 sweeps</a><a href="#datasets">48 sweeps</a><a href="#download">Download</a><a href="#query">Query selected records</a></nav>
+
+<section id="mamenas-visser" aria-labelledby="mamenas-visser-title">
+<h2 id="mamenas-visser-title">Mamenas–Visser</h2>
+<p>The large-slice simulator records initial sector words, eight-shot comparison banks and both observers’ detector words on a certified region of the level-202 sphere. The LSS archives use the native formation arm with independently prepared port stocks. The joint emitter and receiver instrument used in the photon search has its own dynamics.</p>
+
+<section id="long-run" aria-labelledby="long-run-title">
+<h3 id="long-run-title">1,000-sweep level-202 cut</h3>
+<p><code>20261130-c091c67393-visser-10m-1000sweep</code></p>
+<dl class="simulation-card">
+  <div><dt>Law and preparation</dt><dd>Mamenas–Visser native formation on the level-202 sphere. Each cell starts with independently prepared port stocks selected by its registered 12-bit sector word. The native owner address keys the preparation and the <code>oph/mamenas-visser/aligned-eight-shot/v1</code> draws.</dd></div>
+  <div><dt>Core and halo</dt><dd>10,003,960 reporting cells through radius 2,582. The initial certified topology contains 19,251,460 cells through radius 3,582. A dependency can cross at most one gateway per sweep, so the 1,000-ring halo covers the reporting core through the cutoff under the registered schedule.</dd></div>
+  <div><dt>Schedule and cutoff</dt><dd>1,000 booked repair sweeps. Each cell books its 30 internal seams in alternating forward and reverse order, followed by parallel gateways on distinct ports and then both detector readings. The execution drops one outer ring per sweep.</dd></div>
+  <div><dt>Observer records</dt><dd>Full native owner addresses and initial sector words, plus 33 eight-shot comparison-bank bytes and two stations’ 12-port detector words per reporting cell and sweep. The full archive is 370.69 GB.</dd></div>
+  <div><dt>Execution</dt><dd>839.08 seconds of evolution with 192 workers on an AWS <code>r9gd.48xlarge</code>. The run evaluates 453,036,584,250 banks, counting each shared gateway bank once.</dd></div>
+</dl>
+<h4>Agreement and scope</h4>
+<p>All 1,000 central-observer sweeps match the independent replay. Both ends of each central gateway agree on all 3,000 recorded banks, and the clock replay reproduces 24,000 detector bits. The central clock accumulates 3,599.939 reference visits by sweep 1,000. The test records agreement through that cutoff. A shared readout of a completed history and the consensus premises would establish settlement.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/aws_1000_sweep_run.json">Run receipt and source bundle</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser_formation/LSS202.md#parallel-execution">Schedule and dependency bound</a></p>
+
+<h4 id="long-run-access">Access the 1,000-sweep archive</h4>
+<p>Use the AWS CLI with credentials authorized to read this private S3 prefix in <code>us-east-1</code>. Set <code>AWS_PROFILE</code> if you use a named profile. <code>complete.json</code> gives the verified object inventory, sizes and checksums.</p>
+<p><code>s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep/</code></p>
+<p>Download all 1,000 central sweeps in <code>center.records.json</code> (822 kB) and the central clock replay in <code>center.clock.json</code> (21 kB).</p>
+<pre tabindex="0"><code>export AWS_DEFAULT_REGION=us-east-1
+RUN1000='s3://oph-lss202-484819296236-us-east-1/runs/20261130-c091c67393-visser-10m-1000sweep'
+aws s3 cp "$RUN1000/complete.json" -
+aws s3 cp "$RUN1000/center.records.json" ./center.records.json
+aws s3 cp "$RUN1000/center.clock.json" ./center.clock.json</code></pre>
+
+<p>In the same shell, run the Python command from the RER checkout with NumPy and <code>boto3</code> installed. The example uses <code>jq</code> to read the center address from the receipt. Supply a full decimal owner address and sweep numbers from 1 to 1,000. A five-sweep verification query used 413,306 bytes.</p>
+<pre tabindex="0"><code>OWNER=$(aws s3 cp "$RUN1000/full.run.json" - | jq -r '.center')
+python3 -m model.experiments.mamenas_visser_formation.lss202_records \
+  "$RUN1000/full.records.npz" --owner "$OWNER" --sweep 100 --sweep 500 --sweep 1000</code></pre>
+<p>For a full scan, use the <a href="#download">download loop</a> with <code>RUN="$RUN1000"</code> and <code>STAGE=full</code>. Keep <code>full.topology.npz</code> with the observer records and use <code>archive.sha256</code> to verify local copies. The run receipt links the exact source bundle and records the protocol, topology, kernel and archive digests.</p>
+<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2F20261130-c091c67393-visser-10m-1000sweep%2F">Open the S3 prefix with authorized credentials</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md#1000-sweep-archive">RER data guide</a></p>
+</section>
+
+<section id="datasets" aria-labelledby="datasets-title">
+<h3 id="datasets-title">48-sweep level-202 cuts</h3>
+<p><code>s3://oph-lss202-484819296236-us-east-1/runs/20261130-48sweep-iqYe4d-linear/</code></p>
+<dl class="simulation-card">
+  <div><dt>Law and preparation</dt><dd>Mamenas–Visser native formation. The four stages use the same registered preparation and address-keyed draws as the 1,000-sweep cut.</dd></div>
+  <div><dt>Schedule and records</dt><dd>48 booked sweeps with one halo ring per sweep. Each archive contains sector words, both endpoints’ recorded comparison banks and two detector readings per reported cell and sweep.</dd></div>
+</dl>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Stored archive sizes">
+<table aria-describedby="slice-extent">
+<caption>Stored level-202 observer records, 48 sweeps each</caption>
+<thead><tr><th scope="col">Archive</th><th scope="col" class="number">Core radius</th><th scope="col" class="number">Reporting cells</th><th scope="col" class="number">Initial cells</th><th scope="col" class="number">Bytes</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>full.records.npz</code></th><td class="number">7,269</td><td class="number">79,268,446</td><td class="number">80,318,710</td><td class="number">145,061,272,372</td></tr>
+<tr><th scope="row"><code>backup.records.npz</code></th><td class="number">2,582</td><td class="number">10,003,960</td><td class="number">10,379,296</td><td class="number">18,307,262,148</td></tr>
+<tr><th scope="row"><code>calibration.records.npz</code></th><td class="number">816</td><td class="number">1,000,009</td><td class="number">1,121,041</td><td class="number">1,830,030,922</td></tr>
+<tr><th scope="row"><code>pilot.records.npz</code></th><td class="number">258</td><td class="number">100,234</td><td class="number">140,914</td><td class="number">183,441,888</td></tr>
+</tbody>
+</table>
+</div>
+<p id="slice-extent">Observer records are retained for the core. Radius counts gateway hops from the center.</p>
+<p id="main-run"><code>complete.json</code> names <code>full.records.npz</code> as the verified main archive. The 192-worker run computed 120,662,773,308 eight-shot banks. Evolution took 240.65 seconds on the prepared topology.</p>
+<p>Each dataset has matching <code>.topology.npz</code>, <code>.geometry.json</code> and <code>.run.json</code> objects. The run receipt records the topology digest, digests of the four record arrays, and the result of the archive comparison. The 409-cell reference overlap matched 409 initial sector words, 647,856 endpoint bank bytes and 471,168 detector bits on the verified runs.</p>
+<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2F20261130-48sweep-iqYe4d-linear%2F">Open the S3 prefix with authorized credentials</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md">RER data guide</a></p>
+</section>
+
+<section id="download" aria-labelledby="download-title">
+<h3 id="download-title">List or download a level-202 archive</h3>
+<p>Use the AWS CLI in <code>us-east-1</code> with credentials permitted to list the bucket prefix and read its objects. This reads the small receipts for the 145 GB main archive.</p>
+<pre tabindex="0"><code>export AWS_DEFAULT_REGION=us-east-1
+RUN='s3://oph-lss202-484819296236-us-east-1/runs/20261130-48sweep-iqYe4d-linear'
+STAGE=full
+
+aws s3 ls "$RUN/"
+aws s3 cp "$RUN/complete.json" -
+aws s3 cp "$RUN/$STAGE.run.json" -</code></pre>
+<p>To download the selected archive and its matching topology and receipts, use this block in the same shell. Set <code>STAGE=pilot</code> for a 183 MB local copy.</p>
+<pre tabindex="0"><code>mkdir -p lss202-data
+for file in records.npz topology.npz geometry.json run.json; do
+  aws s3 cp "$RUN/$STAGE.$file" "lss202-data/$STAGE.$file"
+done</code></pre>
+</section>
+
+<section id="query" aria-labelledby="query-title">
+<h3 id="query-title">Read selected level-202 cells and sweeps over S3</h3>
+<p>Run from the RER checkout using Python with NumPy and <code>boto3</code> installed. Use the full decimal owner address and one-based sweep numbers. This example uses <code>jq</code> to read the center address, then queries the first and last sweeps. The client fetches byte ranges and checks that the S3 object remains the same throughout the query.</p>
+<pre tabindex="0"><code>OWNER=$(aws s3 cp "$RUN/$STAGE.run.json" - | jq -r '.center')
+python -m model.experiments.mamenas_visser_formation.lss202_records \
+  "$RUN/$STAGE.records.npz" --owner "$OWNER" --sweep 1 --sweep 48</code></pre>
+<p>A live query of the main archive transferred 245,458 bytes for those two sweeps. Both sweeps matched the reference archive’s words. Use a local <code>.npz</code> path with the same command after downloading.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/experiments/mamenas_visser_formation/lss202_records">Range reader and Python examples</a></p>
+</section>
+
+<section id="scan" aria-labelledby="scan-title">
+<h3 id="scan-title">Scan many level-202 records</h3>
+<p>For a broad scan, stage the NPZ on a temporary machine in <code>us-east-1</code> and use <code>RecordArchive.map_array()</code> to map the stored arrays from disk. Process blocks of owners and copy back the measurements or aggregates you need. S3 range reads use the archived object directly and remain available after the original runner is deleted.</p>
+<p>The stored arrays are <code>owner_bytes</code> (52-byte big-endian labels), <code>words</code> (initial sector flags), <code>sign_banks</code> (sweep × owner × 33 banks) and <code>click_words</code> (sweep × owner × two observers). The topology packet identifies neighbors and gateway ports. Together they allow queries about which receivers reported matching words, where they were located and when the readings recurred.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser_formation/LSS202.md">Simulation schedule and archive format</a> · <a href="sphere.html">Sphere capacity</a></p>
+</section>
+</section>
+</main></body>
+</html>

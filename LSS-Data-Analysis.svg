@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="2840" viewBox="0 0 1440 2840" role="img" aria-labelledby="title description" font-family="Menlo, SF Mono, JetBrains Mono, Consolas, Liberation Mono, monospace">
+<title id="title">Repair Law Evaluation:</title>
+<desc id="description">Side-by-side comparison of Mamenas–Visser and Interval Echo observer records, conditional acoustic forecasts and measured sky benchmarks.</desc>
+<defs>
+<filter id="brand-bloom" x="-75%" y="-75%" width="250%" height="250%"><feGaussianBlur stdDeviation="2.4"/></filter>
+<radialGradient id="header-halo" cx="31%" cy="10%" r="68%"><stop offset="0" stop-color="#103338"/><stop offset="0.58" stop-color="#040d11"/><stop offset="1" stop-color="#000"/></radialGradient>
+<radialGradient id="mesh-glow"><stop offset="0.35" stop-color="#0c3a40"/><stop offset="0.78" stop-color="#05161b"/><stop offset="1" stop-color="#020a0d"/></radialGradient>
+<pattern id="header-scan" width="8" height="7" patternUnits="userSpaceOnUse"><path d="M0 0H8" stroke="#4af1f2" stroke-width="1" opacity="0.065"/></pattern>
+<clipPath id="sky-clip"><rect x="116" y="2097" width="700" height="155"/></clipPath>
+</defs>
+<rect x="0" y="0" width="1440" height="2840" rx="0" fill="#000000"/>
+<g transform="translate(64 39) scale(1.8)" aria-hidden="true">
+<g filter="url(#brand-bloom)" opacity="0.7">
+<rect x="6" y="0" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="5" y="2" width="5" height="2" rx="0" fill="#4af1f2"/>
+<rect x="4" y="4" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="8" y="4" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="3" y="6" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="9" y="6" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="2" y="8" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="10" y="8" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="1" y="10" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="11" y="10" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="0" y="12" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="12" y="12" width="3" height="2" rx="0" fill="#4af1f2"/>
+</g>
+<rect x="6" y="0" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="5" y="2" width="5" height="2" rx="0" fill="#4af1f2"/>
+<rect x="4" y="4" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="8" y="4" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="3" y="6" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="9" y="6" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="2" y="8" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="10" y="8" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="1" y="10" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="11" y="10" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="0" y="12" width="3" height="2" rx="0" fill="#4af1f2"/>
+<rect x="12" y="12" width="3" height="2" rx="0" fill="#4af1f2"/>
+</g>
+<a href="https://floatingpragma.ai/" target="_blank" aria-label="PRAGMA RESEARCH" xlink:href="https://floatingpragma.ai/">
+<title >PRAGMA RESEARCH · https://floatingpragma.ai/</title>
+<text x="107" y="60" fill="#4af1f2" font-size="18" font-weight="500" text-anchor="start">PRAGMA RESEARCH</text>
+</a>
+<text x="64" y="130" fill="#ecffff" font-size="60" font-weight="500" text-anchor="start">Repair Law Evaluation:</text>
+<text x="64" y="171" fill="#a3c1c6" font-size="25" font-weight="500" text-anchor="start">Large Slice Simulator (LSS) · Level 202</text>
+<g id="comparison-verdict" role="group" aria-label="Conclusion">
+<text x="64" y="203" fill="#c9fbfb" font-size="18" font-weight="500" text-anchor="start">Shared level 202 ties. The two laws have no matched native sky score.</text>
+<text x="64" y="226" fill="#a3c1c6" font-size="17" font-weight="500" text-anchor="start">RC-LOAD leads the conditional acoustic checks 2–0. Flat ΛCDM fit checks split 1–1.</text>
+</g>
+<g id="vacuum-calibration" role="group" aria-label="Shared horizon and sky benchmarks">
+<line x1="64" y1="240" x2="1376" y2="240" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="275" fill="#c9fbfb" font-size="28" font-weight="500" text-anchor="start">Shared horizon and sky benchmarks</text>
+<a href="../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/README.md" target="_blank" aria-label="[E]" xlink:href="../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/README.md">
+<title >[E] · ../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/README.md</title>
+<text x="1232" y="274" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[E]</text>
+</a>
+<a href="https://arxiv.org/pdf/1807.06209#page=16" target="_blank" aria-label="[H]" xlink:href="https://arxiv.org/pdf/1807.06209#page=16">
+<title >[H] · https://arxiv.org/pdf/1807.06209#page=16</title>
+<text x="1268" y="274" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[H]</text>
+</a>
+<a href="https://arxiv.org/html/2503.14738v2#S3.SS3" target="_blank" aria-label="[I]" xlink:href="https://arxiv.org/html/2503.14738v2#S3.SS3">
+<title >[I] · https://arxiv.org/html/2503.14738v2#S3.SS3</title>
+<text x="1304" y="274" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[I]</text>
+</a>
+<a href="https://data.desi.lbl.gov/doc/papers/dr2/" target="_blank" aria-label="[T]" xlink:href="https://data.desi.lbl.gov/doc/papers/dr2/">
+<title >[T] · https://data.desi.lbl.gov/doc/papers/dr2/</title>
+<text x="1340" y="274" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[T]</text>
+</a>
+<text x="64" y="315" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Whole-screen area assignment</text>
+<text x="64" y="351" fill="#91b3ff" font-size="28" font-weight="500" text-anchor="start">2.79729</text>
+<text x="64" y="382" fill="#a3c1c6" font-size="16" font-weight="400" text-anchor="start">3.36925 × 10¹²² nats · Λℓ<tspan font-size="72%" baseline-shift="sub">P</tspan>² = 3π/N</text>
+<line x1="492.333" y1="296" x2="492.333" y2="400" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="501.333" y="315" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">CMB fit · flat ΛCDM</text>
+<text x="501.333" y="351" fill="#ffd082" font-size="28" font-weight="500" text-anchor="start">2.82038 ± 0.06630</text>
+<text x="501.333" y="382" fill="#a3c1c6" font-size="16" font-weight="400" text-anchor="start">Planck spectra + Planck/ACT lensing</text>
+<line x1="929.667" y1="296" x2="929.667" y2="400" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="938.667" y="315" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">CMB + DESI DR2 · flat ΛCDM</text>
+<text x="938.667" y="351" fill="#ffd082" font-size="28" font-weight="500" text-anchor="start">2.96770 ± 0.03978</text>
+<text x="938.667" y="382" fill="#a3c1c6" font-size="16" font-weight="400" text-anchor="start">Same CMB data with DESI galaxy BAO</text>
+<text x="64" y="426" fill="#a3c1c6" font-size="17" font-weight="400" text-anchor="start">Vacuum amplitude in units of 10⁻¹²² for Λℓ<tspan font-size="72%" baseline-shift="sub">P</tspan>². Fits show posterior mean ± one standard deviation.</text>
+</g>
+<g id="acoustic-distances" role="group" aria-label="Acoustic comparison on one supplied background">
+<line x1="64" y1="462" x2="1376" y2="462" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="497" fill="#c9fbfb" font-size="28" font-weight="500" text-anchor="start">Acoustic comparison on one supplied background</text>
+<a href="../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/NATIVE_CLOCK.md" target="_blank" aria-label="[F]" xlink:href="../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/NATIVE_CLOCK.md">
+<title >[F] · ../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/NATIVE_CLOCK.md</title>
+<text x="1232" y="496" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[F]</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/CAPACITY_CLOSURE.md" target="_blank" aria-label="[G]" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/CAPACITY_CLOSURE.md">
+<title >[G] · https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/CAPACITY_CLOSURE.md</title>
+<text x="1268" y="496" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[G]</text>
+</a>
+<a href="https://arxiv.org/pdf/1807.06209#page=16" target="_blank" aria-label="[H]" xlink:href="https://arxiv.org/pdf/1807.06209#page=16">
+<title >[H] · https://arxiv.org/pdf/1807.06209#page=16</title>
+<text x="1304" y="496" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[H]</text>
+</a>
+<a href="https://arxiv.org/html/2503.14738v2#S3.SS3" target="_blank" aria-label="[I]" xlink:href="https://arxiv.org/html/2503.14738v2#S3.SS3">
+<title >[I] · https://arxiv.org/html/2503.14738v2#S3.SS3</title>
+<text x="1340" y="496" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[I]</text>
+</a>
+<line x1="64" y1="519" x2="702" y2="519" stroke="#4af1f2" stroke-width="2" stroke-linecap="round"/>
+<text x="64" y="555" fill="#4af1f2" font-size="29" font-weight="500" text-anchor="start">Mamenas–Visser</text>
+<line x1="738" y1="519" x2="1376" y2="519" stroke="#ff79a3" stroke-width="2" stroke-linecap="round"/>
+<text x="738" y="555" fill="#ff79a3" font-size="29" font-weight="500" text-anchor="start">Interval Echo</text>
+<text x="64" y="594" fill="#91b3ff" font-size="18" font-weight="500" text-anchor="start">SHARED LEVEL 202</text>
+<text x="738" y="594" fill="#91b3ff" font-size="18" font-weight="500" text-anchor="start">SHARED LEVEL 202</text>
+<text x="1171" y="594" fill="#ff79a3" font-size="18" font-weight="500" text-anchor="start">ARCHIVED RC-LOAD</text>
+<line x1="64" y1="615" x2="702" y2="615" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<line x1="738" y1="615" x2="1376" y2="615" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="640" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Vacuum expansion rate H<tspan font-size="72%" baseline-shift="sub">Λ</tspan> (km/s/Mpc)</text>
+<text x="64" y="666" fill="#91b3ff" font-size="22" font-weight="500" text-anchor="start">55.26745</text>
+<text x="738" y="640" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Vacuum expansion rate H<tspan font-size="72%" baseline-shift="sub">Λ</tspan> (km/s/Mpc)</text>
+<text x="738" y="666" fill="#91b3ff" font-size="22" font-weight="500" text-anchor="start">55.26745</text>
+<text x="1376" y="666" fill="#ff79a3" font-size="21" font-weight="500" text-anchor="end">55.81950</text>
+<line x1="64" y1="681" x2="702" y2="681" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<line x1="738" y1="681" x2="1376" y2="681" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="706" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Vacuum amplitude · 10¹²² Λℓ<tspan font-size="72%" baseline-shift="sub">P</tspan>²</text>
+<text x="64" y="732" fill="#91b3ff" font-size="22" font-weight="500" text-anchor="start">2.79729</text>
+<text x="738" y="706" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Vacuum amplitude · 10¹²² Λℓ<tspan font-size="72%" baseline-shift="sub">P</tspan>²</text>
+<text x="738" y="732" fill="#91b3ff" font-size="22" font-weight="500" text-anchor="start">2.79729</text>
+<text x="1376" y="732" fill="#ff79a3" font-size="21" font-weight="500" text-anchor="end">2.85345</text>
+<line x1="64" y1="747" x2="702" y2="747" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<line x1="738" y1="747" x2="1376" y2="747" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="772" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Planck acoustic angle · 100θ<tspan font-size="72%" baseline-shift="sub">*</tspan> (quoted errors)</text>
+<text x="64" y="798" fill="#91b3ff" font-size="22" font-weight="500" text-anchor="start">1.040023  (-3.47)</text>
+<text x="738" y="772" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Planck acoustic angle · 100θ<tspan font-size="72%" baseline-shift="sub">*</tspan> (quoted errors)</text>
+<text x="738" y="798" fill="#91b3ff" font-size="22" font-weight="500" text-anchor="start">1.040023  (-3.47)</text>
+<text x="1376" y="798" fill="#ff79a3" font-size="21" font-weight="500" text-anchor="end">1.041389  (+0.93)</text>
+<line x1="64" y1="813" x2="702" y2="813" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<line x1="738" y1="813" x2="1376" y2="813" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="838" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">DESI DR2 distances · χ² (13 held ratios)</text>
+<text x="64" y="864" fill="#91b3ff" font-size="22" font-weight="500" text-anchor="start">41.74</text>
+<text x="738" y="838" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">DESI DR2 distances · χ² (13 held ratios)</text>
+<text x="738" y="864" fill="#91b3ff" font-size="22" font-weight="500" text-anchor="start">41.74</text>
+<text x="1376" y="864" fill="#ff79a3" font-size="21" font-weight="500" text-anchor="end">28.11</text>
+<line x1="64" y1="879" x2="702" y2="879" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<line x1="738" y1="879" x2="1376" y2="879" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="912" fill="#ffd082" font-size="20" font-weight="500" text-anchor="start">Planck benchmark  100θ<tspan font-size="72%" baseline-shift="sub">*</tspan> = 1.041100 ± 0.000310</text>
+<text x="738" y="912" fill="#ffd082" font-size="20" font-weight="500" text-anchor="start">Angle-only fit  H<tspan font-size="72%" baseline-shift="sub">Λ</tspan> 55.70283 · held χ² 30.66</text>
+<text x="64" y="947" fill="#a3c1c6" font-size="17" font-weight="400" text-anchor="start">Planck matter densities, standard recombination, flat geometry and ordinary redshift. All DESI ratios are held out.</text>
+<text x="64" y="972" fill="#a3c1c6" font-size="17" font-weight="400" text-anchor="start">RC-LOAD gives closer acoustic agreement on this background with an assumed physical horizon and proper area.</text>
+</g>
+<g id="native-measurements" role="group" aria-label="Native observer records">
+<line x1="64" y1="1002" x2="1376" y2="1002" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="1037" fill="#c9fbfb" font-size="28" font-weight="500" text-anchor="start">Native observer records</text>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/LSS202.md" target="_blank" aria-label="[A]" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/LSS202.md">
+<title >[A] · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/LSS202.md</title>
+<text x="1160" y="1036" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[A]</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/lss202_geometry/AUDIT.md" target="_blank" aria-label="[B]" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/lss202_geometry/AUDIT.md">
+<title >[B] · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/lss202_geometry/AUDIT.md</title>
+<text x="1196" y="1036" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[B]</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/level202_clocks.json" target="_blank" aria-label="[C]" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/level202_clocks.json">
+<title >[C] · https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/level202_clocks.json</title>
+<text x="1232" y="1036" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[C]</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_front.json" target="_blank" aria-label="[D]" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_front.json">
+<title >[D] · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_front.json</title>
+<text x="1268" y="1036" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[D]</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_angular.json" target="_blank" aria-label="[P]" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_angular.json">
+<title >[P] · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_angular.json</title>
+<text x="1304" y="1036" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[P]</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_visibility.json" target="_blank" aria-label="[Q]" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_visibility.json">
+<title >[Q] · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_visibility.json</title>
+<text x="1340" y="1036" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[Q]</text>
+</a>
+<line x1="64" y1="1059" x2="702" y2="1059" stroke="#4af1f2" stroke-width="2" stroke-linecap="round"/>
+<text x="64" y="1095" fill="#4af1f2" font-size="29" font-weight="500" text-anchor="start">Mamenas–Visser</text>
+<line x1="738" y1="1059" x2="1376" y2="1059" stroke="#ff79a3" stroke-width="2" stroke-linecap="round"/>
+<text x="738" y="1095" fill="#ff79a3" font-size="29" font-weight="500" text-anchor="start">Interval Echo</text>
+<text x="64" y="1134" fill="#4af1f2" font-size="18" font-weight="500" text-anchor="start">CLOCK AND SIGNAL TIMING</text>
+<text x="738" y="1134" fill="#ff79a3" font-size="18" font-weight="500" text-anchor="start">CLOCK AND SIGNAL TIMING</text>
+<text x="64" y="1167" fill="#c9fbfb" font-size="22" font-weight="500" text-anchor="start">Center clock · archived pilot</text>
+<text x="738" y="1167" fill="#c9fbfb" font-size="22" font-weight="500" text-anchor="start">Four-tick pulses · sparse level-202 replay</text>
+<line x1="116" y1="1336" x2="680" y2="1336" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="1341" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">0</text>
+<line x1="116" y1="1307.333" x2="680" y2="1307.333" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="1312.333" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">40</text>
+<line x1="116" y1="1278.667" x2="680" y2="1278.667" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="1283.667" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">80</text>
+<line x1="116" y1="1250" x2="680" y2="1250" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="1255" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">120</text>
+<line x1="116" y1="1221.333" x2="680" y2="1221.333" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="1226.333" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">160</text>
+<line x1="116" y1="1336" x2="116" y2="1341" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="116" y="1359" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<line x1="257" y1="1336" x2="257" y2="1341" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="257" y="1359" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">12</text>
+<line x1="398" y1="1336" x2="398" y2="1341" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="398" y="1359" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">24</text>
+<line x1="539" y1="1336" x2="539" y2="1341" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="539" y="1359" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">36</text>
+<line x1="680" y1="1336" x2="680" y2="1341" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="680" y="1359" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">48</text>
+<polyline points="116,1336 127.75,1335.227 139.5,1331.898 151.25,1329.946 163,1326.607 174.75,1323.278 186.5,1320.818 198.25,1318.668 210,1315.715 221.75,1313.687 233.5,1311.791 245.25,1308.991 257,1305.936 268.75,1303.437 280.5,1300.693 292.25,1297.892 304,1295.838 315.75,1292.784 327.5,1290.542 339.25,1287.448 351,1284.958 362.75,1282.904 374.5,1280.545 386.25,1277.745 398,1274.935 409.75,1272.359 421.5,1269.529 433.25,1266.322 445,1263.832 456.75,1261.494 468.5,1259.598 480.25,1256.985 492,1254.647 503.75,1251.903 515.5,1248.849 527.25,1246.17 539,1243.812 550.75,1242.038 562.5,1239.832 574.25,1237.023 586,1233.846 597.75,1231.355 609.5,1228.677 621.25,1227.03 633,1224.098 644.75,1221.607 656.5,1218.532 668.25,1217.221 680,1215.071" fill="none" stroke="#4af1f2" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="680" cy="1215.071" r="4.8" fill="#4af1f2"/>
+<text x="670" y="1209.071" fill="#4af1f2" font-size="18" font-weight="500" text-anchor="end">168.73779</text>
+<text x="116" y="1197" fill="#a3c1c6" font-size="15" font-weight="500" text-anchor="start">Reference visits</text>
+<text x="680" y="1387" fill="#a3c1c6" font-size="15" font-weight="500" text-anchor="end">Booked sweeps</text>
+<line x1="790" y1="1336" x2="1354" y2="1336" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="780" y="1341" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">0%</text>
+<line x1="790" y1="1307.333" x2="1354" y2="1307.333" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="780" y="1312.333" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">2%</text>
+<line x1="790" y1="1278.667" x2="1354" y2="1278.667" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="780" y="1283.667" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">4%</text>
+<line x1="790" y1="1250" x2="1354" y2="1250" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="780" y="1255" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">6%</text>
+<line x1="790" y1="1221.333" x2="1354" y2="1221.333" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="780" y="1226.333" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">8%</text>
+<line x1="790" y1="1336" x2="790" y2="1341" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="790" y="1359" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<line x1="884" y1="1336" x2="884" y2="1341" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="884" y="1359" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">16</text>
+<line x1="1072" y1="1336" x2="1072" y2="1341" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="1072" y="1359" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">48</text>
+<line x1="1354" y1="1336" x2="1354" y2="1341" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="1354" y="1359" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">96</text>
+<circle cx="790" cy="1228.5" r="5" fill="#ff79a3"/>
+<text x="799" y="1216.5" fill="#ff79a3" font-size="17" font-weight="500" text-anchor="start">3/40</text>
+<circle cx="884" cy="1336" r="5" fill="#ff79a3"/>
+<text x="893" y="1324" fill="#ff79a3" font-size="17" font-weight="500" text-anchor="start">0/34</text>
+<circle cx="1354" cy="1336" r="5" fill="#ff79a3"/>
+<text x="1345" y="1324" fill="#ff79a3" font-size="17" font-weight="500" text-anchor="end">0/34</text>
+<text x="790" y="1197" fill="#a3c1c6" font-size="15" font-weight="500" text-anchor="start">Complete pulse pairs that stretched</text>
+<text x="1354" y="1387" fill="#a3c1c6" font-size="15" font-weight="500" text-anchor="end">First emission tick in pair</text>
+<g id="slice-archive" role="group" aria-label="Mamenas–Visser slice archive">
+<text x="64" y="1417" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">48 sweeps on the archived cut. Both stations clicked at</text>
+<text x="64" y="1442" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">port 10 on the first pass. The clock reads native visits.</text>
+</g>
+<text x="738" y="1417" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">21 stations and 63 enrolled links. Stretching traces</text>
+<text x="738" y="1442" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">delays on the sampled material paths.</text>
+<line x1="64" y1="1469" x2="702" y2="1469" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<line x1="738" y1="1469" x2="1376" y2="1469" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<g id="center-angular-readout" role="group" aria-label="Center observer angular readout">
+<text x="64" y="1501" fill="#4af1f2" font-size="18" font-weight="500" text-anchor="start">SPATIAL FLUCTUATION READOUT</text>
+<text x="738" y="1501" fill="#ff79a3" font-size="18" font-weight="500" text-anchor="start">SPATIAL FLUCTUATION READOUT</text>
+<text x="64" y="1535" fill="#c9fbfb" font-size="22" font-weight="500" text-anchor="start">Paired detector angular cross-power</text>
+<text x="738" y="1535" fill="#c9fbfb" font-size="22" font-weight="500" text-anchor="start">Reflector covariance on a 320-cell screen</text>
+<line x1="116" y1="1705" x2="680" y2="1705" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="1710" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">-10</text>
+<line x1="116" y1="1671.5" x2="680" y2="1671.5" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="1676.5" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">0</text>
+<line x1="116" y1="1638" x2="680" y2="1638" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="1643" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">10</text>
+<line x1="116" y1="1604.5" x2="680" y2="1604.5" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="1609.5" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">20</text>
+<line x1="116" y1="1571" x2="680" y2="1571" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="1576" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">30</text>
+<line x1="116" y1="1705" x2="116" y2="1710" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="116" y="1728" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<line x1="241.333" y1="1705" x2="241.333" y2="1710" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="241.333" y="1728" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">40</text>
+<line x1="366.667" y1="1705" x2="366.667" y2="1710" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="366.667" y="1728" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">80</text>
+<line x1="492" y1="1705" x2="492" y2="1710" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="492" y="1728" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">120</text>
+<line x1="617.333" y1="1705" x2="617.333" y2="1710" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="617.333" y="1728" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">160</text>
+<polyline points="119.379,1671.5 133.935,1615.667 142.47,1662.194 157.066,1643.583 171.622,1657.542 182.379,1624.972 191.779,1634.278 204.689,1643.583 213.554,1643.583 221.843,1573.792 234.087,1606.361 247.442,1657.542 258.369,1634.278 270.367,1643.583 282.611,1671.5 291.591,1671.5 304.946,1587.75 314.748,1615.667 328.273,1643.583 339.16,1615.667 348.141,1629.625 358.452,1676.153 370.697,1652.889 382.981,1662.194 394.244,1624.972 406.619,1606.361 420.639,1657.542 431.527,1643.583 441.748,1643.583 450.037,1587.75 461.46,1671.5 471.681,1643.583 483.679,1694.764 497.034,1643.583 508.743,1666.847 519.055,1643.583 526.809,1680.806 536.455,1587.75 548.739,1671.5 562.629,1685.458 573.516,1643.583 585.225,1652.889 592.429,1690.111 605.248,1629.625 616.135,1587.75 629.58,1634.278 635.312,1643.583 644.712,1634.278" fill="none" stroke="#4af1f2" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="119.379" cy="1671.5" r="2.35" fill="#4af1f2"/>
+<circle cx="133.935" cy="1615.667" r="2.35" fill="#4af1f2"/>
+<circle cx="142.47" cy="1662.194" r="2.35" fill="#4af1f2"/>
+<circle cx="157.066" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="171.622" cy="1657.542" r="2.35" fill="#4af1f2"/>
+<circle cx="182.379" cy="1624.972" r="2.35" fill="#4af1f2"/>
+<circle cx="191.779" cy="1634.278" r="2.35" fill="#4af1f2"/>
+<circle cx="204.689" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="213.554" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="221.843" cy="1573.792" r="2.35" fill="#4af1f2"/>
+<circle cx="234.087" cy="1606.361" r="2.35" fill="#4af1f2"/>
+<circle cx="247.442" cy="1657.542" r="2.35" fill="#4af1f2"/>
+<circle cx="258.369" cy="1634.278" r="2.35" fill="#4af1f2"/>
+<circle cx="270.367" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="282.611" cy="1671.5" r="2.35" fill="#4af1f2"/>
+<circle cx="291.591" cy="1671.5" r="2.35" fill="#4af1f2"/>
+<circle cx="304.946" cy="1587.75" r="2.35" fill="#4af1f2"/>
+<circle cx="314.748" cy="1615.667" r="2.35" fill="#4af1f2"/>
+<circle cx="328.273" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="339.16" cy="1615.667" r="2.35" fill="#4af1f2"/>
+<circle cx="348.141" cy="1629.625" r="2.35" fill="#4af1f2"/>
+<circle cx="358.452" cy="1676.153" r="2.35" fill="#4af1f2"/>
+<circle cx="370.697" cy="1652.889" r="2.35" fill="#4af1f2"/>
+<circle cx="382.981" cy="1662.194" r="2.35" fill="#4af1f2"/>
+<circle cx="394.244" cy="1624.972" r="2.35" fill="#4af1f2"/>
+<circle cx="406.619" cy="1606.361" r="2.35" fill="#4af1f2"/>
+<circle cx="420.639" cy="1657.542" r="2.35" fill="#4af1f2"/>
+<circle cx="431.527" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="441.748" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="450.037" cy="1587.75" r="2.35" fill="#4af1f2"/>
+<circle cx="461.46" cy="1671.5" r="2.35" fill="#4af1f2"/>
+<circle cx="471.681" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="483.679" cy="1694.764" r="2.35" fill="#4af1f2"/>
+<circle cx="497.034" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="508.743" cy="1666.847" r="2.35" fill="#4af1f2"/>
+<circle cx="519.055" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="526.809" cy="1680.806" r="2.35" fill="#4af1f2"/>
+<circle cx="536.455" cy="1587.75" r="2.35" fill="#4af1f2"/>
+<circle cx="548.739" cy="1671.5" r="2.35" fill="#4af1f2"/>
+<circle cx="562.629" cy="1685.458" r="2.35" fill="#4af1f2"/>
+<circle cx="573.516" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="585.225" cy="1652.889" r="2.35" fill="#4af1f2"/>
+<circle cx="592.429" cy="1690.111" r="2.35" fill="#4af1f2"/>
+<circle cx="605.248" cy="1629.625" r="2.35" fill="#4af1f2"/>
+<circle cx="616.135" cy="1587.75" r="2.35" fill="#4af1f2"/>
+<circle cx="629.58" cy="1634.278" r="2.35" fill="#4af1f2"/>
+<circle cx="635.312" cy="1643.583" r="2.35" fill="#4af1f2"/>
+<circle cx="644.712" cy="1634.278" r="2.35" fill="#4af1f2"/>
+<circle cx="119.379" cy="1671.5" r="4.3" fill="#4af1f2"/>
+<text x="116" y="1562" fill="#a3c1c6" font-size="15" font-weight="500" text-anchor="start">Degree-two paired click power × 1,000</text>
+<text x="680" y="1755" fill="#a3c1c6" font-size="15" font-weight="500" text-anchor="end">Reference visits</text>
+<text x="738" y="1604" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Neighboring sites</text>
+<text x="738" y="1634" fill="#ff79a3" font-size="25" font-weight="500" text-anchor="start">2.48 ± 0.48</text>
+<text x="955" y="1634" fill="#a3c1c6" font-size="19" font-weight="400" text-anchor="start">× 10⁻⁴</text>
+<text x="738" y="1681" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">At least half a graph diameter apart</text>
+<text x="738" y="1711" fill="#ff79a3" font-size="25" font-weight="500" text-anchor="start">−0.80 ± 7.49</text>
+<text x="955" y="1711" fill="#a3c1c6" font-size="19" font-weight="400" text-anchor="start">× 10⁻⁶</text>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/README.md#primordial-source-and-coherence-measurements" target="_blank" aria-label="[S] Four repair rounds · 32 preparations" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/README.md#primordial-source-and-coherence-measurements">
+<title >[S] Four repair rounds · 32 preparations · https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/README.md#primordial-source-and-coherence-measurements</title>
+<text x="738" y="1755" fill="#91b3ff" font-size="17" font-weight="500" text-anchor="start">[S] Four repair rounds · 32 preparations</text>
+</a>
+<text x="64" y="1790" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">First cut 1.07851 visits · power 0. The degree-two</text>
+<text x="64" y="1815" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">projector uses polarization clicks at all 12 ports.</text>
+<text x="738" y="1790" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">Each observer counts replies in a six-tick aperture. The</text>
+<text x="738" y="1815" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">correlation describes reflector returns.</text>
+</g>
+<line x1="64" y1="1841" x2="702" y2="1841" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<line x1="738" y1="1841" x2="1376" y2="1841" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<g id="same-cut-source" role="group" aria-label="Volume and release energy comparisons">
+<text x="64" y="1873" fill="#4af1f2" font-size="18" font-weight="500" text-anchor="start">TEMPERATURE SOURCE</text>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_geometry.json" target="_blank" aria-label="[U]" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_geometry.json">
+<title >[U] · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_geometry.json</title>
+<text x="634" y="1873" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[U]</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_energy.json" target="_blank" aria-label="[V]" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_energy.json">
+<title >[V] · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_energy.json</title>
+<text x="670" y="1873" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[V]</text>
+</a>
+<text x="64" y="1910" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Proper-volume instrument</text>
+<text x="64" y="2020" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Release-energy instrument</text>
+<text x="64" y="2130" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">CMB temperature prediction</text>
+<text x="738" y="1873" fill="#ff79a3" font-size="18" font-weight="500" text-anchor="start">TEMPERATURE SOURCE</text>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/VOLUME.md" target="_blank" aria-label="[W]" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/VOLUME.md">
+<title >[W] · https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/VOLUME.md</title>
+<text x="1308" y="1873" fill="#ff79a3" font-size="16" font-weight="500" text-anchor="start">[W]</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/cold_dilution/native_boundary/README.md" target="_blank" aria-label="[K]" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/cold_dilution/native_boundary/README.md">
+<title >[K] · https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/cold_dilution/native_boundary/README.md</title>
+<text x="1344" y="1873" fill="#ff79a3" font-size="16" font-weight="500" text-anchor="start">[K]</text>
+</a>
+<text x="738" y="1910" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Proper-volume instrument</text>
+<text x="738" y="2020" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">Release-energy instrument</text>
+<text x="738" y="2130" fill="#a3c1c6" font-size="18" font-weight="500" text-anchor="start">CMB temperature prediction</text>
+<text x="64" y="1939" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">First center cut. 5/30 seams give no return. 10/14 finite</text>
+<text x="64" y="1964" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">faces fail triangle inequality for the tested ruler.</text>
+<text x="738" y="1939" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">Separate relay preparation. Six of eight measured</text>
+<text x="738" y="1964" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">tetrahedra keep the same relay volume across ten surveys.</text>
+<text x="64" y="2049" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">The first gateway preserves both level distributions. A</text>
+<text x="64" y="2074" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">supplied retained receiver gains 0.24243 rad per exposure.</text>
+<text x="738" y="2049" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">Separate one-layer source. At most 17/260 of the ordinary</text>
+<text x="738" y="2074" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">input can feed the supplied cold-matter transfer.</text>
+<text x="64" y="2159" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">The first cut needs a calibrated proper volume and a</text>
+<text x="64" y="2184" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">stress-complete energy ledger for the source theorem.</text>
+<text x="738" y="2159" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">The one-layer transfer gives third/second peak power</text>
+<text x="738" y="2184" fill="#a3c1c6" font-size="18" font-weight="400" text-anchor="start">0.535. The Planck bins give 0.980.</text>
+</g>
+</g>
+<g id="sky-and-sources" transform="translate(0 260)">
+<g id="early-universe" role="group" aria-label="Early-universe benchmarks">
+<line x1="64" y1="1967" x2="1376" y2="1967" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="2002" fill="#c9fbfb" font-size="28" font-weight="500" text-anchor="start">Early-universe benchmarks</text>
+<a href="https://arxiv.org/pdf/1807.06209#page=16" target="_blank" aria-label="[H]" xlink:href="https://arxiv.org/pdf/1807.06209#page=16">
+<title >[H] · https://arxiv.org/pdf/1807.06209#page=16</title>
+<text x="1196" y="2001" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[H]</text>
+</a>
+<a href="https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_PowerSpect_CMB-TT-binned_R3.01.txt" target="_blank" aria-label="[J]" xlink:href="https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_PowerSpect_CMB-TT-binned_R3.01.txt">
+<title >[J] · https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_PowerSpect_CMB-TT-binned_R3.01.txt</title>
+<text x="1232" y="2001" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[J]</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/cold_dilution/native_boundary/README.md" target="_blank" aria-label="[K]" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/cold_dilution/native_boundary/README.md">
+<title >[K] · https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/cold_dilution/native_boundary/README.md</title>
+<text x="1268" y="2001" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[K]</text>
+</a>
+<a href="https://arxiv.org/pdf/2503.14452v2#page=31" target="_blank" aria-label="[L]" xlink:href="https://arxiv.org/pdf/2503.14452v2#page=31">
+<title >[L] · https://arxiv.org/pdf/2503.14452v2#page=31</title>
+<text x="1304" y="2001" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[L]</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmology_finite_source_cmb_program.tex" target="_blank" aria-label="[M]" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmology_finite_source_cmb_program.tex">
+<title >[M] · https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmology_finite_source_cmb_program.tex</title>
+<text x="1340" y="2001" fill="#4af1f2" font-size="16" font-weight="500" text-anchor="start">[M]</text>
+</a>
+<text x="64" y="2040" fill="#c9fbfb" font-size="22" font-weight="500" text-anchor="start">Planck PR3 temperature bandpowers</text>
+<text x="867" y="2040" fill="#c9fbfb" font-size="22" font-weight="500" text-anchor="start">Third / second TT peak power</text>
+<line x1="116" y1="2252" x2="816" y2="2252" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="2257" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">0</text>
+<line x1="116" y1="2202" x2="816" y2="2202" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="2207" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">5k</text>
+<line x1="116" y1="2152" x2="816" y2="2152" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="2157" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">10k</text>
+<line x1="116" y1="2102" x2="816" y2="2102" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106" y="2107" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">15k</text>
+<line x1="166" y1="2252" x2="166" y2="2257" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="166" y="2275" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">200</text>
+<line x1="316" y1="2252" x2="316" y2="2257" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="316" y="2275" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">500</text>
+<line x1="466" y1="2252" x2="466" y2="2257" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="466" y="2275" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">800</text>
+<line x1="616" y1="2252" x2="616" y2="2257" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="616" y="2275" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">1100</text>
+<line x1="766" y1="2252" x2="766" y2="2257" stroke="#263b42" stroke-width="1.1" stroke-linecap="round"/>
+<text x="766" y="2275" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="middle">1400</text>
+<text x="116" y="2087" fill="#a3c1c6" font-size="15" font-weight="500" text-anchor="start">Temperature power D<tspan font-size="72%" baseline-shift="sub">ℓ</tspan> (μK²)</text>
+<text x="816" y="2301" fill="#a3c1c6" font-size="15" font-weight="500" text-anchor="end">Angular multipole ℓ</text>
+<g clip-path="url(#sky-clip)">
+<polyline points="89.856,2238.219 104.236,2231.708 118.959,2223.098 133.803,2212.997 148.703,2203.335 163.633,2196.599 178.582,2194.751 193.543,2198.338 208.513,2206.304 223.488,2216.305 238.467,2225.623 253.45,2232.083 268.435,2234.699 283.422,2233.861 298.411,2231.007 313.401,2227.957 328.393,2226.21 343.385,2226.441 358.378,2228.371 373.372,2231.016 388.366,2233.184 403.361,2233.967 418.356,2233.092 433.352,2230.993 448.348,2228.585 463.344,2226.907 478.341,2226.722 493.338,2228.264 508.335,2231.183 523.332,2234.729 538.329,2238.027 553.327,2240.379 568.325,2241.476 583.322,2241.445 598.32,2240.743 613.318,2239.96 628.317,2239.596 643.315,2239.908 658.313,2240.854 673.312,2242.157 688.31,2243.44 703.309,2244.37 718.307,2244.78 733.306,2244.703 748.305,2244.338 763.304,2243.962 778.303,2243.826 793.301,2244.069 808.3,2244.691 823.299,2245.563 838.298,2246.493 853.298,2247.292 868.297,2247.837 883.296,2248.1 898.295,2248.142 913.294,2248.078 928.293,2248.031 943.293,2248.09 958.292,2248.286" fill="none" stroke="#91b3ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="89.856,2224.863 104.236,2208.426 118.959,2191.388 133.803,2173.997 148.703,2156.749 163.633,2140.694 178.582,2127.205 193.543,2117.928 208.513,2113.892 223.488,2115.769 238.467,2123.274 253.45,2135.63 268.435,2151.123 283.422,2167.999 298.411,2184.161 313.401,2198.002 328.393,2208.164 343.385,2214.204 358.378,2216.059 373.372,2214.544 388.366,2210.705 403.361,2205.973 418.356,2201.574 433.352,2198.682 448.348,2197.902 463.344,2199.51 478.341,2203.228 493.338,2208.501 508.335,2214.463 523.332,2220.289 538.329,2225.19 553.327,2228.652 568.325,2230.417 583.322,2230.58 598.32,2229.46 613.318,2227.596 628.317,2225.56 643.315,2223.925 658.313,2223.091 673.312,2223.309 688.31,2224.581 703.309,2226.763 718.307,2229.513 733.306,2232.474 748.305,2235.234 763.304,2237.491 778.303,2239.018 793.301,2239.775 808.3,2239.805 823.299,2239.309 838.298,2238.519 853.298,2237.719 868.297,2237.13 883.296,2236.942 898.295,2237.225 913.294,2237.979 928.293,2239.107 943.293,2240.464 958.292,2241.868" fill="none" stroke="#ff79a3" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="89.856" y1="2237.714" x2="89.856" y2="2236.699" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="89.856" cy="2237.207" r="3.2" fill="#ffd082"/>
+<line x1="104.236" y1="2232.197" x2="104.236" y2="2231.103" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="104.236" cy="2231.65" r="3.2" fill="#ffd082"/>
+<line x1="118.959" y1="2223.096" x2="118.959" y2="2221.796" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="118.959" cy="2222.446" r="3.2" fill="#ffd082"/>
+<line x1="133.803" y1="2214.074" x2="133.803" y2="2212.536" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="133.803" cy="2213.305" r="3.2" fill="#ffd082"/>
+<line x1="148.703" y1="2203.971" x2="148.703" y2="2202.239" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="148.703" cy="2203.105" r="3.2" fill="#ffd082"/>
+<line x1="163.633" y1="2198.264" x2="163.633" y2="2196.453" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="163.633" cy="2197.359" r="3.2" fill="#ffd082"/>
+<line x1="178.582" y1="2194.937" x2="178.582" y2="2193.194" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="178.582" cy="2194.066" r="3.2" fill="#ffd082"/>
+<line x1="193.543" y1="2199.041" x2="193.543" y2="2197.502" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="193.543" cy="2198.271" r="3.2" fill="#ffd082"/>
+<line x1="208.513" y1="2206.348" x2="208.513" y2="2205.098" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="208.513" cy="2205.723" r="3.2" fill="#ffd082"/>
+<line x1="223.488" y1="2216.429" x2="223.488" y2="2215.486" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="223.488" cy="2215.958" r="3.2" fill="#ffd082"/>
+<line x1="238.467" y1="2226.027" x2="238.467" y2="2225.349" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="238.467" cy="2225.688" r="3.2" fill="#ffd082"/>
+<line x1="253.45" y1="2231.918" x2="253.45" y2="2231.421" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="253.45" cy="2231.669" r="3.2" fill="#ffd082"/>
+<line x1="268.435" y1="2234.673" x2="268.435" y2="2234.259" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="268.435" cy="2234.466" r="3.2" fill="#ffd082"/>
+<line x1="283.422" y1="2234.331" x2="283.422" y2="2233.917" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="283.422" cy="2234.124" r="3.2" fill="#ffd082"/>
+<line x1="298.411" y1="2230.607" x2="298.411" y2="2230.152" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="298.411" cy="2230.38" r="3.2" fill="#ffd082"/>
+<line x1="313.401" y1="2228.029" x2="313.401" y2="2227.529" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="313.401" cy="2227.779" r="3.2" fill="#ffd082"/>
+<line x1="328.393" y1="2226.524" x2="328.393" y2="2226.006" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="328.393" cy="2226.265" r="3.2" fill="#ffd082"/>
+<line x1="343.385" y1="2226.788" x2="343.385" y2="2226.287" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="343.385" cy="2226.537" r="3.2" fill="#ffd082"/>
+<line x1="358.378" y1="2228.621" x2="358.378" y2="2228.166" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="358.378" cy="2228.394" r="3.2" fill="#ffd082"/>
+<line x1="373.372" y1="2231.244" x2="373.372" y2="2230.847" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="373.372" cy="2231.046" r="3.2" fill="#ffd082"/>
+<line x1="388.366" y1="2233.328" x2="388.366" y2="2232.978" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="388.366" cy="2233.153" r="3.2" fill="#ffd082"/>
+<line x1="403.361" y1="2234.033" x2="403.361" y2="2233.704" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="403.361" cy="2233.868" r="3.2" fill="#ffd082"/>
+<line x1="418.356" y1="2233.336" x2="418.356" y2="2233" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="418.356" cy="2233.168" r="3.2" fill="#ffd082"/>
+<line x1="433.352" y1="2231.21" x2="433.352" y2="2230.847" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="433.352" cy="2231.029" r="3.2" fill="#ffd082"/>
+<line x1="448.348" y1="2229.01" x2="448.348" y2="2228.615" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="448.348" cy="2228.813" r="3.2" fill="#ffd082"/>
+<line x1="463.344" y1="2227.561" x2="463.344" y2="2227.147" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="463.344" cy="2227.354" r="3.2" fill="#ffd082"/>
+<line x1="478.341" y1="2226.986" x2="478.341" y2="2226.576" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="478.341" cy="2226.781" r="3.2" fill="#ffd082"/>
+<line x1="493.338" y1="2228.249" x2="493.338" y2="2227.868" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="493.338" cy="2228.059" r="3.2" fill="#ffd082"/>
+<line x1="508.335" y1="2231.332" x2="508.335" y2="2231.001" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="508.335" cy="2231.167" r="3.2" fill="#ffd082"/>
+<line x1="523.332" y1="2234.73" x2="523.332" y2="2234.455" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="523.332" cy="2234.593" r="3.2" fill="#ffd082"/>
+<line x1="538.329" y1="2237.925" x2="538.329" y2="2237.702" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="538.329" cy="2237.813" r="3.2" fill="#ffd082"/>
+<line x1="553.327" y1="2240.363" x2="553.327" y2="2240.178" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="553.327" cy="2240.27" r="3.2" fill="#ffd082"/>
+<line x1="568.325" y1="2241.46" x2="568.325" y2="2241.292" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="568.325" cy="2241.376" r="3.2" fill="#ffd082"/>
+<line x1="583.322" y1="2241.604" x2="583.322" y2="2241.438" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="583.322" cy="2241.521" r="3.2" fill="#ffd082"/>
+<line x1="598.32" y1="2240.763" x2="598.32" y2="2240.59" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="598.32" cy="2240.676" r="3.2" fill="#ffd082"/>
+<line x1="613.318" y1="2239.981" x2="613.318" y2="2239.799" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="613.318" cy="2239.89" r="3.2" fill="#ffd082"/>
+<line x1="628.317" y1="2239.774" x2="628.317" y2="2239.589" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="628.317" cy="2239.681" r="3.2" fill="#ffd082"/>
+<line x1="643.315" y1="2240.032" x2="643.315" y2="2239.852" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="643.315" cy="2239.942" r="3.2" fill="#ffd082"/>
+<line x1="658.313" y1="2240.904" x2="658.313" y2="2240.737" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="658.313" cy="2240.821" r="3.2" fill="#ffd082"/>
+<line x1="673.312" y1="2242.391" x2="673.312" y2="2242.24" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="673.312" cy="2242.316" r="3.2" fill="#ffd082"/>
+<line x1="688.31" y1="2243.422" x2="688.31" y2="2243.29" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="688.31" cy="2243.356" r="3.2" fill="#ffd082"/>
+<line x1="703.309" y1="2244.444" x2="703.309" y2="2244.324" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="703.309" cy="2244.384" r="3.2" fill="#ffd082"/>
+<line x1="718.307" y1="2244.733" x2="718.307" y2="2244.62" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="718.307" cy="2244.677" r="3.2" fill="#ffd082"/>
+<line x1="733.306" y1="2244.684" x2="733.306" y2="2244.57" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="733.306" cy="2244.627" r="3.2" fill="#ffd082"/>
+<line x1="748.305" y1="2244.31" x2="748.305" y2="2244.191" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="748.305" cy="2244.251" r="3.2" fill="#ffd082"/>
+<line x1="763.304" y1="2243.995" x2="763.304" y2="2243.872" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="763.304" cy="2243.934" r="3.2" fill="#ffd082"/>
+<line x1="778.303" y1="2243.972" x2="778.303" y2="2243.847" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="778.303" cy="2243.909" r="3.2" fill="#ffd082"/>
+<line x1="793.301" y1="2244.284" x2="793.301" y2="2244.161" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="793.301" cy="2244.222" r="3.2" fill="#ffd082"/>
+<line x1="808.3" y1="2244.768" x2="808.3" y2="2244.653" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="808.3" cy="2244.711" r="3.2" fill="#ffd082"/>
+<line x1="823.299" y1="2245.57" x2="823.299" y2="2245.465" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="823.299" cy="2245.517" r="3.2" fill="#ffd082"/>
+<line x1="838.298" y1="2246.534" x2="838.298" y2="2246.44" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="838.298" cy="2246.487" r="3.2" fill="#ffd082"/>
+<line x1="853.298" y1="2247.277" x2="853.298" y2="2247.191" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="853.298" cy="2247.234" r="3.2" fill="#ffd082"/>
+<line x1="868.297" y1="2247.845" x2="868.297" y2="2247.764" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="868.297" cy="2247.805" r="3.2" fill="#ffd082"/>
+<line x1="883.296" y1="2248.088" x2="883.296" y2="2248.008" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="883.296" cy="2248.048" r="3.2" fill="#ffd082"/>
+<line x1="898.295" y1="2248.124" x2="898.295" y2="2248.043" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="898.295" cy="2248.083" r="3.2" fill="#ffd082"/>
+<line x1="913.294" y1="2248.112" x2="913.294" y2="2248.029" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="913.294" cy="2248.071" r="3.2" fill="#ffd082"/>
+<line x1="928.293" y1="2248.066" x2="928.293" y2="2247.979" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="928.293" cy="2248.023" r="3.2" fill="#ffd082"/>
+<line x1="943.293" y1="2248.214" x2="943.293" y2="2248.126" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="943.293" cy="2248.17" r="3.2" fill="#ffd082"/>
+<line x1="958.292" y1="2248.291" x2="958.292" y2="2248.202" stroke="#ffd082" stroke-width="1.05" stroke-linecap="round"/>
+<circle cx="958.292" cy="2248.246" r="3.2" fill="#ffd082"/>
+</g>
+<circle cx="103" cy="2297" r="3.5" fill="#ffd082"/>
+<text x="115" y="2303" fill="#a3c1c6" font-size="16" font-weight="400" text-anchor="start">Planck bins</text>
+<circle cx="281" cy="2297" r="3.5" fill="#91b3ff"/>
+<text x="293" y="2303" fill="#a3c1c6" font-size="16" font-weight="400" text-anchor="start">CAMB control</text>
+<circle cx="459" cy="2297" r="3.5" fill="#ff79a3"/>
+<text x="471" y="2303" fill="#a3c1c6" font-size="16" font-weight="400" text-anchor="start">IE one layer</text>
+<text x="867" y="2075" fill="#a3c1c6" font-size="17" font-weight="400" text-anchor="start">Planck measured bins</text>
+<text x="1376" y="2075" fill="#ffd082" font-size="22" font-weight="500" text-anchor="end">0.980</text>
+<text x="867" y="2112" fill="#a3c1c6" font-size="17" font-weight="400" text-anchor="start">IE maximum one-layer source</text>
+<text x="1376" y="2112" fill="#ff79a3" font-size="22" font-weight="500" text-anchor="end">0.535</text>
+<text x="867" y="2158" fill="#a3c1c6" font-size="17" font-weight="400" text-anchor="start">The IE curve maps at most 17/260 of ordinary</text>
+<text x="867" y="2183" fill="#a3c1c6" font-size="17" font-weight="400" text-anchor="start">energy to all early cold matter.</text>
+<line x1="867" y1="2198" x2="1376" y2="2198" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="867" y="2224" fill="#c9fbfb" font-size="20" font-weight="500" text-anchor="start">Primordial tilt n<tspan font-size="72%" baseline-shift="sub">s</tspan></text>
+<text x="867" y="2254" fill="#a3c1c6" font-size="16" font-weight="400" text-anchor="start">OPH conditional branch</text>
+<text x="1376" y="2254" fill="#91b3ff" font-size="18" font-weight="500" text-anchor="end">0.96602</text>
+<text x="867" y="2280" fill="#a3c1c6" font-size="16" font-weight="400" text-anchor="start">Planck 2018</text>
+<text x="1376" y="2280" fill="#ffd082" font-size="18" font-weight="500" text-anchor="end">0.9649 ± 0.0042</text>
+<text x="867" y="2306" fill="#a3c1c6" font-size="16" font-weight="400" text-anchor="start">ACT+Planck+lensing+DESI DR2</text>
+<text x="1376" y="2306" fill="#ffd082" font-size="18" font-weight="500" text-anchor="end">0.9752 ± 0.0030</text>
+</g>
+<g id="finite-premises" role="group" aria-label="Finite source and transfer premise">
+<line x1="64" y1="2330" x2="1376" y2="2330" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="2362" fill="#c9fbfb" font-size="17" font-weight="400" text-anchor="start">The finite source theorem takes the same release cut’s proper volume and energy. A sky forecast also needs calibrated radial</text>
+<text x="64" y="2387" fill="#c9fbfb" font-size="17" font-weight="400" text-anchor="start">and radiation transfer.</text>
+</g>
+<g id="sources" role="group" aria-label="Sources and replay">
+<line x1="64" y1="2396" x2="1376" y2="2396" stroke="#263b42" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="2421" fill="#c9fbfb" font-size="18" font-weight="500" text-anchor="start">Sources and replay</text>
+<text x="1376" y="2421" fill="#a3c1c6" font-size="15" font-weight="400" text-anchor="end">† Adjacent research checkout</text>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/LSS202.md" target="_blank" aria-label="[A] LSS archive and clock †" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/LSS202.md">
+<title >[A] LSS archive and clock † · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/LSS202.md</title>
+<text x="64" y="2448" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[A] LSS archive and clock †</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/lss202_geometry/AUDIT.md" target="_blank" aria-label="[B] Certified cut and halo †" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/lss202_geometry/AUDIT.md">
+<title >[B] Certified cut and halo † · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/lss202_geometry/AUDIT.md</title>
+<text x="392" y="2448" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[B] Certified cut and halo †</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/level202_clocks.json" target="_blank" aria-label="[C] IE level-202 clock receipt" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/level202_clocks.json">
+<title >[C] IE level-202 clock receipt · https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/level202_clocks.json</title>
+<text x="720" y="2448" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[C] IE level-202 clock receipt</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_front.json" target="_blank" aria-label="[D] First LSS gateway read †" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_front.json">
+<title >[D] First LSS gateway read † · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_front.json</title>
+<text x="1048" y="2448" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[D] First LSS gateway read †</text>
+</a>
+<a href="../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/README.md" target="_blank" aria-label="[E] Horizon and survey fits †" xlink:href="../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/README.md">
+<title >[E] Horizon and survey fits † · ../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/README.md</title>
+<text x="64" y="2468" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[E] Horizon and survey fits †</text>
+</a>
+<a href="../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/NATIVE_CLOCK.md" target="_blank" aria-label="[F] Acoustic comparison †" xlink:href="../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/NATIVE_CLOCK.md">
+<title >[F] Acoustic comparison † · ../reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/NATIVE_CLOCK.md</title>
+<text x="392" y="2468" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[F] Acoustic comparison †</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/CAPACITY_CLOSURE.md" target="_blank" aria-label="[G] RC-LOAD conditions" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/CAPACITY_CLOSURE.md">
+<title >[G] RC-LOAD conditions · https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/CAPACITY_CLOSURE.md</title>
+<text x="720" y="2468" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[G] RC-LOAD conditions</text>
+</a>
+<a href="https://arxiv.org/pdf/1807.06209#page=16" target="_blank" aria-label="[H] Planck 2018 · Table 2" xlink:href="https://arxiv.org/pdf/1807.06209#page=16">
+<title >[H] Planck 2018 · Table 2 · https://arxiv.org/pdf/1807.06209#page=16</title>
+<text x="1048" y="2468" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[H] Planck 2018 · Table 2</text>
+</a>
+<a href="https://arxiv.org/html/2503.14738v2#S3.SS3" target="_blank" aria-label="[I] DESI DR2 · distances and fits" xlink:href="https://arxiv.org/html/2503.14738v2#S3.SS3">
+<title >[I] DESI DR2 · distances and fits · https://arxiv.org/html/2503.14738v2#S3.SS3</title>
+<text x="64" y="2488" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[I] DESI DR2 · distances and fits</text>
+</a>
+<a href="https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_PowerSpect_CMB-TT-binned_R3.01.txt" target="_blank" aria-label="[J] Planck PR3 · TT bandpowers" xlink:href="https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_PowerSpect_CMB-TT-binned_R3.01.txt">
+<title >[J] Planck PR3 · TT bandpowers · https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_PowerSpect_CMB-TT-binned_R3.01.txt</title>
+<text x="392" y="2488" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[J] Planck PR3 · TT bandpowers</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/cold_dilution/native_boundary/README.md" target="_blank" aria-label="[K] IE cold-source transfer" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/cold_dilution/native_boundary/README.md">
+<title >[K] IE cold-source transfer · https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/cold_dilution/native_boundary/README.md</title>
+<text x="720" y="2488" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[K] IE cold-source transfer</text>
+</a>
+<a href="https://arxiv.org/pdf/2503.14452v2#page=31" target="_blank" aria-label="[L] ACT DR6 · Table 5" xlink:href="https://arxiv.org/pdf/2503.14452v2#page=31">
+<title >[L] ACT DR6 · Table 5 · https://arxiv.org/pdf/2503.14452v2#page=31</title>
+<text x="1048" y="2488" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[L] ACT DR6 · Table 5</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmology_finite_source_cmb_program.tex" target="_blank" aria-label="[M] Finite CMB source theorem" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmology_finite_source_cmb_program.tex">
+<title >[M] Finite CMB source theorem · https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmology_finite_source_cmb_program.tex</title>
+<text x="64" y="2508" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[M] Finite CMB source theorem</text>
+</a>
+<a href="https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf#page=45" target="_blank" aria-label="[N] CODATA Planck scales" xlink:href="https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf#page=45">
+<title >[N] CODATA Planck scales · https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf#page=45</title>
+<text x="392" y="2508" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[N] CODATA Planck scales</text>
+</a>
+<a href="../reverse-engineering-reality/docs/research/LSS202_DATA.md" target="_blank" aria-label="[O] LSS archive data access †" xlink:href="../reverse-engineering-reality/docs/research/LSS202_DATA.md">
+<title >[O] LSS archive data access † · ../reverse-engineering-reality/docs/research/LSS202_DATA.md</title>
+<text x="720" y="2508" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[O] LSS archive data access †</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_angular.json" target="_blank" aria-label="[P] LSS angular receipt †" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_angular.json">
+<title >[P] LSS angular receipt † · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_angular.json</title>
+<text x="1048" y="2508" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[P] LSS angular receipt †</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_visibility.json" target="_blank" aria-label="[Q] LSS visibility checks †" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_visibility.json">
+<title >[Q] LSS visibility checks † · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_visibility.json</title>
+<text x="64" y="2528" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[Q] LSS visibility checks †</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/README.md#primordial-source-and-coherence-measurements" target="_blank" aria-label="[S] IE native reflector survey" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/README.md#primordial-source-and-coherence-measurements">
+<title >[S] IE native reflector survey · https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/screen_coherence/README.md#primordial-source-and-coherence-measurements</title>
+<text x="392" y="2528" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[S] IE native reflector survey</text>
+</a>
+<a href="https://data.desi.lbl.gov/doc/papers/dr2/" target="_blank" aria-label="[T] DESI DR2 + CMB chains" xlink:href="https://data.desi.lbl.gov/doc/papers/dr2/">
+<title >[T] DESI DR2 + CMB chains · https://data.desi.lbl.gov/doc/papers/dr2/</title>
+<text x="720" y="2528" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[T] DESI DR2 + CMB chains</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_geometry.json" target="_blank" aria-label="[U] LSS first-cut ranges †" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_geometry.json">
+<title >[U] LSS first-cut ranges † · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_geometry.json</title>
+<text x="1048" y="2528" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[U] LSS first-cut ranges †</text>
+</a>
+<a href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_energy.json" target="_blank" aria-label="[V] LSS first-cut energy †" xlink:href="../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_energy.json">
+<title >[V] LSS first-cut energy † · ../reverse-engineering-reality/model/experiments/mamenas_visser_formation/center_release_energy.json</title>
+<text x="64" y="2548" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[V] LSS first-cut energy †</text>
+</a>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/VOLUME.md" target="_blank" aria-label="[W] IE reflector volume" xlink:href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/VOLUME.md">
+<title >[W] IE reflector volume · https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/row_28_acceleration/VOLUME.md</title>
+<text x="392" y="2548" fill="#a3c1c6" font-size="14" font-weight="500" text-anchor="start">[W] IE reflector volume</text>
+</a>
+</g>
+</g>
+</svg>
