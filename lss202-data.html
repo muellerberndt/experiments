@@ -52,7 +52,7 @@ pre code { overflow-wrap: normal; }
 </header>
 <h1>Simulation data</h1>
 <p>Each card describes what observers measure, compare and record under its specified preparation and dynamics. Private S3 archives require authorized credentials. The Interval Echo level-13 history also has a public HTTPS reader.</p>
-<nav aria-label="On this page"><a href="#mamenas-visser">Mamenas–Visser</a><a href="#whole-sphere-formation">Whole-sphere formation</a><a href="#long-run">1,000 sweeps</a><a href="#datasets">48 sweeps</a><a href="#mv-research">Mamenas–Visser replays</a><a href="#interval-echo">Interval Echo</a><a href="#strict-level13">Level-13 history</a><a href="#strict-surveys">Strict observer surveys</a><a href="#dressed-recoil">Dressed recoil</a><a href="#interval-replays">Interval Echo replays</a><a href="#ccf">CCF prototypes</a><a href="#historical">Historical archives</a></nav>
+<nav aria-label="On this page"><a href="#mamenas-visser">Mamenas–Visser</a><a href="#whole-sphere-formation">Whole-sphere formation</a><a href="#long-run">1,000 sweeps</a><a href="#datasets">48 sweeps</a><a href="#mv-research">Mamenas–Visser replays</a><a href="#interval-echo">Interval Echo</a><a href="#interval-echo-1000">1,000 Interval Echo rounds</a><a href="#strict-level13">Level-13 history</a><a href="#strict-surveys">Strict observer surveys</a><a href="#dressed-recoil">Dressed recoil</a><a href="#interval-replays">Interval Echo replays</a><a href="#ccf">CCF prototypes</a><a href="#historical">Historical archives</a></nav>
 
 <section id="mamenas-visser" aria-labelledby="mamenas-visser-title">
 <h2 id="mamenas-visser-title">Mamenas–Visser</h2>
@@ -202,6 +202,33 @@ aws s3 cp "$MV_REPLAYS/mamenas-visser-family-measurements-20261129-eee49edb43ab.
 
 <section id="interval-echo" aria-labelledby="interval-echo-title">
 <h2 id="interval-echo-title">Interval Echo</h2>
+
+<section id="interval-echo-1000" aria-labelledby="interval-echo-1000-title">
+<h3 id="interval-echo-1000-title">Level-202 strict repair through 1,000 rounds</h3>
+<p><code>20261130-interval-echo-10m-1000sweep-e4d9a8</code></p>
+<dl class="simulation-card">
+  <div><dt>Carrier</dt><dd>10,003,960 reported owners through radius 2,582 on the certified level-202 carrier used by the Mamenas–Visser run. One additional ring supplies the initial gateway neighbors. The strict repair priorities exclude any further dependency on this preparation.</dd></div>
+  <div><dt>Law</dt><dd>Interval Echo strict writes on independent sharp zero-or-two loads, wide address seed 20261126. An enabled opposite pair accepts a quarter-probability offer and records both endpoints at one with opposite signed contrasts.</dd></div>
+  <div><dt>Settlement</dt><dd>44,826,134 completed writes in or incident to the reported core. The last write is at round 81 and the terminal census finds zero ready seams. The same load readings persist through round 1,000 on this strict schedule. The 30,401,067 ports that never repaired retain their initial extreme loads.</dd></div>
+  <div><dt>Execution and verification</dt><dd>One AWS <code>r9gd.48xlarge</code> in us-east-1a. The executor agreed with an independent round replay on 130 owners. Authenticated S3 range reads reproduced all 1,001 center cuts, including the initial cut, and the signed replies at both ends of recorded central gateway repairs.</dd></div>
+  <div><dt>Archive</dt><dd><code>full.records.npz</code> contains 600,241,536 bytes of initial loads, signed repair records and gateway addresses. It reconstructs loads at any controller round. A material clock uses its own instrument.</dd></div>
+</dl>
+<h4>Access the 1,000-round archive</h4>
+<p>Use an authorized AWS profile in <code>us-east-1</code>. The checksum inventory is <code>complete.json</code>. The center export is available directly. For other owners use the range reader from the source bundle in that inventory.</p>
+<pre tabindex="0"><code>export AWS_DEFAULT_REGION=us-east-1
+IE1000='s3://oph-lss202-484819296236-us-east-1/runs/20261130-interval-echo-10m-1000sweep-e4d9a8'
+aws s3 cp "$IE1000/complete.json" ./ie-lss202-complete.json
+aws s3 cp "$IE1000/center.records.json" ./ie-lss202-center.json
+BUNDLE=$(jq -r .source_bundle.uri ie-lss202-complete.json)
+aws s3 cp "$BUNDLE" ./ie-lss202-source.tar.gz
+mkdir ie-lss202-src
+tar -xzf ie-lss202-source.tar.gz -C ie-lss202-src
+cd ie-lss202-src
+python3 -m model.experiments.interval_echo_consensus.lss202 query \
+  "$IE1000/full.records.npz" --sweep 1 --sweep 81 --sweep 1000</code></pre>
+<p>Use Python with NumPy, SciPy and boto3. Pass <code>--owner</code> with a full decimal address to select another owner. <code>archive.sha256</code> verifies a bulk download.</p>
+<p class="sources"><a href="https://s3.console.aws.amazon.com/s3/buckets/oph-lss202-484819296236-us-east-1?region=us-east-1&amp;prefix=runs%2F20261130-interval-echo-10m-1000sweep-e4d9a8%2F">Open the private S3 prefix with authorized credentials</a></p>
+</section>
 
 <section id="strict-level13" aria-labelledby="strict-level13-title">
 <h3 id="strict-level13-title">Level-13 strict repair history</h3>
