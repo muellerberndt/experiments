@@ -30,6 +30,10 @@ tbody th { font-weight: 600; }
 code { overflow-wrap: anywhere; }
 pre { background: var(--tint); padding: .75rem; font-size: .88rem; }
 pre code { overflow-wrap: normal; }
+#joined-query { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem 1rem; margin-block: .8rem; }
+#joined-query label { display: grid; gap: .25rem; max-width: 100%; }
+#joined-query input, #joined-query select, #joined-query button { font: inherit; max-width: 100%; }
+#joined-query [name="cut"] { width: 5rem; }
 </style>
 </head>
 <body class="atlas-page"><main>
@@ -52,6 +56,10 @@ pre code { overflow-wrap: normal; }
 <caption>Main simulation archives by repair law and sphere</caption>
 <thead><tr><th scope="col">Repair law</th><th scope="col">Sphere and coverage</th><th scope="col" class="number">Observers</th><th scope="col">Available records</th><th scope="col">Access</th></tr></thead>
 <tbody>
+<tr><th scope="row">joined law</th><td>Level 13 · Complete sphere</td><td class="number">1,342,177,280</td><td>Local grants, completion receipts, six material transfers and terminal weak-sector measurements through cut 14</td><td><a href="#joined-law-level13">Download and API</a></td></tr>
+<tr><th scope="row">joined law</th><td>Level 202 · Large Slice Simulator</td><td class="number">10,003,960</td><td>Local grants, completion receipts, six material transfers and terminal weak-sector measurements through cut 14</td><td><a href="#joined-law-level202">Download and API</a></td></tr>
+</tbody>
+<tbody>
 <tr><th scope="row">Interval Echo, strict sharp repair</th><td>Level 13, whole sphere</td><td class="number">1,342,177,280</td><td>Complete histories through settlement at round 96</td><td><a href="#strict-level13">Public</a></td></tr>
 <tr><th scope="row">Interval Echo, strict sharp repair</th><td>Level 202, LSS slice</td><td class="number">10,003,960</td><td>Per-observer histories through round 1,000. Last repair at round 81.</td><td><a href="#interval-echo-1000">Public</a></td></tr>
 <tr><th scope="row">Interval Echo, streamed run</th><td>Level 11, whole sphere</td><td class="number">83,886,080</td><td>Aggregate census over 12,287 services</td><td><a href="#interval-echo-level11">Public</a></td></tr>
@@ -63,7 +71,47 @@ pre code { overflow-wrap: normal; }
 </tbody>
 </table>
 </div>
-<nav aria-label="Archive collections"><a href="#interval-echo">Interval Echo</a><a href="#mamenas-visser">Mamenas–Visser</a><a href="#ccf">CCF prototypes</a><a href="#historical">Historical archives</a></nav>
+<nav aria-label="Archive collections"><a href="#joined-law">joined law</a><a href="#interval-echo">Interval Echo</a><a href="#mamenas-visser">Mamenas–Visser</a><a href="#ccf">CCF prototypes</a><a href="#historical">Historical archives</a></nav>
+
+<section id="joined-law" aria-labelledby="joined-law-title"><h2 id="joined-law-title">joined law</h2>
+<p>Each echosahedron enrolls one material stock and three gateway requests. Its native repair coin selects its first vote. A service starts when both ends grant the same request; each end then reads its own completion receipt. A strict repair of a double and a vacancy produces two weak stocks in a singlet. A quiet completion preserves the material. A repeat encounter with a marked work collar records an entry refusal.</p><p>Cut 0 records preparation. Cuts 1–4 record the first grant rounds, 5–7 the first three full-stock transfers, 8–10 the repeat services, 11–13 three more transfers, and 14 the terminal sector and analyzer readings. The cut counts booked operations. The X, Y and Z outcomes come from separate preparations with a common formation history and measurement axis within each cohort. The simulator samples the joined law’s singlet probabilities on a supplied common weak frame and carries the outcomes with each stock until readout. The partner test checks whether the records preserve that correlation along the measured path.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="joined law observations"><table><caption>Observed records on the two carriers. Each repair or refusal touching the reporting region is counted once.</caption><thead><tr><th scope="col">Run</th><th scope="col">First strict repairs</th><th scope="col">Repeat strict repairs</th><th scope="col">Repeat refusals</th><th scope="col">Terminal weak-sector readings</th></tr></thead><tbody><tr><th scope="row">Level 13 · Complete sphere</th><td class="number">63,057,747</td><td class="number">29,414,881</td><td class="number">63,057,747</td><td class="number">568,414,348</td></tr><tr><th scope="row">Level 202 · Large Slice Simulator</th><td class="number">470,751</td><td class="number">219,367</td><td class="number">470,751</td><td class="number">4,237,824</td></tr></tbody></table></div>
+<h3>Follow a pair through the public records</h3><p>At cut 10 of the level-13 run, observers <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level13/observers/65641?round=10">65,641</a> and <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level13/observers/65643?round=10">65,643</a> recorded a strict repair. Follow both stocks through the next three transfers. Detectors at <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level13/observers/65732?round=14">65,732</a> and <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level13/observers/65647?round=14">65,647</a> recorded opposite weak outcomes on each of the three matched analyzer cohorts.</p><p>In a held-out interval of 65,536 reporting rows per run, the same comparison found opposite outcomes for all 1,424 traceable repeat pairs on the complete sphere and all 1,420 on the slice. Pairing each detector with a different partner from the same formation cut, gateway class and source orientation gave opposite outcomes about half the time. Each pair travelled on the declared transfer schedule. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/analysis/level13-pairs.json">Sphere comparisons and paths</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/analysis/level202-pairs.json">Slice comparisons and paths</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/analysis/paired_records.py">Repeat the analysis</a>.</p>
+<section id="joined-law-level13"><h3>Level 13 · Complete sphere</h3>
+<dl class="simulation-card">
+<div><dt>Carrier</dt><dd>Complete level-13 sphere. The public archive covers 1,342,177,280 native observers.</dd></div>
+<div><dt>Preparation</dt><dd>One echosahedron per observer. Run seed <code>2026120113</code>. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level13/geometry.json">Native sphere geometry</a>.</dd></div>
+<div><dt>Download</dt><dd>1,280 indexed record shards, 22,024,695,855 compressed bytes. Each includes native observer addresses, the three neighbouring addresses, and both gateway port labels.</dd></div>
+<div><dt>First shard</dt><dd><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level13/records/00000.jlh">Download shard 0</a> (17,193,009 bytes).</dd></div>
+<div><dt>Readback</dt><dd>Every published row passed the cross-end receipt and transfer checks. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level13/audit.json">Read the verification results</a>.</dd></div>
+</dl><p><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level13/manifest.json">Download manifest and shard checksums</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level13">API dataset description</a> · <a href="lss202-files.html#joined-law-level13">Individual files</a>.</p></section>
+<section id="joined-law-level202"><h3>Level 202 · Large Slice Simulator</h3>
+<dl class="simulation-card">
+<div><dt>Carrier</dt><dd>Radius-2,582 reporting core on the level-202 sphere, with 124,344 additional simulated observers in the surrounding 16 rings. The public archive covers 10,003,960 native observers.</dd></div>
+<div><dt>Preparation</dt><dd>One echosahedron per observer. Run seed <code>2026120202</code>. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level202/geometry.json">Native sphere geometry</a>.</dd></div>
+<div><dt>Download</dt><dd>10 indexed record shards, 163,940,179 compressed bytes. Each includes native observer addresses, the three neighbouring addresses, and both gateway port labels.</dd></div>
+<div><dt>First shard</dt><dd><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level202/records/00000.jlh">Download shard 0</a> (17,182,699 bytes).</dd></div>
+<div><dt>Readback</dt><dd>Every published row passed the cross-end receipt and transfer checks. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level202/audit.json">Read the verification results</a>.</dd></div>
+</dl><p><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/level202/manifest.json">Download manifest and shard checksums</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level202">API dataset description</a> · <a href="lss202-files.html#joined-law-level202">Individual files</a>.</p></section>
+<h3>Query an observer</h3>
+<p>Read a single native observer by its decimal address or by its zero-based row in the download. The API returns just the history available through the chosen cut. At a strict gateway write, reversing the local port order reverses the signed contrast.</p>
+<form id="joined-query"><label>Dataset <select name="run"><option value="level13">Level 13 sphere</option><option value="level202">Level 202 slice</option></select></label>
+<label>Look up by <select name="key"><option value="rows">Row number</option><option value="observers">Native observer address</option></select></label>
+<label>Address or row <input name="id" value="0" type="text" inputmode="numeric" pattern="0|[1-9][0-9]*" maxlength="150" required></label>
+<label>Through cut <input name="cut" type="number" value="14" min="0" max="14" step="1" required></label>
+<button type="submit">Read JSON history</button></form>
+<p><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level13/rows/0?round=14">Example sphere history</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/level202/rows/0?round=14">Example slice history</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/openapi.json">OpenAPI specification</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/mirror.py">Download the SHA-256-verifying bulk reader</a>.</p>
+<script>
+document.getElementById('joined-query').addEventListener('submit', function (event) {
+  event.preventDefault();
+  const values = new FormData(this);
+  const route = [values.get('run'), values.get('key'), values.get('id')].map(encodeURIComponent).join('/');
+  const destination = new URL('https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v1/' + route);
+  destination.searchParams.set('round', values.get('cut'));
+  window.location.assign(destination.href);
+});
+</script>
+<p>The simulation evolves the joined law on the fixed OPH spherical wiring for this prepared, finite sequence of bookings. The three gateway matching classes specify the transfer order. This archive supports comparisons of formation, partner transport and terminal readouts. Measurements of unforced propagation, proper-time dispersion and particle families remain open. <a href="structural.html#gates">Joined candidate premise checklist</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-v1/source.tar.gz">Download the reproducible simulation source</a>.</p></section>
 
 <section id="interval-echo" aria-labelledby="interval-echo-title">
 <h2 id="interval-echo-title">Interval Echo</h2>
