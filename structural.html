@@ -207,6 +207,13 @@ summary { cursor: pointer; }
 #reciprocal-seam-v3-particles .rs3-family-table tr.rs3-candidate td.rs3-match {background:#163e32}
 #reciprocal-seam-v3-particles .rs3-match a {color:#b0f5cf;font-weight:700}
 #reciprocal-seam-v3-particles .rs3-code {display:block;color:var(--muted);font:.72rem/1.4 var(--mono)}
+
+#reciprocal-seam-v3-particles .rs3-property-readout {border-top:1px solid var(--line);padding:.7rem 0;margin-top:.8rem}
+#reciprocal-seam-v3-particles .rs3-property-readout summary {color:var(--accent);font-weight:600;cursor:pointer}
+#reciprocal-seam-v3-particles .rs3-property-readout p,#reciprocal-seam-v3-particles .rs3-property-readout dl {margin:.75rem 0;max-width:85ch}
+#reciprocal-seam-v3-particles .rs3-property-readout dl {display:grid;grid-template-columns:auto 1fr;gap:.45rem .8rem}
+#reciprocal-seam-v3-particles .rs3-property-readout dt {font-weight:600}
+#reciprocal-seam-v3-particles .rs3-property-readout dd {margin:0}
 </style>
 </head>
 <body class="atlas-page"><main>
@@ -284,6 +291,17 @@ summary { cursor: pointer; }
 <tr role="row" data-family="hadrons"><th id="rs3-family-9" scope="row" role="rowheader">Pions<span>π⁰ · π⁺ · π⁻</span></th><td role="cell" headers="rs3-family-9 rs3-c1" data-label="Surface feature">—</td><td role="cell" headers="rs3-family-9 rs3-c2" data-label="Observer readout">Bound states untested</td><td role="cell" headers="rs3-family-9 rs3-c3" data-label="SM Spin">0</td><td role="cell" headers="rs3-family-9 rs3-c4" data-label="SM Q/e">0, ±1</td><td role="cell" headers="rs3-family-9 rs3-c5" data-label="SM Colour">Singlet</td><td role="cell" headers="rs3-family-9 rs3-weak" data-label="SM Weak component"><span aria-hidden="true">—</span><span class="rs3-a11y">Outside the fermion-doublet comparison</span></td><td role="cell" headers="rs3-family-9 rs3-c6" data-label="SM Rest energy">135 / 140 MeV</td><td role="cell" headers="rs3-family-9 rs3-c7" data-label="Distinguishing test">Tag two photons or a muon–neutrino decay.</td></tr>
 <tr role="row" data-family="hadrons"><th id="rs3-family-10" scope="row" role="rowheader">Nucleons<span>p · n</span></th><td role="cell" headers="rs3-family-10 rs3-c1" data-label="Surface feature">—</td><td role="cell" headers="rs3-family-10 rs3-c2" data-label="Observer readout">Bound states untested</td><td role="cell" headers="rs3-family-10 rs3-c3" data-label="SM Spin">½</td><td role="cell" headers="rs3-family-10 rs3-c4" data-label="SM Q/e">+1, 0</td><td role="cell" headers="rs3-family-10 rs3-c5" data-label="SM Colour">Singlet</td><td role="cell" headers="rs3-family-10 rs3-weak" data-label="SM Weak component"><span aria-hidden="true">—</span><span class="rs3-a11y">Outside the fermion-doublet comparison</span></td><td role="cell" headers="rs3-family-10 rs3-c6" data-label="SM Rest energy">938 / 940 MeV</td><td role="cell" headers="rs3-family-10 rs3-c7" data-label="Distinguishing test">Measure recoil mass and tag neutron beta decay.</td></tr></tbody>
   </table>
+  <details class="rs3-property-readout">
+    <summary id="rs3-property-readout">How can observers measure a defect’s particle properties?</summary>
+    <p>Identical seam signs, nearby face marks and detector settings yielded both weak outcomes in 7 groups at Level 13 and 1,799 at Level 202. Track each excitation by its source, partner and receiving detector. An incomplete contour leaves its shape unclassified.</p>
+    <dl>
+      <dt>Spin</dt><dd>Compare a spatially rotated excitation with an unrotated path. A full-turn sign gives spin parity. Additional rotations resolve the spin.</dd>
+      <dt>Q/e</dt><dd>Measure the change in interference phase as a calibrated electromagnetic flux reverses. Compare its slope with a known charge.</dd>
+      <dt>Colour</dt><dd>Probe the tagged excitation’s total squared colour charge against singlet and triplet references in a gauge-invariant comparison.</dd>
+      <dt>Rest energy</dt><dd>Measure energy above a matched background, accounting for partner and detector recoil. At rest, E = mc². Predict the energy at a new measured momentum.</dd>
+    </dl>
+    <p>The clock test across 79,564 deliveries measured the detector hand. A particle mass still needs its own energy and momentum records. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-property-readouts-20261202.json">Matched records and tests</a> · <a href="https://stuff.mit.edu/afs/athena/course/8/8.06/spring06/handouts/Tonomura_1986.pdf">Flux interferometry</a>.</p>
+  </details>
   <p class="rs3-sources"><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/interpretation/particle-search.html">Particle searches</a> · <a href="lss202-data.html#reciprocal-seam-v3">Run data</a> · <a href="https://pdg.lbl.gov/2026/tables/contents_tables.html">PDG benchmarks</a> · <a href="https://pdg.lbl.gov/2022/reviews/rpp2022-rev-standard-model.pdf#page=2">Weak doublets</a></p>
 </section>
 <script id="rs3-particles-filter-script">
