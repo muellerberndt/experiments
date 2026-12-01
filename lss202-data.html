@@ -56,6 +56,14 @@ pre code { overflow-wrap: normal; }
 <caption>Main simulation archives by repair law and sphere</caption>
 <thead><tr><th scope="col">Repair law</th><th scope="col">Sphere and coverage</th><th scope="col" class="number">Observers</th><th scope="col">Available records</th><th scope="col">Access</th></tr></thead>
 <tbody>
+<tr><th scope="row">Reciprocal Seam v3</th><td>Levels 1–4 · Complete spheres</td><td class="number">80–5,120</td><td>Every observer’s journal through its seal</td><td><a href="#reciprocal-seam-v3-small">Public records</a></td></tr>
+<tr><th scope="row">Reciprocal Seam v3</th><td>Level 8 · Complete sphere</td><td class="number">1,310,720</td><td>Observer 0’s complete journal through seal 1,536</td><td><a href="#reciprocal-seam-v3-small">Public records</a></td></tr>
+<tr><th scope="row">Reciprocal Seam v3</th><td>Level 10 · Complete sphere</td><td class="number">20,971,520</td><td>First two comparisons across the sphere and observer 0’s complete journal through seal 6,144</td><td><a href="#reciprocal-seam-v3-level10">Public records</a></td></tr>
+<tr><th scope="row">Reciprocal Seam v3</th><td>Level 13 · Complete sphere</td><td class="number">1,342,177,280</td><td>Running on AWS for observer 0’s journal, the enrollment census and the first two sphere-wide comparisons.</td><td><a href="#reciprocal-seam-v3-level13">Run status</a></td></tr>
+<tr><th scope="row">Reciprocal Seam v3</th><td>Level 15 · Bounded native patch</td><td class="number">901</td><td>Certified material records and central journal through version 24</td><td><a href="#reciprocal-seam-v3-level15">Public records</a></td></tr>
+<tr><th scope="row">Reciprocal Seam v3</th><td>Level 202 · Enlarged slice</td><td class="number">13,504,501</td><td>Central journal through version 3,000 and the supplying route for a most distant reading</td><td><a href="#reciprocal-seam-v3-level202">Public records</a></td></tr>
+</tbody>
+<tbody>
 <tr><th scope="row">Reciprocal Seam v2</th><td>Level 13 · Complete sphere</td><td class="number">1,342,177,280</td><td>Sealed enrollment, settled gateway receipts and calibrated terminal comparisons at cuts 0–2</td><td><a href="#joined-law-level13">Download and API</a></td></tr>
 <tr><th scope="row">Reciprocal Seam v2</th><td>Level 202 · Large Slice Simulator</td><td class="number">10,003,960</td><td>Sealed enrollment, settled gateway receipts and calibrated terminal comparisons at cuts 0–2</td><td><a href="#joined-law-level202">Download and API</a></td></tr>
 </tbody>
@@ -71,7 +79,20 @@ pre code { overflow-wrap: normal; }
 </tbody>
 </table>
 </div>
-<nav aria-label="Archive collections"><a href="#joined-law">Reciprocal Seam v2</a><a href="#interval-echo">Interval Echo</a><a href="#mamenas-visser">Mamenas–Visser</a><a href="#ccf">CCF prototypes</a><a href="#historical">Historical archives</a></nav>
+<nav aria-label="Archive collections"><a href="#reciprocal-seam-v3">Reciprocal Seam v3</a><a href="#joined-law">Reciprocal Seam v2</a><a href="#interval-echo">Interval Echo</a><a href="#mamenas-visser">Mamenas–Visser</a><a href="#ccf">CCF prototypes</a><a href="#historical">Historical archives</a></nav>
+
+<section id="reciprocal-seam-v3" aria-labelledby="reciprocal-seam-v3-title">
+<h2 id="reciprocal-seam-v3-title">Reciprocal Seam v3 · Versioned observer histories</h2>
+<p>Each observer keeps its own measured load and learns tagged readings through mutually enrolled gateways. A productive local version groups all newly learned origins and identifies the gateway and preceding peer version that supplied each value. A final empty comparison seals that observer’s journal for its enrolled component. Version numbers count local repairs. The material hand measures booked exposures separately.</p>
+<ul>
+<li id="reciprocal-seam-v3-small"><strong>Levels 1–4 and 8.</strong> Every observer’s complete journal is available on the four small spheres. The Level 8 archive gives observer 0’s complete journal. <a href="lss202-files.html#reciprocal-seam-v3-small">Downloads</a>.</li>
+<li id="reciprocal-seam-v3-level10"><strong>Level 10 complete sphere.</strong> Observer 0 learned 20,916,302 remote readings in 6,143 productive repairs before sealing. The separate sphere-wide prefix covers the first two comparisons at all active observers. <a href="lss202-files.html#reciprocal-seam-v3-level10">Downloads</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level10/rows/0?round=2">Query observer 0’s material record</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level10/journal/6143">Query the last productive version</a>.</li>
+<li id="reciprocal-seam-v3-level13"><strong>Level 13 complete sphere.</strong> The AWS run on 1,342,177,280 observers is in progress. Its planned outputs are the first two sphere-wide comparisons, the enrolled-component census and observer 0’s journal through its local seal. <a href="lss202-files.html#reciprocal-seam-v3-level13">Archive status</a>.</li>
+<li id="reciprocal-seam-v3-level15"><strong>Level 15 native patch.</strong> The larger buffer contains 8,326 observers and 901 reporting observers. The central observer recovered 757 origins through version 24. Its first reachable halo is at version 25. <a href="lss202-files.html#reciprocal-seam-v3-level15">Downloads</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level15-patch/journal/24">Query version 24</a>.</li>
+<li id="reciprocal-seam-v3-level202"><strong>Level 202 enlarged slice.</strong> The radius-3,000 reporting core contains 13,504,501 observers. The center recovered 13,113,716 origins through version 3,000. The first reachable halo is at version 3,001. Every earlier reading through version 2,582 agreed on origin, value, version and supplying slot. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r2582/level202-central.json">Earlier radius-2,582 slice receipt</a>. <a href="lss202-files.html#reciprocal-seam-v3-level202">Downloads</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/journal/3000?limit=1">Query one reading from version 3,000</a>.</li>
+</ul>
+<p><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/catalogue.json">Machine-readable collection catalogue</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/manifest.json">Four observer tests and next measurements</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3">Observer query API</a> · <a href="lss202-files.html#reciprocal-seam-v3">File inventory and checksums</a> · <a href="structural.html#gates">Structural premise checklist</a>.</p>
+</section>
 
 <section id="joined-law" aria-labelledby="joined-law-title"><h2 id="joined-law-title">Reciprocal Seam v2 · Coupled observer records</h2>
 <p>One echosahedron owns each record. At cut 0 it seals its load preparation, local enrollment and priority word. At cut 1 the mutually enrolled gateways settle their strict or quiet outcomes, and each strict double–vacancy encounter writes a weak singlet across two observers. At cut 2 one exclusive appointment per eligible sibling family can carry an original stock across a native gateway and back.</p>
