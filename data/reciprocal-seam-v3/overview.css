@@ -36,6 +36,7 @@
 .run-comparison>div {padding:1rem 1.3rem}
 .run-comparison>div+div {border-inline-start:1px solid var(--line)}
 .run-comparison h3 {color:var(--muted);font:500 .88rem/1.5 var(--mono)}
+.perspective-comparison h3 {color:var(--ink);font:600 1.04rem/1.4 var(--mono)}
 .run-comparison .run-number {font:600 clamp(1.4rem,3.1vw,2.1rem)/1.25 var(--mono);letter-spacing:-.055em;color:var(--accent)}
 .run-number small {display:block;font:400 .86rem/1.6 var(--mono);letter-spacing:0;color:var(--ink)}
 .run-number sup {font-size:.62em}

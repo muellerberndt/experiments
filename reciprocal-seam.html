@@ -20,9 +20,9 @@
 <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="reciprocal-seam.html" aria-current="page">Overview</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
 <section class="overview-hero" id="architecture" aria-labelledby="architecture-title">
 <div class="hero-copy">
-<h2 id="architecture-title">What does an observer see?</h2>
-<p>Imagine a sphere tiled with triangles. Each triangle houses a tiny measuring device with a memory. In this model, that device is an <strong>observer</strong>. It can compare readings with its three neighbors across the shared edges, called <strong>seams</strong>.</p>
-<p>The program stores the cells, their connections and a journal for each observer. As agreed readings travel across the network, each observer builds its own history. Researchers test whether one such history can be explained by a three-dimensional world with time, fields and particles.</p>
+<h2 id="architecture-title">Observation comes first</h2>
+<p><strong>In OPH, the physical facts are what observers measure, compare and record by shared agreement.</strong> Spacetime is an effective description of those facts. It compresses many readings into physical laws that predict what another measurement will show.</p>
+<p>The sphere is a diagram of the simulator’s wiring. Each triangle houses an observer with a memory and three neighbors across shared edges, called <strong>seams</strong>. The program settles their shared records. Each observer reads its completed history in sequence. From that perspective, the world appears to change as its own clock advances.</p>
 <a class="chapter-link" href="#repair-law">Follow one recorded repair</a>
 </div>
 <figure class="globe-figure">
@@ -31,6 +31,16 @@
 <figcaption><div id="globe-levels" class="level-controls" role="group" aria-label="Choose a sphere refinement level" hidden><span>Sphere level</span><button type="button" data-level="0" aria-pressed="false">0</button><button type="button" data-level="1" aria-pressed="false">1</button><button type="button" data-level="2" aria-pressed="true">2</button><button type="button" data-level="3" aria-pressed="false">3</button></div>
 <p>Every face on the sphere, including the far side, holds one observer.</p></figcaption>
 </figure>
+</section>
+
+<section class="overview-section" id="observation-first" aria-labelledby="game-title">
+<h2 id="game-title">Picture a flash crossing a room</h2>
+<div class="run-comparison perspective-comparison">
+<div><h3>A frame-by-frame game</h3><p>A typical game engine gives the lamp, wall and camera positions in a room. It advances the scene each frame and renders the camera’s view. The engine can draw where the flash is halfway to the wall, even when nobody is watching.</p></div>
+<div><h3>An OPH observer</h3><p>The simulator supplies answers to measurements its observers can make. Imagine one observer recording “pulse sent” at clock reading 2 and “echo received” at 8. Those two readings are its evidence. The computer’s memory tracks the repair. The observer’s “now” is a point in its own readout. The wall’s distance and the path between these two events belong to its reconstructed picture of the room.</p></div>
+</div>
+<p class="section-copy repair-intro">Suppose the wall and observer are at rest, reflection is prompt and light travels freely in a locally flat room. The round trip took six clock units. Half of that is three, so the observer assigns the wall a distance of <strong>three light-time units</strong>. That description predicts when a second echo should arrive. These clock readings illustrate the method. <a href="reciprocal-seam-openwave.html#row-28">Actual v3 echo tests</a>.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/paper/observers_are_all_you_need.tex#L351">OPH’s definition of an observer history</a></p>
 </section>
 
 <section id="cell-geometry" class="overview-section split-section" aria-labelledby="cell-title">
@@ -61,6 +71,14 @@
 </details>
 </section>
 
+<section class="overview-section" id="light-and-units" aria-labelledby="units-title">
+<h2 id="units-title">What is light, and where do metres come from?</h2>
+<div class="section-copy repair-intro"><p>In the reconstructed relativistic description, light is electromagnetic radiation. A photon is one quantum of that radiation. Observers identify a light signal through its emission, its effect on a detector and its travel time. The v3 particle search is still testing whether a screen excitation gives those freely propagating light signals. <a href="reciprocal-seam-particles.html#rs3-family-4">Photon measurements</a>.</p>
+<p>In the model’s natural units, the vacuum speed of light is written <strong><i>c</i> = 1</strong>. Choose a unit of time, then use the distance light travels in that time as one unit of length. You could use seconds and light-seconds, or years and light-years. The two choices describe the same physics.</p>
+<p><strong>SI</strong> is the International System of Units used in laboratories. It defines the second using a specified transition of a caesium atom and fixes the vacuum speed of light at exactly 299,792,458 metres per second. If each clock unit in the room example were one SI second, the inferred distance would be three light-seconds, or 899,377,374 metres. A v3 journal version gives an order of arrival. Converting a simulated clock reading into seconds requires its own calibration. <a href="https://www.bipm.org/en/measurement-units/si-defining-constants">SI definitions</a>.</p></div>
+<p class="section-copy repair-intro"><strong>The Atlas uses the Planck length as its ruler.</strong> The constants table assigns 1.6309682414 Planck areas to each screen cell and uses 1.616255 × 10<sup>−35</sup> metres per Planck length. If the whole Level 202 screen represents one round horizon, this gives a radius of 1.67379 × 10<sup>26</sup> metres. That number is a calibrated prediction. The simulated central observer has yet to measure its horizon radius. <a href="reciprocal-seam-history.html#constants">Calculation and units for both levels</a>.</p>
+</section>
+
 <section id="repair-law" class="overview-section" aria-labelledby="repair-title">
 <div class="section-copy repair-intro"><h2 id="repair-title">How does the repair law work?</h2>
 <p>A cell can report zero, one or two units of material, called <strong>load</strong>. Both neighbors must agree to use their seam. If two comparisons need the same material, a shared priority decides which goes first. On an available work seam, a double next to a vacancy becomes two singles. Other load pairs keep their readings on this comparison.</p></div>
@@ -78,7 +96,7 @@
 <figcaption>Cells 1 and 3 jointly recorded the incoming pair and the repair. The dots count two units of load before and after. The simulator also keeps a shared quantum record for the two singles, which later detectors can compare.</figcaption>
 </figure>
 <div class="section-copy repair-intro"><h3>How a shared fact reaches another observer</h3>
-<p>Each observer starts a journal with its own original reading. It compares the previous entries with those of its enrolled neighbors and copies each newly seen origin once, along with who supplied it. When a comparison adds nothing new, the observer seals its journal. No global clock is required. Journal versions tell us the order of these comparisons. Elapsed time is a separate measurement made with a local clock.</p></div>
+<p>Each observer starts a journal with its own original reading. It compares the previous entries with those of its enrolled neighbors and copies each newly seen origin once, along with who supplied it. When a comparison adds nothing new, the observer seals its journal. No global clock is required. Journal versions order the facts that reached this observer. Elapsed time requires readings from its own clock. OPH’s <strong>modular flow</strong> describes how local observables can evolve relative to the observer’s reference. In v3 a material clock hand supplies a measurable phase change. Its rate has been tested per applied exposure, and seconds per journal update remain uncalibrated. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/model/candidate_laws/reciprocal_seam/v3/CLOCKS.md">Local clock measurements</a>.</p></div>
 <figure id="journal-example" class="journal-figure"><div class="figure-heading"><span>One fact across two seams</span><span>Same 80-cell run</span></div>
 <ol class="journal-path">
 <li><span class="journal-version">Version 0</span><strong>Cell 1</strong><span>Records its original load of <b>2</b>.</span></li>
