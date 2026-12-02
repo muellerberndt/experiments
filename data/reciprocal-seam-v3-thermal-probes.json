@@ -1,0 +1,5210 @@
+{
+  "law": "Reciprocal Seam v3",
+  "public_inputs": {
+    "level202_material": {
+      "rows.u8": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r3000/material/rows.u8",
+      "neighbors.u32": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r3000/material/neighbors.u32",
+      "core-mask.u8": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r3000/material/core-mask.u8",
+      "keys.u64": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r3000/material/keys.u64",
+      "reverse.u8": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r3000/material/reverse.u8"
+    },
+    "level13_release": {
+      "manifest.json": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/manifest.json",
+      "records/00000.jlh": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/records/00000.jlh",
+      "records/00064.jlh": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/records/00064.jlh",
+      "records/00128.jlh": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/records/00128.jlh",
+      "records/00192.jlh": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/records/00192.jlh",
+      "records/00256.jlh": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/records/00256.jlh"
+    }
+  },
+  "charge": {
+    "law": "Reciprocal Seam v3",
+    "preparation": "Local replacement of active weak half by a Z eigenstate. Held half remains maximally mixed.",
+    "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+    "boundary_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+    "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "complete_spheres": [
+      {
+        "level": 1,
+        "seed": 2026120113,
+        "native_archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+        "owners": 80,
+        "bookings": [
+          {
+            "source": 25,
+            "forming_partner": 66,
+            "booked_receiver": 27,
+            "background": "archived_preparation",
+            "pre_terminal_formed_pairs": 3,
+            "source_receiver_codes_neutral_then_charged": [
+              0,
+              -1
+            ],
+            "receiver_words": [
+              17,
+              18
+            ],
+            "source_active_corrected_bits": [
+              1,
+              0
+            ],
+            "source_active_raw_bits": [
+              0,
+              1
+            ],
+            "source_chart": 20,
+            "held_partner_bits_in_both_arms": 3,
+            "changed_material_owners": [
+              25,
+              27
+            ],
+            "changed_sham_material_owners": 0,
+            "changed_complete_journals": 0,
+            "sealed_receivers": 80,
+            "reachable_source_receivers": 80,
+            "receivers_reading_changed_sharp_load_control": 80,
+            "unreachable_material_changes": 0,
+            "distance_shells": {
+              "0": {
+                "receivers": 1,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "1": {
+                "receivers": 3,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "2": {
+                "receivers": 5,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "3": {
+                "receivers": 6,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "4": {
+                "receivers": 9,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "5": {
+                "receivers": 10,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "6": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "7": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "8": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "9": {
+                "receivers": 7,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "10": {
+                "receivers": 5,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "11": {
+                "receivers": 1,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              }
+            }
+          },
+          {
+            "source": 25,
+            "forming_partner": 66,
+            "booked_receiver": 27,
+            "background": "one_formed_pair",
+            "pre_terminal_formed_pairs": 1,
+            "source_receiver_codes_neutral_then_charged": [
+              0,
+              -1
+            ],
+            "receiver_words": [
+              17,
+              18
+            ],
+            "source_active_corrected_bits": [
+              1,
+              0
+            ],
+            "source_active_raw_bits": [
+              0,
+              1
+            ],
+            "source_chart": 20,
+            "held_partner_bits_in_both_arms": 3,
+            "changed_material_owners": [
+              25,
+              27
+            ],
+            "changed_sham_material_owners": 0,
+            "changed_complete_journals": 0,
+            "sealed_receivers": 80,
+            "reachable_source_receivers": 80,
+            "receivers_reading_changed_sharp_load_control": 80,
+            "unreachable_material_changes": 0,
+            "distance_shells": {
+              "0": {
+                "receivers": 1,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "1": {
+                "receivers": 3,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "2": {
+                "receivers": 5,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "3": {
+                "receivers": 6,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "4": {
+                "receivers": 9,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "5": {
+                "receivers": 10,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "6": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "7": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "8": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "9": {
+                "receivers": 7,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "10": {
+                "receivers": 5,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "11": {
+                "receivers": 1,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "seed": 2026120113,
+        "native_archive_sha256": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+        "owners": 1280,
+        "bookings": [
+          {
+            "source": 340,
+            "forming_partner": 1000,
+            "booked_receiver": 343,
+            "background": "archived_preparation",
+            "pre_terminal_formed_pairs": 61,
+            "source_receiver_codes_neutral_then_charged": [
+              0,
+              -1
+            ],
+            "receiver_words": [
+              17,
+              16
+            ],
+            "source_active_corrected_bits": [
+              1,
+              0
+            ],
+            "source_active_raw_bits": [
+              0,
+              0
+            ],
+            "source_chart": 30,
+            "held_partner_bits_in_both_arms": 3,
+            "changed_material_owners": [
+              340,
+              343
+            ],
+            "changed_sham_material_owners": 0,
+            "changed_complete_journals": 0,
+            "sealed_receivers": 1280,
+            "reachable_source_receivers": 1278,
+            "receivers_reading_changed_sharp_load_control": 1278,
+            "unreachable_material_changes": 0,
+            "distance_shells": {
+              "0": {
+                "receivers": 1,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "1": {
+                "receivers": 3,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "2": {
+                "receivers": 5,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "3": {
+                "receivers": 7,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "4": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "5": {
+                "receivers": 13,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "6": {
+                "receivers": 15,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "7": {
+                "receivers": 19,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "8": {
+                "receivers": 23,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "9": {
+                "receivers": 25,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "10": {
+                "receivers": 27,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "11": {
+                "receivers": 27,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "12": {
+                "receivers": 28,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "13": {
+                "receivers": 30,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "14": {
+                "receivers": 35,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "15": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "16": {
+                "receivers": 42,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "17": {
+                "receivers": 42,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "18": {
+                "receivers": 38,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "19": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "20": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "21": {
+                "receivers": 41,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "22": {
+                "receivers": 44,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "23": {
+                "receivers": 45,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "24": {
+                "receivers": 45,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "25": {
+                "receivers": 50,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "26": {
+                "receivers": 50,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "27": {
+                "receivers": 45,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "28": {
+                "receivers": 44,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "29": {
+                "receivers": 41,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "30": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "31": {
+                "receivers": 34,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "32": {
+                "receivers": 32,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "33": {
+                "receivers": 31,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "34": {
+                "receivers": 28,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "35": {
+                "receivers": 31,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "36": {
+                "receivers": 30,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "37": {
+                "receivers": 31,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "38": {
+                "receivers": 25,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "39": {
+                "receivers": 19,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "40": {
+                "receivers": 20,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "41": {
+                "receivers": 18,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "42": {
+                "receivers": 10,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "43": {
+                "receivers": 5,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "44": {
+                "receivers": 5,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "45": {
+                "receivers": 2,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "46": {
+                "receivers": 1,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              }
+            }
+          },
+          {
+            "source": 340,
+            "forming_partner": 1000,
+            "booked_receiver": 343,
+            "background": "one_formed_pair",
+            "pre_terminal_formed_pairs": 1,
+            "source_receiver_codes_neutral_then_charged": [
+              0,
+              -1
+            ],
+            "receiver_words": [
+              17,
+              16
+            ],
+            "source_active_corrected_bits": [
+              1,
+              0
+            ],
+            "source_active_raw_bits": [
+              0,
+              0
+            ],
+            "source_chart": 30,
+            "held_partner_bits_in_both_arms": 3,
+            "changed_material_owners": [
+              340,
+              343
+            ],
+            "changed_sham_material_owners": 0,
+            "changed_complete_journals": 0,
+            "sealed_receivers": 1280,
+            "reachable_source_receivers": 1278,
+            "receivers_reading_changed_sharp_load_control": 1278,
+            "unreachable_material_changes": 0,
+            "distance_shells": {
+              "0": {
+                "receivers": 1,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "1": {
+                "receivers": 3,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "2": {
+                "receivers": 5,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "3": {
+                "receivers": 7,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "4": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "5": {
+                "receivers": 13,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "6": {
+                "receivers": 15,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "7": {
+                "receivers": 19,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "8": {
+                "receivers": 23,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "9": {
+                "receivers": 25,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "10": {
+                "receivers": 27,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "11": {
+                "receivers": 27,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "12": {
+                "receivers": 28,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "13": {
+                "receivers": 30,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "14": {
+                "receivers": 35,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "15": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 12,
+                "changed_clock_hands": 0
+              },
+              "16": {
+                "receivers": 42,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "17": {
+                "receivers": 42,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "18": {
+                "receivers": 38,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "19": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "20": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "21": {
+                "receivers": 41,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 11,
+                "changed_clock_hands": 0
+              },
+              "22": {
+                "receivers": 44,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 11,
+                "changed_clock_hands": 0
+              },
+              "23": {
+                "receivers": 45,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 11,
+                "changed_clock_hands": 0
+              },
+              "24": {
+                "receivers": 45,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 14,
+                "changed_clock_hands": 0
+              },
+              "25": {
+                "receivers": 50,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 13,
+                "changed_clock_hands": 0
+              },
+              "26": {
+                "receivers": 50,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "27": {
+                "receivers": 45,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "28": {
+                "receivers": 44,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 12,
+                "changed_clock_hands": 0
+              },
+              "29": {
+                "receivers": 41,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 12,
+                "changed_clock_hands": 0
+              },
+              "30": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 14,
+                "changed_clock_hands": 0
+              },
+              "31": {
+                "receivers": 34,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "32": {
+                "receivers": 32,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "33": {
+                "receivers": 31,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "34": {
+                "receivers": 28,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "35": {
+                "receivers": 31,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "36": {
+                "receivers": 30,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "37": {
+                "receivers": 31,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "38": {
+                "receivers": 25,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "39": {
+                "receivers": 19,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "40": {
+                "receivers": 20,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "41": {
+                "receivers": 18,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "42": {
+                "receivers": 10,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "43": {
+                "receivers": 5,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "44": {
+                "receivers": 5,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "45": {
+                "receivers": 2,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "46": {
+                "receivers": 1,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              }
+            }
+          },
+          {
+            "source": 353,
+            "forming_partner": 1218,
+            "booked_receiver": 355,
+            "background": "archived_preparation",
+            "pre_terminal_formed_pairs": 61,
+            "source_receiver_codes_neutral_then_charged": [
+              0,
+              -1
+            ],
+            "receiver_words": [
+              19,
+              18
+            ],
+            "source_active_corrected_bits": [
+              1,
+              0
+            ],
+            "source_active_raw_bits": [
+              1,
+              1
+            ],
+            "source_chart": 30,
+            "held_partner_bits_in_both_arms": 3,
+            "changed_material_owners": [
+              353,
+              355
+            ],
+            "changed_sham_material_owners": 0,
+            "changed_complete_journals": 0,
+            "sealed_receivers": 1280,
+            "reachable_source_receivers": 1278,
+            "receivers_reading_changed_sharp_load_control": 1278,
+            "unreachable_material_changes": 0,
+            "distance_shells": {
+              "0": {
+                "receivers": 1,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "1": {
+                "receivers": 3,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "2": {
+                "receivers": 6,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "3": {
+                "receivers": 8,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "4": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "5": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "6": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "7": {
+                "receivers": 15,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "8": {
+                "receivers": 17,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "9": {
+                "receivers": 22,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "10": {
+                "receivers": 24,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "11": {
+                "receivers": 26,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "12": {
+                "receivers": 31,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "13": {
+                "receivers": 35,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "14": {
+                "receivers": 35,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "15": {
+                "receivers": 36,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "16": {
+                "receivers": 36,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "17": {
+                "receivers": 34,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "18": {
+                "receivers": 39,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 13,
+                "changed_clock_hands": 0
+              },
+              "19": {
+                "receivers": 41,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "20": {
+                "receivers": 46,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "21": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 12,
+                "changed_clock_hands": 0
+              },
+              "22": {
+                "receivers": 41,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "23": {
+                "receivers": 45,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "24": {
+                "receivers": 44,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 13,
+                "changed_clock_hands": 0
+              },
+              "25": {
+                "receivers": 47,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "26": {
+                "receivers": 43,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "27": {
+                "receivers": 38,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "28": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "29": {
+                "receivers": 43,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 11,
+                "changed_clock_hands": 0
+              },
+              "30": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "31": {
+                "receivers": 33,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "32": {
+                "receivers": 34,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "33": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "34": {
+                "receivers": 38,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "35": {
+                "receivers": 35,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "36": {
+                "receivers": 31,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "37": {
+                "receivers": 29,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "38": {
+                "receivers": 24,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "39": {
+                "receivers": 20,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "40": {
+                "receivers": 18,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "41": {
+                "receivers": 18,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "42": {
+                "receivers": 17,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "43": {
+                "receivers": 13,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "44": {
+                "receivers": 10,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "45": {
+                "receivers": 7,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "46": {
+                "receivers": 2,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              }
+            }
+          },
+          {
+            "source": 353,
+            "forming_partner": 1218,
+            "booked_receiver": 355,
+            "background": "one_formed_pair",
+            "pre_terminal_formed_pairs": 1,
+            "source_receiver_codes_neutral_then_charged": [
+              0,
+              -1
+            ],
+            "receiver_words": [
+              19,
+              18
+            ],
+            "source_active_corrected_bits": [
+              1,
+              0
+            ],
+            "source_active_raw_bits": [
+              1,
+              1
+            ],
+            "source_chart": 30,
+            "held_partner_bits_in_both_arms": 3,
+            "changed_material_owners": [
+              353,
+              355
+            ],
+            "changed_sham_material_owners": 0,
+            "changed_complete_journals": 0,
+            "sealed_receivers": 1280,
+            "reachable_source_receivers": 1278,
+            "receivers_reading_changed_sharp_load_control": 1278,
+            "unreachable_material_changes": 0,
+            "distance_shells": {
+              "0": {
+                "receivers": 1,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "1": {
+                "receivers": 3,
+                "changed_material_rows": 1,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "2": {
+                "receivers": 6,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "3": {
+                "receivers": 8,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "4": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "5": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "6": {
+                "receivers": 11,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 0,
+                "changed_clock_hands": 0
+              },
+              "7": {
+                "receivers": 15,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "8": {
+                "receivers": 17,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              },
+              "9": {
+                "receivers": 22,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "10": {
+                "receivers": 24,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "11": {
+                "receivers": 26,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "12": {
+                "receivers": 31,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "13": {
+                "receivers": 35,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "14": {
+                "receivers": 35,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "15": {
+                "receivers": 36,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "16": {
+                "receivers": 36,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "17": {
+                "receivers": 34,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "18": {
+                "receivers": 39,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 13,
+                "changed_clock_hands": 0
+              },
+              "19": {
+                "receivers": 41,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "20": {
+                "receivers": 46,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "21": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 13,
+                "changed_clock_hands": 0
+              },
+              "22": {
+                "receivers": 41,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 12,
+                "changed_clock_hands": 0
+              },
+              "23": {
+                "receivers": 45,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "24": {
+                "receivers": 44,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 19,
+                "changed_clock_hands": 0
+              },
+              "25": {
+                "receivers": 47,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "26": {
+                "receivers": 43,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "27": {
+                "receivers": 38,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "28": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "29": {
+                "receivers": 43,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 13,
+                "changed_clock_hands": 0
+              },
+              "30": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 12,
+                "changed_clock_hands": 0
+              },
+              "31": {
+                "receivers": 33,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 6,
+                "changed_clock_hands": 0
+              },
+              "32": {
+                "receivers": 34,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 10,
+                "changed_clock_hands": 0
+              },
+              "33": {
+                "receivers": 40,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 12,
+                "changed_clock_hands": 0
+              },
+              "34": {
+                "receivers": 38,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 5,
+                "changed_clock_hands": 0
+              },
+              "35": {
+                "receivers": 35,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 8,
+                "changed_clock_hands": 0
+              },
+              "36": {
+                "receivers": 31,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "37": {
+                "receivers": 29,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 7,
+                "changed_clock_hands": 0
+              },
+              "38": {
+                "receivers": 24,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 9,
+                "changed_clock_hands": 0
+              },
+              "39": {
+                "receivers": 20,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "40": {
+                "receivers": 18,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "41": {
+                "receivers": 18,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "42": {
+                "receivers": 17,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "43": {
+                "receivers": 13,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 3,
+                "changed_clock_hands": 0
+              },
+              "44": {
+                "receivers": 10,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 4,
+                "changed_clock_hands": 0
+              },
+              "45": {
+                "receivers": 7,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 2,
+                "changed_clock_hands": 0
+              },
+              "46": {
+                "receivers": 2,
+                "changed_material_rows": 0,
+                "native_clock_appointments": 1,
+                "changed_clock_hands": 0
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "level202_conditional_bookings": {
+      "input_sha256": {
+        "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+        "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+        "reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+        "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+        "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd"
+      },
+      "earliest_possible_halo_version": 3001,
+      "scope": "Conditional new trials on certified original idle bookings. Multi-hop responses on this slice follow from the unchanged service rules.",
+      "distinct_certified_idle_receiver_Z_bookings": 155,
+      "archived_charged_neutral_outcomes": [
+        78,
+        77
+      ],
+      "new_preparation_changed_raw_corrected_receiver_counts": [
+        43,
+        155
+      ],
+      "failed_corrected_control_count": 0,
+      "example": {
+        "source_key_offset": 1430426150,
+        "partner_key_offset": 1430429209,
+        "receiver_key_offset": 1430426151,
+        "actual_receiver_word": 17,
+        "predicted_receiver_words_neutral_charged": [
+          19,
+          16
+        ]
+      },
+      "regional_delivery": {
+        "reporting_observers_checked": 13504501,
+        "original_incoming_active_copies_rebuilt": 2438101,
+        "original_held_partner_copies_rebuilt": 164968,
+        "visible_eligible_origins": 149,
+        "selected_source_key_offset": 1597160852,
+        "selected_receiver_key_offset": 1597160855,
+        "central_key_offset": 1597151118,
+        "central_version_of_source_sharp_report": 84,
+        "central_observed_sharp_load_in_both_arms": 2,
+        "core_receivers_with_changed_incoming_or_held_copy": 1,
+        "central_incoming_and_held_bytes_off": [
+          255,
+          255,
+          255,
+          255,
+          255
+        ],
+        "central_incoming_and_held_bytes_on": [
+          255,
+          255,
+          255,
+          255,
+          255
+        ],
+        "central_journal_input_preserved": "Both source initial load and enrollment are identical between charge treatments."
+      }
+    },
+    "level1_witness_array_sha256": {
+      "neutral": "25a59347791c92a2b0c7a1f988f5aa249b7901e925b059a2a07741225bf1db0a",
+      "charged": "020816368bbd7aa22780aace62c2c825650524ec6a1287b010493120435baac5",
+      "sharp_swap_receipts": "42a9ba6f45a79bcb7c916bc69fc3823af1abad990a9bb3fa9646a7704e33c16a",
+      "sharp_swap_rows": "31deaa7516ebce0e7feb9457217a7fe189780b3b788d7e2d85086389f1088d5e"
+    }
+  },
+  "birth": {
+    "preparation": "At the enrolled strict formation callback, prepare (upper,lower) or (lower,upper) on the two new stocks. Total calibrated Q/e equals -1.",
+    "counterfactual_apparatus": "Charge-conserving joint preparation with parked port pulse and registered weak Z analyzers at both ends; primary Book, routing, detector copies and versioned journal are native.",
+    "kernel_sha256": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+    "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "boundary_sha256": "9cceed1615df16993ec3b632e64040dcf1f35420dfbe9241aca5100e2efaa711",
+    "preparation_unitary": {
+      "full_two_stock_basis_Q_over_e": [
+        0,
+        -1,
+        -1,
+        -2
+      ],
+      "singlet_to_orientations_rotation_angles": [
+        "+pi/4",
+        "-pi/4"
+      ],
+      "commutator_with_total_Q_exact_zero": true
+    },
+    "complete_spheres": [
+      {
+        "level": 1,
+        "owners": 80,
+        "sealed_observers_per_scheduled_run": 80,
+        "productive_commits_per_scheduled_run": 898,
+        "full_untreated_and_switched_journal_replays": 3,
+        "complete_history_digest_input": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+        "formed_source_bookings_total": 1,
+        "counts_across_distinct_bookings": {
+          "birth_count": 1,
+          "births_with_later_enrolled_contact": 1,
+          "later_direct_contacts_on_pair_ends": 1,
+          "reachable_remote_station_trials": 76,
+          "reachable_remote_independent_bookings": 13,
+          "changed_independent_remote_bookings": 0,
+          "remote_independent_weak_Z_bookings": 0,
+          "changed_complete_journals": 0
+        },
+        "unchanged_station_records_across_switches": 77,
+        "independent_remote_bookings_by_enrolled_distance": {
+          "2": 1,
+          "4": 2,
+          "5": 3,
+          "6": 1,
+          "7": 1,
+          "8": 2,
+          "9": 3
+        },
+        "births": [
+          {
+            "active": 25,
+            "held": 66,
+            "third": 27,
+            "strict_contact_dependency_rank": 8,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                1
+              ],
+              []
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 9
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "owners": 320,
+        "sealed_observers_per_scheduled_run": 320,
+        "productive_commits_per_scheduled_run": 7540,
+        "full_untreated_and_switched_journal_replays": 3,
+        "complete_history_digest_input": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+        "formed_source_bookings_total": 6,
+        "counts_across_distinct_bookings": {
+          "birth_count": 3,
+          "births_with_later_enrolled_contact": 3,
+          "later_direct_contacts_on_pair_ends": 8,
+          "reachable_remote_station_trials": 939,
+          "reachable_remote_independent_bookings": 162,
+          "changed_independent_remote_bookings": 0,
+          "remote_independent_weak_Z_bookings": 0,
+          "changed_complete_journals": 0
+        },
+        "unchanged_station_records_across_switches": 951,
+        "independent_remote_bookings_by_enrolled_distance": {
+          "2": 1,
+          "3": 1,
+          "4": 2,
+          "5": 6,
+          "6": 5,
+          "7": 10,
+          "8": 9,
+          "9": 13,
+          "10": 6,
+          "11": 13,
+          "12": 13,
+          "13": 10,
+          "14": 11,
+          "15": 9,
+          "16": 13,
+          "17": 7,
+          "18": 9,
+          "19": 8,
+          "20": 7,
+          "21": 3,
+          "22": 4,
+          "23": 2
+        },
+        "births": [
+          {
+            "active": 17,
+            "held": 28,
+            "third": 19,
+            "strict_contact_dependency_rank": 2,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                2,
+                19
+              ],
+              [
+                31
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 23
+          },
+          {
+            "active": 36,
+            "held": 148,
+            "third": 39,
+            "strict_contact_dependency_rank": 8,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                39,
+                24
+              ],
+              [
+                151
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 21
+          },
+          {
+            "active": 122,
+            "held": 125,
+            "third": 123,
+            "strict_contact_dependency_rank": 16,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                123,
+                277
+              ],
+              []
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 22
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "owners": 1280,
+        "sealed_observers_per_scheduled_run": 1280,
+        "productive_commits_per_scheduled_run": 58518,
+        "full_untreated_and_switched_journal_replays": 3,
+        "complete_history_digest_input": "9a8b11adcfbc3c3e37992c2527a1254704c2e56979920cb9204c484160116a26",
+        "formed_source_bookings_total": 16,
+        "counts_across_distinct_bookings": {
+          "birth_count": 8,
+          "births_with_later_enrolled_contact": 8,
+          "later_direct_contacts_on_pair_ends": 24,
+          "reachable_remote_station_trials": 10193,
+          "reachable_remote_independent_bookings": 1776,
+          "changed_independent_remote_bookings": 0,
+          "remote_independent_weak_Z_bookings": 46,
+          "changed_complete_journals": 0
+        },
+        "unchanged_station_records_across_switches": 10216,
+        "independent_remote_bookings_by_enrolled_distance": {
+          "2": 5,
+          "3": 8,
+          "4": 18,
+          "5": 16,
+          "6": 17,
+          "7": 22,
+          "8": 16,
+          "9": 31,
+          "10": 40,
+          "11": 38,
+          "12": 45,
+          "13": 41,
+          "14": 57,
+          "15": 51,
+          "16": 46,
+          "17": 53,
+          "18": 59,
+          "19": 51,
+          "20": 59,
+          "21": 60,
+          "22": 61,
+          "23": 60,
+          "24": 67,
+          "25": 59,
+          "26": 61,
+          "27": 56,
+          "28": 52,
+          "29": 63,
+          "30": 61,
+          "31": 61,
+          "32": 47,
+          "33": 51,
+          "34": 49,
+          "35": 46,
+          "36": 39,
+          "37": 39,
+          "38": 37,
+          "39": 25,
+          "40": 30,
+          "41": 20,
+          "42": 17,
+          "43": 20,
+          "44": 12,
+          "45": 6,
+          "46": 4
+        },
+        "births": [
+          {
+            "active": 17,
+            "held": 28,
+            "third": 19,
+            "strict_contact_dependency_rank": 3,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                402,
+                19
+              ],
+              [
+                31
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 45
+          },
+          {
+            "active": 122,
+            "held": 125,
+            "third": 123,
+            "strict_contact_dependency_rank": 16,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                123,
+                101
+              ],
+              []
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 46
+          },
+          {
+            "active": 136,
+            "held": 184,
+            "third": 139,
+            "strict_contact_dependency_rank": 11,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                196
+              ],
+              [
+                164,
+                187
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 44
+          },
+          {
+            "active": 340,
+            "held": 1000,
+            "third": 343,
+            "strict_contact_dependency_rank": 4,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                343,
+                372
+              ],
+              [
+                1012,
+                1003
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 43
+          },
+          {
+            "active": 353,
+            "held": 1218,
+            "third": 355,
+            "strict_contact_dependency_rank": 11,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                364,
+                355
+              ],
+              [
+                1230
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 45
+          },
+          {
+            "active": 546,
+            "held": 1169,
+            "third": 547,
+            "strict_contact_dependency_rank": 6,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              [
+                1180,
+                1171
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 46
+          },
+          {
+            "active": 613,
+            "held": 634,
+            "third": 615,
+            "strict_contact_dependency_rank": 1,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                615,
+                621
+              ],
+              [
+                637
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 43
+          },
+          {
+            "active": 726,
+            "held": 1049,
+            "third": 727,
+            "strict_contact_dependency_rank": 9,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                727,
+                732
+              ],
+              [
+                1051,
+                1054
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 46
+          }
+        ]
+      },
+      {
+        "level": 4,
+        "owners": 5120,
+        "sealed_observers_per_scheduled_run": 5120,
+        "productive_commits_per_scheduled_run": 458034,
+        "full_untreated_and_switched_journal_replays": 3,
+        "complete_history_digest_input": "ec194900cf8e45500cd22b701a0bf1a1ba6ac27989130995a68ccf48c2b6acf6",
+        "formed_source_bookings_total": 50,
+        "counts_across_distinct_bookings": {
+          "birth_count": 27,
+          "births_with_later_enrolled_contact": 26,
+          "later_direct_contacts_on_pair_ends": 66,
+          "reachable_remote_station_trials": 137945,
+          "reachable_remote_independent_bookings": 24401,
+          "changed_independent_remote_bookings": 0,
+          "remote_independent_weak_Z_bookings": 343,
+          "changed_complete_journals": 0
+        },
+        "unchanged_station_records_across_switches": 138159,
+        "independent_remote_bookings_by_enrolled_distance": {
+          "2": 17,
+          "3": 42,
+          "4": 44,
+          "5": 54,
+          "6": 59,
+          "7": 87,
+          "8": 85,
+          "9": 106,
+          "10": 125,
+          "11": 154,
+          "12": 151,
+          "13": 155,
+          "14": 168,
+          "15": 198,
+          "16": 204,
+          "17": 233,
+          "18": 223,
+          "19": 212,
+          "20": 255,
+          "21": 250,
+          "22": 245,
+          "23": 278,
+          "24": 274,
+          "25": 291,
+          "26": 312,
+          "27": 306,
+          "28": 336,
+          "29": 334,
+          "30": 348,
+          "31": 359,
+          "32": 403,
+          "33": 357,
+          "34": 378,
+          "35": 404,
+          "36": 376,
+          "37": 386,
+          "38": 404,
+          "39": 417,
+          "40": 413,
+          "41": 385,
+          "42": 436,
+          "43": 406,
+          "44": 386,
+          "45": 432,
+          "46": 459,
+          "47": 454,
+          "48": 419,
+          "49": 410,
+          "50": 406,
+          "51": 431,
+          "52": 393,
+          "53": 419,
+          "54": 407,
+          "55": 409,
+          "56": 414,
+          "57": 386,
+          "58": 389,
+          "59": 391,
+          "60": 394,
+          "61": 388,
+          "62": 378,
+          "63": 393,
+          "64": 386,
+          "65": 357,
+          "66": 333,
+          "67": 338,
+          "68": 306,
+          "69": 327,
+          "70": 330,
+          "71": 269,
+          "72": 287,
+          "73": 294,
+          "74": 253,
+          "75": 224,
+          "76": 265,
+          "77": 210,
+          "78": 199,
+          "79": 192,
+          "80": 181,
+          "81": 159,
+          "82": 148,
+          "83": 132,
+          "84": 110,
+          "85": 78,
+          "86": 70,
+          "87": 58,
+          "88": 33,
+          "89": 15,
+          "90": 13,
+          "91": 5,
+          "92": 1
+        },
+        "births": [
+          {
+            "active": 17,
+            "held": 28,
+            "third": 19,
+            "strict_contact_dependency_rank": 2,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                194,
+                19
+              ],
+              [
+                31
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 88
+          },
+          {
+            "active": 122,
+            "held": 125,
+            "third": 123,
+            "strict_contact_dependency_rank": 16,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                123,
+                101
+              ],
+              []
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 89
+          },
+          {
+            "active": 136,
+            "held": 184,
+            "third": 139,
+            "strict_contact_dependency_rank": 11,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              [
+                164,
+                187
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 90
+          },
+          {
+            "active": 546,
+            "held": 737,
+            "third": 547,
+            "strict_contact_dependency_rank": 6,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                547
+              ],
+              []
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 86
+          },
+          {
+            "active": 613,
+            "held": 634,
+            "third": 615,
+            "strict_contact_dependency_rank": 1,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                615,
+                621
+              ],
+              [
+                637
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 88
+          },
+          {
+            "active": 726,
+            "held": 732,
+            "third": 727,
+            "strict_contact_dependency_rank": 17,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              []
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 87
+          },
+          {
+            "active": 838,
+            "held": 844,
+            "third": 839,
+            "strict_contact_dependency_rank": 6,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                2121,
+                839
+              ],
+              [
+                833,
+                847
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 92
+          },
+          {
+            "active": 1349,
+            "held": 1357,
+            "third": 1351,
+            "strict_contact_dependency_rank": 31,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              [
+                1354,
+                1359
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 91
+          },
+          {
+            "active": 1609,
+            "held": 1614,
+            "third": 1611,
+            "strict_contact_dependency_rank": 30,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              [
+                1615
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 91
+          },
+          {
+            "active": 1689,
+            "held": 1694,
+            "third": 1691,
+            "strict_contact_dependency_rank": 3,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                1691,
+                3878
+              ],
+              [
+                1695,
+                1682
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 88
+          },
+          {
+            "active": 2598,
+            "held": 2604,
+            "third": 2599,
+            "strict_contact_dependency_rank": 37,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                2599
+              ],
+              [
+                2607,
+                2593
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 87
+          },
+          {
+            "active": 3234,
+            "held": 3281,
+            "third": 3235,
+            "strict_contact_dependency_rank": 7,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                3235
+              ],
+              [
+                3283,
+                3292
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 86
+          },
+          {
+            "active": 3240,
+            "held": 3252,
+            "third": 3243,
+            "strict_contact_dependency_rank": 2,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                3243
+              ],
+              [
+                3220
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 86
+          },
+          {
+            "active": 3352,
+            "held": 3376,
+            "third": 3355,
+            "strict_contact_dependency_rank": 10,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                3355
+              ],
+              [
+                3332
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 89
+          },
+          {
+            "active": 3361,
+            "held": 3372,
+            "third": 3363,
+            "strict_contact_dependency_rank": 17,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              [
+                3375,
+                3366
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 88
+          },
+          {
+            "active": 3525,
+            "held": 3570,
+            "third": 3527,
+            "strict_contact_dependency_rank": 14,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                3533
+              ],
+              []
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 86
+          },
+          {
+            "active": 3574,
+            "held": 3580,
+            "third": 3575,
+            "strict_contact_dependency_rank": 6,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                3541,
+                3575
+              ],
+              [
+                3583,
+                3569
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 85
+          },
+          {
+            "active": 3642,
+            "held": 3645,
+            "third": 3643,
+            "strict_contact_dependency_rank": 18,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                3621,
+                3643
+              ],
+              [
+                3647,
+                3637
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 88
+          },
+          {
+            "active": 3664,
+            "held": 3792,
+            "third": 3667,
+            "strict_contact_dependency_rank": 2,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              [
+                3744,
+                3795
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 88
+          },
+          {
+            "active": 3877,
+            "held": 3885,
+            "third": 3879,
+            "strict_contact_dependency_rank": 9,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                3879,
+                3898
+              ],
+              [
+                3882
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 87
+          },
+          {
+            "active": 3893,
+            "held": 3901,
+            "third": 3895,
+            "strict_contact_dependency_rank": 21,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              [
+                3903,
+                3898
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 88
+          },
+          {
+            "active": 4129,
+            "held": 4140,
+            "third": 4131,
+            "strict_contact_dependency_rank": 12,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              [
+                4134,
+                4143
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 84
+          },
+          {
+            "active": 4442,
+            "held": 4465,
+            "third": 4443,
+            "strict_contact_dependency_rank": 9,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              [
+                4476,
+                4467
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 89
+          },
+          {
+            "active": 4585,
+            "held": 4590,
+            "third": 4587,
+            "strict_contact_dependency_rank": 5,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [],
+              [
+                4591,
+                4578
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 86
+          },
+          {
+            "active": 4666,
+            "held": 4669,
+            "third": 4667,
+            "strict_contact_dependency_rank": 30,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                4667,
+                4645
+              ],
+              [
+                4671
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 88
+          },
+          {
+            "active": 4842,
+            "held": 4853,
+            "third": 4843,
+            "strict_contact_dependency_rank": 20,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                4843
+              ],
+              [
+                4855,
+                4861
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 89
+          },
+          {
+            "active": 4874,
+            "held": 4921,
+            "third": 4875,
+            "strict_contact_dependency_rank": 5,
+            "subsequent_enrolled_other_stations_active_then_held": [
+              [
+                4875,
+                4877
+              ],
+              [
+                4926,
+                4923
+              ]
+            ],
+            "corrected_active_receiver_and_held_Q_over_e": [
+              [
+                0,
+                -1
+              ],
+              [
+                -1,
+                0
+              ]
+            ],
+            "farthest_independently_booked_receiver": 90
+          }
+        ]
+      }
+    ]
+  },
+  "clock": {
+    "level": 1,
+    "source": 25,
+    "destination": 27,
+    "neutral_then_charged_copied_words": [
+      17,
+      18
+    ],
+    "owners": 80,
+    "source_to_recipient_hops": [
+      0,
+      11
+    ],
+    "semantic_taps_including_version_zero_and_seal": 1058,
+    "shots_per_axis_per_arm_per_tap": 131072,
+    "shot_seed": 2026120217,
+    "source_archive_sha256": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+    "switched_inputs_array_sha256": {
+      "neutral": "25a59347791c92a2b0c7a1f988f5aa249b7901e925b059a2a07741225bf1db0a",
+      "charged": "020816368bbd7aa22780aace62c2c825650524ec6a1287b010493120435baac5",
+      "sharp_swap_receipts": "42a9ba6f45a79bcb7c916bc69fc3823af1abad990a9bb3fa9646a7704e33c16a",
+      "sharp_swap_rows": "31deaa7516ebce0e7feb9457217a7fe189780b3b788d7e2d85086389f1088d5e"
+    },
+    "simultaneous_99_readout_halfwidth": 0.007603,
+    "maximum_observed_probability_error": 0.004694,
+    "maximum_preshift_two_arm_difference": 0.005997,
+    "maximum_error_in_inferred_elapsed_clock_pulses_at_tag": 0.033845,
+    "gap_per_programmed_pulse_radians": 0.723595711,
+    "resolved_first_response_counts": {
+      "direct_charge_once": 1,
+      "direct_charge_retained": 1,
+      "sharp_mark_once": 80,
+      "sharp_mark_retained": 80
+    },
+    "smallest_resolved_first_response_quadrature_contrast": {
+      "direct_charge_once": 0.093452,
+      "direct_charge_retained": 0.096535,
+      "sharp_mark_once": 0.073608,
+      "sharp_mark_retained": 0.074936
+    },
+    "shells": {
+      "0": {
+        "receivers": 1,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 1
+      },
+      "1": {
+        "receivers": 3,
+        "seen_direct_weak_facts": 1,
+        "positive_clocked_direct_read": 1,
+        "positive_clocked_sharp_read": 3
+      },
+      "2": {
+        "receivers": 5,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 5
+      },
+      "3": {
+        "receivers": 6,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 6
+      },
+      "4": {
+        "receivers": 9,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 9
+      },
+      "5": {
+        "receivers": 10,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 10
+      },
+      "6": {
+        "receivers": 11,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 11
+      },
+      "7": {
+        "receivers": 11,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 11
+      },
+      "8": {
+        "receivers": 11,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 11
+      },
+      "9": {
+        "receivers": 7,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 7
+      },
+      "10": {
+        "receivers": 5,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 5
+      },
+      "11": {
+        "receivers": 1,
+        "seen_direct_weak_facts": 0,
+        "positive_clocked_direct_read": 0,
+        "positive_clocked_sharp_read": 1
+      }
+    },
+    "named_receivers": {
+      "27": {
+        "origin_tag_distance": 1,
+        "seal": 12,
+        "elapsed_reference_pulses_inferred_at_tag": 1.017984,
+        "protocols": {
+          "direct_charge_once": {
+            "first_resolved_local_tap": 0,
+            "records": [
+              {
+                "tap": 0,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  40475,
+                  21785
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  40842,
+                  21966
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  36025,
+                  34215
+                ]
+              },
+              {
+                "tap": 1,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  35927,
+                  34533
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  36238,
+                  34265
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  24039,
+                  40487
+                ]
+              },
+              {
+                "tap": 2,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  24401,
+                  40762
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  24208,
+                  40654
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  11321,
+                  37477
+                ]
+              },
+              {
+                "tap": 12,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  7989,
+                  34752
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  7741,
+                  34551
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  2975,
+                  22050
+                ]
+              }
+            ]
+          },
+          "direct_charge_retained": {
+            "first_resolved_local_tap": 0,
+            "records": [
+              {
+                "tap": 0,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  40475,
+                  21785
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  40630,
+                  21920
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  35706,
+                  34573
+                ]
+              },
+              {
+                "tap": 1,
+                "conditional_sensor_pulses": 2,
+                "reference_hand_clicks": [
+                  35927,
+                  34533
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  36230,
+                  34231
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  11254,
+                  37350
+                ]
+              },
+              {
+                "tap": 2,
+                "conditional_sensor_pulses": 3,
+                "reference_hand_clicks": [
+                  24401,
+                  40762
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  24388,
+                  40431
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  5043,
+                  13204
+                ]
+              },
+              {
+                "tap": 12,
+                "conditional_sensor_pulses": 13,
+                "reference_hand_clicks": [
+                  7989,
+                  34752
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  7892,
+                  34561
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  35342,
+                  8615
+                ]
+              }
+            ]
+          },
+          "sharp_mark_once": {
+            "first_resolved_local_tap": 1,
+            "records": [
+              {
+                "tap": 0,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  40475,
+                  21785
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  40667,
+                  21757
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  40836,
+                  21823
+                ]
+              },
+              {
+                "tap": 1,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  35927,
+                  34533
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  35898,
+                  34438
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  24358,
+                  40421
+                ]
+              },
+              {
+                "tap": 2,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  24401,
+                  40762
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  24121,
+                  40796
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  11234,
+                  37186
+                ]
+              },
+              {
+                "tap": 12,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  7989,
+                  34752
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  8058,
+                  34611
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  2836,
+                  22214
+                ]
+              }
+            ]
+          },
+          "sharp_mark_retained": {
+            "first_resolved_local_tap": 1,
+            "records": [
+              {
+                "tap": 0,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  40475,
+                  21785
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  40436,
+                  21768
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  40537,
+                  21990
+                ]
+              },
+              {
+                "tap": 1,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  35927,
+                  34533
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  36218,
+                  34122
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  24059,
+                  40665
+                ]
+              },
+              {
+                "tap": 2,
+                "conditional_sensor_pulses": 2,
+                "reference_hand_clicks": [
+                  24401,
+                  40762
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  24056,
+                  40991
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  3531,
+                  26298
+                ]
+              },
+              {
+                "tap": 12,
+                "conditional_sensor_pulses": 12,
+                "reference_hand_clicks": [
+                  7989,
+                  34752
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  7911,
+                  34602
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  23563,
+                  2953
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "72": {
+        "origin_tag_distance": 11,
+        "seal": 12,
+        "elapsed_reference_pulses_inferred_at_tag": 10.966488,
+        "protocols": {
+          "direct_charge_once": {
+            "first_resolved_local_tap": null,
+            "records": [
+              {
+                "tap": 0,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  40890,
+                  22169
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  40940,
+                  21841
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  40723,
+                  21840
+                ]
+              },
+              {
+                "tap": 1,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  35879,
+                  34495
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  36068,
+                  34318
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  36123,
+                  34472
+                ]
+              },
+              {
+                "tap": 2,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  24530,
+                  40667
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  24212,
+                  40809
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  24044,
+                  40525
+                ]
+              },
+              {
+                "tap": 10,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  32826,
+                  37331
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  32897,
+                  37482
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  32851,
+                  37341
+                ]
+              },
+              {
+                "tap": 11,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  19988,
+                  40676
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  19578,
+                  40582
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  19812,
+                  40955
+                ]
+              },
+              {
+                "tap": 12,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  7870,
+                  35012
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  7934,
+                  34743
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  7962,
+                  34760
+                ]
+              }
+            ]
+          },
+          "direct_charge_retained": {
+            "first_resolved_local_tap": null,
+            "records": [
+              {
+                "tap": 0,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  40890,
+                  22169
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  40456,
+                  21882
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  40901,
+                  21889
+                ]
+              },
+              {
+                "tap": 1,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  35879,
+                  34495
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  35813,
+                  34250
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  36019,
+                  34210
+                ]
+              },
+              {
+                "tap": 2,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  24530,
+                  40667
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  24324,
+                  40420
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  24184,
+                  40402
+                ]
+              },
+              {
+                "tap": 10,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  32826,
+                  37331
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  32815,
+                  37209
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  32710,
+                  37196
+                ]
+              },
+              {
+                "tap": 11,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  19988,
+                  40676
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  20005,
+                  40722
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  20247,
+                  40337
+                ]
+              },
+              {
+                "tap": 12,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  7870,
+                  35012
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  7941,
+                  34459
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  7904,
+                  34269
+                ]
+              }
+            ]
+          },
+          "sharp_mark_once": {
+            "first_resolved_local_tap": 11,
+            "records": [
+              {
+                "tap": 0,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  40890,
+                  22169
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  40780,
+                  21718
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  40685,
+                  21730
+                ]
+              },
+              {
+                "tap": 1,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  35879,
+                  34495
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  36268,
+                  34345
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  36081,
+                  34364
+                ]
+              },
+              {
+                "tap": 2,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  24530,
+                  40667
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  24405,
+                  40910
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  24167,
+                  40451
+                ]
+              },
+              {
+                "tap": 10,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  32826,
+                  37331
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  32746,
+                  37023
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  32839,
+                  37474
+                ]
+              },
+              {
+                "tap": 11,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  19988,
+                  40676
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  19735,
+                  40696
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  7905,
+                  34701
+                ]
+              },
+              {
+                "tap": 12,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  7870,
+                  35012
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  7916,
+                  34380
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  2887,
+                  22038
+                ]
+              }
+            ]
+          },
+          "sharp_mark_retained": {
+            "first_resolved_local_tap": 11,
+            "records": [
+              {
+                "tap": 0,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  40890,
+                  22169
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  40609,
+                  21768
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  40859,
+                  21853
+                ]
+              },
+              {
+                "tap": 1,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  35879,
+                  34495
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  36173,
+                  34406
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  36181,
+                  34465
+                ]
+              },
+              {
+                "tap": 2,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  24530,
+                  40667
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  24049,
+                  40368
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  24220,
+                  40802
+                ]
+              },
+              {
+                "tap": 10,
+                "conditional_sensor_pulses": 0,
+                "reference_hand_clicks": [
+                  32826,
+                  37331
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  32741,
+                  37251
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  32868,
+                  37448
+                ]
+              },
+              {
+                "tap": 11,
+                "conditional_sensor_pulses": 1,
+                "reference_hand_clicks": [
+                  19988,
+                  40676
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  20013,
+                  40770
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  7927,
+                  34520
+                ]
+              },
+              {
+                "tap": 12,
+                "conditional_sensor_pulses": 2,
+                "reference_hand_clicks": [
+                  7870,
+                  35012
+                ],
+                "neutral_or_unmarked_sensor_clicks": [
+                  7953,
+                  34256
+                ],
+                "charged_or_marked_sensor_clicks": [
+                  7379,
+                  9650
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "source_blind_comparisons": {
+      "excluded_origins_or_contact_endpoints": [
+        25,
+        66
+      ],
+      "fresh_mutual_contact_perspectives": 200,
+      "changed_contacts_in_charge_switch": 0,
+      "changed_contacts_in_sharp_swap": 8,
+      "changed_sharp_swap_witnesses": [
+        {
+          "observer": 1,
+          "peer": 18,
+          "accepted_local_contact": 2,
+          "enrolled_hops_to_nearest_seed": 1,
+          "original_home_peer_decision": [
+            2,
+            1,
+            0
+          ],
+          "sharp_swap_home_peer_decision": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "observer": 1,
+          "peer": 3,
+          "accepted_local_contact": 3,
+          "enrolled_hops_to_nearest_seed": 1,
+          "original_home_peer_decision": [
+            2,
+            0,
+            1
+          ],
+          "sharp_swap_home_peer_decision": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "observer": 3,
+          "peer": 1,
+          "accepted_local_contact": 2,
+          "enrolled_hops_to_nearest_seed": 2,
+          "original_home_peer_decision": [
+            0,
+            2,
+            1
+          ],
+          "sharp_swap_home_peer_decision": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "observer": 18,
+          "peer": 28,
+          "accepted_local_contact": 1,
+          "enrolled_hops_to_nearest_seed": 2,
+          "original_home_peer_decision": [
+            1,
+            0,
+            0
+          ],
+          "sharp_swap_home_peer_decision": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "observer": 18,
+          "peer": 1,
+          "accepted_local_contact": 2,
+          "enrolled_hops_to_nearest_seed": 2,
+          "original_home_peer_decision": [
+            1,
+            2,
+            0
+          ],
+          "sharp_swap_home_peer_decision": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "observer": 28,
+          "peer": 18,
+          "accepted_local_contact": 2,
+          "enrolled_hops_to_nearest_seed": 1,
+          "original_home_peer_decision": [
+            0,
+            1,
+            0
+          ],
+          "sharp_swap_home_peer_decision": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "observer": 28,
+          "peer": 31,
+          "accepted_local_contact": 3,
+          "enrolled_hops_to_nearest_seed": 1,
+          "original_home_peer_decision": [
+            0,
+            1,
+            0
+          ],
+          "sharp_swap_home_peer_decision": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "observer": 31,
+          "peer": 28,
+          "accepted_local_contact": 1,
+          "enrolled_hops_to_nearest_seed": 2,
+          "original_home_peer_decision": [
+            1,
+            0,
+            0
+          ],
+          "sharp_swap_home_peer_decision": [
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "by_enrolled_hops_to_nearest_seed": {
+        "3": {
+          "mutual_contacts": 18,
+          "charge_arm_changes": 0,
+          "sharp_arm_changes": 0
+        },
+        "1": {
+          "mutual_contacts": 7,
+          "charge_arm_changes": 0,
+          "sharp_arm_changes": 4
+        },
+        "2": {
+          "mutual_contacts": 15,
+          "charge_arm_changes": 0,
+          "sharp_arm_changes": 4
+        },
+        "4": {
+          "mutual_contacts": 27,
+          "charge_arm_changes": 0,
+          "sharp_arm_changes": 0
+        },
+        "6": {
+          "mutual_contacts": 30,
+          "charge_arm_changes": 0,
+          "sharp_arm_changes": 0
+        },
+        "5": {
+          "mutual_contacts": 27,
+          "charge_arm_changes": 0,
+          "sharp_arm_changes": 0
+        },
+        "7": {
+          "mutual_contacts": 31,
+          "charge_arm_changes": 0,
+          "sharp_arm_changes": 0
+        },
+        "8": {
+          "mutual_contacts": 24,
+          "charge_arm_changes": 0,
+          "sharp_arm_changes": 0
+        },
+        "10": {
+          "mutual_contacts": 7,
+          "charge_arm_changes": 0,
+          "sharp_arm_changes": 0
+        },
+        "9": {
+          "mutual_contacts": 14,
+          "charge_arm_changes": 0,
+          "sharp_arm_changes": 0
+        }
+      },
+      "late_journal": {
+        "nonseed_origin_receipts": 6240,
+        "receiver_versions_with_new_nonseed_origins": 975,
+        "changed_nonseed_origin_receipts_in_sharp_swap": 0
+      }
+    }
+  },
+  "material": {
+    "whole_sphere_native_controls": {
+      "level2": {
+        "owners": 320,
+        "native_paired_full_runs": 446,
+        "terminal_and_all_enrolled_receipt_mismatches": 0,
+        "seed": 2026120113,
+        "corrected_weak_Z_receive_comparisons": {
+          "retained_bookings": 0,
+          "changed_sign_at_retained_booking": 0,
+          "added_bookings": 12,
+          "removed_bookings": 0
+        },
+        "baseline_row_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c"
+      },
+      "level3": {
+        "owners": 1280,
+        "native_paired_full_runs": 1838,
+        "terminal_and_all_enrolled_receipt_mismatches": 0,
+        "seed": 2026120113,
+        "corrected_weak_Z_receive_comparisons": {
+          "retained_bookings": 11024,
+          "changed_sign_at_retained_booking": 0,
+          "added_bookings": 50,
+          "removed_bookings": 4
+        },
+        "baseline_row_sha256": "a8d66b5509aad0e4a7c13687e571b03bab735aa00f200daa296871ca9ee0ff74"
+      }
+    },
+    "level13": {
+      "center_native_key_offset": 0,
+      "source_disk_gateway_radius": 64,
+      "sites_in_source_disk": 5249,
+      "initial_single_sources": 3730,
+      "-1": {
+        "transfers_histogram": {
+          "0": 2626,
+          "1": 975,
+          "2": 116,
+          "3": 12,
+          "4": 1
+        },
+        "final_enrolled_distance_histogram": {
+          "0": 2626,
+          "1": 975,
+          "2": 116,
+          "3": 12,
+          "4": 1
+        },
+        "arrived_and_remeasured_at_later_contact": {
+          "1": 609,
+          "2": 72,
+          "3": 6,
+          "4": 1
+        },
+        "dilute_transfers_histogram": {
+          "0": 3730
+        },
+        "longest_distance_witness": {
+          "source": 67108984,
+          "final_enrolled_distance": 4,
+          "holder_sequence": [
+            67108984,
+            67108964,
+            67108967,
+            67108966,
+            67108972
+          ],
+          "local_comparisons": [
+            [
+              9,
+              67108984,
+              67108987,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              10,
+              67108984,
+              67108964,
+              2,
+              1,
+              2,
+              0,
+              1,
+              2,
+              1,
+              1
+            ],
+            [
+              23,
+              67108964,
+              67108967,
+              1,
+              2,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              24,
+              67108967,
+              67108966,
+              1,
+              1,
+              2,
+              0,
+              1,
+              2,
+              1,
+              1
+            ],
+            [
+              33,
+              67108966,
+              67108972,
+              2,
+              2,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              35,
+              67108972,
+              67108961,
+              2,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "1": {
+        "transfers_histogram": {
+          "0": 2570,
+          "1": 1017,
+          "2": 127,
+          "3": 14,
+          "4": 2
+        },
+        "final_enrolled_distance_histogram": {
+          "0": 2570,
+          "1": 1017,
+          "2": 128,
+          "3": 14,
+          "4": 1
+        },
+        "arrived_and_remeasured_at_later_contact": {
+          "1": 611,
+          "2": 75,
+          "3": 9,
+          "4": 1
+        },
+        "dilute_transfers_histogram": {
+          "0": 3730
+        },
+        "longest_distance_witness": {
+          "source": 268435632,
+          "final_enrolled_distance": 4,
+          "holder_sequence": [
+            268435632,
+            268435608,
+            100,
+            103,
+            101
+          ],
+          "local_comparisons": [
+            [
+              1,
+              268435632,
+              268435635,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1
+            ],
+            [
+              5,
+              268435632,
+              268435588,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1
+            ],
+            [
+              13,
+              268435632,
+              268435608,
+              0,
+              1,
+              0,
+              2,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              29,
+              268435608,
+              100,
+              0,
+              0,
+              2,
+              1,
+              1,
+              1,
+              1,
+              2
+            ],
+            [
+              30,
+              100,
+              103,
+              1,
+              1,
+              0,
+              2,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              32,
+              103,
+              102,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              34,
+              103,
+              101,
+              0,
+              0,
+              2,
+              1,
+              1,
+              1,
+              1,
+              2
+            ],
+            [
+              35,
+              101,
+              122,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "level202": {
+      "center_native_key_offset": 1597151118,
+      "source_disk_gateway_radius": 64,
+      "sites_in_source_disk": 6241,
+      "initial_single_sources": 4509,
+      "-1": {
+        "transfers_histogram": {
+          "0": 3146,
+          "1": 1211,
+          "2": 140,
+          "3": 11,
+          "4": 1
+        },
+        "final_enrolled_distance_histogram": {
+          "0": 3146,
+          "1": 1211,
+          "2": 140,
+          "3": 11,
+          "4": 1
+        },
+        "arrived_and_remeasured_at_later_contact": {
+          "1": 742,
+          "2": 70,
+          "3": 3,
+          "4": 1
+        },
+        "dilute_transfers_histogram": {
+          "0": 4509
+        },
+        "longest_distance_witness": {
+          "source": 1597171854,
+          "final_enrolled_distance": 4,
+          "holder_sequence": [
+            1597171854,
+            1597171849,
+            1597171851,
+            1597171848,
+            1597172612
+          ],
+          "local_comparisons": [
+            [
+              4,
+              1597171854,
+              1597171842,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              8,
+              1597171854,
+              1597171849,
+              2,
+              1,
+              2,
+              0,
+              1,
+              2,
+              1,
+              1
+            ],
+            [
+              16,
+              1597171849,
+              1597171851,
+              1,
+              2,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              21,
+              1597171851,
+              1597171848,
+              2,
+              1,
+              2,
+              0,
+              1,
+              2,
+              1,
+              1
+            ],
+            [
+              22,
+              1597171848,
+              1597172612,
+              0,
+              2,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              25,
+              1597172612,
+              1597172615,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "1": {
+        "transfers_histogram": {
+          "0": 3190,
+          "1": 1163,
+          "2": 139,
+          "3": 16,
+          "4": 1
+        },
+        "final_enrolled_distance_histogram": {
+          "0": 3190,
+          "1": 1163,
+          "2": 140,
+          "3": 16
+        },
+        "arrived_and_remeasured_at_later_contact": {
+          "1": 721,
+          "2": 84,
+          "3": 6
+        },
+        "dilute_transfers_histogram": {
+          "0": 4509
+        },
+        "longest_distance_witness": {
+          "source": 1597150986,
+          "final_enrolled_distance": 3,
+          "holder_sequence": [
+            1597150986,
+            1597150987,
+            1597150984,
+            1597150276
+          ],
+          "local_comparisons": [
+            [
+              1,
+              1597150986,
+              1597150987,
+              1,
+              1,
+              0,
+              2,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              10,
+              1597150987,
+              1597150985,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              11,
+              1597150987,
+              1597150984,
+              2,
+              0,
+              2,
+              1,
+              1,
+              1,
+              1,
+              2
+            ],
+            [
+              38,
+              1597150984,
+              1597150276,
+              0,
+              1,
+              0,
+              2,
+              1,
+              0,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "witness_comparison_columns": [
+      "order",
+      "holder_before",
+      "peer",
+      "slot",
+      "sham_pre_home",
+      "sham_pre_peer",
+      "intervention_pre_home",
+      "sham_post_home",
+      "sham_post_peer",
+      "intervention_post_home",
+      "intervention_post_peer"
+    ],
+    "level13_shard_sha256": {
+      "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+      "00256.jlh": "f8b6856efd283bd3a48fd2465d6781a50c440b18c90f58435801fa7d88cb02a9",
+      "00064.jlh": "2095e160e00014f8c98512c322d7cda1fdf1ddb31853023ec5846bcfe194ddb5",
+      "00192.jlh": "31bf0b3d07bcf9c3915c7d16ed3c7b0640659d29e0639d84a293b4d616e9e33c",
+      "00128.jlh": "5aa930aa79c8148596a853de7dd276baddd1893c490dbbc893617570feb4edea"
+    },
+    "level202_material_sha256": {
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b"
+    }
+  },
+  "work": {
+    "weight_unit": "half of early reference gap",
+    "level13": {
+      "radius": 64,
+      "owners": 5249,
+      "native_direct_seams": 6782,
+      "terminal_native_direct_contrasts": 0,
+      "early_native_strict_repairs": 223,
+      "early_bond_work_gap_units_if_instrumented": {
+        "0.5": 173,
+        "1.0": 47,
+        "1.5": 3
+      },
+      "early_trials": {
+        "held_out": {
+          "local_dependency_rank": 1,
+          "vacancy_double": [
+            613,
+            634
+          ],
+          "site": {
+            "weight_half_units": [
+              2,
+              4
+            ],
+            "net_gap_units": 1.0,
+            "final_loads": [
+              1,
+              1
+            ],
+            "secondary_load_excited": 1,
+            "weight_after_secondary_half_units": 2
+          },
+          "bond": {
+            "weight_half_units": [
+              2,
+              3
+            ],
+            "net_gap_units": 0.5,
+            "final_loads": [
+              1,
+              1
+            ],
+            "secondary_load_excited": 0,
+            "weight_after_secondary_half_units": 3
+          }
+        },
+        "reference": {
+          "local_dependency_rank": 33,
+          "vacancy_double": [
+            11,
+            10
+          ],
+          "site": {
+            "weight_half_units": [
+              2,
+              4
+            ],
+            "net_gap_units": 1.0,
+            "final_loads": [
+              1,
+              1
+            ],
+            "secondary_load_excited": 1,
+            "weight_after_secondary_half_units": 2
+          },
+          "bond": {
+            "weight_half_units": [
+              2,
+              4
+            ],
+            "net_gap_units": 1.0,
+            "final_loads": [
+              1,
+              1
+            ],
+            "secondary_load_excited": 1,
+            "weight_after_secondary_half_units": 2
+          }
+        }
+      },
+      "calibration_identity": {
+        "coordinates": [
+          "vacancies_and_doubles_removed",
+          "complementary_enrolled_bonds_removed"
+        ],
+        "reference": [
+          2,
+          2
+        ],
+        "held_out_direct_repair": [
+          2,
+          1
+        ],
+        "terminal_routed_repair": [
+          2,
+          0
+        ],
+        "identity": "terminal = 2 * held_out_direct_repair - reference"
+      },
+      "terminal_witness_vacancy_middle_double": [
+        13,
+        10,
+        57
+      ],
+      "middle_observer_accepted_contacts_rank_peer_own_peer_strict": [
+        [
+          33,
+          11,
+          2,
+          0,
+          1
+        ],
+        [
+          34,
+          57,
+          1,
+          2,
+          0
+        ],
+        [
+          35,
+          13,
+          1,
+          0,
+          0
+        ]
+      ],
+      "terminal_trials": {
+        "site": {
+          "weight_half_units": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 2
+        },
+        "bond": {
+          "weight_half_units": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            1,
+            1,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 2
+        }
+      },
+      "sham_no_strokes": {
+        "site": {
+          "weight_half_units": [
+            2
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1,
+            2
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 2
+        },
+        "bond": {
+          "weight_half_units": [
+            2
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1,
+            2
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 2
+        }
+      },
+      "terminal_without_preloaded_weight": {
+        "site": {
+          "weight_half_units": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 0
+        },
+        "bond": {
+          "weight_half_units": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1,
+            2
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 0
+        }
+      },
+      "individual_terminal_paths": 237,
+      "terminal_gain_histograms": {
+        "site": {
+          "1.0": 237
+        },
+        "bond": {
+          "0.0": 237
+        }
+      },
+      "max_simultaneous_disjoint_recorded_triples": 166,
+      "elementary_involution_energy_and_load_checks": 1134
+    },
+    "level202": {
+      "radius": 64,
+      "owners": 6241,
+      "native_direct_seams": 8067,
+      "terminal_native_direct_contrasts": 0,
+      "early_native_strict_repairs": 249,
+      "early_bond_work_gap_units_if_instrumented": {
+        "0.5": 189,
+        "1.0": 53,
+        "1.5": 7
+      },
+      "early_trials": {
+        "reference": {
+          "local_dependency_rank": 1,
+          "vacancy_double": [
+            1597149967,
+            1597149965
+          ],
+          "site": {
+            "weight_half_units": [
+              2,
+              4
+            ],
+            "net_gap_units": 1.0,
+            "final_loads": [
+              1,
+              1
+            ],
+            "secondary_load_excited": 1,
+            "weight_after_secondary_half_units": 2
+          },
+          "bond": {
+            "weight_half_units": [
+              2,
+              4
+            ],
+            "net_gap_units": 1.0,
+            "final_loads": [
+              1,
+              1
+            ],
+            "secondary_load_excited": 1,
+            "weight_after_secondary_half_units": 2
+          }
+        },
+        "held_out": {
+          "local_dependency_rank": 1,
+          "vacancy_double": [
+            1597150456,
+            1597150408
+          ],
+          "site": {
+            "weight_half_units": [
+              2,
+              4
+            ],
+            "net_gap_units": 1.0,
+            "final_loads": [
+              1,
+              1
+            ],
+            "secondary_load_excited": 1,
+            "weight_after_secondary_half_units": 2
+          },
+          "bond": {
+            "weight_half_units": [
+              2,
+              3
+            ],
+            "net_gap_units": 0.5,
+            "final_loads": [
+              1,
+              1
+            ],
+            "secondary_load_excited": 0,
+            "weight_after_secondary_half_units": 3
+          }
+        }
+      },
+      "calibration_identity": {
+        "coordinates": [
+          "vacancies_and_doubles_removed",
+          "complementary_enrolled_bonds_removed"
+        ],
+        "reference": [
+          2,
+          2
+        ],
+        "held_out_direct_repair": [
+          2,
+          1
+        ],
+        "terminal_routed_repair": [
+          2,
+          0
+        ],
+        "identity": "terminal = 2 * held_out_direct_repair - reference"
+      },
+      "terminal_witness_vacancy_middle_double": [
+        1597149488,
+        1597149464,
+        1597152292
+      ],
+      "middle_observer_accepted_contacts_rank_peer_own_peer_strict": [
+        [
+          38,
+          1597149467,
+          1,
+          2,
+          0
+        ],
+        [
+          39,
+          1597149488,
+          1,
+          0,
+          0
+        ],
+        [
+          40,
+          1597152292,
+          1,
+          2,
+          0
+        ]
+      ],
+      "terminal_trials": {
+        "site": {
+          "weight_half_units": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 2
+        },
+        "bond": {
+          "weight_half_units": [
+            2,
+            0,
+            2,
+            2
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            1,
+            1,
+            1
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 2
+        }
+      },
+      "sham_no_strokes": {
+        "site": {
+          "weight_half_units": [
+            2
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1,
+            2
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 2
+        },
+        "bond": {
+          "weight_half_units": [
+            2
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1,
+            2
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 2
+        }
+      },
+      "terminal_without_preloaded_weight": {
+        "site": {
+          "weight_half_units": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "net_gap_units": 1.0,
+          "final_loads": [
+            1,
+            1,
+            1
+          ],
+          "secondary_load_excited": 1,
+          "weight_after_secondary_half_units": 0
+        },
+        "bond": {
+          "weight_half_units": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "net_gap_units": 0.0,
+          "final_loads": [
+            0,
+            1,
+            2
+          ],
+          "secondary_load_excited": 0,
+          "weight_after_secondary_half_units": 0
+        }
+      },
+      "individual_terminal_paths": 277,
+      "terminal_gain_histograms": {
+        "site": {
+          "1.0": 277
+        },
+        "bond": {
+          "0.0": 277
+        }
+      },
+      "max_simultaneous_disjoint_recorded_triples": 198,
+      "elementary_involution_energy_and_load_checks": 1134
+    },
+    "level13_shard_sha256": {
+      "00000.jlh": "048adb5f55adbb752bdb071f3d2ee2af274a5a1facf7c0c92eff24b631fb047d",
+      "00256.jlh": "f8b6856efd283bd3a48fd2465d6781a50c440b18c90f58435801fa7d88cb02a9",
+      "00064.jlh": "2095e160e00014f8c98512c322d7cda1fdf1ddb31853023ec5846bcfe194ddb5",
+      "00192.jlh": "31bf0b3d07bcf9c3915c7d16ed3c7b0640659d29e0639d84a293b4d616e9e33c",
+      "00128.jlh": "5aa930aa79c8148596a853de7dd276baddd1893c490dbbc893617570feb4edea"
+    },
+    "level202_material_sha256": {
+      "rows.u8": "94063356c603f8ada936597fc05a5af3f8cfc921a9e7220ada3c99a9752e4509",
+      "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+      "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+      "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997"
+    }
+  },
+  "charge_seed_replication": {
+    "level": 2,
+    "owners": 320,
+    "original_wiring_archive_sha256": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1",
+    "selection": "All eight preselected seeds, including any empty preparations. Every granted formed source with a distinct third receiver and a native weak-Z analyzer.",
+    "runs": [
+      {
+        "seed": 2026120201,
+        "native_preparation_sha256": "999e0ddf277b40cfffff454fd118af8955dc002c47aeaa05dcd255f53e3d3d19",
+        "eligible_source_count": 1,
+        "source_background_comparisons": 2,
+        "positive_direct_charge_readings": 2,
+        "distant_receiver_comparisons": 630,
+        "changed_distant_material_readings": 0,
+        "changed_complete_journals": 0,
+        "sources": [
+          {
+            "source": 86,
+            "receiver": 87,
+            "partner": 92,
+            "backgrounds": [
+              {
+                "medium": "archived_draw_rule",
+                "repair_formed_pairs": 18,
+                "direct_receiver_words_neutral_charged": [
+                  17,
+                  16
+                ],
+                "charge_control_passed": true,
+                "maximum_tested_enrolled_distance": 22,
+                "reachable_observers_beyond_one_hop": 315,
+                "distant_observers_with_changed_material_reading": 0,
+                "changed_material_owners": [
+                  86,
+                  87
+                ],
+                "changed_complete_journals": 0,
+                "sham_changed_material_owners": 0,
+                "sham_changed_complete_journals": 0
+              },
+              {
+                "medium": "one_formed_pair",
+                "repair_formed_pairs": 1,
+                "direct_receiver_words_neutral_charged": [
+                  17,
+                  16
+                ],
+                "charge_control_passed": true,
+                "maximum_tested_enrolled_distance": 22,
+                "reachable_observers_beyond_one_hop": 315,
+                "distant_observers_with_changed_material_reading": 0,
+                "changed_material_owners": [
+                  86,
+                  87
+                ],
+                "changed_complete_journals": 0,
+                "sham_changed_material_owners": 0,
+                "sham_changed_complete_journals": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 2026120202,
+        "native_preparation_sha256": "05cd88179485bc6abb530dad0908ecdedac5a000cb5219bae37eba6cd00d2652",
+        "eligible_source_count": 1,
+        "source_background_comparisons": 2,
+        "positive_direct_charge_readings": 2,
+        "distant_receiver_comparisons": 632,
+        "changed_distant_material_readings": 0,
+        "changed_complete_journals": 0,
+        "sources": [
+          {
+            "source": 182,
+            "receiver": 183,
+            "partner": 188,
+            "backgrounds": [
+              {
+                "medium": "archived_draw_rule",
+                "repair_formed_pairs": 19,
+                "direct_receiver_words_neutral_charged": [
+                  19,
+                  18
+                ],
+                "charge_control_passed": true,
+                "maximum_tested_enrolled_distance": 23,
+                "reachable_observers_beyond_one_hop": 316,
+                "distant_observers_with_changed_material_reading": 0,
+                "changed_material_owners": [
+                  182,
+                  183
+                ],
+                "changed_complete_journals": 0,
+                "sham_changed_material_owners": 0,
+                "sham_changed_complete_journals": 0
+              },
+              {
+                "medium": "one_formed_pair",
+                "repair_formed_pairs": 1,
+                "direct_receiver_words_neutral_charged": [
+                  19,
+                  18
+                ],
+                "charge_control_passed": true,
+                "maximum_tested_enrolled_distance": 23,
+                "reachable_observers_beyond_one_hop": 316,
+                "distant_observers_with_changed_material_reading": 0,
+                "changed_material_owners": [
+                  182,
+                  183
+                ],
+                "changed_complete_journals": 0,
+                "sham_changed_material_owners": 0,
+                "sham_changed_complete_journals": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 2026120203,
+        "native_preparation_sha256": "56f8fc4a7edc7a4a4d5f352304ae5310d88d303c9a904c5a4ef9facba379c047",
+        "eligible_source_count": 1,
+        "source_background_comparisons": 2,
+        "positive_direct_charge_readings": 2,
+        "distant_receiver_comparisons": 632,
+        "changed_distant_material_readings": 0,
+        "changed_complete_journals": 0,
+        "sources": [
+          {
+            "source": 37,
+            "receiver": 39,
+            "partner": 150,
+            "backgrounds": [
+              {
+                "medium": "archived_draw_rule",
+                "repair_formed_pairs": 9,
+                "direct_receiver_words_neutral_charged": [
+                  17,
+                  18
+                ],
+                "charge_control_passed": true,
+                "maximum_tested_enrolled_distance": 22,
+                "reachable_observers_beyond_one_hop": 316,
+                "distant_observers_with_changed_material_reading": 0,
+                "changed_material_owners": [
+                  37,
+                  39
+                ],
+                "changed_complete_journals": 0,
+                "sham_changed_material_owners": 0,
+                "sham_changed_complete_journals": 0
+              },
+              {
+                "medium": "one_formed_pair",
+                "repair_formed_pairs": 1,
+                "direct_receiver_words_neutral_charged": [
+                  17,
+                  18
+                ],
+                "charge_control_passed": true,
+                "maximum_tested_enrolled_distance": 22,
+                "reachable_observers_beyond_one_hop": 316,
+                "distant_observers_with_changed_material_reading": 0,
+                "changed_material_owners": [
+                  37,
+                  39
+                ],
+                "changed_complete_journals": 0,
+                "sham_changed_material_owners": 0,
+                "sham_changed_complete_journals": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 2026120204,
+        "native_preparation_sha256": "0566ffd7baaa3cefddcd3bff790948f55f3c51ffe1dbc182f7ac797817a11d86",
+        "eligible_source_count": 1,
+        "source_background_comparisons": 2,
+        "positive_direct_charge_readings": 2,
+        "distant_receiver_comparisons": 630,
+        "changed_distant_material_readings": 0,
+        "changed_complete_journals": 0,
+        "sources": [
+          {
+            "source": 136,
+            "receiver": 139,
+            "partner": 292,
+            "backgrounds": [
+              {
+                "medium": "archived_draw_rule",
+                "repair_formed_pairs": 9,
+                "direct_receiver_words_neutral_charged": [
+                  19,
+                  18
+                ],
+                "charge_control_passed": true,
+                "maximum_tested_enrolled_distance": 24,
+                "reachable_observers_beyond_one_hop": 315,
+                "distant_observers_with_changed_material_reading": 0,
+                "changed_material_owners": [
+                  136,
+                  139
+                ],
+                "changed_complete_journals": 0,
+                "sham_changed_material_owners": 0,
+                "sham_changed_complete_journals": 0
+              },
+              {
+                "medium": "one_formed_pair",
+                "repair_formed_pairs": 1,
+                "direct_receiver_words_neutral_charged": [
+                  19,
+                  18
+                ],
+                "charge_control_passed": true,
+                "maximum_tested_enrolled_distance": 24,
+                "reachable_observers_beyond_one_hop": 315,
+                "distant_observers_with_changed_material_reading": 0,
+                "changed_material_owners": [
+                  136,
+                  139
+                ],
+                "changed_complete_journals": 0,
+                "sham_changed_material_owners": 0,
+                "sham_changed_complete_journals": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 2026120205,
+        "native_preparation_sha256": "e13270b42a1563f26498f56bb62030e888b09c1f33714a73961f5c8db23d5623",
+        "eligible_source_count": 0,
+        "source_background_comparisons": 0,
+        "positive_direct_charge_readings": 0,
+        "distant_receiver_comparisons": 0,
+        "changed_distant_material_readings": 0,
+        "changed_complete_journals": 0,
+        "sources": []
+      },
+      {
+        "seed": 2026120206,
+        "native_preparation_sha256": "f8d8071d8af90676b3ba26b00c0cddc666701a6b13989600f14a25babb7dab5f",
+        "eligible_source_count": 0,
+        "source_background_comparisons": 0,
+        "positive_direct_charge_readings": 0,
+        "distant_receiver_comparisons": 0,
+        "changed_distant_material_readings": 0,
+        "changed_complete_journals": 0,
+        "sources": []
+      },
+      {
+        "seed": 2026120207,
+        "native_preparation_sha256": "02bfd8cb1f1dd4df2fa2f68f358093d8477691dfc4bf888a9f50e7d18da61964",
+        "eligible_source_count": 0,
+        "source_background_comparisons": 0,
+        "positive_direct_charge_readings": 0,
+        "distant_receiver_comparisons": 0,
+        "changed_distant_material_readings": 0,
+        "changed_complete_journals": 0,
+        "sources": []
+      },
+      {
+        "seed": 2026120208,
+        "native_preparation_sha256": "73a204fbe3954abb4318e0926847bea09b6d5c3dbe3561b5a67451e5f924cd44",
+        "eligible_source_count": 1,
+        "source_background_comparisons": 2,
+        "positive_direct_charge_readings": 2,
+        "distant_receiver_comparisons": 632,
+        "changed_distant_material_readings": 0,
+        "changed_complete_journals": 0,
+        "sources": [
+          {
+            "source": 130,
+            "receiver": 131,
+            "partner": 281,
+            "backgrounds": [
+              {
+                "medium": "archived_draw_rule",
+                "repair_formed_pairs": 13,
+                "direct_receiver_words_neutral_charged": [
+                  19,
+                  18
+                ],
+                "charge_control_passed": true,
+                "maximum_tested_enrolled_distance": 23,
+                "reachable_observers_beyond_one_hop": 316,
+                "distant_observers_with_changed_material_reading": 0,
+                "changed_material_owners": [
+                  130,
+                  131
+                ],
+                "changed_complete_journals": 0,
+                "sham_changed_material_owners": 0,
+                "sham_changed_complete_journals": 0
+              },
+              {
+                "medium": "one_formed_pair",
+                "repair_formed_pairs": 1,
+                "direct_receiver_words_neutral_charged": [
+                  19,
+                  18
+                ],
+                "charge_control_passed": true,
+                "maximum_tested_enrolled_distance": 23,
+                "reachable_observers_beyond_one_hop": 316,
+                "distant_observers_with_changed_material_reading": 0,
+                "changed_material_owners": [
+                  130,
+                  131
+                ],
+                "changed_complete_journals": 0,
+                "sham_changed_material_owners": 0,
+                "sham_changed_complete_journals": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
