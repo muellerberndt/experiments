@@ -44,7 +44,7 @@
       <p class="row-status">OpenWave row 28 · <strong>Open</strong></p>
       <h2 id="question">What can seven signals tell us?</h2>
       <p>Row 28 asks whether the dynamics produces a cosmological constant that explains accelerated expansion. OPH connects that constant to the area of a cosmological horizon, the boundary beyond which signals can never reach an observer.</p>
-      <p>On the Level 202 slice, a neighbour acted as a beacon. The central observer could identify each of its seven messages and compare the spacing between them. Measuring the area of a sphere around that observer takes another kind of reading.</p>
+      <p>On the Level 202 slice, a neighbour acted as a beacon. The central observer identified seven messages and compared their spacing. Could those readings distinguish a universe with a cosmological horizon from one without it? We replayed the observations in three geometries to find out.</p>
     </div>
     <figure class="globe-figure">
       <div class="figure-heading"><span>One beacon, two neighbours</span><span>Level 202 slice</span></div>
@@ -90,6 +90,27 @@
       </tbody>
     </table>
   </section>
+  <section class="overview-section readout-grid" id="clock-calibration" aria-labelledby="calibration-question">
+    <div class="section-copy">
+      <h2 id="calibration-question">Did the new clock calibration solve it?</h2>
+      <p>All 32 tested Level 202 detector counts fell within the bounds predicted by the Level 10 clock calibration. Changing the clock rate by 0.1% in either direction spoiled that agreement. This gives observers a common unit for the operations that were timed. <a href="data/reciprocal-seam-v3/frequency-transfer.json">Clock measurements</a></p>
+      <p>Now imagine converting both beacon periods from seconds to milliseconds. Each number gets a thousand times bigger. Their ratio stays exactly the same. Assigning a Planck time to each pulse likewise leaves the seven-message result compatible with clocks that run equally fast.</p>
+      <p>On the Level 202 patch, a flat spacetime and two example geometries with a horizon reproduced all 344 of observer 0’s original readings through version 16. They also gave the same 84 direct and 46 transverse returns in the added relay. Every message was ready by the time its recipient next checked. The seven-message period ratio is compatible with all three examples, even if both beacon clocks measure proper time. <a href="data/reciprocal-seam-v3/row-28-clock-curvature.json">Three-geometry replay</a></p>
+    </div>
+    <div>
+      <table class="tag-table">
+        <caption>One measurement that would tell the examples apart</caption>
+        <thead><tr><th scope="col">Example geometry</th><th scope="col">Predicted area ratio*</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Flat space, Λ = 0</th><td>4.000</td></tr>
+          <tr><th scope="row">De Sitter, horizon radius 2</th><td>2.716</td></tr>
+          <tr><th scope="row">De Sitter, horizon radius 4</th><td>3.560</td></tr>
+        </tbody>
+      </table>
+      <p>*Send a flash in all directions and allow time for a reply. The places light could visit and return from form a region called a causal diamond. Measure the area of its widest round cross section. Then double the time on the same central clock and measure the new area. The ratio in the table is the second area divided by the first.</p>
+      <p>The example durations are two and four time units. One unit of length is the distance light covers in one such time unit. The ratio needs no conversion to metres. The observers would have to survey both areas independently. Counting received messages measures something else.</p>
+    </div>
+  </section>
   <section class="overview-section" aria-labelledby="area">
     <div class="section-copy repair-intro">
       <h2 id="area">Where the horizon measurement stands</h2>
@@ -97,10 +118,11 @@
       <p>Picture a spherical shell around the receiver with the beacon on its surface. In a static de Sitter patch, a model for an observer in a universe dominated by a positive cosmological constant, a stationary beacon’s clock runs slower farther from the centre. If observers measure that slowing on calibrated clocks and independently measure the proper area of the shell, the theorem gives the horizon area.</p>
       <p class="count-formula"><strong>Horizon area = shell area / (1 − <i>q</i><sup>2</sup>)</strong><span><i>q</i> is the beacon’s proper period divided by the receiver’s proper period for the same signals.</span></p>
       <p>For this beacon the clock interval includes <i>q</i> = 1, so the formula gives no finite upper bound. Of the <strong>84</strong> stations that returned echoes in the short area survey, <strong>zero</strong> booked clock links joined two stations on the same shell. A calibrated arc length between two beacons at a known angle on a round shell would give the missing area.</p>
-      <p>Once the full screen is identified with the observer’s de Sitter horizon of area <i>A</i>, OPH gives <strong>Λ = 12π/<i>A</i></strong>. On the expanding vacuum Einstein solution, that positive Λ implies accelerated expansion. The Level 202 measurements establish repeated signal reception. The physical horizon identification remains open.</p>
+      <p>Once the full screen is identified with the observer’s de Sitter horizon of area <i>A</i>, OPH gives <strong>Λ = 12π/<i>A</i></strong>. The calibrated Level 202 screen would give <strong>1.07082 × 10<sup>−52</sup> m<sup>−2</sup></strong>. On the expanding flat vacuum Einstein solution this gives <i>H</i><sub>Λ</sub> = 55.27 km/s/Mpc and positive relative acceleration. The direct test is to compare the independently inferred horizon area with the predicted area of the whole screen. A disagreement outside the uncertainties would reject that identification. <a href="data/reciprocal-seam-v3-row28.json">Conditional prediction and astronomical comparison</a></p>
     </div>
     <nav class="sources source-list" aria-label="Evidence and further reading">
       <a href="data/reciprocal-seam-v3-row28-beacon-replay.zip" download>Download records and replay (ZIP)</a>
+      <a href="data/reciprocal-seam-v3/row-28-clock-curvature-replay.zip" download>Replay the three geometries offline (ZIP)</a>
       <a href="lss202-data.html#reciprocal-seam-v3-level202">Level 202 simulation downloads</a>
       <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L99">Machine-checked shell-area proof</a>
       <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L475">Horizon and acceleration theorem</a>
