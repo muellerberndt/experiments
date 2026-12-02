@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Holography · Observer Patch Holography experiments</title>
-  <meta name="description" content="Follow one observer’s journal from the first report across a seam to an experiment that measures how far away a source is.">
+  <meta name="description" content="Follow a report across the spherical screen. See how an observer can reconstruct direction and depth, read a local clock and give distances units of metres.">
   <link rel="canonical" href="https://floatingpragma.ai/experiments/reciprocal-seam-holography.html">
   <link rel="stylesheet" href="atlas-theme.css">
   <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
@@ -27,7 +27,7 @@
       <h2 id="journal-title">You are observer 7</h2>
       <p>You occupy one triangular cell on a sphere. All you have to go on is your journal. <strong>Observation comes first.</strong> A physical fact in OPH is something observers can measure, compare and record by shared agreement. A picture of space earns its keep when it predicts what someone else will measure.</p>
       <p>Your journal begins with your own reading. Across a shared edge, called a <strong>seam</strong>, you and a neighbour can compare records. Each update keeps what you had and adds reports from your neighbours’ previous entries. First you hear from cell 5. At the next update, cell 5 can also give you cell 2’s report.</p>
-      <p>When the comparisons finish, the whole sequence is there. The order in which you read your entries gives you a history. To tell how much time passed between two events, you also need readings of your own clock.</p>
+      <p>When the comparisons finish, your journal already holds the sequence you will experience. An entry tells you what you learned next. Readings of your own clock can tell you how much time passed. Each observer can read its history this way without a clock shared by the whole sphere. <a href="#calibration">How long is a clock pulse in seconds?</a></p>
     </div>
     <figure class="diagram-box shell-figure">
       <div class="figure-heading"><span>Which reports have arrived?</span><span>80-cell sphere</span></div>
@@ -46,7 +46,8 @@
   <section class="overview-section split-section" aria-labelledby="light-title">
     <div class="section-copy">
       <h2 id="light-title">Why do shells appear?</h2>
-      <p>It takes one journal update for a report to cross one enrolled seam. A report that first reaches you at update two therefore started two seams away by the shortest active route. All reports that first arrive together form a <strong>shell</strong>. Your collection grows outward even when every cell stays wired exactly as it was.</p>
+      <p>Imagine drawing a map of a small patch of the screen. Two coordinates locate a cell on its surface. Add a time coordinate to describe which recorded events could influence later ones and you have a <strong>2+1D description</strong>. In the Level 202 slice, a flat chart of this kind reproduced every causal comparison among 19 events in observer 0’s history. Those same comparisons also fit several 3D spatial arrangements. <a href="data/reciprocal-seam-v3/order-geometry.json">All 171 event pairs</a></p>
+      <p>A report that first reaches you at journal version two started two enrolled seams away by the shortest route. All reports first received at the same version form a <strong>shell</strong> around you. Successive shells give you news from farther across the screen. They count handoffs. Measuring the physical radius of something in your sky takes another reading.</p>
       <p>Now picture two flashes arriving together from straight ahead. In a flat world where light travels freely, the flash emitted three seconds ago came from three light-seconds away. The one emitted a second ago came from one light-second away. At a single instant of reception, you can receive light from several depths in one direction.</p>
       <p>Look in every direction and each possible travel time gives a sphere around you. Together these emission events form your <strong>past light cone</strong>. The next reading of your clock gives you a different cone. This example uses a calibrated clock and known emission times. The simulation’s journal versions count comparisons.</p>
     </div>
@@ -60,7 +61,7 @@
   <section class="overview-section split-section" aria-labelledby="range-title">
     <div class="section-copy">
       <h2 id="range-title">What reading can tell you how far?</h2>
-      <p>On the 80-cell sphere, cell 5 issued a report. Observer 7 received it after one seam crossing and observer 64 after seven. The researchers reversed a pulse at cell 5 and repeated the measurement. The two pulses gave click rates about 25 percentage points apart at observer 7. At 64 the report arrived, but its detector record was identical for both pulses.</p>
+      <p>Cell 5’s report reached observer 7 after one seam crossing and observer 64 after seven. Switching on a pulse at 5 raised the nearby detector’s click rate by 12 percentage points. At 64 the entire journal and detector record were identical whether the pulse was on or parked. Version seven tells us when 64 learned the original reading. A photon flight time would require detecting the pulse itself. <a href="data/reciprocal-seam-v3/crossed-release.json">Pulse test</a></p>
       <p>They tried a separate experiment on the same route. They added a guide that carries waves, like a string held at both ends. A pulse excites several wave patterns at once. Moving its source changes the proportions of those patterns. Making the pulse brighter scales them together.</p>
       <p>Each receiver measured two patterns, keeping track of which way the wave swung. Divide the second reading by the first. On this guide the ratio falls steadily from +2 near one end, through zero at the middle, to −2 near the other end. Each value picks out one position, even if the pulse brightness is unknown. The two readings also predicted a <strong>third pattern</strong>, which both receivers checked on fresh pulses.</p>
     </div>
@@ -72,10 +73,18 @@
   </section>
 
   <section class="overview-section" aria-labelledby="volume-title">
-    <div class="section-copy conclusion">
-      <h2 id="volume-title">Where could the third dimension come from?</h2>
-      <p>Point at a light. You need two angles to say where to look, left or right and up or down. You can point equally well at a nearby lamp and a distant star directly behind it. <strong>Distance is the third number.</strong> Direction and distance together place the source relative to you. Another observer has its own centre and can assign the very same event different coordinates.</p>
-      <p>That is the holographic proposal here. A two-dimensional screen holds the observers’ histories. If the readings in one history determine directions and distances, the observer can describe what it experiences as a three-dimensional world changing with its clock. The guide demonstrates one measured distance along one route. To establish the full picture for ordinary Reciprocal Seam, its own detector records would have to distinguish several distances along measured directions and predict what another observer records.</p>
+    <div class="split-section">
+      <div class="section-copy">
+        <h2 id="volume-title">How does your sky acquire depth?</h2>
+        <p>Imagine a nearby lamp lined up with a distant star. Both have the same address on your sky. Two angles tell you where to look. <strong>Range tells you how far along that line of sight to go.</strong> It is the third spatial coordinate. The angles belong to your sky. The cells that supplied the readings have their own addresses on the screen.</p>
+        <p>Put sources of equal range on a sphere centred on you. Stack those spheres from near to far and you have a three-dimensional description of your surroundings. At the next reading of your clock, new observations constrain the next scene. Another observer builds its view around its own centre. The two descriptions must agree on events the observers can compare.</p>
+        <p>The added guide shows how a pair of readings can determine depth along one route. The test for the full holographic picture is whether ordinary v3 histories supply bearings and ranges in several directions and predict a second observer’s readings. Growing shells of received reports alone leave those distances open.</p>
+      </div>
+      <figure class="diagram-box">
+        <div class="figure-heading"><span>One direction, two depths</span><span>Observer’s view</span></div>
+        <img src="data/reciprocal-seam-v3/holography-depth-shells.png" width="520" height="318" loading="lazy" alt="Two concentric spherical shells surround you. A single line of sight crosses the inner shell at a nearby lamp and the outer shell at a distant star.">
+        <figcaption>Each sphere marks an equal distance from you. For light received together in flat space, the more distant source is seen at an earlier emission time. Measuring cosmic expansion would also require evidence that distances between sources change.</figcaption>
+      </figure>
     </div>
     <details class="explain">
       <summary>Check the distance measurement</summary>
@@ -83,6 +92,31 @@
       <p>The predicted third reading is <i>b</i><sub>2</sub><sup>2</sup>/<i>b</i><sub>1</sub> − <i>b</i><sub>1</sub>. At observer 7, the prediction on the detector’s scale was <strong>0.09462</strong> and the fresh reading was <strong>0.09551</strong>. In a separate test, two sources at different positions failed the single-source prediction at both ends, as the mathematics requires for positive pulses launched in step.</p>
       <p><a href="data/reciprocal-seam-v3/holography-evidence.zip" download>Download the proofs and detector readings (ZIP)</a> · <a href="lss202-data.html#reciprocal-seam-v3-small">Browse the 80-cell sphere records</a></p>
     </details>
+  </section>
+
+  <section class="overview-section" id="calibration" aria-labelledby="calibration-title">
+    <div class="section-copy conclusion">
+      <h2 id="calibration-title">How long is a pulse? How far is a seam?</h2>
+      <p>Start with a clock hand. From repeated detector readings on Level 10, the hand advanced <strong>0.11517 turns per booked clock pulse</strong>, or one revolution in about 8.68 pulses. That calibration predicted the click counts in all 32 tested Level 202 comparisons. A journal version counts a step in a history. This clock measured the duration of the detector operation in its own units. <a href="data/reciprocal-seam-v3/frequency-transfer.json">Clock measurements</a></p>
+      <p>To label the pulses in <strong>seconds</strong>, time the hand against an independent physical clock. Divide 0.11517 turns per pulse by the hand’s measured turns per second. That gives seconds per pulse. Until there is such a comparison, we can work out what a proposed scale would imply.</p>
+    </div>
+    <div class="run-comparison">
+      <div>
+        <h3>If one booked pulse lasts one Planck time</h3>
+        <p class="run-number">5.39 × 10<sup>−44</sup> s<small>per clock pulse</small></p>
+        <p>At this scale the measured hand would make 2.14 × 10<sup>42</sup> turns per second. This is a proposed conversion. <a href="https://physics.nist.gov/cuu/Constants/Table/allascii.txt">CODATA Planck time</a></p>
+      </div>
+      <div>
+        <h3>If vacuum light also crosses one guide seam per pulse</h3>
+        <p class="run-number">1.62 × 10<sup>−35</sup> m<small>per guide seam</small></p>
+        <p>With both assumptions, observer 7 would place source 5 at 1.64 × 10<sup>−35</sup> m and observer 64 at 1.14 × 10<sup>−34</sup> m. The experiment measured their ranges in guide seams. <a href="data/reciprocal-seam-v3/range-clock.json">Ranges and uncertainty</a></p>
+      </div>
+    </div>
+    <div class="section-copy conclusion">
+      <h3>Measuring metres with one clock</h3>
+      <p>Picture sending a flash to a stationary mirror and timing its return on your own calibrated clock. For an immediate reflection in a locally flat region, halve the elapsed seconds and multiply by the speed of light, exactly 299,792,458 metres per second. A two-microsecond round trip puts the mirror about <strong>300 metres</strong> away. This is how a distance can come entirely from observations. <a href="https://www.bipm.org/en/si-base-units/metre">SI definition of the metre</a></p>
+      <p>To make that measurement on the screen, an observer needs an independently calibrated clock and an identifiable returning light signal recorded on it. The seven-seam report has a journal version. Its reception carries no clock reading for a freely travelling pulse. <a href="reciprocal-seam-openwave.html#si-calibration">Clock and flight experiments</a></p>
+    </div>
   </section>
 </main>
 </body>
