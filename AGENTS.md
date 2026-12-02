@@ -22,8 +22,14 @@ the physical result. For dark matter, these questions include both a neutral
 massive excitation and the excess gravity inferred from clocks, orbits and
 lensing. Each has its own evidence.
 
-Give each completed OpenWave row its own beginner’s explainer and link it from
-that row in the OpenWave tab. State the row’s status for the named law, tell
+Give each completed OpenWave row its own beginner’s explainer and make the
+row title in the OpenWave tab link to it. Each solved row also links its
+submission package at
+`https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/<n>`,
+where `<n>` is the bare row number. The evidence column is headed
+“Experimental evidence” and links the RER repository. Above the tables the
+OpenWave tab carries only a short description of OpenWave and a link to
+https://github.com/openwave-labs/openwave. State the row’s status for the named law, tell
 what a particular observer measured, and connect those readings to the proof
 and its consequence in ordinary language. Link the measurements and replay.
 An explainer may also accompany an open row. Label it open and identify the
@@ -46,8 +52,10 @@ Echo remains the OpenWave pin pending review of the joined evidence.
 
 The public entry point is `index.html`, the Reciprocal Seam overview. The
 Simulation data page (`lss202-data.html`) owns the v3 run table, public
-download links and query examples. Preserve its run anchors and keep new
-v3 records in the corresponding table rows. The Structural,
+download links, the interactive query console (`#query`) and the API
+examples. Preserve its run anchors and keep new v3 records in the
+corresponding table rows. `reciprocal-seam.html`, `lss202-files.html` and
+`v3-query.html` are redirect stubs for published links; keep them. The Structural,
 Smart and Showy programme and its exporter belong to the sibling
 `reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/observer_atlas/`
 research workspace. Export those planning pages to their own research

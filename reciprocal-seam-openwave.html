@@ -9,16 +9,9 @@
 <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
 <style>
 .atlas-page main {width:min(84rem,calc(100% - 2rem))}
-.atlas-page .atlas-masthead {padding:.8rem 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.35rem 1.5rem}
-.atlas-masthead .atlas-brand a {font-size:1rem;letter-spacing:.07em}
-.atlas-masthead .atlas-mark {width:1.2rem}
-.atlas-page .atlas-masthead nav {padding:0;margin:0}
 .atlas-page h1 {margin:1.3rem 0 .6rem}
-.openwave-intro,.openwave-test p {max-width:90ch}
+.openwave-intro {max-width:90ch}
 .openwave-intro {margin:.8rem 0}
-.openwave-test {margin:1rem 0;padding:.15rem 1rem;border-inline-start:2px solid var(--accent);background:var(--tint)}
-.openwave-test h2 {margin:.55rem 0}
-.openwave-test p {margin:.4rem 0}
 .atlas-page nav.openwave-sections {font-size:.82rem;margin:1rem 0}
 .openwave-tests {width:100%;border-collapse:collapse;font-size:.92rem}
 .openwave-tests th,.openwave-tests td {text-align:left;padding:.5rem .65rem;vertical-align:top;border-bottom:1px solid var(--line)}
@@ -28,8 +21,7 @@
 .openwave-tests .criterion span {display:block;margin-top:.12rem;font-weight:400;color:var(--muted)}
 .openwave-tests .evidence a {white-space:normal}
 .openwave-tests .untested {color:var(--muted)}
-.openwave-tests tr:target,.openwave-tests tr.featured {background:var(--tint)}
-.openwave-tests tr.featured .row-number {box-shadow:inset 2px 0 var(--accent);color:var(--accent)}
+.openwave-tests tr:target {background:var(--tint)}
 @media (max-width:40rem) {
   .openwave-tests, .openwave-tests tbody {display:block;width:100%}
   .openwave-tests thead {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
@@ -48,18 +40,12 @@
 <h1 id="rs3-law-title">Observer Patch Holography experiments</h1>
 <p class="rs3-subtitle">Reciprocal Seam Law</p>
 <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html" aria-current="page">OpenWave</a></nav>
-<p class="openwave-intro">All 31 benchmarks are open for Reciprocal Seam v3. <a href="https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion">Published criteria</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/SCORECARD.md#openwave-empirical-criteria">Candidate scorecard</a></p>
-<p class="openwave-intro">For claims about level 202, use its certified core or a proof that the same observer measurement carries across levels. In matched eight-hop disks on levels 201 and 202, all 327 gateway assignments agree after cyclic relabelling. Applying the parent’s slot priority to the same arrivals changes the recorded ingress for 16 of 85 origins. <a href="data/reciprocal-seam-v3-wiring.json">Wiring comparison</a> · <a href="data/reciprocal-seam-v3-safe-zone.zip">Methods and replay</a> · <a href="lss202-data.html#reciprocal-seam-v3">Run coverage</a></p>
-<section id="row-4-test" class="openwave-test" aria-labelledby="row-4-title">
-<h2 id="row-4-title">Row 4 · Particle stability</h2>
-<p><strong>The original pair correlation survives the available ordinary services.</strong> After further repairs at both endpoints, the original partner and a third observer recorded opposite results in 96/96 idle, equal-axis comparisons inside the certified level 202 core and 165/165 on level 10. Reassigning partners within the same axis and contact count gave 52/96 and 87/165, respectively.</p>
-<p>On a radius-64 Level 202 patch, a new weak detector simulation read every station before any terminal reservation. After four later contacts, 8,064/8,064 paired reads were opposite, compared with 4,074/8,064 when the correlation was removed. The original occupancy reader could also match quiet singles. Free travel and a physical particle identity remain open. <a href="data/reciprocal-seam-v3-free-meter.json">Added detector</a> · <a href="data/reciprocal-seam-v3-outside-readers.json">Original outside readings</a> · <a href="data/reciprocal-seam-v3-safe-zone.zip">Replay</a></p>
-</section>
+<p class="openwave-intro"><a href="https://github.com/openwave-labs/openwave">OpenWave</a> is an open-source subatomic physics simulator. It publishes benchmarks with concrete pass criteria for whether a model reproduces particle-scale phenomena, from charge quantization and the lepton masses to forces, waves and cosmology. The tables below list each criterion with the <a href="https://github.com/FloatingPragma/observer-patch-holography">experimental evidence</a> for the Reciprocal Seam Law.</p>
 <nav class="openwave-sections" aria-label="Benchmark groups"><a href="#electron">Electron</a> <a href="#spectrum">Full particle spectrum</a> <a href="#forces">Forces</a> <a href="#waves">Waves and quantum emergence</a></nav>
 <section id="electron" aria-labelledby="electron-title">
 <h2 id="electron-title">Electron</h2>
 <table class="openwave-tests" role="table" aria-labelledby="electron-title">
-<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Row</th><th role="columnheader" scope="col">Criterion and test</th><th role="columnheader" scope="col">Reciprocal Seam v3 evidence</th></tr></thead>
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Row</th><th role="columnheader" scope="col">Criterion and test</th><th role="columnheader" scope="col"><a href="https://github.com/FloatingPragma/observer-patch-holography">Experimental evidence</a></th></tr></thead>
 <tbody role="rowgroup">
 <tr id="row-1" role="row">
 <td class="row-number" role="cell">01</td><th class="criterion" role="rowheader" scope="row">Charge quantization<span>An indivisible unit of topological electric charge.</span></th>
@@ -73,9 +59,9 @@
 <td class="row-number" role="cell">03</td><th class="criterion" role="rowheader" scope="row">de Broglie clock (Zitterbewegung)<span>A self-starting, frequency-rigid internal oscillation at ω = mc²/ℏ.</span></th>
 <td class="evidence" role="cell">A booked material clock has a measured frequency. The excitation’s own rest-frequency signal is unmeasured. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/v3/clocks/UNITS.md">Clock calibration</a></td>
 </tr>
-<tr id="row-4" role="row" class="featured">
+<tr id="row-4" role="row">
 <td class="row-number" role="cell">04</td><th class="criterion" role="rowheader" scope="row">Particle stability (Derrick escape)<span>A prepared particle persists after release under free evolution.</span></th>
-<td class="evidence" role="cell">An unreserved weak read preserves the pair correlation after four ordinary contacts on the tested release. A freely travelling particle remains open. <a href="#row-4-test">Measurements and controls</a></td>
+<td class="evidence" role="cell">An unreserved weak read preserves the pair correlation after four ordinary contacts on the tested release. A freely travelling particle remains open. <a href="data/reciprocal-seam-v3-free-meter.json">Added detector</a> · <a href="data/reciprocal-seam-v3-outside-readers.json">Original outside readings</a> · <a href="data/reciprocal-seam-v3-safe-zone.zip">Replay</a></td>
 </tr>
 <tr id="row-5" role="row">
 <td class="row-number" role="cell">05</td><th class="criterion" role="rowheader" scope="row">Magnetic moment μ (g ≈ 2, magnetostatics)<span>An intrinsic static magnetic dipole, g near 2 and Larmor response.</span></th>
@@ -94,7 +80,7 @@
 <section id="spectrum" aria-labelledby="spectrum-title">
 <h2 id="spectrum-title">Full particle spectrum</h2>
 <table class="openwave-tests" role="table" aria-labelledby="spectrum-title">
-<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Row</th><th role="columnheader" scope="col">Criterion and test</th><th role="columnheader" scope="col">Reciprocal Seam v3 evidence</th></tr></thead>
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Row</th><th role="columnheader" scope="col">Criterion and test</th><th role="columnheader" scope="col"><a href="https://github.com/FloatingPragma/observer-patch-holography">Experimental evidence</a></th></tr></thead>
 <tbody role="rowgroup">
 <tr id="row-8" role="row">
 <td class="row-number" role="cell">08</td><th class="criterion" role="rowheader" scope="row">Antimatter + annihilation<span>A particle–antiparticle pair annihilates to radiation. Resolve the two- and three-photon positronium channels.</span></th>
@@ -153,7 +139,7 @@
 <section id="forces" aria-labelledby="forces-title">
 <h2 id="forces-title">Forces</h2>
 <table class="openwave-tests" role="table" aria-labelledby="forces-title">
-<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Row</th><th role="columnheader" scope="col">Criterion and test</th><th role="columnheader" scope="col">Reciprocal Seam v3 evidence</th></tr></thead>
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Row</th><th role="columnheader" scope="col">Criterion and test</th><th role="columnheader" scope="col"><a href="https://github.com/FloatingPragma/observer-patch-holography">Experimental evidence</a></th></tr></thead>
 <tbody role="rowgroup">
 <tr id="row-20" role="row">
 <td class="row-number" role="cell">20</td><th class="criterion" role="rowheader" scope="row">Electric force (Coulomb 1/r, electrostatics)<span>A unit charge sources a 1/r far-field potential. Derive α to claim its strength.</span></th>
@@ -194,15 +180,15 @@
 <td class="evidence" role="cell">On OPH’s specified spherical material, clock spacing and free release independently recover the same exterior mass, and the calibrated optical law predicts redshift, bending and delay. On v3, redistributing a fixed total load changed none of 8,288 matched clock comparisons. The source stress and the response of a freely running clock remain to be measured on that preparation. <a href="reciprocal-seam-forces.html#einstein-tower">Metric proof and experimental evidence</a> · <a href="reciprocal-seam-forces.html#gravity">V3 clock control</a>.</td>
 </tr>
 <tr id="row-28" role="row">
-<td class="row-number" role="cell">28</td><th class="criterion" role="rowheader" scope="row">Cosmology: Λ / cosmic acceleration<span>The dynamics produces Λ and cosmic acceleration with a falsifiable prediction.</span><a href="reciprocal-seam-row-28.html">Beginner’s guide to the beacon experiment</a></th>
-<td class="evidence" role="cell">OPH predicts vacuum acceleration from the proper area of an identified horizon. On the complete 320-observer sphere, all 100,498 reachable source–receiver pairs registered a changed sharp reading when its source changed. On Level 202 the central observer was still receiving new reports at version 3,000. A physical de Sitter horizon area remains unmeasured. <a href="data/reciprocal-seam-v3-reach.json">Causal reach</a> · <a href="data/reciprocal-seam-v3-messages.json">Message experiment</a> · <a href="data/reciprocal-seam-v3-transverse.json">Echo experiment</a><details><summary>Horizon area and expansion</summary><p>The central first-arrival times on Levels 13 and 202 admit a constant, doubling or halving scale factor when each source’s distance is free. On Level 202, taking each journal version as an equal proper duration and counting received origins as proper cross-sectional area fails the static de Sitter area relation at all seven tested duration pairs. <a href="reciprocal-seam-history.html#expansion">Expansion experiment</a> · <a href="data/reciprocal-seam-v3-horizon.json">Seven area comparisons</a>.</p><p>On the static de Sitter branch, time two round causal diamonds of duration <i>T</i> and <i>2T</i> on one clock. Measure their widest proper cross sections, <i>A</i><sub>1</sub> and <i>A</i><sub>2</sub>. Then <i>A</i><sub>H</sub> = <i>A</i><sub>1</sub> / (2√(<i>A</i><sub>1</sub>/<i>A</i><sub>2</sub>) − 1). A new Level 202 echo reader used one supplied clock pulse per productive journal update. The central observer timed a closed route at 6 pulses and its reverse at 8. Prompt reciprocal travel in a static patch would give equal times. This ruler supplies no calibrated waist area. <a href="data/reciprocal-seam-v3-horizon.json">Area test</a> · <a href="data/reciprocal-seam-v3-horizon-clocks.json">Archived clocks</a></p><p>For a four-dimensional de Sitter horizon of radius <i>R</i>, its proper area <i>A</i><sub>H</sub> = 4π<i>R</i>² and Λ = 3/<i>R</i>² give Λ = 12π/<i>A</i><sub>H</sub>. On the freely falling vacuum FLRW Einstein branch, relative acceleration in observers’ proper time is <i>a&#x0308;/a</i> = <i>c</i>²Λ/3. Establishing the physical horizon and this branch is sufficient to infer acceleration. Identifying the calibrated full Level 202 screen with the horizon gives Λ = 1.07082 × 10<sup>−52</sup> m<sup>−2</sup> and <i>a&#x0308;/a</i> = 3.20803 × 10<sup>−36</sup> s<sup>−2</sup>. For initially expanding observers on the flat vacuum solution, <i>H</i> = 55.27 km/s/Mpc. The amplitude lies 4.28 posterior standard deviations below the cited flat BAO+CMB fit. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L410">Horizon identity</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L452">Two-diamond area proof</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L475">Acceleration theorem</a> · <a href="data/reciprocal-seam-v3-row28.json">Astronomical comparison</a></p></details></td>
+<td class="row-number" role="cell">28</td><th class="criterion" role="rowheader" scope="row"><a href="reciprocal-seam-row-28.html">Cosmology: Λ / cosmic acceleration</a><span>The dynamics produces Λ and cosmic acceleration with a falsifiable prediction.</span></th>
+<td class="evidence" role="cell">OPH predicts vacuum acceleration from the proper area of an identified horizon. On the complete 320-observer sphere, all 100,498 reachable source–receiver pairs registered a changed sharp reading when its source changed. On Level 202 the central observer was still receiving new reports at version 3,000. A physical de Sitter horizon area remains unmeasured. <a href="data/reciprocal-seam-v3-reach.json">Causal reach</a> · <a href="data/reciprocal-seam-v3-messages.json">Message experiment</a> · <a href="data/reciprocal-seam-v3-transverse.json">Echo experiment</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/28">Submission package</a><details><summary>Horizon area and expansion</summary><p>The central first-arrival times on Levels 13 and 202 admit a constant, doubling or halving scale factor when each source’s distance is free. On Level 202, taking each journal version as an equal proper duration and counting received origins as proper cross-sectional area fails the static de Sitter area relation at all seven tested duration pairs. <a href="reciprocal-seam-history.html#expansion">Expansion experiment</a> · <a href="data/reciprocal-seam-v3-horizon.json">Seven area comparisons</a>.</p><p>On the static de Sitter branch, time two round causal diamonds of duration <i>T</i> and <i>2T</i> on one clock. Measure their widest proper cross sections, <i>A</i><sub>1</sub> and <i>A</i><sub>2</sub>. Then <i>A</i><sub>H</sub> = <i>A</i><sub>1</sub> / (2√(<i>A</i><sub>1</sub>/<i>A</i><sub>2</sub>) − 1). A new Level 202 echo reader used one supplied clock pulse per productive journal update. The central observer timed a closed route at 6 pulses and its reverse at 8. Prompt reciprocal travel in a static patch would give equal times. This ruler supplies no calibrated waist area. <a href="data/reciprocal-seam-v3-horizon.json">Area test</a> · <a href="data/reciprocal-seam-v3-horizon-clocks.json">Archived clocks</a></p><p>For a four-dimensional de Sitter horizon of radius <i>R</i>, its proper area <i>A</i><sub>H</sub> = 4π<i>R</i>² and Λ = 3/<i>R</i>² give Λ = 12π/<i>A</i><sub>H</sub>. On the freely falling vacuum FLRW Einstein branch, relative acceleration in observers’ proper time is <i>a&#x0308;/a</i> = <i>c</i>²Λ/3. Establishing the physical horizon and this branch is sufficient to infer acceleration. Identifying the calibrated full Level 202 screen with the horizon gives Λ = 1.07082 × 10<sup>−52</sup> m<sup>−2</sup> and <i>a&#x0308;/a</i> = 3.20803 × 10<sup>−36</sup> s<sup>−2</sup>. For initially expanding observers on the flat vacuum solution, <i>H</i> = 55.27 km/s/Mpc. The amplitude lies 4.28 posterior standard deviations below the cited flat BAO+CMB fit. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L410">Horizon identity</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L452">Two-diamond area proof</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L475">Acceleration theorem</a> · <a href="data/reciprocal-seam-v3-row28.json">Astronomical comparison</a></p></details></td>
 </tr>
 </tbody></table>
 </section>
 <section id="waves" aria-labelledby="waves-title">
 <h2 id="waves-title">Waves and quantum emergence</h2>
 <table class="openwave-tests" role="table" aria-labelledby="waves-title">
-<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Row</th><th role="columnheader" scope="col">Criterion and test</th><th role="columnheader" scope="col">Reciprocal Seam v3 evidence</th></tr></thead>
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Row</th><th role="columnheader" scope="col">Criterion and test</th><th role="columnheader" scope="col"><a href="https://github.com/FloatingPragma/observer-patch-holography">Experimental evidence</a></th></tr></thead>
 <tbody role="rowgroup">
 <tr id="row-29" role="row">
 <td class="row-number" role="cell">29</td><th class="criterion" role="rowheader" scope="row">EM waves (Maxwell)<span>Maxwell dynamics and transverse electromagnetic waves travelling at the limiting speed.</span></th>

@@ -32,7 +32,12 @@ body.atlas-page {
 .atlas-page nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem 1rem; font: .875rem/1.5 var(--mono); }
 
 .atlas-page .atlas-masthead {
-  padding: clamp(1.6rem, 5vw, 3.3rem) 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4rem 1.5rem;
+  padding: .8rem 0;
   border-bottom: 1px solid var(--line);
   background: radial-gradient(ellipse at top left, rgb(74 241 242 / .085), transparent 63%);
 }
@@ -40,10 +45,10 @@ body.atlas-page {
 .atlas-masthead .atlas-brand a {
   display: inline-flex;
   align-items: center;
-  gap: clamp(.55rem, 2vw, 1rem);
+  gap: .75rem;
   color: inherit;
-  font: 500 clamp(1.05rem, 4vw, 2.05rem)/1.28 var(--mono);
-  letter-spacing: .12em;
+  font: 500 1rem/1.28 var(--mono);
+  letter-spacing: .07em;
   text-transform: uppercase;
   text-shadow: 0 0 12px var(--glow);
   text-decoration: none;
@@ -51,22 +56,21 @@ body.atlas-page {
 
 .atlas-brand .atlas-mark {
   flex: none;
-  width: clamp(1.25rem, 4.3vw, 2.3rem);
+  width: 1.2rem;
   height: auto;
   color: var(--accent);
   filter: drop-shadow(0 0 6px var(--glow));
 }
 
-.atlas-masthead .atlas-brand p {
-  margin: .55rem 0 0;
-  color: var(--muted);
-  font: clamp(.875rem, 2.5vw, 1rem)/1.55 var(--mono);
-}
-
 .atlas-masthead nav {
   gap: .35rem clamp(.35rem, 1.55vw, .9rem);
-  margin-top: clamp(1rem, 3vw, 1.75rem);
-  padding-bottom: .75rem;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 30rem) {
+  .atlas-masthead .atlas-brand a { gap: .5rem; font-size: .78rem; letter-spacing: .03em; }
+  .atlas-brand .atlas-mark { width: 1rem; }
 }
 
 .atlas-masthead nav a {

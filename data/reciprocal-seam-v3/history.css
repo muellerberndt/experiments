@@ -1,8 +1,4 @@
 .history-page main {width:min(76rem,calc(100% - 2rem))}
-.history-page .atlas-masthead {padding:.8rem 0;display:flex;gap:.35rem 1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.history-page .atlas-brand a {font-size:1rem;letter-spacing:.07em}
-.history-page .atlas-mark {width:1.2rem}
-.history-page .atlas-masthead nav {padding:0;margin:0}
 .history-page h1 {margin:1.3rem 0 .3rem}
 .history-page h2 {margin:0 0 .5rem}
 .history-page p {max-width:93ch;margin:.65rem 0}
