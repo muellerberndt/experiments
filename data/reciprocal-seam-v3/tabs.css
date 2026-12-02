@@ -1,3 +1,13 @@
+.atlas-page p.rs3-subtitle {
+  margin: 0;
+  color: var(--accent);
+  font: 600 clamp(1.05rem, 2.4vw, 1.3rem)/1.35 var(--mono);
+}
+.atlas-page p.rs3-description {
+  margin: .3rem 0 .65rem;
+  max-width: none;
+  color: var(--muted);
+}
 .atlas-page nav.rs3-tabs {
   display: flex;
   flex-wrap: wrap;
