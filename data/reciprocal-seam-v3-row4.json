@@ -1,0 +1,238 @@
+{
+  "candidate": "Reciprocal Seam v3",
+  "criterion": {
+    "row": 4,
+    "title": "Particle stability (Derrick escape)",
+    "source": "https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion"
+  },
+  "assessment": "Finite unit occupancy and pair-specific correlation at a reserved readout. Free particle persistence is unresolved.",
+  "complete_sphere_primary_reads": {
+    "law": "20261201-versioned-v3",
+    "comparisons": [
+      {
+        "level": 1,
+        "seed": 2026120113,
+        "owners": 80,
+        "enrolled_primary_contacts": 105,
+        "native_formations": 3,
+        "formations_with_later_reads_at_both_ends": 0,
+        "direct_later_unit_reads_on_formed_ends": 2,
+        "direct_later_other_load_reads_on_formed_ends": 0,
+        "maximum_later_contacts_at_one_forming_endpoint": 1,
+        "formations_by_total_later_endpoint_reads": {
+          "0": 1,
+          "1": 2
+        },
+        "control_displaced_from_original_pair_of_sites": 0,
+        "control_separated_at_primary_close": 0,
+        "control_separated_with_both_endpoints_reread": 0,
+        "first_control_separation_with_both_ends_reread": null,
+        "primary_rows_sha256": "b8cdcc8cbc25fe20921258c5c736722d59efb9ff0c99c3b4f15f94de26bd5952"
+      },
+      {
+        "level": 2,
+        "seed": 2026120113,
+        "owners": 320,
+        "enrolled_primary_contacts": 411,
+        "native_formations": 20,
+        "formations_with_later_reads_at_both_ends": 9,
+        "direct_later_unit_reads_on_formed_ends": 39,
+        "direct_later_other_load_reads_on_formed_ends": 0,
+        "maximum_later_contacts_at_one_forming_endpoint": 2,
+        "formations_by_total_later_endpoint_reads": {
+          "0": 3,
+          "1": 6,
+          "2": 3,
+          "3": 5,
+          "4": 3
+        },
+        "control_displaced_from_original_pair_of_sites": 15,
+        "control_separated_at_primary_close": 15,
+        "control_separated_with_both_endpoints_reread": 9,
+        "first_control_separation_with_both_ends_reread": {
+          "forming_endpoints": [
+            166,
+            167
+          ],
+          "later_contacts": [
+            2,
+            2
+          ],
+          "control_final_locations": [
+            166,
+            164
+          ]
+        },
+        "primary_rows_sha256": "db13d4b11e113432c4d496cdc88110215ef945b81ce583115c8e272c776b2c7c"
+      },
+      {
+        "level": 3,
+        "seed": 2026120113,
+        "owners": 1280,
+        "enrolled_primary_contacts": 1671,
+        "native_formations": 61,
+        "formations_with_later_reads_at_both_ends": 26,
+        "direct_later_unit_reads_on_formed_ends": 118,
+        "direct_later_other_load_reads_on_formed_ends": 0,
+        "maximum_later_contacts_at_one_forming_endpoint": 2,
+        "formations_by_total_later_endpoint_reads": {
+          "0": 9,
+          "1": 12,
+          "2": 20,
+          "3": 14,
+          "4": 6
+        },
+        "control_displaced_from_original_pair_of_sites": 44,
+        "control_separated_at_primary_close": 44,
+        "control_separated_with_both_endpoints_reread": 25,
+        "first_control_separation_with_both_ends_reread": {
+          "forming_endpoints": [
+            193,
+            204
+          ],
+          "later_contacts": [
+            2,
+            2
+          ],
+          "control_final_locations": [
+            130,
+            196
+          ]
+        },
+        "primary_rows_sha256": "a8d66b5509aad0e4a7c13687e571b03bab735aa00f200daa296871ca9ee0ff74"
+      },
+      {
+        "level": 4,
+        "seed": 2026120113,
+        "owners": 5120,
+        "enrolled_primary_contacts": 6789,
+        "native_formations": 218,
+        "formations_with_later_reads_at_both_ends": 84,
+        "direct_later_unit_reads_on_formed_ends": 396,
+        "direct_later_other_load_reads_on_formed_ends": 0,
+        "maximum_later_contacts_at_one_forming_endpoint": 2,
+        "formations_by_total_later_endpoint_reads": {
+          "0": 22,
+          "1": 61,
+          "2": 84,
+          "3": 37,
+          "4": 14
+        },
+        "control_displaced_from_original_pair_of_sites": 169,
+        "control_separated_at_primary_close": 168,
+        "control_separated_with_both_endpoints_reread": 80,
+        "first_control_separation_with_both_ends_reread": {
+          "forming_endpoints": [
+            193,
+            204
+          ],
+          "later_contacts": [
+            2,
+            2
+          ],
+          "control_final_locations": [
+            193,
+            104
+          ]
+        },
+        "primary_rows_sha256": "0880edda9ca60fc220f60056b1cdf614082302c74c6e440333b5ce4daf46470f"
+      }
+    ]
+  },
+  "complete_sphere_original_partner_reads": {
+    "release": "20261201-versioned-v3",
+    "level": 10,
+    "seed": 2026120113,
+    "owners": 20971520,
+    "inputs_sha256": {
+      "rows.u8": "ab30af58cf2c294eb5039d6c0709b532d2ba299c47606e4d3c9ed1edf335889b",
+      "neighbors.u32": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
+      "reverse.u8": "e9b78efa96e6946cc90f425e9af8f0f484ae0d0c1f7c3b6c53ae7e616ff68466"
+    },
+    "idle_equal_axis_third_receipts": 272,
+    "with_later_primary_services_at_both_ends": 165,
+    "opposite_partner_and_receiver_corrected_bits": 165,
+    "cyclically_reassigned_partner_comparisons": 165,
+    "opposite_after_partner_reassignment": 87,
+    "by_total_later_primary_services": {
+      "2": 36,
+      "3": 85,
+      "4": 44
+    },
+    "quiet_swap_control_origin_cohorts": {
+      "one_initial_stock_one_formed_half": 52,
+      "original_pair": 2,
+      "two_initial_stocks": 111
+    },
+    "observed_opposite_by_control_cohort": {
+      "one_initial_stock_one_formed_half": 52,
+      "original_pair": 2,
+      "two_initial_stocks": 111
+    },
+    "first_witness_per_control_cohort": {
+      "one_initial_stock_one_formed_half": {
+        "source": 28993,
+        "actual_partner": 29004,
+        "receiver": 28995,
+        "later_primary_contacts": [
+          2,
+          1
+        ],
+        "axis": 0,
+        "active_corrected_bit": 1,
+        "partner_corrected_bit": 0,
+        "control_formation_origins": [
+          null,
+          [
+            28993,
+            29004
+          ]
+        ]
+      },
+      "two_initial_stocks": {
+        "source": 42929,
+        "actual_partner": 42940,
+        "receiver": 42931,
+        "later_primary_contacts": [
+          2,
+          1
+        ],
+        "axis": 2,
+        "active_corrected_bit": 1,
+        "partner_corrected_bit": 0,
+        "control_formation_origins": [
+          null,
+          null
+        ]
+      },
+      "original_pair": {
+        "source": 6827429,
+        "actual_partner": 6827450,
+        "receiver": 6827431,
+        "later_primary_contacts": [
+          1,
+          1
+        ],
+        "axis": 2,
+        "active_corrected_bit": 1,
+        "partner_corrected_bit": 0,
+        "control_formation_origins": [
+          [
+            6827429,
+            6827450
+          ],
+          [
+            6827429,
+            6827450
+          ]
+        ]
+      }
+    }
+  },
+  "archive_index": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/catalogue.json",
+  "level10_material_files": {
+    "rows.u8": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level10/material/rows.u8",
+    "neighbors.u32": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level10/material/neighbors.u32",
+    "reverse.u8": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level10/material/reverse.u8"
+  }
+}
