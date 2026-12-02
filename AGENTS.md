@@ -14,6 +14,14 @@ discharged, even if the final consequence is below direct detector sensitivity.
 Exact proofs, small discriminating tests and evidence audits remain active.
 Reopening requires an evidence review and an explicit scope of release.
 
+When a benchmark presupposes a mechanism, name the observation it seeks to
+explain and give OPH's answer in the observers' terms. Cite the exact theorem,
+its proof, and the measurement that discharges its premise on the named
+construction. Report the benchmark's literal criterion and grade alongside
+the physical result. For dark matter, these questions include both a neutral
+massive excitation and the excess gravity inferred from clocks, orbits and
+lensing. Each has its own evidence.
+
 The Structural work programme specifies bounded tests and required artifacts.
 Its product/retained and zero/paper-quadrupole variants are proposals, not
 adopted laws. Keep record repair, original-stock transport, central-phase
