@@ -1,0 +1,23 @@
+.holography-page .figure-heading { gap: .5rem 1rem; flex-wrap: wrap; }
+.holography-page #shell-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1.5rem;
+  padding: .8rem 1.1rem .2rem;
+}
+.holography-page #shell-controls[hidden] { display: none; }
+.holography-page #shell-diagram {
+  display: block;
+  height: auto;
+  width: min(100%, 27rem);
+  margin: 0 auto;
+}
+.holography-page .diagram-box { background: linear-gradient(145deg, #09181d, #071115 70%); }
+.holography-page .diagram-box figcaption p { margin: 0; }
+.holography-page .diagram-box figcaption p + p { margin-top: .3rem; }
+.holography-page #shell-summary { color: var(--ink); }
+.holography-page .conclusion { max-width: 74ch; }
+.holography-page details { margin-top: 1.2rem; }
+@media (max-width: 35rem) {
+  .holography-page #shell-controls { padding: .65rem .85rem .2rem; }
+}

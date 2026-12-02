@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Holography · Observer Patch Holography experiments</title>
+  <meta name="description" content="Follow one observer’s journal from the first report across a seam to an experiment that measures how far away a source is.">
+  <link rel="canonical" href="https://floatingpragma.ai/experiments/reciprocal-seam-holography.html">
+  <link rel="stylesheet" href="atlas-theme.css">
+  <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
+  <link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
+  <link rel="stylesheet" href="data/reciprocal-seam-v3/holography.css">
+  <script defer src="data/reciprocal-seam-v3/holography-shells.js"></script>
+</head>
+<body class="atlas-page overview-page holography-page">
+<main>
+  <header class="atlas-masthead">
+    <div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div>
+    <nav aria-label="Atlas pages"><a href="index.html">Experiments</a><a href="lss202-data.html">Simulation data</a></nav>
+  </header>
+  <h1>Holography</h1>
+  <p class="rs3-subtitle">Reciprocal Seam Law</p>
+  <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html" aria-current="page">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+
+  <section class="overview-hero" aria-labelledby="journal-title">
+    <div class="hero-copy">
+      <h2 id="journal-title">You are observer 7</h2>
+      <p>You occupy one triangular cell on a sphere. All you have to go on is your journal. <strong>Observation comes first.</strong> A physical fact in OPH is something observers can measure, compare and record by shared agreement. A picture of space earns its keep when it predicts what someone else will measure.</p>
+      <p>Your journal begins with your own reading. Across a shared edge, called a <strong>seam</strong>, you and a neighbour can compare records. Each update keeps what you had and adds reports from your neighbours’ previous entries. First you hear from cell 5. At the next update, cell 5 can also give you cell 2’s report.</p>
+      <p>When the comparisons finish, the whole sequence is there. The order in which you read your entries gives you a history. To tell how much time passed between two events, you also need readings of your own clock.</p>
+    </div>
+    <figure class="diagram-box shell-figure">
+      <div class="figure-heading"><span>Which reports have arrived?</span><span>80-cell sphere</span></div>
+      <div id="shell-controls" hidden>
+        <div class="level-controls" role="group" aria-label="Choose the observer"><span>Observer</span><button type="button" data-shell-observer="7" aria-pressed="true">7</button><button type="button" data-shell-observer="64" aria-pressed="false">64</button></div>
+        <div class="level-controls" role="group" aria-label="Choose the journal version"><span>Journal version</span><button type="button" data-shell-version="0" aria-pressed="false">0</button><button type="button" data-shell-version="1" aria-pressed="false">1</button><button type="button" data-shell-version="2" aria-pressed="true">2</button></div>
+      </div>
+      <svg id="shell-diagram" viewBox="0 0 400 300" role="img" aria-label="By version two, observer 7 has its own report, three from one seam away and six from two seams away.">
+        <g fill="none" stroke-width="2"><circle cx="200" cy="150" r="113" stroke="#ffba6b"/><circle cx="200" cy="150" r="72" stroke="#4af1f2"/><circle cx="200" cy="150" r="28" stroke="#4af1f2"/></g>
+        <g fill="#c9fbfb" text-anchor="middle" font-family="sans-serif" font-size="18"><text x="200" y="156">7</text><text x="200" y="102">3 reports</text><text x="200" y="60">6 reports</text></g>
+      </svg>
+      <figcaption><p id="shell-summary" aria-live="polite" aria-atomic="true">By version 2, observer 7 holds ten reports, including six that first arrived at this update.</p><p>In the interactive drawing, each numbered dot is a cell. Double rings mark reports that just arrived. The lines trace the neighbours that supplied them. Dot spacing is schematic.</p></figcaption>
+    </figure>
+  </section>
+
+  <section class="overview-section split-section" aria-labelledby="light-title">
+    <div class="section-copy">
+      <h2 id="light-title">Why do shells appear?</h2>
+      <p>It takes one journal update for a report to cross one enrolled seam. A report that first reaches you at update two therefore started two seams away by the shortest active route. All reports that first arrive together form a <strong>shell</strong>. Your collection grows outward even when every cell stays wired exactly as it was.</p>
+      <p>Now picture two flashes arriving together from straight ahead. In a flat world where light travels freely, the flash emitted three seconds ago came from three light-seconds away. The one emitted a second ago came from one light-second away. At a single instant of reception, you can receive light from several depths in one direction.</p>
+      <p>Look in every direction and each possible travel time gives a sphere around you. Together these emission events form your <strong>past light cone</strong>. The next reading of your clock gives you a different cone. This example uses a calibrated clock and known emission times. The simulation’s journal versions count comparisons.</p>
+    </div>
+    <figure class="diagram-box">
+      <div class="figure-heading"><span>Two flashes, one arrival</span><span>Illustration</span></div>
+      <img src="data/reciprocal-seam-v3/holography-light-cone.svg" width="520" height="328" loading="lazy" alt="A time and distance diagram. On the same incoming light ray, the farther flash was emitted three seconds before reception and the nearer flash one second before. Both arrive here together.">
+      <figcaption>The drawing cuts through the cone along one line of sight. In three dimensions, points at the same emission time lie on a spherical shell. Both flashes tell you about the source at the time it emitted light.</figcaption>
+    </figure>
+  </section>
+
+  <section class="overview-section split-section" aria-labelledby="range-title">
+    <div class="section-copy">
+      <h2 id="range-title">What reading can tell you how far?</h2>
+      <p>On the 80-cell sphere, cell 5 issued a report. Observer 7 received it after one seam crossing and observer 64 after seven. The researchers reversed a pulse at cell 5 and repeated the measurement. The two pulses gave click rates about 25 percentage points apart at observer 7. At 64 the report arrived, but its detector record was identical for both pulses.</p>
+      <p>They tried a separate experiment on the same route. They added a guide that carries waves, like a string held at both ends. A pulse excites several wave patterns at once. Moving its source changes the proportions of those patterns. Making the pulse brighter scales them together.</p>
+      <p>Each receiver measured two patterns, keeping track of which way the wave swung. Divide the second reading by the first. On this guide the ratio falls steadily from +2 near one end, through zero at the middle, to −2 near the other end. Each value picks out one position, even if the pulse brightness is unknown. The two readings also predicted a <strong>third pattern</strong>, which both receivers checked on fresh pulses.</p>
+    </div>
+    <figure class="diagram-box">
+      <div class="figure-heading"><span>Cell 5 sends a pulse</span><span>Added wave guide</span></div>
+      <img src="data/reciprocal-seam-v3/holography-guide.svg" width="520" height="218" loading="lazy" alt="Source 5 is one seam from observer 7 and seven seams from observer 64 on a straightened eight-seam route. The receivers measured 1.016 and 7.025 seams respectively.">
+      <figcaption>Both observers measured the same source from their own ends. Their uncertainty intervals included the known distances of one and seven seams at joint 99% confidence. These are distances along the added guide.</figcaption>
+    </figure>
+  </section>
+
+  <section class="overview-section" aria-labelledby="volume-title">
+    <div class="section-copy conclusion">
+      <h2 id="volume-title">Where could the third dimension come from?</h2>
+      <p>Point at a light. You need two angles to say where to look, left or right and up or down. You can point equally well at a nearby lamp and a distant star directly behind it. <strong>Distance is the third number.</strong> Direction and distance together place the source relative to you. Another observer has its own centre and can assign the very same event different coordinates.</p>
+      <p>That is the holographic proposal here. A two-dimensional screen holds the observers’ histories. If the readings in one history determine directions and distances, the observer can describe what it experiences as a three-dimensional world changing with its clock. The guide demonstrates one measured distance along one route. To establish the full picture for ordinary Reciprocal Seam, its own detector records would have to distinguish several distances along measured directions and predict what another observer records.</p>
+    </div>
+    <details class="explain">
+      <summary>Check the distance measurement</summary>
+      <p>Call the first two signed wave readings <i>b</i><sub>1</sub> and <i>b</i><sub>2</sub> after correcting for the detector’s sensitivity. The fraction of the guide’s length measured from its end wall is arccos(<i>b</i><sub>2</sub>/(2<i>b</i><sub>1</sub>))/π. The two walls are ten seams apart, and each receiver sits one seam inside its wall. Multiply the fraction by ten and subtract one to get distance in seams from the observer.</p>
+      <p>The predicted third reading is <i>b</i><sub>2</sub><sup>2</sup>/<i>b</i><sub>1</sub> − <i>b</i><sub>1</sub>. At observer 7, the prediction on the detector’s scale was <strong>0.09462</strong> and the fresh reading was <strong>0.09551</strong>. In a separate test, two sources at different positions failed the single-source prediction at both ends, as the mathematics requires for positive pulses launched in step.</p>
+      <p><a href="data/reciprocal-seam-v3/holography-evidence.zip" download>Download the proofs and detector readings (ZIP)</a> · <a href="lss202-data.html#reciprocal-seam-v3-small">Browse the 80-cell sphere records</a></p>
+    </details>
+  </section>
+</main>
+</body>
+</html>

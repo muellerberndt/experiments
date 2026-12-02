@@ -1,461 +1,192 @@
 <!doctype html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Simulation data · Observer Patch Holography</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reciprocal Seam v3 simulation data · Observer Patch Holography experiments</title>
+<meta name="description" content="Read the public Reciprocal Seam v3 observer records on AWS. Query a journal version or native material row, or download a run with its checksums.">
 <link rel="stylesheet" href="atlas-theme.css">
 <style>
-nav[aria-label="Archive collections"] { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .9rem; }
-main > p, section p, section li { max-width: 94ch; }
-.sources { color: var(--muted); font-size: .88rem; }
-.simulation-card { margin: .8rem 0; border: 1px solid var(--line); background: var(--surface); }
-.simulation-card > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: .35rem 1rem; padding: .6rem .75rem; }
-.simulation-card > div + div { border-top: 1px solid var(--line); }
-.simulation-card dt { font-weight: 600; }
-.simulation-card dd { margin: 0; }
-@media (max-width: 38rem) {
-  .simulation-card > div { grid-template-columns: minmax(0, 1fr); gap: .12rem; }
+.data-page .atlas-masthead { padding:.8rem 0; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.4rem 1.5rem; }
+.data-page .atlas-brand a { font-size:1rem; letter-spacing:.07em; }
+.data-page .atlas-mark { width:1.2rem; }
+.data-page .atlas-masthead nav { padding:0; margin:0; }
+.data-page section p,.data-page section > ul { max-width:78ch; }
+.data-page .commands { display:flex; flex-wrap:wrap; gap:.6rem 1.25rem; align-items:center; }
+.data-page .query-link { display:inline-block; padding:.42rem .85rem; background:var(--accent); border-radius:4px; color:#062427; font-weight:650; text-decoration:none; }
+.data-page .query-link:hover { background:#b5ffff; color:#062427; }
+.run-table { width:100%; border-spacing:0; border:1px solid var(--line); border-radius:6px; overflow:hidden; background:var(--surface); text-align:left; }
+.run-table thead { background:var(--tint); color:var(--ink); font:600 .9rem/1.45 var(--mono); }
+.run-table th,.run-table td { padding:.9rem 1rem; vertical-align:top; }
+.run-table tbody tr + tr > * { border-top:1px solid var(--line); }
+.run-table tr:target { background:#102328; }
+.run-table tbody th { width:17%; }
+.run-table tbody th strong { display:block; color:var(--ink); font:600 1.1rem/1.4 var(--mono); }
+.run-table tbody th span { display:block; margin-top:.18rem; color:var(--muted); font-size:.91rem; font-weight:400; }
+.run-table td:nth-child(2) { width:40%; }
+.run-table .download-cell { width:20%; }
+.download-cell summary { color:var(--accent); font-weight:600; }
+.download-cell ul { margin:.55rem 0 0; padding-left:1rem; }
+.download-cell li + li { margin-top:.38rem; }
+.download-cell a { overflow-wrap:anywhere; }
+.data-page #v3-query { border-top:1px solid var(--line); padding-top:1rem; margin-top:2rem; }
+.data-page pre { max-width:100%; overflow:auto; padding:.8rem; border:1px solid var(--line); background:var(--surface); }
+.visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap; border:0; }
+@media (max-width:51rem) {
+  .run-table,.run-table tbody,.run-table tr,.run-table th,.run-table td { display:block; }
+  .run-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .run-table tbody tr { padding:.8rem .95rem; }
+  .run-table tbody tr + tr { border-top:1px solid var(--line); }
+  .run-table tbody tr + tr > * { border-top:0; }
+  .run-table tbody th,.run-table td:nth-child(2),.run-table .download-cell { width:100%; padding:.2rem 0; }
+  .run-table td { padding:.2rem 0; }
+  .run-table td[data-label]::before { content:attr(data-label); display:block; margin-top:.25rem; color:var(--muted); font:600 .85rem/1.45 var(--mono); }
+  .run-table .download-cell { margin-top:.3rem; }
 }
-.table-scroll, pre { max-width: 100%; overflow: auto; border: 1px solid var(--line); margin: .7rem 0; background: var(--surface); }
-table { width: 100%; min-width: 41rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-.archive-index { min-width: 44rem; }
-.archive-index tbody + tbody { border-top: 2px solid var(--line); }
-.archive-index td:last-child { white-space: nowrap; }
-caption { text-align: left; padding: .6rem .75rem; font-weight: 700; background: var(--tint); }
-th, td { text-align: left; vertical-align: top; padding: .42rem .75rem; border-top: 1px solid var(--line); }
-thead { background: var(--tint); }
-tbody th { font-weight: 600; }
-.number { text-align: right; white-space: nowrap; }
-code { overflow-wrap: anywhere; }
-pre { background: var(--tint); padding: .75rem; font-size: .88rem; }
-pre code { overflow-wrap: normal; }
-#joined-query { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem 1rem; margin-block: .8rem; }
-#joined-query label { display: grid; gap: .25rem; max-width: 100%; }
-#joined-query input, #joined-query select, #joined-query button { font: inherit; max-width: 100%; }
-#joined-query [name="cut"] { width: 5rem; }
 </style>
-</head>
-<body class="atlas-page"><main>
+</head><body class="atlas-page data-page"><main>
 <header class="atlas-masthead">
   <div class="atlas-brand">
-    <a href="structural.html">
+    <a href="index.html">
       <svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges">
         <path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/>
       </svg>
-      Observer Patch Holography
+      Observer Patch Holography experiments
     </a>
-    <p>Repair Law Experiments and Simulations</p>
   </div>
-  <nav aria-label="Atlas pages"><a href="structural.html">Structural</a><a href="index.html">Smart</a><a href="showy.html">Showy</a><a href="sphere.html">Sphere capacity</a><a href="lss202-data.html" aria-current="page">Simulation data</a><a href="lss202-files.html">Archive files</a></nav>
+  <nav aria-label="Atlas pages"><a href="index.html">Experiments</a><a href="lss202-data.html" aria-current="page">Simulation data</a></nav>
 </header>
-<div class="atlas-page-heading"><h1>Simulation data</h1></div>
-<p>The Large Slice Simulator (LSS) reports a core cut of the level-202 sphere. The table counts observers in that core for a slice and across the entire sphere for a whole-sphere run. <strong>Public access.</strong> Download the simulation files without an AWS account. The archive instructions show how to query individual observer records where available. <a href="lss202-files.html">Browse the public file inventory</a>.</p>
-<div class="table-scroll" role="region" tabindex="0" aria-label="Main simulation archives">
-<table class="archive-index">
-<caption>Main simulation archives by repair law and sphere</caption>
-<thead><tr><th scope="col">Repair law</th><th scope="col">Sphere and coverage</th><th scope="col" class="number">Observers</th><th scope="col">Available records</th><th scope="col">Access</th></tr></thead>
-<tbody>
-<tr><th scope="row">Reciprocal Seam v3</th><td>Levels 1–4 · Complete spheres</td><td class="number">80–5,120</td><td>Every observer’s journal through its seal</td><td><a href="#reciprocal-seam-v3-small">Public records</a></td></tr>
-<tr><th scope="row">Reciprocal Seam v3</th><td>Level 8 · Complete sphere</td><td class="number">1,310,720</td><td>Observer 0’s complete journal through seal 1,536</td><td><a href="#reciprocal-seam-v3-small">Public records</a></td></tr>
-<tr><th scope="row">Reciprocal Seam v3</th><td>Level 10 · Complete sphere</td><td class="number">20,971,520</td><td>First two comparisons across the sphere and observer 0’s complete journal through seal 6,144</td><td><a href="#reciprocal-seam-v3-level10">Public records</a></td></tr>
-<tr><th scope="row">Reciprocal Seam v3</th><td>Level 13 · Complete sphere</td><td class="number">1,342,177,280</td><td>First two comparisons across the sphere, enrollment census and observer 0 through seal 49,152</td><td><a href="#reciprocal-seam-v3-level13">Public records</a></td></tr>
-<tr><th scope="row">Reciprocal Seam v3</th><td>Level 15 · Bounded native patch</td><td class="number">901</td><td>Certified material records and central journal through version 24</td><td><a href="#reciprocal-seam-v3-level15">Public records</a></td></tr>
-<tr><th scope="row">Reciprocal Seam v3</th><td>Level 202 · Enlarged slice</td><td class="number">13,504,501</td><td>Central journal through version 3,000 and the supplying route for a most distant reading</td><td><a href="#reciprocal-seam-v3-level202">Public records</a></td></tr>
-</tbody>
-<tbody>
-<tr><th scope="row">Reciprocal Seam v2</th><td>Level 13 · Complete sphere</td><td class="number">1,342,177,280</td><td>Sealed enrollment, settled gateway receipts and calibrated terminal comparisons at cuts 0–2</td><td><a href="#joined-law-level13">Download and API</a></td></tr>
-<tr><th scope="row">Reciprocal Seam v2</th><td>Level 202 · Large Slice Simulator</td><td class="number">10,003,960</td><td>Sealed enrollment, settled gateway receipts and calibrated terminal comparisons at cuts 0–2</td><td><a href="#joined-law-level202">Download and API</a></td></tr>
-</tbody>
-<tbody>
-<tr><th scope="row">Interval Echo, strict sharp repair</th><td>Level 13, whole sphere</td><td class="number">1,342,177,280</td><td>Complete histories through settlement at round 96</td><td><a href="#strict-level13">Public</a></td></tr>
-<tr><th scope="row">Interval Echo, strict sharp repair</th><td>Level 202, LSS slice</td><td class="number">10,003,960</td><td>Per-observer histories through round 1,000. Last repair at round 81.</td><td><a href="#interval-echo-1000">Public</a></td></tr>
-<tr><th scope="row">Interval Echo, streamed run</th><td>Level 11, whole sphere</td><td class="number">83,886,080</td><td>Aggregate census over 12,287 services</td><td><a href="#interval-echo-level11">Public</a></td></tr>
-</tbody>
-<tbody>
-<tr><th scope="row">Mamenas–Visser, native formation</th><td>Level 202, LSS slice</td><td class="number">79,268,446</td><td>Per-observer comparison and detector records for 48 booked sweeps</td><td><a href="#datasets">Public</a></td></tr>
-<tr><th scope="row">Mamenas–Visser, native formation</th><td>Level 202, LSS slice</td><td class="number">10,003,960</td><td>Per-observer comparison and detector records for 1,000 booked sweeps</td><td><a href="#long-run">Public</a></td></tr>
-<tr><th scope="row">Mamenas–Visser, native formation</th><td>Levels 0, 1, 2, 6, 12 and 13, whole spheres</td><td class="number">Up to 1,342,177,280</td><td>Formation records at the registered cuts</td><td><a href="#whole-sphere-formation">Public</a></td></tr>
-</tbody>
-</table>
-</div>
-<nav aria-label="Archive collections"><a href="#reciprocal-seam-v3">Reciprocal Seam v3</a><a href="#joined-law">Reciprocal Seam v2</a><a href="#interval-echo">Interval Echo</a><a href="#mamenas-visser">Mamenas–Visser</a><a href="#ccf">CCF prototypes</a><a href="#historical">Historical archives</a></nav>
-
+<div class="atlas-page-heading"><h1>Reciprocal Seam v3 simulation data</h1></div>
 <section id="reciprocal-seam-v3" aria-labelledby="reciprocal-seam-v3-title">
-<h2 id="reciprocal-seam-v3-title">Reciprocal Seam v3 · Versioned observer histories</h2>
-<p>Each observer keeps its own measured load and learns tagged readings through mutually enrolled gateways. A productive local version groups all newly learned origins and identifies the gateway and preceding peer version that supplied each value. A final empty comparison seals that observer’s journal for its enrolled component. Version numbers count local repairs. The material hand measures booked exposures separately.</p>
+<h2 id="reciprocal-seam-v3-title"><span id="reciprocal-seam-v3-file-title">Public observer records</span></h2>
+<p>Each journal entry identifies the observer who first made a reading, its measured load and the gateway that supplied it. A journal version groups the entries a receiver learned at one comparison. Material rows give what an observer measured at a particular stage of repair.</p>
+<p class="commands"><a class="query-link" href="v3-query.html">Query a run</a><a href="#v3-query">API examples and Python client</a></p>
+<table class="run-table" role="table" aria-labelledby="reciprocal-seam-v3-title">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Run</th><th scope="col" role="columnheader">Journal coverage</th><th scope="col" role="columnheader">Material rows via API</th><th scope="col" role="columnheader">AWS downloads</th></tr></thead>
+  <tbody role="rowgroup">
+      <tr role="row" id="reciprocal-seam-v3-small">
+        <th scope="row" role="rowheader"><strong>Levels 1–4</strong><span>Complete spheres</span></th>
+        <td role="cell" data-label="Journal coverage">80, 320, 1,280 and 5,120 observers. Every observer’s journal runs through its individual seal.</td>
+        <td role="cell" data-label="Material rows via API">All observers at cuts 0, 1 and 2.</td>
+        <td role="cell" class="download-cell"><details><summary>5 files<span class="visually-hidden"> for Levels 1–4 Complete spheres</span></summary>
+          <ul>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/small-spheres/level1-seed2026120113.npz">Level 1 (NPZ)</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/small-spheres/level2-seed2026120113.npz">Level 2 (NPZ)</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/small-spheres/level3-seed2026120113.npz">Level 3 (NPZ)</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/small-spheres/level4-seed2026120113.npz">Level 4 (NPZ)</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/small-spheres/manifest.json">Small-sphere journal counts and checksums</a></li>
+          </ul>
+        </details></td>
+      </tr>
+      <tr role="row" id="reciprocal-seam-v3-level8">
+        <th scope="row" role="rowheader"><strong>Level 8</strong><span>Complete sphere</span></th>
+        <td role="cell" data-label="Journal coverage">Observer 0’s journal sealed at version 1,536 on a sphere of 1,310,720 observers.</td>
+        <td role="cell" data-label="Material rows via API">Coverage receipt only.</td>
+        <td role="cell" class="download-cell"><details><summary>2 files<span class="visually-hidden"> for Level 8 Complete sphere</span></summary>
+          <ul>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level8/level8-observer0-journal.npz">Level 8 observer 0 journal (NPZ)</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level8/level8-observer0-clock.json">Level 8 clock receipt</a></li>
+          </ul>
+        </details></td>
+      </tr>
+      <tr role="row" id="reciprocal-seam-v3-level10">
+        <th scope="row" role="rowheader"><strong>Level 10</strong><span>Complete sphere</span></th>
+        <td role="cell" data-label="Journal coverage">Observer 0’s journal sealed at version 6,144. A separate summary covers the first two comparisons across active observers.</td>
+        <td role="cell" data-label="Material rows via API">All 20,971,520 observers at cuts 0, 1 and 2.</td>
+        <td role="cell" class="download-cell"><details><summary>4 files<span class="visually-hidden"> for Level 10 Complete sphere</span></summary>
+          <ul>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level10/level10-observer0-journal.npz">Observer 0 journal (NPZ)</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level10/level10-observer0.json">Closure, clock and component receipt</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level10/level10-all-observers-prefix.json">First two sphere-wide comparisons</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level10/material/rows.u8">Native 48-byte material rows</a></li>
+          </ul>
+        </details></td>
+      </tr>
+      <tr role="row" id="reciprocal-seam-v3-level13">
+        <th scope="row" role="rowheader"><strong>Level 13</strong><span>Complete sphere</span></th>
+        <td role="cell" data-label="Journal coverage">Observer 0 received 1,338,637,097 remote origins and sealed at version 49,152. The sphere contained 1,342,177,280 observers.</td>
+        <td role="cell" data-label="Material rows via API">The API serves the journal. The downloads include a material census and its verification receipt.</td>
+        <td role="cell" class="download-cell"><details><summary>7 files<span class="visually-hidden"> for Level 13 Complete sphere</span></summary>
+          <ul>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13/manifest.json">Sphere manifest and checksums</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13/level13-observer0-journal.npz">Observer 0 journal (NPZ)</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13/level13-observer0.json">Observer 0 closure and component receipt</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13/level13-observer0-route.txt.gz">Full supplier chain for a most distant reading</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13/all-observers-prefix.json">First two sphere-wide comparisons</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/level13-material-search.json">Whole-sphere weak-component census</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13-material-identity.json">Exhaustive comparison with the archived material rows</a></li>
+          </ul>
+        </details></td>
+      </tr>
+      <tr role="row" id="reciprocal-seam-v3-level15">
+        <th scope="row" role="rowheader"><strong>Level 15</strong><span>Bounded native patch</span></th>
+        <td role="cell" data-label="Journal coverage">The central receiver’s journal covers versions 0–24. The closest reachable buffer cell first appears at version 25.</td>
+        <td role="cell" data-label="Material rows via API">901 reporting observers at cuts 0, 1 and 2.</td>
+        <td role="cell" class="download-cell"><details><summary>3 files<span class="visually-hidden"> for Level 15 Bounded native patch</span></summary>
+          <ul>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level15-patch/manifest.json">Patch manifest and checksums</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level15-patch/level15-native.npz">Native material, addresses and geometry (NPZ)</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level15-patch/level15-journal.npz">Central journal through version 24 (NPZ)</a></li>
+          </ul>
+        </details></td>
+      </tr>
+      <tr role="row" id="reciprocal-seam-v3-level202-r2582">
+        <th scope="row" role="rowheader"><strong>Level 202</strong><span>Slice · radius 2,582</span></th>
+        <td role="cell" data-label="Journal coverage">The central observer received 9,710,871 origins through version 2,582.</td>
+        <td role="cell" data-label="Material rows via API">Central journal and run coverage.</td>
+        <td role="cell" class="download-cell"><details><summary>1 file<span class="visually-hidden"> for Level 202 Slice · radius 2,582</span></summary>
+          <ul>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r2582/level202-central-journal.npz">Earlier central journal through version 2,582 (NPZ)</a></li>
+          </ul>
+        </details></td>
+      </tr>
+      <tr role="row" id="reciprocal-seam-v3-level202">
+        <th scope="row" role="rowheader"><strong>Level 202</strong><span>Slice · radius 3,000</span></th>
+        <td role="cell" data-label="Journal coverage">The central observer received 13,113,716 origins through version 3,000. Comparison with the smaller slice verified their shared journal entries.</td>
+        <td role="cell" data-label="Material rows via API">All 13,504,501 reporting observers at cuts 0, 1 and 2.</td>
+        <td role="cell" class="download-cell"><details><summary>5 files<span class="visually-hidden"> for Level 202 Slice · radius 3,000</span></summary>
+          <ul>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r3000/independent-cloud-replay.json">Independent cloud comparison</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level202-r3000/level202-central-journal.npz">Central journal through version 3,000 (NPZ)</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level202-r3000/level202-central.json">Boundary and nested-prefix receipt</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level202-r3000/level202-central-route.txt.gz">A complete 3,000-handoff supplier chain</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r3000/material/rows.u8">Native 48-byte material rows</a></li>
+          </ul>
+        </details></td>
+      </tr>
+      <tr role="row" id="reciprocal-seam-v3-tests">
+        <th scope="row" role="rowheader"><strong>Observer measurements</strong><span>Across runs</span></th>
+        <td role="cell" data-label="Journal coverage">Detector clicks, clock readings, particle comparisons and causal intervals from named observers.</td>
+        <td role="cell" data-label="Material rows via API">Readouts, controls and checksums are available in the downloads.</td>
+        <td role="cell" class="download-cell"><details><summary>11 files<span class="visually-hidden"> for Observer measurements Across runs</span></summary>
+          <ul>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/manifest.json">Observer-test manifest</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/interpretation/observed-excitations.html">Observed excitations and their defect candidates</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/interpretation/particle-search.html">Photon, Higgs and electron searches</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/measurement/clocks/results.json">Clock readouts</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/measurement/spacetime/intervals.json">Causal interval counts</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/measurement/spacetime/level2-interval.png">Level 2 interval diagram</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/measurement/particles/level10-observer0.json">Level 10 particle measurements</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/measurement/particles/level2-interventions.json">Level 2 source interventions</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/local-results.json">Level 10 and Level 202 measurement index and checksums</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/manifest.json">Supplementary data manifest</a></li>
+          <li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/catalogue.json">Collection catalogue</a></li>
+          </ul>
+        </details></td>
+      </tr>
+  </tbody>
+</table>
+</section>
+
+<section id="v3-query" aria-labelledby="v3-query-title"><h2 id="v3-query-title">Query without downloading the run</h2>
+<p>The public AWS reader accepts HTTPS GET requests without an account or API key. Choose a run and a journal version to see the actual first arrivals. For Level 202 use the central journal shortcut. The long native addresses in the response are decimal strings.</p>
+<p class="commands"><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3">List all ten run IDs</a><a href="lss202-query.py" download>Download the Python client</a><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/access/query-444957cfac6a/v3-query.html">AWS-hosted query console</a></p>
 <ul>
-<li id="reciprocal-seam-v3-small"><strong>Levels 1–4 and 8.</strong> Every observer’s complete journal is available on the four small spheres. The Level 8 archive gives observer 0’s complete journal. <a href="lss202-files.html#reciprocal-seam-v3-small">Downloads</a>.</li>
-<li id="reciprocal-seam-v3-level10"><strong>Level 10 complete sphere.</strong> Observer 0 learned 20,916,302 remote readings in 6,143 productive repairs before sealing. The separate sphere-wide prefix covers the first two comparisons at all active observers. <a href="lss202-files.html#reciprocal-seam-v3-level10">Downloads</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level10/rows/0?round=2">Query observer 0’s material record</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level10/journal/6143">Query the last productive version</a>.</li>
-<li id="reciprocal-seam-v3-level13"><strong>Level 13 complete sphere.</strong> Observer 0 learned 1,338,637,097 remote readings in 49,151 productive repairs and sealed at version 49,152. The complete sphere has 1,342,177,280 observers. The archive gives the first two comparisons across the sphere and observer 0’s full journal. <a href="lss202-files.html#reciprocal-seam-v3-level13">Downloads</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level13/journal/49151?limit=1">Query the last productive version</a>. At booked material encounters, third observers recorded the lower weak component in 1,230,456 of 2,459,943 corrected Z measurements of the transported original pair halves. An electron assignment requires charge, physical spin and rest energy for the same excitation. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/level13-material-search.json">Whole-sphere weak-component census</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/level13-material-identity.json">Exhaustive comparison with the archived material rows</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/manifest.json">Material frames and checksums</a>.</li>
-<li id="reciprocal-seam-v3-level15"><strong>Level 15 native patch.</strong> The larger buffer contains 8,326 observers and 901 reporting observers. The central observer recovered 757 origins through version 24. Its first reachable halo is at version 25. <a href="lss202-files.html#reciprocal-seam-v3-level15">Downloads</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level15-patch/journal/24">Query version 24</a>.</li>
-<li id="reciprocal-seam-v3-level202"><strong>Level 202 enlarged slice.</strong> The radius-3,000 reporting core contains 13,504,501 observers. The center recovered 13,113,716 origins through version 3,000. The first reachable halo is at version 3,001. Every earlier reading through version 2,582 agreed on origin, value, version and supplying slot. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/supplementary/level202-r2582/level202-central.json">Earlier radius-2,582 slice receipt</a>. <a href="lss202-files.html#reciprocal-seam-v3-level202">Downloads</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/journal/3000?limit=1">Query one reading from version 3,000</a>.</li>
+<li><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level13/journal/49151?limit=1">Level 13, last productive version</a>. Observer 0 receives one final origin. The following version, 49,152, is the seal and adds no readings.</li>
+<li><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/journal/3000?offset=42&amp;limit=2">Level 202, two of the 8,754 arrivals at version 3,000</a>. Use the returned <code>next_offset</code> to continue within the same version. A page can hold 1 to 128 entries.</li>
+<li><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/rows/0?round=2">Level 202, first reporting material row at cut 2</a>. A row ordinal selects an observer in archive order. It is a different identifier from that observer’s native address.</li>
 </ul>
-<p><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/catalogue.json">Machine-readable collection catalogue</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/manifest.json">Four observer tests and next measurements</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/interpretation/observed-excitations.html">Observed excitations and their defect candidates</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/interpretation/particle-search.html">Photon, Higgs and electron searches</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3">Observer query API</a> · <a href="lss202-files.html#reciprocal-seam-v3">File inventory and checksums</a> · <a href="structural.html#gates">Structural premise checklist</a>.</p>
-</section>
-
-<section id="joined-law" aria-labelledby="joined-law-title"><h2 id="joined-law-title">Reciprocal Seam v2 · Coupled observer records</h2>
-<p>One echosahedron owns each record. At cut 0 it seals its load preparation, local enrollment and priority word. At cut 1 the mutually enrolled gateways settle their strict or quiet outcomes, and each strict double–vacancy encounter writes a weak singlet across two observers. At cut 2 one exclusive appointment per eligible sibling family can carry an original stock across a native gateway and back.</p>
-<p>The readout compares a bare return with an inverse-chart return on fresh matched preparations. A prepared five-level stock is compared with its original held reference. Each newly formed weak pair is compared on its actual two endpoints. The clock measurements use separate port-zero observations in two launch phases of the native spatial hand. The three cuts order receipts. Elapsed local exposure and clock clicks appear in the terminal record.</p>
-<p>The gauge test uses 157 calibrated pulse settings, including both signs of twelve port generators and both orders of 66 pairs. Observers read 24 code analyzers. Matrix rank inferred from the records applies to this prepared response. Exhaustion of every possible observer comparison, physical electric charge, physical spin, the global gauge quotient and particle identity require additional measurements.</p>
-<!-- reciprocal-seam-v2-analysis:start -->
-<p>The research findings compare the observations on both carriers. The defect catalogue records the loop tests and the particle properties that observers could distinguish. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/FINDINGS.md">Research findings</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/DEFECT_CATALOGUE.md">Defect and excitation catalogue</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/index.json">Analysis inventory</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/replay.zip">Reproduce the analysis</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/analysis/worker-source-addendum.zip">Regenerate the acquisition table</a>.</p>
-<!-- reciprocal-seam-v2-analysis:end -->
-
-<section id="joined-law-level13"><h3>Level 13 · Complete sphere</h3>
-<dl class="simulation-card">
-<div><dt>Carrier</dt><dd>1,342,177,280 reporting observers across the complete sphere. Run seed <code>2026120113</code>.</dd></div>
-<div><dt>Acquired comparisons</dt><dd>242,209,227 of 1,342,177,280 reporting observers (18.05%) acquired a terminal comparison. 225,818,695 used a prepared code stock and 16,390,532 retained the original strict-write partner.</dd></div>
-<div><dt>Measured current</dt><dd>34,524,431 signed reference exposures resolved at least 12 of the twelve candidate directions under the simultaneous 95% sampling bound. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/measured-current.json">Response estimate</a>.</dd></div>
-<div><dt>Download</dt><dd>1,280 indexed shards, 39,925,742,396 compressed record bytes. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/records/00000.jlh">Download shard 0</a> (31,188,308 bytes) · <a href="lss202-files.html#joined-law-level13">All files</a>.</dd></div></dl>
-<p><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level13">Observer API</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level13/rows/0?round=2">Read row zero at cut 2</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level13/observers/671088640?round=2">Read a native observer by address</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/manifest.json">Manifest and SHA-256 checksums</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/audit.json">Receipt audit</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/detector-counts.npz">Detector counts</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level13/row-schema.json">48-byte record schema</a>.</p></section>
-<section id="joined-law-level202"><h3>Level 202 · Large Slice Simulator</h3>
-<dl class="simulation-card">
-<div><dt>Carrier</dt><dd>10,003,960 reporting observers in the radius-2,582 core. 757,584 additional observers in 96 surrounding rings protect its local comparisons. Run seed <code>2026120202</code>.</dd></div>
-<div><dt>Acquired comparisons</dt><dd>1,806,422 of 10,003,960 reporting observers (18.06%) acquired a terminal comparison. 1,684,160 used a prepared code stock and 122,262 retained the original strict-write partner.</dd></div>
-<div><dt>Measured current</dt><dd>256,496 signed reference exposures resolved at least 1 of the twelve candidate directions under the simultaneous 95% sampling bound. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/measured-current.json">Response estimate</a>.</dd></div>
-<div><dt>Download</dt><dd>10 indexed shards, 297,419,399 compressed record bytes. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/records/00000.jlh">Download shard 0</a> (31,170,799 bytes) · <a href="lss202-files.html#joined-law-level202">All files</a>.</dd></div></dl>
-<p><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level202">Observer API</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level202/rows/0?round=2">Read row zero at cut 2</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v2/level202/observers/56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357545595928?round=2">Read a native observer by address</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/manifest.json">Manifest and SHA-256 checksums</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/audit.json">Receipt audit</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/detector-counts.npz">Detector counts</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/level202/row-schema.json">48-byte record schema</a>.</p></section>
-<p><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/source.tar.gz">Simulation source</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-coupled-v2/mirror.py">Verified bulk downloader</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam">RER candidate entry and scorecard</a> · <a href="structural.html#gates">Structural premises</a>.</p></section>
-
-<section id="joined-law-v1"><h2>Retired Reciprocal Seam v1</h2><p>The earlier sharp-stock preparation recorded six prescribed transfers and terminal weak-axis comparisons through cut 14. The current v2 release replaces those datasets.</p></section>
-<section id="interval-echo" aria-labelledby="interval-echo-title">
-<h2 id="interval-echo-title">Interval Echo</h2>
-
-<section id="strict-level13" aria-labelledby="strict-level13-title">
-<h3 id="strict-level13-title">Level 13 · Whole-sphere strict repair history</h3>
-<p>The largest completed Interval Echo run in the archive is available over public HTTPS.</p>
-<dl class="simulation-card">
-  <div><dt>Carrier</dt><dd>One complete level-13 spherical federation with 1,342,177,280 observers. Each observer has twelve ports and thirty internal seams, with three distinct ports linking to neighbors.</dd></div>
-  <div><dt>Law and preparation</dt><dd>Interval Echo strict writes in the sharp sector. Each port independently starts at zero or two with equal probability. The archive fixes SplitMix64 seed 20261126 and a separate address domain for initial loads.</dd></div>
-  <div><dt>Schedule and completion</dt><dd>Opposite extreme loads on a blank seam can become 11 when the seam has priority at both endpoints and a quarter-probability offer succeeds. External seams have first priority. The last of 6,018,296,558 commits is at round 96. A full scan finds zero eligible writes at that cut.</dd></div>
-  <div><dt>Observer records</dt><dd>Initial and round-indexed local loads, signed successful writes, partner port addresses and the settled readings. The round index orders controller service. A calibrated clock or photon observation needs its own instrument.</dd></div>
-  <div><dt>Archive</dt><dd>1,280 packed shards with indexed zlib frames, containing 32,051,511,530 compressed record bytes. The archive has 1,309 objects totaling 32,053,150,875 bytes, including the manifest, replay source and observer analyses.</dd></div>
-</dl>
-<p>The validator checks each recorded write at both endpoints, total load conservation and remaining eligible seams. Omitting <code>--round</code> returns the final local readings. The history and reader refer to this preparation and strict schedule.</p>
-<h4>Query one observer over HTTPS</h4>
-<p>Use Python 3.11 or later. The reader loads the manifest and reads two byte ranges from one shard. Observer IDs run from 0 to 1,342,177,279 and rounds from 0 through 96.</p>
-<pre tabindex="0"><code>BASE='https://dovybzrnzxfo1.cloudfront.net'
-curl --fail --location "$BASE/observer.py" --output observer.py
-python3 observer.py "$BASE" 0 --round 5
-python3 observer.py "$BASE" 0</code></pre>
-<h4>Download a verified copy</h4>
-<p>Allow about 33 GB of free disk space. The downloader checks the size and SHA-256 of every file against the manifest.</p>
-<pre tabindex="0"><code>BASE='https://dovybzrnzxfo1.cloudfront.net'
-curl --fail --location "$BASE/mirror.py" --output mirror.py
-python3 mirror.py "$BASE" ./interval-echo-level13
-python3 ./interval-echo-level13/observer.py ./interval-echo-level13 0 --round 5</code></pre>
-<p>The <a href="lss202-files.html#strict">file inventory</a> also links to the supplementary analysis.</p>
-<p class="sources"><a href="https://dovybzrnzxfo1.cloudfront.net/observer.py">Observer reader</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/mirror.py">Bulk downloader</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/manifest.json">Verified manifest</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/README.md">Archive and record format</a></p>
-</section>
-
-<section id="interval-echo-1000" aria-labelledby="interval-echo-1000-title">
-<h3 id="interval-echo-1000-title">Level 202 · LSS strict repair through 1,000 rounds</h3>
-<p><code>20261130-interval-echo-10m-1000sweep-e4d9a8</code></p>
-<dl class="simulation-card">
-  <div><dt>Carrier</dt><dd>10,003,960 reported owners through radius 2,582 on the certified level-202 carrier used by the Mamenas–Visser run. One additional ring supplies the initial gateway neighbors. The strict repair priorities exclude any further dependency on this preparation.</dd></div>
-  <div><dt>Law</dt><dd>Interval Echo strict writes on independent sharp zero-or-two loads, wide address seed 20261126. An enabled opposite pair accepts a quarter-probability offer and records both endpoints at one with opposite signed contrasts.</dd></div>
-  <div><dt>Settlement</dt><dd>44,826,134 completed writes in or incident to the reported core. The last write is at round 81 and the terminal census finds zero ready seams. The same load readings persist through round 1,000 on this strict schedule. The 30,401,067 ports that never repaired retain their initial extreme loads.</dd></div>
-  <div><dt>Execution and verification</dt><dd>One AWS <code>r9gd.48xlarge</code> in us-east-1a. The executor agreed with an independent round replay on 130 owners. Authenticated S3 range reads reproduced all 1,001 center cuts, including the initial cut, and the signed replies at both ends of recorded central gateway repairs.</dd></div>
-  <div><dt>Archive</dt><dd><code>full.records.npz</code> contains 600,241,536 bytes of initial loads, signed repair records and gateway addresses. It reconstructs loads at any controller round. A material clock uses its own instrument.</dd></div>
-</dl>
-<h4>Query the LSS slice</h4>
-<p>Download the center export directly or query the archive with the <a href="lss202-query.py">HTTPS range reader</a> and the exact run source. The checksum inventory is <code>complete.json</code>. The range reader needs Python 3.11 or later, NumPy and SciPy.</p>
-<pre tabindex="0"><code>IE1000='https://dovybzrnzxfo1.cloudfront.net/runs/20261130-interval-echo-10m-1000sweep-e4d9a8'
-curl -fL "$IE1000/complete.json" -o ./ie-lss202-complete.json
-curl -fL "$IE1000/center.records.json" -o ./ie-lss202-center.json
-curl -fL "https://dovybzrnzxfo1.cloudfront.net/bootstrap/20261130-interval-echo-10m-1000sweep-e4d9a8/bundle.tar.gz" \
-  -o ie-lss202-source.tar.gz
-curl -fL https://floatingpragma.ai/experiments/lss202-query.py -o lss202-query.py
-mkdir -p ie-lss202-src
-tar -xzf ie-lss202-source.tar.gz -C ie-lss202-src
-PYTHONPATH=ie-lss202-src python3 lss202-query.py interval-echo \
-  "$IE1000/full.records.npz" --sweep 1 --sweep 81 --sweep 1000</code></pre>
-<p>Pass <code>--owner</code> with a full decimal address to select another owner.</p>
-<h4>Download the LSS slice</h4>
-<pre tabindex="0"><code>mkdir -p interval-echo-lss202
-for name in full.records.npz full.topology.npz full.run.json center.records.json archive.sha256; do
-  curl -fL "$IE1000/$name" -o "interval-echo-lss202/$name"
-done
-(cd interval-echo-lss202 &amp;&amp; sha256sum --check archive.sha256)</code></pre>
-<p class="sources"><a href="lss202-files.html#20261130-interval-echo-10m-1000sweep-e4d9a8">Files and source bundle</a></p>
-</section>
-
-<section id="interval-echo-level11" aria-labelledby="interval-echo-level11-title">
-<h3 id="interval-echo-level11-title">Level 11 · Whole-sphere streamed census</h3>
-<p>The Interval Echo run streamed 83,886,080 observers over 12,287 services with seed 20261123. The retained aggregate JSON records 41,546,609,926 transfers across the sphere.</p>
-<pre tabindex="0"><code>IE11='https://dovybzrnzxfo1.cloudfront.net/runs/interval-echo-workspace-20261130/interval-echo-gpu-census-l11'
-curl -fL "$IE11/census.json" -o ./census.json
-curl -fL "$IE11/manifest.json" -o ./manifest.json</code></pre>
-</section>
-
-<section id="strict-surveys" aria-labelledby="strict-surveys-title">
-<h3 id="strict-surveys-title">Strict observer surveys and conditional predictions</h3>
-<p>These seed-20261126 bundles reconstruct selected histories and experiments. Each ZIP includes JSON records, instrument settings, source and replay commands in its README.</p>
-<div class="table-scroll" role="region" tabindex="0" aria-label="Strict observer survey archives">
-<table>
-<caption>Interval Echo survey packages</caption>
-<thead><tr><th scope="col">Archive</th><th scope="col">Instrument and scope</th><th scope="col" class="number">Bytes</th></tr></thead>
-<tbody>
-<tr><th scope="row">Level-12 clock survey</th><td>Sparse replay at 21 stations on the 335,544,320-observer sphere. Incoming pulse periods, echo timestamps and timeouts for 63 links per trial window, with an all-transmitting control.</td><td class="number">24,832</td></tr>
-<tr><th scope="row">Level-202 observer survey</th><td>Finite-neighborhood reconstruction of 21 clock stations and observer zero’s 274 beacons. Records echo and period pairs, missing detections and all-transmitting controls.</td><td class="number">425,488</td></tr>
-<tr><th scope="row">Level-202 cosmology predictions</th><td>Strict replay echo census and a timing bound. The galaxy-clock and spectral-drift comparison assumes an area–entropy dictionary, a flat matter-and-vacuum cosmology and a DESI chronometer calibration.</td><td class="number">677,057</td></tr>
-</tbody>
-</table>
-</div>
-<p>The level-202 records apply to the enrolled relay, source and clock instruments. A cosmological reading requires the stated horizon, clock and tracer calibrations.</p>
-<pre tabindex="0"><code>SURVEYS='https://dovybzrnzxfo1.cloudfront.net/local-replays'
-mkdir -p strict-surveys
-curl -fL "$SURVEYS/level12-seed20261126/clock-survey-v1.zip" -o strict-surveys/clock-survey-v1.zip
-for name in observer-survey-v1 cosmology-predictions-v1; do
-  curl -fL "$SURVEYS/level202-seed20261126/$name.zip" -o "strict-surveys/$name.zip"
-done
-unzip -p strict-surveys/observer-survey-v1.zip README.md</code></pre>
-<p class="sources"><a href="lss202-files.html#surveys">Survey downloads</a></p>
-</section>
-
-<section id="dressed-recoil" aria-labelledby="dressed-recoil-title">
-<h3 id="dressed-recoil-title">Dressed-charge recoil on prepared guides</h3>
-<p><code>20261130-dressed-recoil-ZYIBvx</code></p>
-<dl class="simulation-card">
-  <div><dt>Law and preparation</dt><dd>Periodic Interval Echo guides of 15, 21, 31, 45 and 63 ports with prepared negative bound cores. The sweep compares registered contrast eight with contrast four on the same routing and readout.</dd></div>
-  <div><dt>Appointments</dt><dd>64 width, dressing and contrast settings, each with four held momenta. The cloud job retained 60 completed cases. A replay under the same basis and depth limits recovered four cases affected by a checkpoint serialization error.</dd></div>
-  <div><dt>Observer records</dt><dd>Rest and moving line intervals, phase draws, and acceptance intervals for a phase ramp and a local vacancy flag. Each raw case retains its numerical enclosure and basis limits.</dd></div>
-  <div><dt>Observed comparison</dt><dd>The operator interval is strictly positive in 185 of 256 held appointments. The two clock intervals overlap at every appointment where both readers unwrap their reference phases, 236 in total. The corrected common-shell test rejects all 40 matched width, contrast and momentum settings.</dd></div>
-  <div><dt>Scope</dt><dd>The comparison uses prepared lines on declared periodic guides. A level-202 assignment requires a native carrier route, source map and calibrated readout on that route.</dd></div>
-</dl>
-<h4>Access the recoil records</h4>
-<p>The two tarballs total 965,559 bytes. <code>review.json</code> records their sizes and SHA-256 digests and gives shell bounds recalculated from the stored line intervals.</p>
-<pre tabindex="0"><code>RECOIL='https://dovybzrnzxfo1.cloudfront.net/runs/20261130-dressed-recoil-ZYIBvx'
-mkdir -p ie-recoil
-for object in review.json records.tar.gz recovered-records.tar.gz; do
-  curl -fL "$RECOIL/$object" -o "ie-recoil/$object"
-done</code></pre>
-<p class="sources"><a href="lss202-files.html#20261130-dressed-recoil-ZYIBvx">Recoil files</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md">RER data guide</a></p>
-</section>
-
-<section id="interval-replays" aria-labelledby="interval-replays-title">
-<h3 id="interval-replays-title">Retained Interval Echo replays and records</h3>
-<p>The history replays use seed 20261121. They preserve signed tags, mobile doubles, positive primary outcomes and five-position hands. The recorded overlap disagreement count is zero at each of the three sizes. Each group’s manifest identifies its execution and readout.</p>
-<div class="table-scroll" role="region" tabindex="0" aria-label="Retained Interval Echo archives">
-<table>
-<caption>Interval Echo workspace archive, 294,174,523 payload bytes</caption>
-<thead><tr><th scope="col">Group</th><th scope="col">Recorded or reconstructed scope</th></tr></thead>
-<tbody>
-<tr><th scope="row"><code>interval-echo-observers-l2</code></th><td>320 cells, 128 services, 1,866 recorded transfers. NumPy observer history and observer-zero map.</td></tr>
-<tr><th scope="row"><code>interval-echo-observers-l6</code></th><td>81,920 cells, 480 services, 1,573,026 recorded transfers. Same reader and record types.</td></tr>
-<tr><th scope="row"><code>interval-echo-observers-l8</code></th><td>1,310,720 cells, 512 services, 27,045,486 recorded transfers. Same reader and record types.</td></tr>
-<tr><th scope="row"><code>interval-echo-stream-inputs-l4</code></th><td>5,120 cells. Observer-zero link delays, fitted radar coordinates and greedy contact schedule.</td></tr>
-<tr><th scope="row"><code>interval-echo-stream-inputs-l6</code></th><td>81,920 cells. The corresponding geometry and schedule at level 6.</td></tr>
-<tr><th scope="row"><code>interval-echo-stream-inputs-l9</code></th><td>5,242,880 cells. Observer-zero link delays and fitted radar coordinates.</td></tr>
-<tr><th scope="row"><code>interval-echo-openwave-plotted-observations</code></th><td>JSON connected-pair, blank-memory grid and strand receipts. Each retains its own preparation and readout.</td></tr>
-<tr><th scope="row"><code>interval-echo-gpu-census-l11</code></th><td><a href="#interval-echo-level11">Level-11 streamed census</a>.</td></tr>
-</tbody>
-</table>
-</div>
-<p>The archive has 41 objects including manifests. The stream inputs describe apparatus geometry and schedule, with per-service readouts streamed to the renderer. Open NumPy files with <code>allow_pickle=False</code>. The manifest gives the bit and hand decoders for the histories.</p>
-<pre tabindex="0"><code>IE_REPLAYS='https://dovybzrnzxfo1.cloudfront.net/runs/interval-echo-workspace-20261130'
-curl -fL "$IE_REPLAYS/catalog.json"
-curl -fL "$IE_REPLAYS/interval-echo-observers-l2/manifest.json"</code></pre>
-<p class="sources"><a href="lss202-files.html#interval-echo-workspace-20261130">Replay files</a></p>
-</section>
-</section>
-
-<section id="mamenas-visser" aria-labelledby="mamenas-visser-title">
-<h2 id="mamenas-visser-title">Mamenas–Visser</h2>
-<p>The large-slice simulator records initial sector words, eight-shot comparison banks and both observers’ detector words on a certified region of the level-202 sphere. The LSS archives use the native formation arm with independently prepared port stocks. The joint emitter and receiver instrument used in the photon search has its own dynamics.</p>
-
-<section id="datasets" aria-labelledby="datasets-title">
-<h3 id="datasets-title">Level 202 · LSS cuts at 48 booked sweeps</h3>
-<dl class="simulation-card">
-  <div><dt>Law and preparation</dt><dd>Mamenas–Visser native formation. The four stages use the same registered preparation and address-keyed draws as the 1,000-sweep cut.</dd></div>
-  <div><dt>Schedule and records</dt><dd>48 booked sweeps with one halo ring per sweep. Each archive contains initial sector words and, for each reported cell and sweep, its comparison-bank bytes and both detector readings.</dd></div>
-</dl>
-<div class="table-scroll" role="region" tabindex="0" aria-label="Stored archive sizes">
-<table aria-describedby="slice-extent">
-<caption>Stored level-202 observer records, 48 sweeps each</caption>
-<thead><tr><th scope="col">Archive</th><th scope="col" class="number">Core radius</th><th scope="col" class="number">Reporting cells</th><th scope="col" class="number">Initial cells</th><th scope="col" class="number">Bytes</th></tr></thead>
-<tbody>
-<tr><th scope="row"><code>full.records.npz</code></th><td class="number">7,269</td><td class="number">79,268,446</td><td class="number">80,318,710</td><td class="number">145,061,272,372</td></tr>
-<tr><th scope="row"><code>backup.records.npz</code></th><td class="number">2,582</td><td class="number">10,003,960</td><td class="number">10,379,296</td><td class="number">18,307,262,148</td></tr>
-<tr><th scope="row"><code>calibration.records.npz</code></th><td class="number">816</td><td class="number">1,000,009</td><td class="number">1,121,041</td><td class="number">1,830,030,922</td></tr>
-<tr><th scope="row"><code>pilot.records.npz</code></th><td class="number">258</td><td class="number">100,234</td><td class="number">140,914</td><td class="number">183,441,888</td></tr>
-</tbody>
-</table>
-</div>
-<p id="slice-extent">The main run starts with 80,318,710 cells including the halo and reports 48 sweeps for 79,268,446 core observers. Radius counts gateway hops from the center.</p>
-<p id="main-run"><code>complete.json</code> names <code>full.records.npz</code> as the verified main archive. The 192-worker run computed 120,662,773,308 eight-shot banks. Evolution took 240.65 seconds on the prepared topology.</p>
-<p>Each dataset has matching <code>.topology.npz</code>, <code>.geometry.json</code> and <code>.run.json</code> objects. The run receipt records the topology digest, digests of the four record arrays, and the result of the archive comparison. The 409-cell reference overlap matched 409 initial sector words, 647,856 endpoint bank bytes and 471,168 detector bits on the verified runs.</p>
-<p class="sources"><a href="lss202-files.html#20261130-48sweep-iqYe4d-linear">Files and source bundle</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md">RER data guide</a></p>
-<h4>Other recorded launch stages</h4>
-<p>In the same bucket, <code>runs/20261130-48sweep-iqYe4d/</code> retains the one-worker pilot. <code>runs/20261130-48sweep-iqYe4d-parallel/</code> retains the 192-worker pilot and calibration. The four observation-array hashes match their counterparts in the linear prefix. Use each prefix’s same-stage topology and records together because the topology digests differ.</p>
-<p class="sources"><a href="lss202-files.html#20261130-48sweep-iqYe4d">One-worker pilot files</a> · <a href="lss202-files.html#20261130-48sweep-iqYe4d-parallel">Parallel pilot and calibration files</a></p>
-
-<section id="download" aria-labelledby="download-title">
-<h4 id="download-title">List or download a level-202 archive</h4>
-<p>Browse the <a href="lss202-files.html#20261130-48sweep-iqYe4d-linear">full file inventory</a> or fetch the small receipts below. The complete main record file is 145 GB.</p>
-<pre tabindex="0"><code>RUN='https://dovybzrnzxfo1.cloudfront.net/runs/20261130-48sweep-iqYe4d-linear'
-STAGE=full
-
-curl -fL "$RUN/complete.json"
-curl -fL "$RUN/$STAGE.run.json"</code></pre>
-<p>To download the selected archive and its matching topology and receipts, use this block in the same shell. Set <code>STAGE=pilot</code> for a 183 MB local copy.</p>
-<pre tabindex="0"><code>mkdir -p lss202-data
-for file in records.npz topology.npz geometry.json run.json; do
-  curl -fL --continue-at - "$RUN/$STAGE.$file" -o "lss202-data/$STAGE.$file" || break
-done</code></pre>
-</section>
-
-<section id="query" aria-labelledby="query-title">
-<h4 id="query-title">Read selected level-202 cells and sweeps over HTTPS</h4>
-<p>Use Python 3.11 or later with NumPy and the exact source bundle below. This example uses <code>jq</code> to read the center address, then queries the first and last sweeps. The client fetches byte ranges and checks that the object remains the same throughout the query.</p>
-<pre tabindex="0"><code>curl -fL "https://dovybzrnzxfo1.cloudfront.net/bootstrap/iqYe4d/linear-bundle.tar.gz" -o mv-lss202-source.tar.gz
-mkdir -p mv-lss202-src
-tar -xzf mv-lss202-source.tar.gz -C mv-lss202-src
-curl -fL https://floatingpragma.ai/experiments/lss202-query.py -o lss202-query.py
-OWNER=$(curl -fL "$RUN/$STAGE.run.json" | jq -r '.center')
-PYTHONPATH=mv-lss202-src python3 lss202-query.py mamenas-visser \
-  "$RUN/$STAGE.records.npz" --owner "$OWNER" --sweep 1 --sweep 48</code></pre>
-<p>A live query of the main archive transferred 245,458 bytes for those two sweeps. Both sweeps matched the reference archive’s words. Use a local <code>.npz</code> path with the same command after downloading.</p>
-<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/experiments/mamenas_visser_formation/lss202_records">Range reader and Python examples</a></p>
-</section>
-
-<section id="scan" aria-labelledby="scan-title">
-<h4 id="scan-title">Scan many level-202 records</h4>
-<p>For a broad scan, stage the NPZ on a temporary machine in <code>us-east-1</code> and use <code>RecordArchive.map_array()</code> to map the stored arrays from disk. Process blocks of owners and copy back the measurements or aggregates you need. S3 range reads use the archived object directly and remain available after the original runner is deleted.</p>
-<p>The stored arrays are <code>owner_bytes</code> (52-byte big-endian labels), <code>words</code> (initial sector flags), <code>sign_banks</code> (sweep × owner × 33 banks) and <code>click_words</code> (sweep × owner × two observers). The topology packet identifies neighbors and gateway ports. Together they allow queries about which receivers reported matching words, where they were located and when the readings recurred.</p>
-<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser_formation/LSS202.md">Simulation schedule and archive format</a> · <a href="sphere.html">Sphere capacity</a></p>
-</section>
-
-</section>
-
-<section id="long-run" aria-labelledby="long-run-title">
-<h3 id="long-run-title">Level 202 · LSS cut at 1,000 booked sweeps</h3>
-<p><code>20261130-c091c67393-visser-10m-1000sweep</code></p>
-<dl class="simulation-card">
-  <div><dt>Law and preparation</dt><dd>Mamenas–Visser native formation on the level-202 sphere. Each cell starts with independently prepared port stocks selected by its registered 12-bit sector word. The native owner address keys the preparation and the <code>oph/mamenas-visser/aligned-eight-shot/v1</code> draws.</dd></div>
-  <div><dt>Core and halo</dt><dd>10,003,960 reporting cells through radius 2,582. The initial certified topology contains 19,251,460 cells through radius 3,582. A dependency can cross at most one gateway per sweep, so the 1,000-ring halo covers the reporting core through the cutoff under the registered schedule.</dd></div>
-  <div><dt>Schedule and cutoff</dt><dd>1,000 booked repair sweeps. Each active cell books its 30 internal seams in alternating forward and reverse order, followed by parallel gateways on distinct ports and then both detector readings. The execution drops one outer ring per sweep.</dd></div>
-  <div><dt>Observer records</dt><dd>Full native owner addresses and initial sector words, plus 33 eight-shot comparison-bank bytes and two stations’ 12-port detector words per reporting cell and sweep. The full archive is 370.69 GB.</dd></div>
-  <div><dt>Execution</dt><dd>839.08 seconds of evolution with 192 workers on an AWS <code>r9gd.48xlarge</code>. The run evaluates 453,036,584,250 banks, counting each shared gateway bank once.</dd></div>
-</dl>
-<h4>Agreement and scope</h4>
-<p>All 1,000 central-observer sweeps match the independent replay. Both ends of each central gateway agree on all 3,000 recorded banks, and the clock replay reproduces 24,000 detector bits. The central clock accumulates 3,599.939 reference visits by sweep 1,000. The test records agreement through that cutoff. A shared readout of a completed history and the consensus premises would establish settlement.</p>
-<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/mamenas_visser/openwave/row_11/large_slice/aws_1000_sweep_run.json">Run receipt and source bundle</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser_formation/LSS202.md#parallel-execution">Schedule and dependency bound</a></p>
-
-<h4 id="long-run-access">Access the 1,000-sweep archive</h4>
-<p><code>complete.json</code> gives the verified object inventory, sizes and checksums.</p>
-<p>Download all 1,000 central sweeps in <code>center.records.json</code> (822 kB) and the central clock replay in <code>center.clock.json</code> (21 kB).</p>
-<pre tabindex="0"><code>RUN1000='https://dovybzrnzxfo1.cloudfront.net/runs/20261130-c091c67393-visser-10m-1000sweep'
-curl -fL "$RUN1000/complete.json"
-curl -fL "$RUN1000/center.records.json" -o ./center.records.json
-curl -fL "$RUN1000/center.clock.json" -o ./center.clock.json</code></pre>
-
-<p>In the same shell, use the HTTPS range reader linked above with Python 3.11 or later, NumPy and this run’s exact source bundle. The example uses <code>jq</code> to read the center address from the receipt. Supply a full decimal owner address and sweep numbers from 1 to 1,000. A five-sweep verification query used 413,306 bytes.</p>
-<pre tabindex="0"><code>curl -fL "https://dovybzrnzxfo1.cloudfront.net/bootstrap/20261130-c091c67393-visser-1000/bundle.tar.gz" -o mv1000-source.tar.gz
-mkdir -p mv1000-src
-tar -xzf mv1000-source.tar.gz -C mv1000-src
-curl -fL https://floatingpragma.ai/experiments/lss202-query.py -o lss202-query.py
-OWNER=$(curl -fL "$RUN1000/full.run.json" | jq -r '.center')
-PYTHONPATH=mv1000-src python3 lss202-query.py mamenas-visser \
-  "$RUN1000/full.records.npz" --owner "$OWNER" --sweep 100 --sweep 500 --sweep 1000</code></pre>
-<p>For a full scan, use the <a href="#download">download loop</a> with <code>RUN="$RUN1000"</code> and <code>STAGE=full</code>. Keep <code>full.topology.npz</code> with the observer records and use <code>archive.sha256</code> to verify local copies. The run receipt links the exact source bundle and records the protocol, topology, kernel and archive digests.</p>
-<p class="sources"><a href="lss202-files.html#20261130-c091c67393-visser-10m-1000sweep">Files and source bundle</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/research/LSS202_DATA.md#1000-sweep-archive">RER data guide</a></p>
-</section>
-
-<section id="whole-sphere-formation" aria-labelledby="whole-sphere-formation-title">
-<h3 id="whole-sphere-formation-title">Six levels · Whole-sphere formation and controls</h3>
-<p><code>mamenas-visser-formation-20261129</code></p>
-<dl class="simulation-card">
-  <div><dt>Carrier</dt><dd>Complete spheres at levels 0, 1, 2, 6, 12 and 13, with 20, 80, 320, 81,920, 335,544,320 and 1,342,177,280 cells respectively.</dd></div>
-  <div><dt>Law and preparation</dt><dd>Native Mamenas–Visser. The initial matching commits independent fair sector bits on a common aligned polarization. The counter-based generator uses seed <code>2026112900 + level</code>.</dd></div>
-  <div><dt>Bookings</dt><dd>Two internal passes through all 30 seams, each followed by four visits at each gateway. The order of the second internal pass reverses. Primary comparison banks use one shot.</dd></div>
-  <div><dt>Observer records</dt><dd>Five fixed-width files per level give gateway labels, initial sector words, signed comparisons and both observers’ polarization clicks at the registered cuts. Each primary cell contributes 25 bytes.</dd></div>
-  <div><dt>Controls</dt><dd>Levels 0 and 2 also have separate sixteen-sweep eight-shot runs, including matched pinching, sharp blank and randomized-polarization preparations.</dd></div>
-  <div><dt>Archive</dt><dd>91 files totaling 41,985,370,684 bytes, including the native SHA-256 manifest, observer reader, source bundle, census and geometry receipts.</dd></div>
-</dl>
-<p>Both readers record all 96 protected sector shapes on the three largest screens. At level 13, cell 31,807 yields two interior clicks at port 3 after its active gateway booking and the second internal pass. In the paired replay, holding that gateway turn at the identity keeps the local stocks aligned and forces zero contrast at subsequent internal bookings. Both readers record zero there. The comparison establishes the boundary-induced interior click for that cell and instrument. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/experiments/mamenas_visser_formation/README.md">Formation experiment and paired replay</a></p>
-<h4>Access the formation records</h4>
-<p>Download the standalone reader, protocol and the five files for one level over HTTPS. This level-6 example needs about 2 MB of records. Python 3.11 or later decodes the native address and both passes.</p>
-<pre tabindex="0"><code>FORMATION='https://dovybzrnzxfo1.cloudfront.net/runs/mamenas-visser-formation-20261129'
-curl -fL "$FORMATION/manifest.json"
-mkdir -p mv-formation
-for name in reader.py protocol.json L6.gates L6.internal L6.external L6.internal2 L6.external2; do
-  curl -fL "$FORMATION/$name" -o "mv-formation/$name"
-done
-python3 mv-formation/reader.py mv-formation 6 31807</code></pre>
-<p>For all files, use the <a href="lss202-files.html#mamenas-visser-formation-20261129">file inventory</a> or the compressed bulk copy and its SHA-256 file. The manifest and README give the byte stride for direct range reads at larger levels. Download the <a href="https://dovybzrnzxfo1.cloudfront.net/mamenas-visser/formation/mamenas-visser-formation-20261129.zip">compressed bulk copy</a> and its <a href="https://dovybzrnzxfo1.cloudfront.net/mamenas-visser/formation/mamenas-visser-formation-20261129.zip.sha256">SHA-256 file</a>.</p>
-<p>For a larger level, request just one cell’s bytes. This command reads the seven-byte second internal record for level-13 cell 31,807.</p>
-<pre tabindex="0"><code>start=$((7 * 31807))
-curl -fL --range "$start-$((start + 6))" \
-  "$FORMATION/L13.internal2" -o cell-31807.internal2</code></pre>
-<p class="sources"><a href="lss202-files.html#mamenas-visser-formation-20261129">Formation files</a></p>
-</section>
-
-<section id="mv-research" aria-labelledby="mv-research-title">
-<h3 id="mv-research-title">Prepared measurements and research replays</h3>
-<p>Fifteen Mamenas–Visser ZIPs preserve the measurement outputs, source and controls from the USB research collection. The ZIPs total 341,967,414 bytes. Each packet retains its own preparation, instrument and local assessment.</p>
-<dl class="simulation-card">
-  <div><dt>Family and property measurements</dt><dd>Family discriminators, hypothesis tests and particle-property and mass readouts with matched comparison controls.</dd></div>
-  <div><dt>Mass and gravity</dt><dd>Prepared source measurements and finite implication material, with the measured quantities and calibrations in their records.</dd></div>
-  <div><dt>Observer metrology</dt><dd>Charge, radius and other local readouts with their replay scripts and observer frame controls.</dd></div>
-  <div><dt>Electron studies</dt><dd>Two-observer transport and persistence records, controls, and versioned OpenWave review packets with scoped local assessments.</dd></div>
-</dl>
-<p>Use <code>catalog.json</code> to choose a packet by title and measurement. <code>archive.sha256</code> gives the hashes of the complete ZIPs. The selected packet retains its own README and replay commands.</p>
-<pre tabindex="0"><code>MV_REPLAYS='https://dovybzrnzxfo1.cloudfront.net/runs/mamenas-visser-usb-research-20261129'
-curl -fL "$MV_REPLAYS/catalog.json"
-curl -fL "$MV_REPLAYS/archive.sha256"
-curl -fL "$MV_REPLAYS/mamenas-visser-family-measurements-20261129-eee49edb43ab.zip" -O</code></pre>
-<p class="sources"><a href="lss202-files.html#mamenas-visser-usb-research-20261129">Research replay files</a></p>
-</section>
-</section>
-
-<section id="ccf" aria-labelledby="ccf-title">
-<h2 id="ccf-title">CCF prototype runs</h2>
-<p>CCF-1 data come from a classical finite-temperature Metropolis sampler using CCF-1 event terms and an assigned cooling schedule. The separate CCF2 pilot uses local-capacity thermal sampling. Read the sampled frames and full aggregate traces with the matching source and geometry identified in each manifest.</p>
-<div class="table-scroll" role="region" tabindex="0" aria-label="CCF prototype archives">
-<table>
-<caption>CCF workspace archive, 454,273,318 payload bytes</caption>
-<thead><tr><th scope="col">Group</th><th scope="col">Run and saved data</th></tr></thead>
-<tbody>
-<tr><th scope="row"><code>ccf1-pilot100</code></th><td>100,002 cells at frequency 100. Frames every eight sweeps from 0 to 1,200.</td></tr>
-<tr><th scope="row"><code>ccf1-pilot100-transition</code></th><td>100,002 cells. Transition frames every two sweeps from 560 to 1,200.</td></tr>
-<tr><th scope="row"><code>ccf1-million</code></th><td>998,562 cells at frequency 316. Frames every eight sweeps from 0 to 2,400.</td></tr>
-<tr><th scope="row"><code>ccf1-million-transition</code></th><td>998,562 cells. Transition frames every two sweeps from 1,080 to 1,720.</td></tr>
-<tr><th scope="row"><code>ccf1-carriers</code></th><td>Companion geometry for decoding the CCF-1 frames with the source exporter.</td></tr>
-<tr><th scope="row"><code>ccf2-local-capacity-l2</code></th><td>Level 2, 170 cells and 400 sweeps. Per-appointment counts, frames, checkpoint and matched native table and shell inputs.</td></tr>
-<tr><th scope="row"><code>ccf2-charged-parent-contact-observations</code></th><td>Holder-local accepted writes on 170 cells, with separate active and word-cut controls.</td></tr>
-</tbody>
-</table>
-</div>
-<p>The archive has 82 objects including manifests. The sampled runs use seed 20261117. Read aggregate CCF-1 measurements in <code>stats.csv</code> or decode <code>frames.bin</code> alongside the carrier geometry with the exporter. For the CCF2 sampling pilot the per-appointment counts are in <code>t2/stats.csv</code>.</p>
-<pre tabindex="0"><code>CCF_RUNS='https://dovybzrnzxfo1.cloudfront.net/runs/ccf-workspace-20261130'
-curl -fL "$CCF_RUNS/catalog.json"
-curl -fL "$CCF_RUNS/ccf1-pilot100/manifest.json"
-curl -fL "$CCF_RUNS/ccf1-pilot100/stats.csv" -o ./ccf1-pilot100-stats.csv</code></pre>
-<p class="sources"><a href="lss202-files.html#ccf-workspace-20261130">Prototype files</a></p>
-</section>
-<section id="historical" aria-labelledby="historical-title">
-<h2 id="historical-title">Historical OPH simulation archives</h2>
-<p>These archives retain the model, preparation and instruments named in their receipts.</p>
-<div class="table-scroll" role="region" tabindex="0" aria-label="Historical OPH simulation archives">
-<table>
-<caption>Run collections and record contracts</caption>
-<thead><tr><th scope="col">Archive</th><th scope="col">Simulation and records</th><th scope="col">Files</th></tr></thead>
-<tbody>
-<tr><th scope="row">Law C, levels 3–7</th><td>Five whole-sphere seeded integer-balancing runs with repair attempts, transferred load, observer readouts and a declared Z6 tracking register. The five run tarballs total 1,950,919,788 bytes.</td><td><a href="lss202-files.html#law-c">Law C files</a></td></tr>
-<tr><th scope="row">Settled tower, levels 8–10</th><td>Integer and mean-repair ensembles with manifold, refinement and spectral analyses. The level-10 receipt covers 20,971,520 cells and 31,457,280 gateways. It checks seed 919100 through 88 integer sweeps and 64 mean-control sweeps. The public archive contains 540 files totaling 20,118,744,592 bytes.</td><td><a href="lss202-files.html#settled-tower">Settled tower files</a></td></tr>
-<tr><th scope="row">GPU working archive</th><td>Historical closed-loop, exact-federation level-5, series, twist, universe and viewer runs. Per-run summaries and source pins give each contract. The public archive contains 1,674 files totaling 32,507,685,835 bytes.</td><td><a href="lss202-files.html#gpu">GPU archive files</a></td></tr>
-<tr><th scope="row">OPH physics simulator runs</th><td>3,656 archived files from levels 3–7 and closed-loop, Law C, Z6, icosahedral and E6 experiments. Run files identify their respective preparation and readouts. Compressed archive size is 2,657,400,036 bytes.</td><td><a href="https://dovybzrnzxfo1.cloudfront.net/local-archive-20261118/oph-physics-sim-runs-20261118.tar.zst">Download archive (2.66 GB)</a></td></tr>
-</tbody>
-</table>
-</div>
-<p>Read each small receipt before downloading a full run. The Law C dataset guide names its reader. The checksum inventories identify the recorded files and their hashes.</p>
-<pre tabindex="0"><code>curl -fL https://oph-particles-data-20261111.s3.us-east-1.amazonaws.com/DATASET.md
-curl -fL https://oph-particles-data-20261111.s3.us-east-1.amazonaws.com/runs/SHA256SUMS
-curl -fL https://dovybzrnzxfo1.cloudfront.net/settled-tower/runs/L10/verify_0.json
-curl -fL https://dovybzrnzxfo1.cloudfront.net/gpu-box/ARCHIVE_SHA256_gpu-box.txt</code></pre>
-<p>The compressed physics simulator archive has full-object SHA-256 <code>273af296ca9882a5ed4f65965db31aae0dd2fdd26585caae429291b679b9a9bc</code>. Download the archive from the table, then extract with <code>tar --zstd -xf oph-physics-sim-runs-20261118.tar.zst</code>.</p>
-</section>
-</main></body>
-</html>
+<pre><code>python3 lss202-query.py level13 journal 49151 --limit 1
+python3 lss202-query.py level202-r3000 journal 3000 --offset 42 --limit 2
+python3 lss202-query.py level202-r3000 row 0 --round 2</code></pre>
+<p>Request the <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level13">Level 13 coverage</a> or <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000">Level 202 coverage</a> before selecting a receiver. Their complete sphere or slice contains many observers, but the deep journal deposited for each of these runs belongs to one central receiver.</p>
+</section></main></body></html>

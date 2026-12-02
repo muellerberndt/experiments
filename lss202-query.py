@@ -1,96 +1,77 @@
-"""Use the original LSS202 decoders with a public HTTPS archive."""
+#!/usr/bin/env python3
+"""Query recorded Reciprocal Seam v3 measurements from the public AWS API."""
 
 import argparse
-import io
 import json
-import os
+import sys
+from urllib.error import HTTPError
+from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
+API = "https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3"
 
-class HTTPSArchive(io.RawIOBase):
-    """Read an archive by byte range and require a stable object identity."""
 
-    def __init__(self, url):
-        super().__init__()
-        self.url = url
-        self.position = 0
-        with urlopen(Request(url, method="HEAD"), timeout=30) as response:
-            self.size = int(response.headers["Content-Length"])
-            self.etag = response.headers.get("ETag")
-        if not self.etag or self.etag.startswith("W/"):
-            raise OSError("The archive must provide a strong ETag")
+def record_number(text):
+    if not (text.isascii() and text.isdecimal() and len(text) <= 125):
+        raise argparse.ArgumentTypeError("expected a nonnegative decimal integer of up to 125 digits")
+    return int(text)
 
-    def readable(self):
-        return True
 
-    def seekable(self):
-        return True
-
-    def tell(self):
-        return self.position
-
-    def seek(self, offset, whence=os.SEEK_SET):
-        position = {os.SEEK_SET: 0, os.SEEK_CUR: self.position, os.SEEK_END: self.size}[
-            whence
-        ] + offset
-        if position < 0:
-            raise OSError("Seek before the start of the archive")
-        self.position = position
-        return position
-
-    def readinto(self, buffer):
-        count = min(len(buffer), self.size - self.position)
-        if count <= 0:
-            return 0
-        first = self.position
-        last = first + count - 1
-        request = Request(self.url, headers={"Range": f"bytes={first}-{last}", "If-Match": self.etag})
-        with urlopen(request, timeout=30) as response:
-            if (
-                response.status != 206
-                or response.headers.get("Content-Range") != f"bytes {first}-{last}/{self.size}"
-                or response.headers.get("ETag") != self.etag
-            ):
-                raise OSError("The archive returned an unexpected byte range or ETag")
-            data = response.read(count)
-        if len(data) != count:
-            raise OSError("The archive returned an incomplete byte range")
-        buffer[:count] = data
-        self.position += count
-        return count
+def query_url(args):
+    base = f"{API}/{quote(args.run, safe='')}"
+    if args.action is None:
+        return base
+    if args.action == "journal":
+        if args.observer is not None:
+            base += f"/observers/{args.observer}"
+        query = urlencode({"offset": args.offset, "limit": args.limit})
+        return f"{base}/journal/{args.version}?{query}"
+    path = "rows" if args.action == "row" else "observers"
+    return f"{base}/{path}/{args.identifier}?round={args.round}"
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("law", choices=["interval-echo", "mamenas-visser"])
-    parser.add_argument("archive", help="Public HTTPS archive URL or local NPZ path")
-    parser.add_argument("--owner", action="append", type=int, default=[])
-    parser.add_argument("--sweep", action="append", type=int, default=[])
-    args = parser.parse_args()
-    if args.law == "interval-echo" and len(args.owner) > 1:
-        parser.error("Interval Echo accepts one owner per query")
+    parser = argparse.ArgumentParser(
+        description=__doc__,
+        epilog="Run without arguments to list runs, or supply only a run ID for its archived coverage.",
+    )
+    parser.add_argument("run", help="archived run ID, e.g. level13 or level202-r3000")
+    commands = parser.add_subparsers(dest="action")
+    journal = commands.add_parser("journal", help="read one page of arrivals at a journal version")
+    journal.add_argument("version", type=record_number)
+    journal.add_argument("--observer", type=record_number, help="native address (default: the run’s selected receiver)")
+    journal.add_argument("--offset", type=record_number, default=0, help="zero-based arrival offset within this version")
+    journal.add_argument("--limit", type=record_number, default=50, help="maximum readings per page, 1 to 128")
+    for name, description in (
+        ("row", "read material by zero-based reporting ordinal"),
+        ("observer", "read material by native observer address"),
+    ):
+        material = commands.add_parser(name, help=description)
+        material.add_argument("identifier", type=record_number, help=description)
+        material.add_argument("--round", type=int, choices=(0, 1, 2), default=2, help="native material cut (default: 2)")
 
+    url = API
+    if sys.argv[1:]:
+        args = parser.parse_args()
+        if args.action == "journal" and not 1 <= args.limit <= 128:
+            journal.error("--limit must be between 1 and 128")
+        url = query_url(args)
+    request = Request(url, headers={"Accept": "application/json", "User-Agent": "OPH-v3-atlas-query/1"})
     try:
-        source = (
-            io.BufferedReader(HTTPSArchive(args.archive))
-            if args.archive.startswith("https://")
-            else open(args.archive, "rb")
-        )
-        with source as stream:
-            if args.law == "interval-echo":
-                from model.experiments.interval_echo_consensus.lss202.__main__ import Archive
-
-                archive = Archive(stream)
-                owner = args.owner[0] if args.owner else int(archive.meta["center"])
-                records = archive.query(owner, args.sweep or [archive.meta["sweeps"]])
-            else:
-                from model.experiments.mamenas_visser_formation.lss202_records import RecordArchive
-
-                archive = RecordArchive(stream)
-                records = archive.query(args.owner, args.sweep)
-    except (KeyError, OSError, ValueError) as exc:
-        parser.exit(1, f"Record query failed. {exc}\n")
-    print(json.dumps(records, indent=2))
+        with urlopen(request, timeout=30) as response:
+            result = json.load(response)
+    except HTTPError as error:
+        message = error.reason
+        try:
+            payload = json.loads(error.read(8192))
+            if isinstance(payload, dict):
+                message = payload.get("error") or payload.get("message") or message
+        except (ValueError, UnicodeError):
+            pass
+        parser.exit(1, f"Record query failed (HTTP {error.code}): {message}\n")
+    except (OSError, ValueError) as error:
+        parser.exit(1, f"Record query failed: {error}\n")
+    print(json.dumps(result, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

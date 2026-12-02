@@ -1,4 +1,4 @@
-# Observer Patch Holography experiment atlas
+# Observer Patch Holography experiments
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
@@ -22,17 +22,36 @@ the physical result. For dark matter, these questions include both a neutral
 massive excitation and the excess gravity inferred from clocks, orbits and
 lensing. Each has its own evidence.
 
+Give each completed OpenWave row its own beginner’s explainer and link it from
+that row in the OpenWave tab. State the row’s status for the named law, tell
+what a particular observer measured, and connect those readings to the proof
+and its consequence in ordinary language. Link the measurements and replay.
+An explainer may also accompany an open row. Label it open and identify the
+measurement still needed. Keep the local research status and any official
+OpenWave award explicit whenever they differ.
+
+Maintain the premise checkmarks in the Structural checklist source beside the
+generator. Each checkmark identifies the construction and observer records
+that establish one scoped result. Gate reviews use their own pass conditions.
+
 The Structural work programme specifies bounded tests and required artifacts.
 Its product/retained and zero/paper-quadrupole variants are proposals, not
 adopted laws. Keep record repair, original-stock transport, central-phase
 readout, the five-level code and spin/statistics as separate obligations.
 
-Planning source lives in the sibling `reverse-engineering-reality` repository
-at `model/candidate_laws/mamenas_visser/openwave/observer_atlas/`. Keep the
-generator and exported pages consistent. Update `dist/atlas-theme.css` there
-and export it as `atlas-theme.css` here. Keep the public masthead consistent
-across research, simulation and archive pages and follow the [FloatingPragma
-OPH design](https://floatingpragma.ai/oph/). Name each repair law where its
-construction or evidence is discussed. Preserve page anchors, navigation and
-research sections outside the generated plan. GitHub Pages publishes this
-repository's `main` branch from its root.
+Use the complete accessible current and five-level matter code as the first
+one-cell tests for each declared construction. Choose the construction that can
+carry the wider OPH premise chain through its own observer records. Interval
+Echo remains the OpenWave pin pending review of the joined evidence.
+
+The public entry point is `index.html`, the Reciprocal Seam overview. The
+Simulation data page (`lss202-data.html`) owns the v3 run table, public
+download links and query examples. Preserve its run anchors and keep new
+v3 records in the corresponding table rows. The Structural,
+Smart and Showy programme and its exporter belong to the sibling
+`reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/observer_atlas/`
+research workspace. Export those planning pages to their own research
+directory. Keep the public masthead consistent across experiment and archive
+pages and follow the [FloatingPragma OPH design](https://floatingpragma.ai/oph/).
+Name each repair law where its construction or evidence is discussed. GitHub
+Pages publishes this repository's `main` branch from its root.
