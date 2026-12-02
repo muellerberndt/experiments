@@ -1,0 +1,184 @@
+{
+  "law": "Reciprocal Seam v3",
+  "measurement": "Four fully replayed material preparations per level with observer 13 reading the orientations of two disjoint, mutually enrolled seams. Each seam always carries two loads. The preparer chooses probabilities over four measured words. Each portfolio totals 16 weighted records; these probabilities are controlled inputs. Both one-bit marginals are fair. Origin identity, arrival version, slot, reach and productive update count are checked on every observer.",
+  "domain": "The entropy is the classical Shannon entropy of the two-bit receiver record over a declared preparation distribution. Arrival metadata alone does not determine an area response. No independently ranged proper area, proper volume, stress or regional vacuum is supplied.",
+  "inputs_sha256": {
+    "coupled/coupled_run.cpp": "c2751a6c879fdcdd7e0c413db530b22a21475b14330233f9d540716eaeb470b1",
+    "coupled/make_tables.py": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00",
+    "experiments/neutral_current/native_preparation.py": "a4dc4be0831248b1afca484b9f1f2d3070bd40b21598e849b23561149c004de6",
+    "v3/engine.py": "ff0171506c29243a41c6cbe62d00a9fbe349008ea7de389d265505c5360e150a",
+    "v3/particles/source_intervention.py": "5758f555b9c411f1ca87c5c9aebd7f1ac6fca421b6f1f8f598e16344f3146b13",
+    "v3/runs/scheduled.cpp": "86e4d91159eb0f332b6c3e400acb85fbc04234b05128fa7ff766193c8aeb0835",
+    "replay/pilot.json": "e76c98ab945e5147e29f864bf9a6ec1cd7a8d4e493c951261966d79267055b67",
+    "coupled/pilot-audit.json": "28b5a5b52fbf23ba60661fb3c431d24934e27a1376e9c94e3daf42e3f7fa8a16",
+    "calibration_table.bin": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "v3/runs/level1-seed2026120113.npz": "574d16d4b8dc1f89248b13d1d0348984a85098cab3195fd626b2b6affb014fd0",
+    "v3/runs/level2-seed2026120113.npz": "69e22fb5a43ade527d50ef049176284fe7d72ec076d74e8d7603874f1a3762e1"
+  },
+  "full_spheres": [
+    {
+      "level": 1,
+      "seed": 2026120113,
+      "observer": 13,
+      "seams": [
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          25
+        ]
+      ],
+      "receiver_origins": 80,
+      "reachable_receiver_origin_entries_per_preparation": 6400,
+      "baseline_first_receipts_array_sha256": "ac5f9b3e42a3cc638a52abb08b284c8a2548169104d6293176cbc65d55298eb3",
+      "productive_commits_each_preparation": 898,
+      "unchanged_origin_arrival_versions_and_ingress_slots": true,
+      "readings": [
+        {
+          "probability_same_orientation": "1/2",
+          "each_single_positive_out_of_16": [
+            8,
+            8
+          ],
+          "receiver_joint_counts_00_01_10_11": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "joint_entropy_nats": 1.3862943611198906
+        },
+        {
+          "probability_same_orientation": "5/8",
+          "each_single_positive_out_of_16": [
+            8,
+            8
+          ],
+          "receiver_joint_counts_00_01_10_11": [
+            5,
+            3,
+            3,
+            5
+          ],
+          "joint_entropy_nats": 1.3547104187179273
+        },
+        {
+          "probability_same_orientation": "3/4",
+          "each_single_positive_out_of_16": [
+            8,
+            8
+          ],
+          "receiver_joint_counts_00_01_10_11": [
+            6,
+            2,
+            2,
+            6
+          ],
+          "joint_entropy_nats": 1.2554823251787535
+        },
+        {
+          "probability_same_orientation": "7/8",
+          "each_single_positive_out_of_16": [
+            8,
+            8
+          ],
+          "receiver_joint_counts_00_01_10_11": [
+            7,
+            1,
+            1,
+            7
+          ],
+          "joint_entropy_nats": 1.069917341816382
+        }
+      ],
+      "joint_entropy_derivative_per_unit_same_probability_at_3_over_4_nats": -1.0986122886681098,
+      "joint_entropy_derivative_at_fair_independent_preparation": 0.0,
+      "derivative_with_only_one_seam": 0.0,
+      "record_entropy_drop_from_fair_independent_to_three_quarters_same_nats": 0.1308120359411371
+    },
+    {
+      "level": 2,
+      "seed": 2026120113,
+      "observer": 13,
+      "seams": [
+        [
+          0,
+          64
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "receiver_origins": 317,
+      "reachable_receiver_origin_entries_per_preparation": 100498,
+      "baseline_first_receipts_array_sha256": "927c87e4a22e7a6f161b059ad740328c51a1e3cf5f2fd273d34b3757966cd40b",
+      "productive_commits_each_preparation": 7540,
+      "unchanged_origin_arrival_versions_and_ingress_slots": true,
+      "readings": [
+        {
+          "probability_same_orientation": "1/2",
+          "each_single_positive_out_of_16": [
+            8,
+            8
+          ],
+          "receiver_joint_counts_00_01_10_11": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "joint_entropy_nats": 1.3862943611198906
+        },
+        {
+          "probability_same_orientation": "5/8",
+          "each_single_positive_out_of_16": [
+            8,
+            8
+          ],
+          "receiver_joint_counts_00_01_10_11": [
+            5,
+            3,
+            3,
+            5
+          ],
+          "joint_entropy_nats": 1.3547104187179273
+        },
+        {
+          "probability_same_orientation": "3/4",
+          "each_single_positive_out_of_16": [
+            8,
+            8
+          ],
+          "receiver_joint_counts_00_01_10_11": [
+            6,
+            2,
+            2,
+            6
+          ],
+          "joint_entropy_nats": 1.2554823251787535
+        },
+        {
+          "probability_same_orientation": "7/8",
+          "each_single_positive_out_of_16": [
+            8,
+            8
+          ],
+          "receiver_joint_counts_00_01_10_11": [
+            7,
+            1,
+            1,
+            7
+          ],
+          "joint_entropy_nats": 1.069917341816382
+        }
+      ],
+      "joint_entropy_derivative_per_unit_same_probability_at_3_over_4_nats": -1.0986122886681098,
+      "joint_entropy_derivative_at_fair_independent_preparation": 0.0,
+      "derivative_with_only_one_seam": 0.0,
+      "record_entropy_drop_from_fair_independent_to_three_quarters_same_nats": 0.1308120359411371
+    }
+  ]
+}
