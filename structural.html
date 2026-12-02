@@ -197,7 +197,7 @@ summary { cursor: pointer; }
 
 <section id="reciprocal-seam-v3-particles" aria-labelledby="rs3-particle-title">
   <h2 id="rs3-particle-title"><a href="reciprocal-seam.html">Reciprocal Seam v3</a></h2>
-  <p>Explore the <a href="reciprocal-seam.html">particle catalogue and force measurements</a> or browse the <a href="reciprocal-seam-defects.html">complete defect census</a>.</p>
+  <p>Explore the <a href="reciprocal-seam-particles.html">particle catalogue</a>, <a href="reciprocal-seam-forces.html">force measurements</a> and <a href="reciprocal-seam-defects.html">complete defect census</a>.</p>
   <div aria-hidden="true"><span id="rs3-defect-census"></span><span id="rs3-defect-title"></span><span id="rs3-shape-scale"></span><span id="rs3-defect-families"></span><span id="rs3-explorer"></span><span id="rs3-family-downloads"></span><span id="rs3-property-readout"></span><span id="rs3-mass-models"></span><span id="rs3-family-title"></span><span id="rs3-family-filter"></span><span id="rs3-filter-count"></span><span id="rs3-family-key"></span><span id="rs3-c0"></span><span id="rs3-c7"></span><span id="rs3-c1"></span><span id="rs3-c2"></span><span id="rs3-c3"></span><span id="rs3-c4"></span><span id="rs3-c5"></span><span id="rs3-weak"></span><span id="rs3-c6"></span><span id="rs3-family-0"></span><span id="rs3-family-1"></span><span id="rs3-family-2"></span><span id="rs3-family-3"></span><span id="rs3-family-4"></span><span id="rs3-family-5"></span><span id="rs3-family-6"></span><span id="rs3-family-7"></span><span id="rs3-family-8"></span><span id="rs3-family-9"></span><span id="rs3-family-10"></span></div>
 </section>
 <script>
@@ -207,7 +207,7 @@ summary { cursor: pointer; }
     const id = window.location.hash.slice(1);
     if (id && moved.contains(document.getElementById(id))) {
       const defectAnchors = new Set(["rs3-defect-census", "rs3-defect-title", "rs3-shape-scale", "rs3-defect-families", "rs3-explorer", "rs3-family-downloads"]);
-      const name = defectAnchors.has(id) ? "reciprocal-seam-defects.html" : "reciprocal-seam.html";
+      const name = defectAnchors.has(id) ? "reciprocal-seam-defects.html" : "reciprocal-seam-particles.html";
       const target = new URL(name, window.location.href);
       target.hash = id;
       window.location.replace(target.href);

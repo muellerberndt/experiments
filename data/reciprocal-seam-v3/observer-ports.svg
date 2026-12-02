@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="342" viewBox="0 0 880 342" role="img" aria-labelledby="title description">
+  <title id="title">A screen cell has three neighboring cells and twelve local port directions</title>
+  <desc id="description">Left: the unfolded screen shows one amber observer cell and the three teal neighboring observers. Three links cross the shared seams. Right: an orthographic wire view of the local icosahedron, with all twelve port positions indicated. Solid points face the viewer and outlined points lie behind the center.</desc>
+  <defs>
+    <clipPath id="chart-cut">
+      <path d="M32 40 H402 V304 H32 Z" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#chart-cut)" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="-0.50,209.86 72.00,84.28 -73.00,84.28" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="-73.00,84.28 72.00,84.28 -0.50,-41.29" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="72.00,84.28 144.50,-41.29 -0.50,-41.29" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="-73.00,335.43 72.00,335.43 -0.50,209.86" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="72.00,335.43 144.50,209.86 -0.50,209.86" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="-0.50,209.86 144.50,209.86 72.00,84.28" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="72.00,84.28 217.00,84.28 144.50,-41.29" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="217.00,84.28 289.50,-41.29 144.50,-41.29" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="144.50,-41.29 289.50,-41.29 217.00,-166.86" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="144.50,461.01 217.00,335.43 72.00,335.43" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="72.00,335.43 217.00,335.43 144.50,209.86" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="217.00,84.28 362.00,84.28 289.50,-41.29" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="362.00,84.28 434.50,-41.29 289.50,-41.29" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="144.50,461.01 289.50,461.01 217.00,335.43" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="289.50,461.01 362.00,335.43 217.00,335.43" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="217.00,335.43 362.00,335.43 289.50,209.86" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="362.00,335.43 434.50,209.86 289.50,209.86" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="289.50,209.86 434.50,209.86 362.00,84.28" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="434.50,209.86 507.00,84.28 362.00,84.28" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="362.00,84.28 507.00,84.28 434.50,-41.29" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="362.00,335.43 507.00,335.43 434.50,209.86" fill="none" stroke="#193139" stroke-width="1.05" opacity="0.62" />
+    <polygon points="144.50,209.86 217.00,84.28 72.00,84.28" fill="#10313c" stroke="#5f8d95" stroke-width="1.5" />
+    <polygon points="217.00,335.43 289.50,209.86 144.50,209.86" fill="#10313c" stroke="#5f8d95" stroke-width="1.5" />
+    <polygon points="289.50,209.86 362.00,84.28 217.00,84.28" fill="#10313c" stroke="#5f8d95" stroke-width="1.5" />
+    <polygon points="144.50,209.86 289.50,209.86 217.00,84.28" fill="#683f24" stroke="#f8c575" stroke-width="2.5" />
+    <line x1="217.00" y1="168.00" x2="144.50" y2="126.14" stroke="#b1e4e4" stroke-width="1.65" stroke-dasharray="3 4" />
+    <circle cx="180.75" cy="147.07" r="4.5" fill="#f4d18f" stroke="#182b30" stroke-width="1.4" />
+    <circle cx="144.50" cy="126.14" r="6.2" fill="#78dddb" stroke="#113039" stroke-width="2.1" />
+    <line x1="217.00" y1="168.00" x2="217.00" y2="251.72" stroke="#b1e4e4" stroke-width="1.65" stroke-dasharray="3 4" />
+    <circle cx="217.00" cy="209.86" r="4.5" fill="#f4d18f" stroke="#182b30" stroke-width="1.4" />
+    <circle cx="217.00" cy="251.72" r="6.2" fill="#78dddb" stroke="#113039" stroke-width="2.1" />
+    <line x1="217.00" y1="168.00" x2="289.50" y2="126.14" stroke="#b1e4e4" stroke-width="1.65" stroke-dasharray="3 4" />
+    <circle cx="253.25" cy="147.07" r="4.5" fill="#f4d18f" stroke="#182b30" stroke-width="1.4" />
+    <circle cx="289.50" cy="126.14" r="6.2" fill="#78dddb" stroke="#113039" stroke-width="2.1" />
+    <circle cx="217.00" cy="168.00" r="7.3" fill="#ffe2a7" stroke="#5b3825" stroke-width="2.2" />
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <line x1="747.21" y1="200.64" x2="730.05" y2="58.34" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="747.21" y1="200.64" x2="617.80" y2="276.58" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="747.21" y1="200.64" x2="737.96" y2="295.66" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="747.21" y1="200.64" x2="612.91" y2="129.91" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="747.21" y1="200.64" x2="807.34" y2="160.78" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="597.95" y1="283.66" x2="617.80" y2="276.58" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="597.95" y1="283.66" x2="520.66" y2="181.22" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="730.05" y1="58.34" x2="590.04" y2="46.34" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="730.05" y1="58.34" x2="710.20" y2="65.42" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="730.05" y1="58.34" x2="612.91" y2="129.91" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="730.05" y1="58.34" x2="807.34" y2="160.78" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="580.79" y1="141.36" x2="590.04" y2="46.34" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="580.79" y1="141.36" x2="520.66" y2="181.22" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="617.80" y1="276.58" x2="737.96" y2="295.66" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="617.80" y1="276.58" x2="612.91" y2="129.91" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="617.80" y1="276.58" x2="520.66" y2="181.22" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="590.04" y1="46.34" x2="710.20" y2="65.42" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="590.04" y1="46.34" x2="612.91" y2="129.91" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="590.04" y1="46.34" x2="520.66" y2="181.22" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="612.91" y1="129.91" x2="520.66" y2="181.22" stroke="#3c6470" stroke-width="1.05" stroke-dasharray="3 4" />
+    <line x1="597.95" y1="283.66" x2="580.79" y2="141.36" stroke="#638e96" stroke-width="1.55" stroke-dasharray="none" />
+    <line x1="597.95" y1="283.66" x2="737.96" y2="295.66" stroke="#638e96" stroke-width="1.55" stroke-dasharray="none" />
+    <line x1="597.95" y1="283.66" x2="715.09" y2="212.09" stroke="#638e96" stroke-width="1.55" stroke-dasharray="none" />
+    <line x1="580.79" y1="141.36" x2="710.20" y2="65.42" stroke="#638e96" stroke-width="1.55" stroke-dasharray="none" />
+    <line x1="580.79" y1="141.36" x2="715.09" y2="212.09" stroke="#638e96" stroke-width="1.55" stroke-dasharray="none" />
+    <line x1="737.96" y1="295.66" x2="807.34" y2="160.78" stroke="#638e96" stroke-width="1.55" stroke-dasharray="none" />
+    <line x1="737.96" y1="295.66" x2="715.09" y2="212.09" stroke="#638e96" stroke-width="1.55" stroke-dasharray="none" />
+    <line x1="710.20" y1="65.42" x2="807.34" y2="160.78" stroke="#638e96" stroke-width="1.55" stroke-dasharray="none" />
+    <line x1="710.20" y1="65.42" x2="715.09" y2="212.09" stroke="#638e96" stroke-width="1.55" stroke-dasharray="none" />
+    <line x1="807.34" y1="160.78" x2="715.09" y2="212.09" stroke="#638e96" stroke-width="1.55" stroke-dasharray="none" />
+    <line x1="664.00" y1="171.00" x2="612.91" y2="129.91" stroke="#8a7966" stroke-width="1.0" stroke-dasharray="2 4" opacity="0.8" />
+    <line x1="664.00" y1="171.00" x2="747.21" y2="200.64" stroke="#8a7966" stroke-width="1.0" stroke-dasharray="2 4" opacity="0.8" />
+    <line x1="664.00" y1="171.00" x2="617.80" y2="276.58" stroke="#8a7966" stroke-width="1.0" stroke-dasharray="2 4" opacity="0.8" />
+    <line x1="664.00" y1="171.00" x2="730.05" y2="58.34" stroke="#8a7966" stroke-width="1.0" stroke-dasharray="2 4" opacity="0.8" />
+    <line x1="664.00" y1="171.00" x2="520.66" y2="181.22" stroke="#8a7966" stroke-width="1.0" stroke-dasharray="2 4" opacity="0.8" />
+    <line x1="664.00" y1="171.00" x2="590.04" y2="46.34" stroke="#8a7966" stroke-width="1.0" stroke-dasharray="2 4" opacity="0.8" />
+    <line x1="664.00" y1="171.00" x2="737.96" y2="295.66" stroke="#e4ba78" stroke-width="1.55" stroke-dasharray="none" opacity="0.95" />
+    <line x1="664.00" y1="171.00" x2="807.34" y2="160.78" stroke="#e4ba78" stroke-width="1.55" stroke-dasharray="none" opacity="0.95" />
+    <line x1="664.00" y1="171.00" x2="597.95" y2="283.66" stroke="#e4ba78" stroke-width="1.55" stroke-dasharray="none" opacity="0.95" />
+    <line x1="664.00" y1="171.00" x2="710.20" y2="65.42" stroke="#e4ba78" stroke-width="1.55" stroke-dasharray="none" opacity="0.95" />
+    <line x1="664.00" y1="171.00" x2="580.79" y2="141.36" stroke="#e4ba78" stroke-width="1.55" stroke-dasharray="none" opacity="0.95" />
+    <line x1="664.00" y1="171.00" x2="715.09" y2="212.09" stroke="#e4ba78" stroke-width="1.55" stroke-dasharray="none" opacity="0.95" />
+    <circle cx="664.00" cy="171.00" r="4.25" fill="#becac9" stroke="#15232b" stroke-width="1.5" />
+    <circle cx="612.91" cy="129.91" r="5" fill="#0c1920" stroke="#bb9470" stroke-width="1.65" />
+    <circle cx="747.21" cy="200.64" r="5" fill="#0c1920" stroke="#bb9470" stroke-width="1.65" />
+    <circle cx="617.80" cy="276.58" r="5" fill="#0c1920" stroke="#bb9470" stroke-width="1.65" />
+    <circle cx="730.05" cy="58.34" r="5" fill="#0c1920" stroke="#bb9470" stroke-width="1.65" />
+    <circle cx="520.66" cy="181.22" r="5" fill="#0c1920" stroke="#bb9470" stroke-width="1.65" />
+    <circle cx="590.04" cy="46.34" r="5" fill="#0c1920" stroke="#bb9470" stroke-width="1.65" />
+    <circle cx="737.96" cy="295.66" r="6" fill="#ffd48c" stroke="#fbd29c" stroke-width="1.65" />
+    <circle cx="807.34" cy="160.78" r="6" fill="#ffd48c" stroke="#fbd29c" stroke-width="1.65" />
+    <circle cx="597.95" cy="283.66" r="6" fill="#ffd48c" stroke="#fbd29c" stroke-width="1.65" />
+    <circle cx="710.20" cy="65.42" r="6" fill="#ffd48c" stroke="#fbd29c" stroke-width="1.65" />
+    <circle cx="580.79" cy="141.36" r="6" fill="#ffd48c" stroke="#fbd29c" stroke-width="1.65" />
+    <circle cx="715.09" cy="212.09" r="6" fill="#ffd48c" stroke="#fbd29c" stroke-width="1.65" />
+  </g>
+</svg>

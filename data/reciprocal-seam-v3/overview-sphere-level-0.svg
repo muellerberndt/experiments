@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="405" viewBox="0 0 660 405" role="img" aria-labelledby="title description">
+  <title id="title">Level 0 spherical screen with 20 triangular observer cells</title>
+  <desc id="description">Orthographic view of a triangulated icosahedron. The amber face is one observer and its three teal edge-neighbors are the observers it contacts. This screen has 20 cells across its front and back.</desc>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M357.07 329.07 L215.57 342.24 L396.25 360.29 Z" fill="#0a2530" stroke="#0a2530" stroke-width="1"/>
+    <path d="M215.57 342.24 L209.76 208.92 L157.90 165.88 Z" fill="#1b464e" stroke="#1b464e" stroke-width="1"/>
+    <path d="M357.07 329.07 L396.25 360.29 L502.10 238.12 Z" fill="#0a2530" stroke="#0a2530" stroke-width="1"/>
+    <path d="M263.75 43.71 L157.90 165.88 L209.76 208.92 Z" fill="#3edfc7" stroke="#3edfc7" stroke-width="1"/>
+    <path d="M386.84 144.57 L502.10 238.12 L444.43 61.76 Z" fill="#0f303a" stroke="#0f303a" stroke-width="1"/>
+    <path d="M386.84 144.57 L444.43 61.76 L263.75 43.71 Z" fill="#36d1be" stroke="#36d1be" stroke-width="1"/>
+    <path d="M357.07 329.07 L209.76 208.92 L215.57 342.24 Z" fill="#0f2f39" stroke="#0f2f39" stroke-width="1"/>
+    <path d="M357.07 329.07 L502.10 238.12 L386.84 144.57 Z" fill="#0a2530" stroke="#0a2530" stroke-width="1"/>
+    <path d="M386.84 144.57 L263.75 43.71 L209.76 208.92 Z" fill="#fcbe75" stroke="#fcbe75" stroke-width="1"/>
+    <path d="M357.07 329.07 L386.84 144.57 L209.76 208.92 Z" fill="#2dc0b2" stroke="#2dc0b2" stroke-width="1"/>
+    <path d="M215.57 342.24 L396.25 360.29" fill="none" stroke="#5e9f93" stroke-width="1.50"/>
+    <path d="M215.57 342.24 L157.90 165.88" fill="none" stroke="#79b7a5" stroke-width="1.50"/>
+    <path d="M357.07 329.07 L386.84 144.57" fill="none" stroke="#72f5db" stroke-width="1.25"/>
+    <path d="M386.84 144.57 L209.76 208.92" fill="none" stroke="#ffe0a5" stroke-width="1.65"/>
+    <path d="M357.07 329.07 L209.76 208.92" fill="none" stroke="#72f5db" stroke-width="1.25"/>
+    <path d="M357.07 329.07 L502.10 238.12" fill="none" stroke="#438782" stroke-width="1.48"/>
+    <path d="M386.84 144.57 L502.10 238.12" fill="none" stroke="#438782" stroke-width="1.48"/>
+    <path d="M357.07 329.07 L215.57 342.24" fill="none" stroke="#438782" stroke-width="1.48"/>
+    <path d="M357.07 329.07 L396.25 360.29" fill="none" stroke="#438782" stroke-width="1.48"/>
+    <path d="M215.57 342.24 L209.76 208.92" fill="none" stroke="#55968d" stroke-width="1.48"/>
+    <path d="M396.25 360.29 L502.10 238.12" fill="none" stroke="#5e9f93" stroke-width="1.50"/>
+    <path d="M263.75 43.71 L444.43 61.76" fill="none" stroke="#72f5db" stroke-width="1.25"/>
+    <path d="M263.75 43.71 L157.90 165.88" fill="none" stroke="#72f5db" stroke-width="1.25"/>
+    <path d="M386.84 144.57 L444.43 61.76" fill="none" stroke="#72f5db" stroke-width="1.25"/>
+    <path d="M386.84 144.57 L263.75 43.71" fill="none" stroke="#ffe0a5" stroke-width="1.65"/>
+    <path d="M263.75 43.71 L209.76 208.92" fill="none" stroke="#ffe0a5" stroke-width="1.65"/>
+    <path d="M444.43 61.76 L502.10 238.12" fill="none" stroke="#63a396" stroke-width="1.50"/>
+    <path d="M157.90 165.88 L209.76 208.92" fill="none" stroke="#72f5db" stroke-width="1.25"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">
+    <path d="M286.79 132.40 L165.00 80.00 L135.00 80.00" fill="none" stroke="#0b1c23" stroke-width="2.9" opacity=".7"/>
+    <path d="M286.79 132.40 L165.00 80.00 L135.00 80.00" fill="none" stroke="#ffd197" stroke-width="1.05"/>
+    <circle cx="286.79" cy="132.40" r="2.85" fill="#ffd197" stroke="#172d36" stroke-width=".9"/>
+    <text x="135" y="72" fill="#ffd197" text-anchor="end">One observer</text>
+    <path d="M365.01 83.35 L499.00 109.00 L520.00 109.00" fill="none" stroke="#0b1c23" stroke-width="2.9" opacity=".7"/>
+    <path d="M365.01 83.35 L499.00 109.00 L520.00 109.00" fill="none" stroke="#8deddb" stroke-width="1.05"/>
+    <circle cx="365.01" cy="83.35" r="2.85" fill="#8deddb" stroke="#172d36" stroke-width=".9"/>
+    <text x="520" y="101" fill="#8deddb" text-anchor="start">Seam neighbor</text>
+  </g>
+</svg>

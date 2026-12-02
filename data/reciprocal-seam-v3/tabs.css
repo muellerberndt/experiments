@@ -28,6 +28,9 @@
 }
 .rs3-tabs a:hover { background: var(--surface); color: var(--ink); }
 @media (max-width: 43rem) {
-  .atlas-page nav.rs3-tabs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) }
-  .rs3-tabs a { justify-content:center; padding-inline:.25rem; text-align:center }
+  .atlas-page nav.rs3-tabs { display:flex; flex-wrap:wrap }
+  .rs3-tabs a { flex:1 0 23%; min-width:0; justify-content:center; padding-inline:.25rem; text-align:center }
 }
+.atlas-page nav.rs3-moved-sections {display:contents}
+.rs3-moved-sections a {display:none}
+.rs3-moved-sections a:target {display:block;padding:.75rem;border:1px solid var(--line)}
