@@ -164,7 +164,7 @@ summary { cursor: pointer; }
 </header>
 <div class="atlas-page-heading">
   <h1 id="goal">Structural research route</h1>
-  <nav aria-label="Page"><a href="reciprocal-seam-particles.html">Particles · v3</a><a href="#joined-observer-histories">20-cell observer histories</a><a href="#protected-excitation-catalogue">Excitation catalogue</a><a href="#one-granted-crossing">Shared crossing test</a><a href="#minimal-sphere-calibration">20-cell calibration</a><a href="#frame-comparison">Frame law comparison</a><a href="#shared-closure">Shared closure</a><a href="#four-obstructions">Mutex tests</a><a href="#source-proof-gate">Source proof</a><a href="#sphere-validation">Sphere validation</a><a href="#exchange-sign">Exchange sign</a><a href="#gates">Premise checklist</a><a href="#minimal-candidate">Minimal candidate</a><a href="#observer-algebra">Observer algebra</a><a href="#full-cell-candidate">Full-cell checks</a><a href="#programme">Work programme</a></nav>
+  <nav aria-label="Page"><a href="reciprocal-seam.html">Reciprocal Seam v3</a><a href="#joined-observer-histories">20-cell observer histories</a><a href="#protected-excitation-catalogue">Excitation catalogue</a><a href="#one-granted-crossing">Shared crossing test</a><a href="#minimal-sphere-calibration">20-cell calibration</a><a href="#frame-comparison">Frame law comparison</a><a href="#shared-closure">Shared closure</a><a href="#four-obstructions">Mutex tests</a><a href="#source-proof-gate">Source proof</a><a href="#sphere-validation">Sphere validation</a><a href="#exchange-sign">Exchange sign</a><a href="#gates">Premise checklist</a><a href="#minimal-candidate">Minimal candidate</a><a href="#observer-algebra">Observer algebra</a><a href="#full-cell-candidate">Full-cell checks</a><a href="#programme">Work programme</a></nav>
 </div>
 
 <section id="joined-observer-histories" aria-labelledby="joined-history-title">
@@ -196,9 +196,9 @@ summary { cursor: pointer; }
 </section>
 
 <section id="reciprocal-seam-v3-particles" aria-labelledby="rs3-particle-title">
-  <h2 id="rs3-particle-title"><a href="reciprocal-seam-particles.html">Particles and forces · Reciprocal Seam v3</a></h2>
-  <p>Explore the particle status table, signed-seam defect counts and force measurements in the <a href="reciprocal-seam-particles.html">observer readout catalogue</a>.</p>
-  <div aria-hidden="true"><span id="rs3-defect-census"></span><span id="rs3-defect-title"></span><span id="rs3-shape-scale"></span><span id="rs3-property-readout"></span><span id="rs3-mass-models"></span><span id="rs3-family-title"></span><span id="rs3-family-filter"></span><span id="rs3-filter-count"></span><span id="rs3-family-key"></span><span id="rs3-c0"></span><span id="rs3-c7"></span><span id="rs3-c1"></span><span id="rs3-c2"></span><span id="rs3-c3"></span><span id="rs3-c4"></span><span id="rs3-c5"></span><span id="rs3-weak"></span><span id="rs3-c6"></span><span id="rs3-family-0"></span><span id="rs3-family-1"></span><span id="rs3-family-2"></span><span id="rs3-family-3"></span><span id="rs3-family-4"></span><span id="rs3-family-5"></span><span id="rs3-family-6"></span><span id="rs3-family-7"></span><span id="rs3-family-8"></span><span id="rs3-family-9"></span><span id="rs3-family-10"></span></div>
+  <h2 id="rs3-particle-title"><a href="reciprocal-seam.html">Reciprocal Seam v3</a></h2>
+  <p>Explore the <a href="reciprocal-seam.html">particle catalogue and force measurements</a> or browse the <a href="reciprocal-seam-defects.html">complete defect census</a>.</p>
+  <div aria-hidden="true"><span id="rs3-defect-census"></span><span id="rs3-defect-title"></span><span id="rs3-shape-scale"></span><span id="rs3-defect-families"></span><span id="rs3-explorer"></span><span id="rs3-family-downloads"></span><span id="rs3-property-readout"></span><span id="rs3-mass-models"></span><span id="rs3-family-title"></span><span id="rs3-family-filter"></span><span id="rs3-filter-count"></span><span id="rs3-family-key"></span><span id="rs3-c0"></span><span id="rs3-c7"></span><span id="rs3-c1"></span><span id="rs3-c2"></span><span id="rs3-c3"></span><span id="rs3-c4"></span><span id="rs3-c5"></span><span id="rs3-weak"></span><span id="rs3-c6"></span><span id="rs3-family-0"></span><span id="rs3-family-1"></span><span id="rs3-family-2"></span><span id="rs3-family-3"></span><span id="rs3-family-4"></span><span id="rs3-family-5"></span><span id="rs3-family-6"></span><span id="rs3-family-7"></span><span id="rs3-family-8"></span><span id="rs3-family-9"></span><span id="rs3-family-10"></span></div>
 </section>
 <script>
 (() => {
@@ -206,7 +206,9 @@ summary { cursor: pointer; }
   function followParticleLink() {
     const id = window.location.hash.slice(1);
     if (id && moved.contains(document.getElementById(id))) {
-      const target = new URL("reciprocal-seam-particles.html", window.location.href);
+      const defectAnchors = new Set(["rs3-defect-census", "rs3-defect-title", "rs3-shape-scale", "rs3-defect-families", "rs3-explorer", "rs3-family-downloads"]);
+      const name = defectAnchors.has(id) ? "reciprocal-seam-defects.html" : "reciprocal-seam.html";
+      const target = new URL(name, window.location.href);
       target.hash = id;
       window.location.replace(target.href);
     }

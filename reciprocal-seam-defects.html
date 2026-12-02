@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Browse 568,153 signed-seam footprints from Reciprocal Seam v3 and compare the weak readings recorded by third observers.">
+<title>Reciprocal Seam v3 · Defect census · Observer Patch Holography</title>
+<link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css"><style>
+.atlas-page main {width:min(84rem,calc(100% - 2rem))}
+.atlas-page .atlas-masthead {padding:.8rem 0;display:flex;gap:.35rem 1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.atlas-masthead .atlas-brand a {font-size:1rem;letter-spacing:.07em}
+.atlas-masthead .atlas-mark {width:1.2rem}
+.atlas-page .atlas-masthead nav {padding:0;margin:0}
+.atlas-page h1 {margin:1.3rem 0 .6rem}
+.atlas-page .contents {font-size:.81rem;margin:.4rem 0 1rem}
+.catalogue-section {border-top:1px solid var(--line);margin:1.3rem 0 0;padding-top:1rem}
+.catalogue-section:first-of-type {border:0;padding:0}
+.catalogue-section h2 {margin:0 0 .4rem}
+.catalogue-section p,.rs3-property-readout p {max-width:90ch;margin:.5rem 0}
+.census-wrap {overflow-x:auto;max-width:100%}
+.census {width:100%;min-width:38rem;border-collapse:collapse;font-size:.91rem}
+.census th,.census td {padding:.45rem .6rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.census thead th {background:var(--tint);font:600 .81rem/1.4 var(--mono)}
+.census .count {text-align:right;font-variant-numeric:tabular-nums}
+.census th[scope="row"] {font-weight:600}
+.census tr.rs3-candidate {background:#0d2420}
+.census tr.rs3-candidate> :first-child {box-shadow:inset 3px 0 #79d9b7;color:#bcf3db}
+.rs3-property-readout {border-top:1px solid var(--line);padding:.9rem 0;margin-top:1.15rem}
+.rs3-property-readout summary {color:var(--accent);font:600 1.1rem/1.45 var(--mono);cursor:pointer}
+.rs3-explorer-controls {display:flex;flex-wrap:wrap;gap:.6rem 1rem;margin:.8rem 0}
+.rs3-explorer-controls label {display:flex;flex-direction:column;gap:.25rem;min-width:8rem}
+.rs3-explorer-controls input,.rs3-explorer-controls select,.rs3-explorer-paging button {border:1px solid var(--line);background:var(--tint);color:var(--ink);padding:.4rem .5rem;font:inherit}
+.rs3-explorer-controls input {max-width:12rem}
+.rs3-explorer-paging {display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin:.6rem 0}
+.rs3-explorer-paging button {cursor:pointer}.rs3-explorer-paging button:disabled {opacity:.45;cursor:default}
+.rs3-footprint-table td:first-child,.rs3-explorer-paging output {font-variant-numeric:tabular-nums}
+.rs3-group-candidate {display:block;color:#bcf3db;font:.73rem/1.4 var(--mono);margin-top:.12rem}
+.rs3-family-files {margin:.6rem 0;padding-left:1.35rem}
+@media(max-width:46rem) {
+  .rs3-explorer-controls {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rs3-explorer-controls label {min-width:0}
+  .rs3-explorer-controls select,.rs3-explorer-controls input {max-width:100%;width:100%}
+  .rs3-explorer-paging {flex-wrap:wrap}
+  .footprint-wrap {overflow:visible}
+  .rs3-footprint-table,.rs3-footprint-table tbody {display:block;width:100%;min-width:0}
+  .rs3-footprint-table thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .rs3-footprint-table tbody tr {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:.55rem 0;border:1px solid var(--line)}
+  .rs3-footprint-table tbody td {overflow-wrap:anywhere}
+  .rs3-footprint-table tbody td::before {display:block;content:attr(data-label);color:var(--muted);font:.72rem/1.4 var(--mono)}
+}
+@media (max-width:38rem) {
+  #rs3-observed-groups, #rs3-observed-groups tbody {display:block;width:100%;min-width:0}
+  #rs3-observed-groups thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  #rs3-observed-groups tbody tr {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--line)}
+  #rs3-observed-groups tbody th, #rs3-observed-groups tbody td {border:0;padding:.25rem .55rem}
+  #rs3-observed-groups tbody th {align-self:stretch}
+  #rs3-observed-groups td:nth-child(2) {text-align:right}
+  #rs3-observed-groups td:nth-child(2)::before {content:"Code Q ";color:var(--muted)}
+  #rs3-observed-groups td:nth-child(3) {grid-column:1/-1}
+  #rs3-observed-groups td.count {text-align:left;font-variant-numeric:tabular-nums}
+  #rs3-observed-groups td:nth-child(4)::before {content:"L13 patch ";color:var(--muted)}
+  #rs3-observed-groups td:nth-child(5)::before {content:"L202 slice ";color:var(--muted)}
+}
+@media print {.rs3-explorer-controls,.rs3-explorer-paging button,.atlas-masthead nav,.contents {display:none}.census tr {break-inside:avoid}}
+</style></head>
+<body class="atlas-page"><main><header class="atlas-masthead"><div class="atlas-brand"><a href="structural.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography</a></div><nav aria-label="Atlas pages"><a href="structural.html">Structural</a><a href="reciprocal-seam.html">Reciprocal Seam</a><a href="lss202-data.html#reciprocal-seam-v3">Simulation data</a></nav></header><article id="reciprocal-seam-v3-defects" aria-labelledby="rs3-law-title">
+<h1 id="rs3-law-title">Reciprocal Seam v3</h1>
+<nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="reciprocal-seam.html">Particle catalogue</a><a href="reciprocal-seam-defects.html" aria-current="page">Defect census</a></nav>
+<nav class="contents" aria-label="On this page"><a href="#rs3-defect-families">Observer groups</a><a href="#rs3-explorer">Individual footprints</a><a href="#rs3-defect-census">Surface geometry</a><a href="#rs3-family-downloads">Downloads</a></nav>
+<section id="rs3-defect-families" class="catalogue-section" aria-labelledby="rs3-defect-families-title">
+<h2 id="rs3-defect-families-title">Footprints by receiver group</h2>
+<p>Each footprint is grouped by the weak component third observers recorded. The two highlighted groups have the code charges of a Standard Model lepton doublet. The conjugate Higgs field shares these internal quantum numbers. Physical spin would distinguish the lepton and scalar interpretations, and rest energy or a decay signature would distinguish lepton generations.</p>
+<div class="census-wrap" role="region" aria-label="Observed weak groups by reporting area" tabindex="0"><table id="rs3-observed-groups" class="census">
+<thead><tr><th scope="col">Receiver group</th><th scope="col">Code Q</th><th scope="col">Interpretation</th><th class="count" scope="col">L13 patch</th><th class="count" scope="col">L202 slice</th></tr></thead>
+<tbody><tr class="rs3-candidate" data-observed-group="lower_only"><th scope="row">Lower weak only</th><td>−1</td><td>Lepton doublet · charged component candidate</td><td class="count">891</td><td class="count">12,253</td></tr>
+<tr class="rs3-candidate" data-observed-group="upper_only"><th scope="row">Upper weak only</th><td>0</td><td>Lepton doublet · neutral component candidate</td><td class="count">981</td><td class="count">12,323</td></tr>
+<tr><th scope="row">Both weak branches</th><td>−1 and 0</td><td>Separate deliveries on the same footprint</td><td class="count">4</td><td class="count">43</td></tr>
+<tr><th scope="row">Other axes only</th><td>Open</td><td>Weak branch unresolved</td><td class="count">3,608</td><td class="count">48,604</td></tr>
+<tr><th scope="row">No linked third reading</th><td>—</td><td>Unclassified footprint</td><td class="count">34,339</td><td class="count">455,107</td></tr>
+</tbody></table></div>
+<p>Two Level 13 dipoles had identical signed surface records but different weak readings. Added meters tested both branches on 16 footprints across the four observed shapes. Charge was near −1 or 0. The triplet-code weight was below 0.310% in all 32 preparations at simultaneous 95% confidence. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/property-measurements.json">Tagged property measurements</a>.</p>
+<details class="rs3-property-readout" id="rs3-explorer" open><summary>Browse the 568,153 individual footprints</summary>
+<p>Filter by the archived readings or by the 16 footprints tested with added meters. Each meter used separate lower- and upper-branch preparations on the same route.</p>
+<div class="rs3-explorer-controls">
+<label>Run <select id="rs3-run"><option value="l13">Level 13 patch</option><option value="l202">Level 202 slice</option></select></label>
+<label>Group <select id="rs3-group"><option value="all" selected>All receiver groups</option><option value="meter">Meter-tested footprints</option><option value="lower_only">Lower weak only</option><option value="upper_only">Upper weak only</option><option value="both">Both weak branches</option><option value="other_axes_only">Other axes only</option><option value="no_third_receipt">No linked third reading</option></select></label>
+<label>Shape <select id="rs3-shape"><option value="all">All shapes</option><option value="single_seam_dipole">Isolated dipole</option><option value="extended_balanced_path">Balanced path</option><option value="path_with_internal_face_sum">Interior-mark path</option><option value="branched_component">Branch</option><option value="cycle">Unbranched loop</option></select></label>
+<label>Sort <select id="rs3-sort"><option value="family" selected>Receiver group</option><option value="id">Component ID</option><option value="size">Most marked seams</option><option value="receipts">Most receiver records</option></select></label>
+<label>Component ID <input id="rs3-id" type="search" inputmode="numeric" placeholder="Exact ID"></label>
+</div>
+<div class="rs3-explorer-paging"><output id="rs3-count" aria-live="polite"></output><div><button type="button" id="rs3-prev" disabled>Previous</button> <button type="button" id="rs3-next" disabled>Next</button></div></div>
+<div class="census-wrap footprint-wrap" role="region" aria-label="Filtered individual defect records" tabindex="0"><table class="census rs3-footprint-table" role="table"><thead role="rowgroup"><tr role="row"><th scope="col">Component ID</th><th scope="col">Geometry</th><th scope="col">Receiver group</th><th scope="col">Weak lower / upper</th><th scope="col">Code Q from Z</th><th scope="col">Charge meter on repeats</th><th scope="col">Physical spin</th><th scope="col">Colour measurement</th></tr></thead><tbody role="rowgroup" id="rs3-results"></tbody></table></div>
+<noscript><p>The complete rows are available in the downloadable tables below.</p></noscript>
+</details>
+</section>
+<section class="catalogue-section" id="rs3-defect-census" aria-labelledby="rs3-defect-title"><h2 id="rs3-defect-title">Defects on the spherical screen</h2>
+<p>A strict repair leaves a signed increment on its seam. Walk each complete face in cyclic order and sum its increments. Joining neighbouring faces across marked seams gives one connected footprint. Each count below is one fully covered footprint.</p>
+<div class="census-wrap" tabindex="0" role="region" aria-label="Census of surface footprints"><table class="census" aria-labelledby="rs3-defect-title" aria-describedby="rs3-shape-scale">
+<thead><tr><th scope="col">Footprint</th><th scope="col">Geometry</th><th scope="col" class="count">L13 patch</th><th scope="col" class="count">L202 slice</th><th scope="col" class="count">L202 weak readings<br>lower / upper</th></tr></thead><tbody>
+<tr><th scope="row">Isolated dipole</th><td>One marked seam between faces with sums +1 and −1.</td><td class="count">36,449</td><td class="count">484,085</td><td class="count">10,647 / 10,688</td></tr>
+<tr><th scope="row">Path with opposite ends</th><td>At least two seams. The two end faces have opposite sums and every interior sum is zero.</td><td class="count">1,781</td><td class="count">23,243</td><td class="count">863 / 847</td></tr>
+<tr><th scope="row">Path with an interior mark</th><td>An open path with at least one nonzero interior face sum.</td><td class="count">1,566</td><td class="count">20,705</td><td class="count">788 / 842</td></tr>
+<tr><th scope="row">Branch</th><td>A face touches at least three marked seams.</td><td class="count">27</td><td class="count">297</td><td class="count">13 / 12</td></tr>
+<tr><th scope="row">Unbranched loop</th><td>Every face in the component touches exactly two marked seams.</td><td class="count">0</td><td class="count">0</td><td class="count">0 / 0</td></tr></tbody></table></div>
+<p id="rs3-shape-scale"><strong>Level 13</strong> covers the first material shard with eight outer rings trimmed, leaving 1,024,144 observers. <strong>Level 202</strong> covers a radius-3,000-hop core of 13,504,501 observers with a 96-ring halo. Boundary-truncated components excluded from the counts numbered 177 and 555. The last column counts tagged transfers to third observers with a weak-axis reading.</p>
+<p>On equal 256-hop disks, 15.44% and 15.79% of complete faces had a nonzero sum. The seeds differ. All four occupied shape classes gave both weak outcomes in the slice. A predictor trained on Level 13 shape alone called 12,389 of 24,700 Level 202 outcomes correctly, exactly as many as always guessing the more frequent training outcome. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-to-weak-prediction-20261202.json">Prediction by shape</a>. In 1,720 slice deliveries a marked source had all three receiver face sums zero. Whether a protected surface defect travels with an observed excitation is open. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/signed-seam-census-20261202.json">Signed-seam census</a>.</p></section>
+<details class="rs3-property-readout" id="rs3-family-downloads"><summary>Download the catalogue</summary>
+<ul class="rs3-family-files"><li><strong>Level 13 patch</strong> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/l13-properties.csv.gz">Defect properties</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/l13-seams.csv.gz">Signed seams</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/l13-receipts.csv.gz">Receiver records</a></li>
+<li><strong>Level 202 slice</strong> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/l202-properties.csv.gz">Defect properties</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/l202-seams.csv.gz">Signed seams</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/l202-receipts.csv.gz">Receiver records</a></li>
+</ul>
+<p>Join the compressed CSVs by run and component ID. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/catalogue.json">Columns, native address keys, examples and checksums</a>.</p>
+</details>
+</article></main>
+<script type="application/json" id="rs3-explorer-config">{"boards":{"l13":{"index":"data/reciprocal-seam-v3/l13-browse.csv.gz","rows":39823},"l202":{"index":"data/reciprocal-seam-v3/l202-browse.csv.gz","rows":528330}},"groups":{"lower_only":"Lower weak only","upper_only":"Upper weak only","both":"Both weak branches","other_axes_only":"Other axes only","no_third_receipt":"No linked third reading"},"shapes":[["single_seam_dipole","Isolated dipole"],["extended_balanced_path","Balanced path"],["path_with_internal_face_sum","Interior-mark path"],["branched_component","Branch"],["cycle","Unbranched loop"]],"meters":{"l13":{"7796":[{"branch":"lower","value":-1.0003956266833578},{"branch":"upper","value":-0.0028997183816898975}],"11631":[{"branch":"lower","value":-0.9992507864485267},{"branch":"upper","value":0.002591256117077445}],"18110":[{"branch":"lower","value":-0.9982649427015966},{"branch":"upper","value":-0.0011789002358081335}],"128787":[{"branch":"lower","value":-0.9951998746975713},{"branch":"upper","value":-0.003212958400742927}],"61464":[{"branch":"lower","value":-0.9950990311211806},{"branch":"upper","value":-0.004867110957409659}],"1268796":[{"branch":"lower","value":-1.0033408132600312},{"branch":"upper","value":-0.0007354209152732327}],"1719147":[{"branch":"lower","value":-0.996571394746135},{"branch":"upper","value":-0.00291945800260901}]},"l202":{"4290795087":[{"branch":"lower","value":-0.9976109783834404},{"branch":"upper","value":-0.0029576252931225455}],"4290827250":[{"branch":"lower","value":-0.9925901025795001},{"branch":"upper","value":-0.0015865694410191478}],"4290841757":[{"branch":"lower","value":-0.9991184430028615},{"branch":"upper","value":0.002357013585516432}],"4293383343":[{"branch":"lower","value":-0.9964710273515085},{"branch":"upper","value":-0.0015806471221740392}],"4293609368":[{"branch":"lower","value":-0.9982715420820093},{"branch":"upper","value":-0.0031237417906408993}],"4391485517":[{"branch":"lower","value":-0.9947057219362055},{"branch":"upper","value":0.002654401501997028}],"4645980392":[{"branch":"lower","value":-0.9921786925765285},{"branch":"upper","value":0.0027367240630915557}],"4648674870":[{"branch":"lower","value":-0.9980153454912436},{"branch":"upper","value":-0.0021682456704325004}],"4826270652":[{"branch":"lower","value":-1.001389223503025},{"branch":"upper","value":-0.00023047237483131422}]}},"colour_tested":true,"evidence_url":"https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/defect-families/property-measurements.json"}</script>
+<script>
+(() => {
+  'use strict';
+  const element = name => document.getElementById('rs3-' + name);
+  const start = () => {
+    const details = element('explorer');
+    if (!details) return;
+    const cfg = JSON.parse(element('explorer-config').textContent);
+    const board = element('run'), group = element('group'), shape = element('shape');
+    const sort = element('sort'), id = element('id'), tbody = element('results');
+    const status = element('count'), prev = element('prev'), next = element('next');
+    const groups = ['lower_only', 'upper_only', 'both', 'other_axes_only', 'no_third_receipt'];
+    const pageSize = 15, cache = new Map(), number = new Intl.NumberFormat('en');
+    const tick = () => new Promise(resolve => setTimeout(resolve, 0));
+    let active = null, request = null, revision = 0, selected = null, page = 0, timer;
+
+    function reset(message) {
+      selected = null;
+      tbody.replaceChildren();
+      prev.disabled = next.disabled = true;
+      status.textContent = message;
+    }
+
+    async function decodedBody(response) {
+      if (!response.body) throw new Error('The response has no readable stream.');
+      const source = response.body.getReader();
+      let first;
+      do { first = await source.read(); } while (!first.done && !first.value.length);
+      if (first.done) throw new Error('The index is empty.');
+      // A server with Content-Encoding may already have delivered plaintext CSV.
+      const gzip = first.value[0] === 0x1f;
+      const stream = new ReadableStream({
+        start(controller) { controller.enqueue(first.value); },
+        async pull(controller) {
+          const part = await source.read();
+          if (part.done) controller.close(); else controller.enqueue(part.value);
+        },
+        cancel(reason) { return source.cancel(reason); }
+      });
+      if (!gzip) return stream;
+      if (typeof DecompressionStream !== 'function') {
+        await stream.cancel();
+        throw new Error('This browser cannot decompress the index.');
+      }
+      return stream.pipeThrough(new DecompressionStream('gzip'));
+    }
+
+    function newData(total) {
+      if (!Number.isSafeInteger(total) || total < 0 || total > 0xffffffff) {
+        throw new Error('The configured row count is invalid.');
+      }
+      return {
+        total, ids: new Float64Array(total), shapes: new Uint8Array(total),
+        edges: new Uint32Array(total), receipts: new Uint32Array(total),
+        lower: new Uint32Array(total), upper: new Uint32Array(total),
+        families: new Uint8Array(total), orders: new Map()
+      };
+    }
+
+    async function load(key, signal) {
+      const source = cfg.boards[key], url = new URL(source.index, document.baseURI);
+      if (url.origin !== location.origin) throw new Error('The index URL must use this site.');
+      const res = await fetch(url, {signal});
+      if (!res.ok) throw new Error('The index request failed (' + res.status + ').');
+      const data = newData(source.rows);
+      const stream = await decodedBody(res), reader = stream.getReader();
+      const decode = new TextDecoder('utf-8', {fatal: true});
+      const header = 'component_id,shape_index,edges,third_receipts,lower_z,upper_z';
+      let pending = '', row = 0, checked = false, yieldedAt = performance.now();
+      function accept(line) {
+        if (line.endsWith('\r')) line = line.slice(0, -1);
+        if (!checked) {
+          if (line !== header) throw new Error('The index header is invalid.');
+          checked = true;
+          return;
+        }
+        if (row >= data.total || !/^\d+(,\d+){5}$/.test(line)) {
+          throw new Error('The index contains an invalid row.');
+        }
+        const [key, index, edges, receipts, lower, upper] = line.split(',').map(Number);
+        if (!Number.isSafeInteger(key) || index >= cfg.shapes.length || index > 255 ||
+            edges < 1 || edges > 0xffffffff || receipts > 0xffffffff || lower + upper > receipts) {
+          throw new Error('A catalogue value is out of range.');
+        }
+        data.ids[row] = key; data.shapes[row] = index; data.edges[row] = edges;
+        data.receipts[row] = receipts; data.lower[row] = lower; data.upper[row] = upper;
+        data.families[row] = lower ? (upper ? 2 : 0) : (upper ? 1 : (receipts ? 3 : 4));
+        row++;
+      }
+      try {
+        for (;;) {
+          const chunk = await reader.read();
+          pending += chunk.done ? decode.decode() : decode.decode(chunk.value, {stream: true});
+          let start = 0, end;
+          while ((end = pending.indexOf('\n', start)) !== -1) {
+            accept(pending.slice(start, end));
+            start = end + 1;
+          }
+          pending = pending.slice(start);
+          if (pending.length > 256) throw new Error('A catalogue row exceeds its expected length.');
+          if (chunk.done) break;
+          if (performance.now() - yieldedAt >= 14) {
+            await tick(); signal.throwIfAborted(); yieldedAt = performance.now();
+          }
+        }
+        if (pending) accept(pending);
+        if (!checked || row !== data.total) throw new Error('The catalogue row count differs.');
+      } catch (error) {
+        await reader.cancel().catch(() => {});
+        throw error;
+      } finally {
+        reader.releaseLock();
+      }
+
+      const byId = Uint32Array.from({length: row}, (_, i) => i);
+      byId.sort((a, b) => data.ids[a] - data.ids[b]);
+      for (let i = 1; i < row; i++) {
+        if (data.ids[byId[i - 1]] === data.ids[byId[i]]) throw new Error('A component ID occurs twice.');
+      }
+      data.orders.set('id', byId);
+      return data;
+    }
+
+    function orderFor(data, key) {
+      if (data.orders.has(key)) return data.orders.get(key);
+      const values = key === 'size' ? data.edges : key === 'receipts' ? data.receipts : data.families;
+      const direction = key === 'family' ? 1 : -1;
+      const order = data.orders.get('id').slice();
+      order.sort((a, b) => direction * (values[a] - values[b]) || data.ids[a] - data.ids[b]);
+      data.orders.set(key, order);
+      return order;
+    }
+
+    function exactRow(data, value) {
+      const order = data.orders.get('id');
+      let lo = 0, hi = order.length;
+      while (lo < hi) {
+        const mid = Math.floor((hi + lo) / 2);
+        if (data.ids[order[mid]] < value) lo = mid + 1; else hi = mid;
+      }
+      return lo < order.length && data.ids[order[lo]] === value ? order[lo] : -1;
+    }
+
+    function show() {
+      if (!selected || !active) return;
+      const data = active.data, meters = cfg.meters?.[active.key] || {};
+      const begin = page * pageSize, end = Math.min(selected.length, begin + pageSize);
+      const frag = document.createDocumentFragment();
+      function cell(tr, label, content) {
+        const td = document.createElement('td');
+        td.setAttribute('role', 'cell'); td.dataset.label = label; td.textContent = content; tr.append(td); return td;
+      }
+      for (let j = begin; j < end; j++) {
+        const i = selected[j], key = data.ids[i], edges = data.edges[i], total = data.receipts[i];
+        const lower = data.lower[i], upper = data.upper[i], unknown = total ? 'Open' : '—';
+        const tr = document.createElement('tr');
+        cell(tr, 'Component ID', String(key));
+        cell(tr, 'Geometry', cfg.shapes[data.shapes[i]][1] + ' · ' + edges + (edges === 1 ? ' seam' : ' seams'));
+        const family = groups[data.families[i]];
+        tr.setAttribute('role', 'row'); tr.dataset.observedGroup = family;
+        if (family === 'lower_only' || family === 'upper_only') tr.className = 'rs3-candidate';
+        const groupCell = cell(tr, 'Observed group', cfg.groups[family] || family);
+        if (tr.className === 'rs3-candidate') {
+          const hint = document.createElement('span');
+          hint.className = 'rs3-group-candidate';
+          hint.textContent = family === 'lower_only' ? 'Charged lepton candidate' : 'Neutral lepton candidate';
+          hint.title = 'Conditional on physical spin. A conjugate scalar doublet shares the internal quantum numbers.';
+          groupCell.append(hint);
+        }
+        const weak = cell(tr, 'Weak lower / upper', lower + ' / ' + upper + ' · ' + total + (total === 1 ? ' receipt' : ' receipts'));
+        weak.setAttribute('aria-label', lower + ' lower, ' + upper + ' upper, ' + total + ' third-observer receipts');
+        cell(tr, 'Q in code from Z', lower ? (upper ? '−1 and 0' : '−1') : (upper ? '0' : total ? 'Unresolved' : '—'));
+        const meter = cell(tr, 'Added phase meter', '');
+        const entries = meters[key] || [];
+        if (!entries.length) meter.textContent = '—';
+        else entries.forEach((entry, index) => {
+          if (index) meter.append(document.createTextNode(' · '));
+          const link = document.createElement('a');
+          link.href = cfg.evidence_url;
+          link.textContent = entry.branch + ' ' + String(Number(entry.value.toFixed(3))).replace('-', '−');
+          link.setAttribute('aria-label', entry.branch + ' added-meter rerun, ' + entry.value + ', evidence');
+          meter.append(link);
+        });
+        cell(tr, 'Physical spin', unknown);
+        const colour = cell(tr, 'Colour measurement', unknown);
+        const codeProbe = cfg.colour_tested === true ? entries.length > 0 :
+          cfg.colour_tested?.[active.key]?.[key] === true;
+        if (codeProbe) {
+          const link = document.createElement('a');
+          link.href = cfg.evidence_url; link.textContent = 'Triplet <0.32% (code)';
+          link.title = 'Simultaneous 95% upper bound on triplet-code weight for all 32 matched preparations on these 16 components. Physical colour remains open.';
+          link.setAttribute('aria-label', link.title);
+          colour.replaceChildren(link);
+        }
+        frag.append(tr);
+      }
+      tbody.replaceChildren(frag);
+      status.textContent = selected.length ? number.format(begin + 1) + '–' + number.format(end) +
+        ' of ' + number.format(selected.length) + ' components' : 'No matching components.';
+      prev.disabled = page === 0;
+      next.disabled = end >= selected.length;
+    }
+
+    function apply() {
+      if (!active || board.value !== active.key) return;
+      page = 0;
+      const data = active.data, raw = id.value.trim();
+      if (raw && (!/^\d+$/.test(raw) || !Number.isSafeInteger(Number(raw)))) {
+        reset('Enter a whole numeric component ID.'); return;
+      }
+      const family = groups.indexOf(group.value), meterOnly = group.value === 'meter';
+      const meters = cfg.meters?.[active.key] || {};
+      const geometry = cfg.shapes.findIndex(pair => pair[0] === shape.value);
+      const matches = i => (shape.value === 'all' || data.shapes[i] === geometry) &&
+        (group.value === 'all' || (meterOnly ? (meters[data.ids[i]] || []).length > 0 : data.families[i] === family));
+      if (raw) {
+        const i = exactRow(data, Number(raw));
+        selected = i >= 0 && matches(i) ? [i] : [];
+      } else {
+        const order = orderFor(data, sort.value);
+        if (group.value === 'all' && shape.value === 'all') selected = order;
+        else {
+          const result = new Uint32Array(order.length);
+          let count = 0;
+          for (const i of order) if (matches(i)) result[count++] = i;
+          selected = result.subarray(0, count);
+        }
+      }
+      show();
+    }
+
+    async function activate() {
+      if (!details.open) return;
+      const key = board.value;
+      if (active?.key === key) { apply(); return; }
+      if (request?.key === key) return;
+      if (request) request.controller.abort();
+      const token = ++revision;
+      active = null; request = null;
+      if (cache.has(key)) {
+        active = {key, data: cache.get(key)}; apply(); return;
+      }
+      const controller = new AbortController();
+      request = {key, controller};
+      reset('Loading the component index…');
+      try {
+        const data = await load(key, controller.signal);
+        if (token !== revision) return;
+        cache.set(key, data); active = {key, data}; apply();
+      } catch (error) {
+        if (token === revision && !controller.signal.aborted) {
+          reset('The explorer could not read this index. The catalogue download is available.');
+        }
+      } finally { if (token === revision) request = null; }
+    }
+
+    details.addEventListener('toggle', () => { if (details.open && !active) activate(); });
+    board.addEventListener('change', activate);
+    for (const selector of [group, shape, sort]) selector.addEventListener('change', apply);
+    id.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 100); });
+    prev.addEventListener('click', () => { if (selected && page > 0) { page--; show(); } });
+    next.addEventListener('click', () => { if (selected && (page + 1) * pageSize < selected.length) { page++; show(); } });
+    prev.disabled = next.disabled = true;
+    if (details.open) activate();
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, {once: true});
+  else start();
+})();
+
+</script>
+</body></html>

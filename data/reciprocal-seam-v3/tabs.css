@@ -1,0 +1,27 @@
+.atlas-page nav.rs3-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 0;
+  margin: .55rem 0 .85rem;
+  border-bottom: 1px solid var(--line);
+}
+.rs3-tabs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .45rem .95rem;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+.rs3-tabs a[aria-current="page"] {
+  color: var(--accent);
+  border-bottom-color: currentColor;
+  background: var(--tint);
+}
+.rs3-tabs a:hover { background: var(--surface); color: var(--ink); }
+@media (max-width: 35rem) {
+  .rs3-tabs a { flex: 1; justify-content: center; padding-inline: .4rem; }
+}
