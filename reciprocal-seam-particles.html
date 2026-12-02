@@ -3,12 +3,16 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Reciprocal Seam v3 · Observer Patch Holography</title>
 <link rel="canonical" href="https://floatingpragma.ai/experiments/reciprocal-seam.html">
-<link rel="stylesheet" href="atlas-theme.css">
+<link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
 <script>
 (() => {
   const defectAnchors = new Set(["rs3-defect-census","rs3-defect-title","rs3-shape-scale","rs3-defect-families","rs3-defect-families-title","rs3-observed-groups","rs3-explorer","rs3-run","rs3-group","rs3-shape","rs3-sort","rs3-id","rs3-count","rs3-prev","rs3-next","rs3-results","rs3-family-downloads"]);
   const hash = window.location.hash;
-  const destination = defectAnchors.has(hash.slice(1)) ? 'reciprocal-seam-defects.html' : 'reciprocal-seam.html';
+  const id = hash.slice(1);
+  let destination = 'reciprocal-seam.html';
+  if (defectAnchors.has(id)) destination = 'reciprocal-seam-defects.html';
+  if (['thermal-history','thermal-history-title','thermal-probes'].includes(id)) destination = 'reciprocal-seam-history.html';
+  if (['forces','rs3-force-title'].includes(id)) destination = 'reciprocal-seam-forces.html';
   const next = new URL(destination, window.location.href);
   next.search = window.location.search;
   next.hash = hash;
@@ -17,5 +21,5 @@
 </script>
 </head><body class="atlas-page"><main>
 <h1>Reciprocal Seam v3</h1>
-<nav aria-label="Reciprocal Seam views"><a href="reciprocal-seam.html">Particle catalogue</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave rows</a></nav>
+<nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="reciprocal-seam.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
 </main></body></html>

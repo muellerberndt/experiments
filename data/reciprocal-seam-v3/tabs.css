@@ -1,6 +1,6 @@
 .atlas-page nav.rs3-tabs {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   align-items: stretch;
   gap: 0;
   margin: .55rem 0 .85rem;
@@ -22,6 +22,7 @@
   background: var(--tint);
 }
 .rs3-tabs a:hover { background: var(--surface); color: var(--ink); }
-@media (max-width: 35rem) {
-  .rs3-tabs a { flex: 1; justify-content: center; padding-inline: .4rem; }
+@media (max-width: 43rem) {
+  .atlas-page nav.rs3-tabs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .rs3-tabs a { justify-content:center; padding-inline:.25rem; text-align:center }
 }

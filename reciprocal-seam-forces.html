@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forces · Reciprocal Seam v3 · Observer Patch Holography</title>
+<meta name="description" content="Measured electromagnetic, weak, strong and gravitational responses on the Reciprocal Seam v3 observer interface.">
+<link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
+<style>
+.atlas-page main { width:min(84rem,calc(100% - 2rem)) }
+.atlas-page .atlas-masthead { padding:.8rem 0; display:flex; gap:.35rem 1.5rem; align-items:center; justify-content:space-between; flex-wrap:wrap }
+.atlas-masthead .atlas-brand a { font-size:1rem; letter-spacing:.07em }
+.atlas-masthead .atlas-mark { width:1.2rem }
+.atlas-page .atlas-masthead nav { padding:0; margin:0 }
+.atlas-page h1 { margin:1.3rem 0 .3rem }
+.atlas-page h2 { margin:0 0 .65rem }
+.atlas-page p { max-width:86ch; margin:.5rem 0 .85rem }
+.atlas-page .study { margin:1.25rem 0 1.8rem }
+.study + .study { border-top:1px solid var(--line); padding-top:1.15rem }
+.record-table { width:100%; border-collapse:collapse; text-align:left; font-size:.97rem; line-height:1.48 }
+.record-table th,.record-table td { padding:.7rem .7rem .75rem; border-bottom:1px solid var(--line); vertical-align:top }
+.record-table thead th { background:var(--tint); color:var(--muted); font:600 .82rem/1.4 var(--mono) }
+.record-table tbody th { width:16%; font-weight:650; color:var(--ink) }
+.record-table tbody td { background:var(--surface) }
+.record-table tbody td:nth-child(2) { width:49% }
+.record-table a { font-size:.9rem }
+.atlas-page .resources { display:flex; gap:.35rem 1.15rem; flex-wrap:wrap; font-size:.91rem }
+@media (max-width:47rem) {
+ .record-table,.record-table tbody,.record-table tbody tr,.record-table th[scope="row"],.record-table td { display:block; width:100% !important }
+ .record-table thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
+ .record-table tbody tr { margin:.75rem 0; border:1px solid var(--line) }
+ .record-table tbody th { background:var(--tint) }
+ .record-table tbody td { border:0; padding:.45rem .7rem }
+ .record-table tbody td:last-child { padding-bottom:.75rem }
+ .record-table td::before { display:block; content:attr(data-label); color:var(--muted); font:600 .75rem/1.4 var(--mono); margin-bottom:.15rem }
+}
+</style>
+</head>
+<body class="atlas-page"><main>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="structural.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewbox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography</a></div><nav aria-label="Atlas pages"><a href="structural.html">Structural</a><a href="reciprocal-seam.html">Reciprocal Seam</a><a href="lss202-data.html#reciprocal-seam-v3">Simulation data</a></nav></header>
+<h1>Reciprocal Seam v3</h1>
+<nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="reciprocal-seam.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html" aria-current="page">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+<section id="forces" class="study" aria-labelledby="rs3-force-title"><h2 id="rs3-force-title">Forces</h2>
+<p>On the Level 13 sphere, the signed port comparisons resolved twelve directions on a prepared five-level reference. To identify a force, observers must connect a source to the phase, recoil, transition or relative acceleration measured at another station. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L783">OPH gauge reconstruction</a>.</p>
+<table class="record-table" aria-labelledby="rs3-force-title">
+<thead><tr><th scope="col">Interaction</th><th scope="col">What observers measured</th><th scope="col">Discriminating measurement</th></tr></thead><tbody>
+<tr><th scope="row"><span id="electromagnetic">Electromagnetic</span></th><td data-label="What observers measured">In a replay of one Level 202 booking, switching code charge from 0 to −1 changed the immediate receiver’s reading. Across 13,504,501 stations, no second receiver registered a change to its incoming detector records. At 39 pair births on complete smaller spheres, a charge-conserving switch changed both endpoint readings and none of 26,352 comparisons at separately booked receivers at least two seams away. <a href="data/reciprocal-seam-v3-thermal-probes.json">Source-switch records</a>.</td><td data-label="Discriminating measurement">Reverse a calibrated source and measure opposite phases or impulses on charged test probes at more than one range. A neutral probe and a dilute medium provide controls for inferring a screening length.</td></tr>
+<tr><th scope="row"><span id="weak">Weak</span></th><td data-label="What observers measured">Level 13 observers resolved three weak directions on prepared five-level stock. On repair-formed pairs, reversing the order of two port turns changed the frequency of equal detector signs by 10.8 percentage points (95% interval 9.0–12.6). <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/repair-network-force-assessment-20261202.json">Ordered-turn measurements</a>.</td><td data-label="Discriminating measurement">Change the weak component of a source and measure a component-changing event in a separately prepared target. Compare with a neutral-current preparation at the same range.</td></tr>
+<tr><th scope="row"><span id="strong">Strong</span></th><td data-label="What observers measured">Level 13 observers resolved eight colour directions in 11,508,796 comparisons on prepared five-level stock. Reversing two port turns changed the colour readout. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/repair-network-force-assessment-20261202.json">Colour measurements</a>.</td><td data-label="Discriminating measurement">Prepare a gauge-invariant colour-singlet pair. Measure its energy at several separations with the same clock and compare the separation dependence with a confinement model.</td></tr>
+<tr><th scope="row"><span id="gravity">Gravity</span></th><td data-label="What observers measured">Redistributing a fixed total sharp load on a 320-observer sphere changed none of 8,288 matched clock comparisons. An independently measured change in source stress and free-running clocks would give this comparison a gravitational interpretation. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/repair-network-force-assessment-20261202.json">Clock controls</a>.</td><td data-label="Discriminating measurement">Measure matter stress and entropy stationarity at fixed proper volume on the same calibrated family of regions. The Einstein theorem connects the full set of premises to curvature. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/model/candidate_laws/reciprocal_seam/SCORECARD.md#einstein-realization-on-one-physical-source">Einstein premises</a>.</td></tr>
+</tbody></table>
+<details><summary>Level 2 control at observer 11</summary>
+<p>Observer 11 received the two source stations’ initial load reports at versions 10 and 11. Its electric detector gave the same reading in all three equal-total-load preparations. Across the panel, forming a pair changed zero of 191,520 exterior probe comparisons. Reversing the probe’s own port turn changed 3,616 of 47,880 corrected readings. <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261201-versioned-v3/observations/tests/particle-search/force-source-arrivals-20261202.json">Observer 11’s journal and detector</a>.</p></details>
+</section>
+<section id="material-response" class="study" aria-labelledby="material-response-title"><h2 id="material-response-title">A positive control for motion through the material</h2>
+<p>Changing one initial sharp load changed a later material reading four enrolled seams away on both Levels 13 and 202. The final station measured its own changed load again on a fresh contact. Every all-single control kept the difference at the source. These trials establish propagation of the sharp-load disturbance. Assigning it an electromagnetic force requires an independently measured electric response.</p>
+<p class="resources"><a href="data/reciprocal-seam-v3-thermal-probes.json">Paired measurements</a><a href="data/reciprocal-seam-v3-thermal-probes.zip">Replay the source switches</a><a href="reciprocal-seam-experiments.html#measurements">Experimental setups</a></p>
+</section>
+</main></body></html>
