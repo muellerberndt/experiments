@@ -1,0 +1,41 @@
+.ow-lesson { padding: clamp(1.1rem, 3vw, 2.4rem) 0; border-top: 1px solid var(--line); }
+.ow-lesson > h2:first-child, .ow-lesson > p:first-child { margin-top: 0; }
+.ow-lesson > p, .ow-steps p { max-width: 78ch; }
+.ow-steps { max-width: 61rem; margin: 1.4rem 0; padding: clamp(.9rem, 2vw, 1.5rem); border: 1px solid var(--line); border-radius: .5rem; background: var(--surface); }
+.ow-steps figcaption { color: var(--ink); font: 600 1rem/1.45 var(--mono); }
+.ow-steps [data-step] { padding: .8rem 0 .2rem; }
+.ow-steps [data-step][hidden] { display: none !important; }
+.ow-steps [data-step] + [data-step] { border-top: 1px solid var(--line); }
+.ow-steps.is-stepped [data-step] { border-top: 0; }
+.ow-steps svg { display: block; max-width: 100%; height: auto; }
+.ow-steps .ow-chart { width: min(100%, 40rem); color: var(--ink); font: 13px var(--mono); }
+.ow-chart .axis, .ow-chart .interval { stroke: var(--muted); fill: none; }
+.ow-chart .interval { stroke: var(--accent); stroke-width: 6; }
+.ow-chart text { fill: currentColor; }
+.ow-chart .point { fill: var(--accent); }
+.ow-chart .reference { stroke: var(--warning); stroke-dasharray: 4 3; }
+.ow-controls { display:flex; align-items:center; gap:.4rem; flex-wrap:wrap; padding:.75rem 0; margin:.35rem 0 0; border-bottom:1px solid var(--line); }
+.ow-controls button { font: 500 .84rem/1.5 var(--mono); padding:.35rem .7rem; color:var(--ink); background:var(--tint); border:1px solid var(--line); border-radius:.25rem; cursor:pointer; }
+.ow-controls button:disabled { opacity:.45; cursor:default; }
+.ow-controls button:hover:enabled { border-color:var(--accent); }
+.ow-controls output { flex:1 1 13rem; color:var(--muted); font:.82rem/1.5 var(--mono); }
+.ow-flow { display:flex; flex-wrap:wrap; gap:.8rem 1.65rem; padding:0; list-style:none; }
+.ow-flow li { position:relative; padding:.6rem .8rem; background:var(--tint); border:1px solid var(--line); border-radius:.3rem; font: .9rem/1.45 var(--mono); }
+.ow-flow li:not(:last-child)::after { position:absolute; top:50%; right:-1.35rem; color:var(--accent); content:"→"; transform:translateY(-50%); }
+.ow-bars { display:grid; gap:.6rem; max-width:48rem; margin:.9rem 0; }
+.ow-bars label { display:grid; grid-template-columns:minmax(7rem,1fr) minmax(3rem,1.35fr) minmax(4rem,auto); align-items:center; gap:.65rem; font:.87rem/1.5 var(--mono); }
+.ow-bars meter { width:100%; height:1.15rem; accent-color:var(--accent); }
+.ow-bars b { font-weight:600; }
+@media(prefers-reduced-motion:no-preference) {
+  .ow-steps.is-stepped [data-step]:not([hidden]) { animation:ow-appear .26s ease-out; }
+  .ow-steps.is-stepped [data-step]:not([hidden]) .ow-receding-beacon { animation:ow-separate 2.8s cubic-bezier(.55,.08,.8,.4) forwards; }
+  .ow-steps.is-stepped [data-step]:not([hidden]) .ow-orbiting-star { transform-origin:110px 54px; animation:ow-orbit 3.5s linear; }
+  @keyframes ow-separate { from { transform:translateX(0); } to { transform:translateX(95px); } }
+  @keyframes ow-orbit { from { transform:rotate(0deg); } to { transform:rotate(360deg); } }
+  @keyframes ow-appear { from { opacity:.25; transform:translateY(3px); } to { opacity:1; transform:none; } }
+}
+@media(max-width:36rem) {
+  .ow-bars label { grid-template-columns:minmax(0,1.3fr) minmax(2rem,1fr) auto; font-size:.77rem; }
+  .ow-flow { flex-direction:column; align-items:flex-start; padding-bottom:.2rem; gap:1.25rem; }
+  .ow-flow li:not(:last-child)::after { content:"↓"; top:auto; left:.65rem; right:auto; bottom:-1.35rem; transform:none; }
+}

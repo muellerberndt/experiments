@@ -29,7 +29,7 @@
     .beacon-page .mantra {font:600 1rem/1.6 var(--mono);color:var(--ink);max-width:74ch;margin:.2rem 0 1.2rem}
     @media(max-width:52rem){.beacon-page .readout-grid {grid-template-columns:minmax(0,1fr)}}
   </style>
-</head>
+<link rel="stylesheet" href="openwave-lessons.css"><script defer src="openwave-lessons.js"></script></head>
 <body class="atlas-page overview-page beacon-page">
 <main>
   <header class="atlas-masthead">
@@ -39,6 +39,23 @@
   <h1>Measuring an observer’s horizon</h1>
   <p class="rs3-subtitle">Reciprocal Seam Law</p>
   <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html#row-28" aria-current="location">OpenWave</a></nav>
+<section class="ow-lesson" aria-labelledby="expansion-effect">
+<h2 id="expansion-effect">What does accelerating expansion look like?</h2>
+<p>Imagine two distant galaxies moving with the expanding Universe. If their separation grows by a larger amount during each successive equal interval of time, their separation is accelerating. Astronomers infer the history of expansion by comparing the light and distances of many sources. OpenWave asks whether the model itself produces the acceleration. <a href="https://www.nobelprize.org/prizes/physics/2011/press-release/">The supernova distance evidence</a>.</p>
+<h2>How could an OPH observer infer it from a boundary?</h2>
+<p>A horizon is the limit beyond which signals cannot reach an observer. In a four-dimensional universe driven only by a positive cosmological constant, Einstein’s equations link the horizon’s physical area to the rate of expansion. If OPH observers establish that their screen is that horizon, a calibrated area reading gives the acceleration. Counting how many messages arrive tells them which sources they heard from. Turning that count into a physical area is a separate measurement.</p>
+<figure class="ow-steps"><figcaption>Which measurement can establish accelerating separation?</figcaption>
+<div data-step="Watch two freely moving beacons">
+<svg class="ow-chart" viewBox="0 0 360 100" role="img" aria-label="Schematic of a beacon receding from an observer at an increasing rate. The drawing has no measured distance or time scale."><path class="axis" d="M42 43 H325" stroke-dasharray="4 5"/><circle class="point" cx="47" cy="43" r="6"/><circle class="ow-receding-beacon" cx="181" cy="43" r="6" fill="#ffba6b"/><text x="14" y="78">Observer</text><text x="158" y="78">Beacon</text></svg>
+<p>This is the physical prediction on the expanding vacuum branch. A direct test needs the distance to the same freely moving beacon at successive readings of the observer’s clock.</p></div>
+<div data-step="Read the Level 202 clocks">
+<svg class="ow-chart" viewBox="0 0 420 106" role="img" aria-label="Measured clock ratio 0.99997528, with simultaneous 99 percent interval 0.99910304 to 1.00084828, including unity."><path class="axis" d="M48 62 H372"/><path class="reference" d="M210 16 V68"/><path class="interval" d="M89 43 H325"/><circle class="point" cx="207" cy="43" r="6"/><text x="48" y="82" text-anchor="middle">0.9988</text><text x="210" y="82" text-anchor="middle">1.0000</text><text x="372" y="82" text-anchor="middle">1.0012</text><text x="210" y="102" text-anchor="middle">Beacon / reference phase ratio</text></svg>
+<p>The seven-mark beacon gave a ratio of <strong>0.999975</strong>. Its 99% interval, 0.999103–1.000848, includes equal clock rates. This booked comparison reads a clock ratio. It supplies neither a surveyed horizon area nor a series of galaxy separations.</p></div>
+<div data-step="Connect area to acceleration"><ol class="ow-flow"><li>Survey the proper area</li><li>Identify the causal horizon</li><li>Infer acceleration on the vacuum branch</li></ol>
+<p>On that branch, a horizon with area <i>A</i> gives Λ = 12π/<i>A</i>. A smaller horizon gives a larger acceleration at the same separation. The recorded Level 202 shell still lacks an independent area and horizon identification. The relation is established on its stated branch; applying it to this shard remains open. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_28/README.md">Finite inference and clock tests</a>.</p></div></figure>
+</section>
+
+<p><a href="https://ldc.floatingpragma.ai/?experiment=row-28">Replay the beacon-clock comparison in the Collider</a>.</p>
   <section class="overview-hero" aria-labelledby="question">
     <div class="hero-copy">
       <p class="row-status">OpenWave row 28 · <strong>HOLD for submission</strong></p>

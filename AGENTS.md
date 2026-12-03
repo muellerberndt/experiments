@@ -32,6 +32,7 @@ OpenWave tab carries only a short description of OpenWave and a link to
 https://github.com/openwave-labs/openwave. State the row’s status for the named law, tell
 what a particular observer measured, and connect those readings to the proof
 and its consequence in ordinary language. Link the measurements and replay.
+Each row and its explainer link to the matching Collider experiment. Name the observable or prerequisite that its replay demonstrates. Begin an explainer with the physical effect, give the OPH mechanism in plain language, and illustrate the measured steps with a diagram, chart and accessible playback.
 An explainer may also accompany an open row. Label it open and identify the
 measurement still needed. Keep the local research status and any official
 OpenWave award explicit whenever they differ.

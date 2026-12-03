@@ -21,6 +21,8 @@
     .mass-page .sources {display:flex;flex-wrap:wrap;gap:.25rem 1.2rem}
     @media(max-width:35rem){.mass-page .readings th,.mass-page .readings td {padding:.4rem;font-size:.88rem}}
   </style>
+<link rel="stylesheet" href="openwave-lessons.css">
+<script defer src="openwave-lessons.js"></script>
 </head>
 <body class="atlas-page overview-page mass-page">
 <main>
@@ -31,6 +33,17 @@
   <h1>Weighing the electron candidate</h1>
   <p class="rs3-subtitle">Reciprocal Seam Law</p>
   <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html#row-2" aria-current="location">OpenWave</a></nav>
+<section class="ow-lesson" aria-labelledby="effect-first"><h2 id="effect-first">What would it mean to weigh a resting electron?</h2>
+<p>Even when an electron has no momentum relative to the observer, bringing it into the apparatus costs energy. Its rest energy is about 511 keV. OpenWave allows this one value to set the scale and asks whether the same localized excitation then predicts a second reading. <a href="https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=45">NIST electron rest-energy value</a>.</p>
+<p>In OPH an observer compares the energy of the occupied preparation with a matched reference. A repair forms a charged component. An additional exchange inside the supplied chamber prepares a compact mode that observers can hold and weigh. Two independently held copies add their energies, which makes a prediction before opening the two-copy reading.</p>
+<figure class="ow-steps"><figcaption>One energy anchor and an independent two-copy reading</figcaption>
+<div data-step="Set the scale"><ol class="ow-flow"><li>Prepare one held compact mode</li><li>Compare with the chamber reference</li><li>Assign 511 keV once</li></ol><div class="ow-bars"><label>One held mode <meter min="0" max="1050" value="511" aria-label="One held mode">511</meter> <b>511 keV</b></label></div><p>The one-mode anchor sets the vertical scale of every energy reading below.</p></div>
+<div data-step="Weigh two copies"><ol class="ow-flow"><li>Prepare two independent copies</li><li>Sum their excess energies</li><li>Read the held-out detector</li></ol><div class="ow-bars"><label>Predicted pair <meter min="0" max="1050" value="1022" aria-label="Predicted pair">1022</meter> <b>1,022 keV</b></label><label>Measured pair <meter min="0" max="1050" value="1021.62" aria-label="Measured pair">1021.62</meter> <b>1,021.62 keV</b></label></div><p>With 511 keV anchored to the exact one-copy line, the simulated joint 99% interval is 997.62–1,045.62 keV. The player also shows the wider interval obtained when the measured single-copy calibration carries its own uncertainty.</p></div>
+<div data-step="Check which mode was weighed"><ol class="ow-flow"><li>Untouched birth at an enrolled gateway</li><li>Ask whether the compact detector can recognize it</li><li>Compare with the separately prepared chamber mode</li></ol><p>The tested untreated gateway launches had exactly zero overlap with the weighed mode. The extra chamber exchange changes which preparation reaches the meter.</p></div>
+</figure>
+<p>The two-copy energy check succeeds in the chamber. Attributing that energy to the localized electron selected by the ordinary repair remains open. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/README.md">Measurement and controls</a>.</p></section>
+
+<p><a href="https://ldc.floatingpragma.ai/?experiment=row-2">Replay the held-energy control in the Collider</a>.</p>
   <section class="overview-hero" aria-labelledby="locate">
     <div class="hero-copy">
       <p class="row-status">OpenWave row 2 · Open on Reciprocal Seam · HOLD for submission</p>

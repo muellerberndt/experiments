@@ -24,6 +24,8 @@
     .release-page .mantra {border-left:2px solid var(--accent);padding-left:1rem}
     @media(max-width:30rem){.release-page .phase-grid {padding:.6rem .5rem;gap:.25rem}.release-page .phase-grid small{font-size:.74rem}}
   </style>
+<link rel="stylesheet" href="openwave-lessons.css">
+<script defer src="openwave-lessons.js"></script>
 </head>
 <body class="atlas-page overview-page release-page">
 <main>
@@ -34,6 +36,17 @@
   <h1>Looking for a clock inside the released pair</h1>
   <p class="rs3-subtitle">Reciprocal Seam Law</p>
   <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html#row-3" aria-current="location">OpenWave</a></nav>
+<section class="ow-lesson" aria-labelledby="effect-first"><h2 id="effect-first">What would an observer see an electron clock do?</h2>
+<p>A clock needs a repeatable signal and an independent measure of elapsed time. OpenWave asks for a signal that starts and keeps its rate during free evolution of the resting electron, with angular frequency ω satisfying ℏω = mc². A quantum energy E advances a phase at E/ℏ radians per unit time. Observers need a reference to see a phase change.</p>
+<p>Textbook <i>Zitterbewegung</i> is a different comparison. In the free Dirac equation, interference between positive- and negative-energy components can make the mean position oscillate. At fixed momentum the energy separation is 2E, giving angular frequency 2E/ℏ, or 2mc²/ℏ at rest. A trapped-ion simulation measured this interference. It does not by itself establish a ticking clock in a physical electron. <a href="https://www.nature.com/articles/nature08688">Gerritsma and colleagues’ Dirac simulation</a>.</p>
+<figure class="ow-steps"><figcaption>Separate a rest-energy clock from interference and an applied drive</figcaption>
+<div data-step="Rest-energy benchmark"><ol class="ow-flow"><li>Release the same excitation at measured rest</li><li>Compare its phase with an identified reference</li><li>Date each reading with the observer’s clock</li></ol><p>Row 3 asks whether the measured angular rate agrees with mc²/ℏ from an independent rest-energy comparison. A global phase on a single energy eigenstate supplies no observable hand by itself.</p></div>
+<div data-step="Dirac interference"><ol class="ow-flow"><li>Prepare positive- and negative-energy amplitudes</li><li>Their relative phase advances at 2E/ℏ</li><li>Measure the oscillatory position contribution</li></ol><p>The factor of two follows from the difference between +E and −E. Changing the prepared mixture can change or suppress this signal.</p></div>
+<div data-step="Read the OPH calibration"><div class="ow-bars"><label>Ordinary quiet return <meter min="0" max="10" value="0" aria-label="Ordinary quiet return">0</meter> <b>−0.0080 to +0.0079</b></label><label>Symmetric holding rail <meter min="0" max="10" value="8" aria-label="Symmetric holding rail">8</meter> <b>7.7099 to 8.3374</b></label><label>Antisymmetric holding rail <meter min="0" max="10" value="9" aria-label="Antisymmetric holding rail">9</meter> <b>8.6168 to 9.3110</b></label></div><p>Bars mark the target rates 0, 8 and 9 radians per booked exposure. Labels give the measured simultaneous 99% intervals. Two observers read independent clock hands and two settings of the phase detector. The driven apparatus produced a clear fringe where the quiet return was flat.</p></div>
+</figure>
+<p>The OPH comparison can turn a changing relative phase into a recorded frequency. A self-starting signal at rest, timed in proper time and tied to the same excitation’s rest energy, remains open on Reciprocal Seam. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe/README.md">Measurement and controls</a>.</p></section>
+
+<p><a href="https://ldc.floatingpragma.ai/?experiment=row-3">Replay the local clock calibration in the Collider</a>.</p>
 
   <section class="overview-hero" aria-labelledby="phase">
     <div class="hero-copy">
