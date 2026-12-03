@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Looking for a clock inside the released pair · OpenWave row 3</title>
+  <meta name="description" content="A comparison of two local detector settings distinguishes an internal phase change from a temporary change of location.">
+  <link rel="stylesheet" href="atlas-theme.css">
+  <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
+  <link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
+  <style>
+    .release-page .status {font:600 .86rem/1.4 var(--mono);color:var(--warning)}
+    .release-page .overview-section p {max-width:76ch}
+    .release-page .figure-body {padding:1.1rem;text-align:left}
+    .release-page .pair-row {display:grid;grid-template-columns:minmax(5rem, .8fr) 1.15fr auto;align-items:center;gap:.65rem;margin:.75rem 0}
+    .release-page .pair-row strong {font:.92rem var(--mono)}
+    .release-page .track {height:.65rem;background:var(--line);border-radius:4px;overflow:hidden}
+    .release-page .ink {display:block;height:100%;background:var(--accent)}
+    .release-page .rival {background:var(--muted)}
+    .release-page .phase-grid {display:grid;grid-template-columns:1.1fr 1fr 1fr;align-items:center;gap:.5rem;padding:.65rem .9rem}
+    .release-page .phase-grid+.phase-grid {border-top:1px solid var(--line)}
+    .release-page .hand {font-size:1.65rem;line-height:1;vertical-align:middle;color:var(--accent);margin-right:.3rem}
+    .release-page .phase-grid small {font:normal .85rem/1.4 var(--mono)}
+    .release-page .mantra {border-left:2px solid var(--accent);padding-left:1rem}
+    @media(max-width:30rem){.release-page .phase-grid {padding:.6rem .5rem;gap:.25rem}.release-page .phase-grid small{font-size:.74rem}}
+  </style>
+</head>
+<body class="atlas-page overview-page release-page">
+<main>
+  <header class="atlas-masthead">
+    <div class="atlas-brand"><a href="index.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a></div>
+    <nav aria-label="Atlas pages"><a href="index.html">Experiments</a><a href="lss202-data.html">Simulation data</a></nav>
+  </header>
+  <h1>Looking for a clock inside the released pair</h1>
+  <p class="rs3-subtitle">Reciprocal Seam Law</p>
+  <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html#row-3" aria-current="location">OpenWave</a></nav>
+
+  <section class="overview-hero" aria-labelledby="phase">
+    <div class="hero-copy">
+      <p class="status">OpenWave row 3 · Open on Reciprocal Seam</p>
+      <h2 id="phase">Does a stable pair also tick?</h2>
+      <p>A clock needs a hand that changes direction by itself. Two stations can look for one inside their shared weak pair. On repeated copies they turn their meters in two different ways and compare the signs they recorded. The two averages give a direction, like the horizontal and vertical coordinates of the tip of a clock hand.</p>
+      <p>At Level 2, stations 166 and 167 compared those coordinates after formation and after ordinary contacts. The hand kept pointing to the right. A deliberately applied turn changed the direction and made the same meters register a tick.</p>
+    </div>
+    <figure class="diagram-box">
+      <div class="figure-heading"><strong>Direction from the two meter readings</strong></div>
+      <div class="phase-grid"><strong>When</strong><strong>Ordinary</strong><strong>Driven</strong></div>
+      <div class="phase-grid"><span>Formation</span><span><b class="hand" aria-hidden="true">→</b><small>(1, 0)</small></span><span><b class="hand" aria-hidden="true">→</b><small>(1, 0)</small></span></div>
+      <div class="phase-grid"><span>One service</span><span><b class="hand" aria-hidden="true">→</b><small>(1, 0)</small></span><span><b class="hand" aria-hidden="true">↑</b><small>(0, 1)</small></span></div>
+      <div class="phase-grid"><span>Two services</span><span><b class="hand" aria-hidden="true">→</b><small>(1, 0)</small></span><span><b class="hand" aria-hidden="true">←</b><small>(−1, 0)</small></span></div>
+      <figcaption>Exact predictions for separate copies of the same preparation. In the driven comparison station 166 receives a quarter turn after each of its first two services.</figcaption>
+    </figure>
+  </section>
+  <section class="overview-section" aria-labelledby="weak">
+    <h2 id="weak">Why did the signal weaken halfway through?</h2>
+    <p>Station 166 met a vacant neighbour and then a neighbour carrying two units. Partway through either update, the local stock could be at the neighbour. When the two original stations checked for opposite signs in the first setting, they saw them in 510 of 1,024 simulated comparisons in the first contact and 496 of 1,024 in the next. The other comparisons recorded a result outside the weak meter’s range. After each completed contact, all 1,024 had opposite signs again.</p>
+    <p>The signal shortened to half its usual length while its direction stayed fixed. When the experiment instead fed the stations independent stocks with the same individual sign rates, both averages were zero. Comparing the two stations’ records reveals a property that each misses on its own.</p>
+  </section>
+  <section class="overview-section" aria-labelledby="rest">
+    <h2 id="rest">Which measurement could connect this to mass?</h2>
+    <p class="mantra">Observation comes first. In OPH, the physical facts are what observers measure, compare and record by shared agreement.</p>
+    <p>The tested weak readout kept a fixed phase through the available free contacts on Levels 1, 2 and 202. A de Broglie clock would need a recurring internal phase on the excitation itself. Observers would then time its cycles against a calibrated local clock and compare its angular frequency with the independently measured rest energy divided by ℏ. The event order of these contacts supplies no elapsed time for that comparison.</p>
+    <p><a href="data/reciprocal-seam-v3/particle-release-replay.zip">Measurements and replay</a> · <a href="https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L103">Official row 3 test</a> · <a href="reciprocal-seam-row-2.html">Measuring rest energy</a> · <a href="reciprocal-seam-row-4.html">Testing the surviving pair</a></p>
+  </section>
+</main>
+</body>
+</html>
