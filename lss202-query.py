@@ -9,6 +9,7 @@ from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
 API = "https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3"
+RELEASE = "20261203-electric-seams-v1"
 
 
 def record_number(text):
@@ -26,6 +27,8 @@ def query_url(args):
             base += f"/observers/{args.observer}"
         query = urlencode({"offset": args.offset, "limit": args.limit})
         return f"{base}/journal/{args.version}?{query}"
+    if args.action == "face-field":
+        return f"{base}/face-field/{args.tick}"
     path = "rows" if args.action == "row" else "observers"
     return f"{base}/{path}/{args.identifier}?round={args.round}"
 
@@ -37,6 +40,8 @@ def main():
     )
     parser.add_argument("run", help="archived run ID, e.g. level13 or level202-r3000")
     commands = parser.add_subparsers(dest="action")
+    field = commands.add_parser("face-field", help="read receiver flux on the Level 202 radius-3000 face chart")
+    field.add_argument("tick", type=record_number, help="field step from 0 to 3000")
     journal = commands.add_parser("journal", help="read one page of arrivals at a journal version")
     journal.add_argument("version", type=record_number)
     journal.add_argument("--observer", type=record_number, help="native address (default: the run’s selected receiver)")
@@ -60,6 +65,8 @@ def main():
     try:
         with urlopen(request, timeout=30) as response:
             result = json.load(response)
+        if not isinstance(result, dict) or result.get("release") != RELEASE:
+            raise ValueError("The API response does not identify the registered electric-seam release")
     except HTTPError as error:
         message = error.reason
         try:
