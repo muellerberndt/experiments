@@ -1,147 +1,22 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Finding the same pair after release · OpenWave row 4</title>
-  <meta name="description" content="In a Reciprocal Seam simulation, local observers can recognize a pair by comparing their detector readings after release. See the measurements and the open particle-stability question.">
-  <link rel="stylesheet" href="atlas-theme.css">
-  <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
-  <link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
-  <style>
-    .stability-page .row-status {color:var(--warning);font:600 .88rem/1.5 var(--mono)}
-    .stability-page .overview-section>p {max-width:78ch}
-    .stability-page .sources a {display:inline-block;margin-right:1rem}
-    .stability-page .mantra {border-left:2px solid var(--accent);padding-left:1rem}
-    .contact-diagram {padding:.75rem 1.1rem}
-    .contact-line {display:grid;grid-template-columns:minmax(6.3rem,1.1fr) 1fr 1fr;align-items:center;gap:.6rem;padding:.55rem 0}
-    .contact-line+.contact-line {border-top:1px solid var(--line)}
-    .contact-line .station {text-align:center;font:600 .94rem/1.4 var(--mono)}
-    .contact-line .load {display:inline-block;padding:.2rem .5rem;border:1px solid var(--line);border-radius:.3rem;color:var(--ink);background:var(--tint)}
-    .contact-line .sign {color:var(--accent)}
-    .meter-chart {padding:1rem 1.15rem;display:grid;gap:1rem}
-    .meter-chart .label {display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 .7rem}
-    .meter-chart .count {font-family:var(--mono)}
-    .meter-chart .track {margin-top:.3rem;height:.72rem;background:var(--line);border-radius:.15rem;overflow:hidden}
-    .meter-chart .fill {height:100%;background:var(--accent)}
-    .meter-chart .control {width:50.52%;background:var(--muted)}
-    .swap-table {max-width:52rem;width:100%;margin:.9rem 0;border-collapse:collapse;font-variant-numeric:tabular-nums}
-    .swap-table th,.swap-table td {padding:.45rem .6rem;text-align:right;border-bottom:1px solid var(--line)}
-    .swap-table th:first-child {text-align:left}
-    .swap-table thead th {font-size:.88rem;color:var(--muted)}
-    @media(max-width:28rem){.contact-diagram {padding:.5rem .7rem}.contact-line {gap:.35rem}.contact-line .station {font-size:.8rem}}
-  </style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phase and particle stability · Observer Patch Holography experiments</title>
+<link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
 <link rel="stylesheet" href="openwave-lessons.css">
 <script defer src="openwave-lessons.js"></script>
-</head>
-<body class="atlas-page overview-page stability-page">
-<main>
-  <header class="atlas-masthead">
-    <div class="atlas-brand"><a href="index.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a></div>
-    <nav aria-label="Atlas pages"><a href="index.html">Experiments</a><a href="lss202-data.html">Simulation data</a></nav>
-  </header>
-  <h1>Finding the same pair after release</h1>
-  <p class="rs3-subtitle">Reciprocal Seam Law</p>
-  <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html#row-4" aria-current="location">OpenWave</a></nav>
+</head><body class="atlas-page overview-page"><main>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav aria-label="Atlas pages"><a href="index.html" aria-current="page">Experiments</a><a href="lss202-data.html">Simulation data</a><a href="https://ldc.floatingpragma.ai/">Large Defect Collider</a></nav></header>
+<h1>Phase and particle stability</h1><nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
 <section class="ow-lesson" aria-labelledby="effect-first"><h2 id="effect-first">How can observers recognize a particle after release?</h2>
 <p>A stable particle keeps a recognizable identity when the preparation stops driving it. A particle can persist while at rest. Finding the same amount of material twice is insufficient if some other excitation can give exactly that reading.</p>
 <p>Reciprocal Seam can redistribute a double load and a vacancy into two singly occupied neighbours. Their internal weak labels and the electric transfer on the joining link are correlated. A subsequent ordinary quiet contact restores the material and leaves its electric reading unchanged. At release, observers test whether the two stations and their link still produce the correlation that identified the original pair.</p>
 <figure class="ow-steps"><figcaption>Read the phase shared by two stations and one electric seam</figcaption>
 <div data-step="Form the pair"><ol class="ow-flow"><li>Two stations report loads 2 and 0</li><li>A strict repair gives each one load</li><li>Record both weak labels with the joining seam</li></ol><p>Either member can carry the charged label. The two assignments leave different records on the link. Later ordinary contacts with a single load use the quiet rule.</p></div>
 <div data-step="Include the seam"><div class="ow-bars"><label>Aligned X meters <meter min="0" max="100" value="100" aria-label="Aligned X meters">100</meter> <b>100% opposite</b></label><label>Aligned Y meters <meter min="0" max="100" value="100" aria-label="Aligned Y meters">100</meter> <b>100% opposite</b></label><label>Aligned Z meters <meter min="0" max="100" value="100" aria-label="Aligned Z meters">100</meter> <b>100% opposite</b></label></div><p>The exact connected comparison recognizes the singlet for either birth orientation. Reversing its relative phase changes these three probabilities to 0%, 0% and 100%.</p></div>
-<div data-step="Leave the seam unread"><div class="ow-bars"><label>Aligned X meters <meter min="0" max="100" value="50" aria-label="Aligned X meters">50</meter> <b>50% opposite</b></label><label>Aligned Y meters <meter min="0" max="100" value="50" aria-label="Aligned Y meters">50</meter> <b>50% opposite</b></label><label>Aligned Z meters <meter min="0" max="100" value="100" aria-label="Aligned Z meters">100</meter> <b>100% opposite</b></label></div><p>The two stations still each contain one load. The X and Y readings show why including the electric link matters when checking which excitation persisted.</p></div>
+<div data-step="Leave the seam unread"><div class="ow-bars"><label>Aligned X meters <meter min="0" max="100" value="50" aria-label="Aligned X meters">50</meter> <b>50% opposite</b></label><label>Aligned Y meters <meter min="0" max="100" value="50" aria-label="Aligned Y meters">50</meter> <b>50% opposite</b></label><label>Aligned Z meters <meter min="0" max="100" value="100" aria-label="Aligned Z meters">100</meter> <b>100% opposite</b></label></div><p>These bars show exact probabilities for a material-only detector. On the radius-7,904 cut, among original partners with idle material contacts, the detector actually recorded 394 opposite readings out of 765 on X, 411 out of 836 on Y and 784 out of 784 on Z.</p></div>
 </figure>
 <p>The specified release preserves a connected weak-pair signal. Identifying that persistent signal with a localized particle in the observers’ reconstructed field is a further physical premise. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_04/flux_phase.py">Measurement and controls</a>.</p></section>
-
 <p><a href="https://ldc.floatingpragma.ai/?experiment=row-4">Replay the weak-pair phase measurement in the Collider</a>.</p>
-  <section class="overview-hero" aria-labelledby="release">
-    <div class="hero-copy">
-      <p class="row-status">OpenWave row 4 · Open on Reciprocal Seam</p>
-      <h2 id="release">How could two stations tell they still share a pair?</h2>
-      <p>Suppose two neighbouring stations compare what they hold. One counts two units and the other counts zero. Reciprocal Seam redistributes that load. Each station now counts one. Later, each meets other neighbours. Could two unrelated units give the same readings?</p>
-      <p>Yes. An earlier replay gave each station a second meter for a property called a <em>weak component</em>. Either station’s sign can vary from run to run. After ordinary contacts, the original partners still gave opposite signs on all three shared settings.</p>
-    </div>
-    <figure class="repair-example">
-      <div class="figure-heading"><strong>One contact and its later readout</strong></div>
-      <div class="contact-diagram">
-        <div class="contact-line"><span></span><span class="station">Station A</span><span class="station">Station B</span></div>
-        <div class="contact-line"><span>First contact</span><span class="station"><span class="load">2 units</span></span><span class="station"><span class="load">0 units</span></span></div>
-        <div class="contact-line"><span>After repair</span><span class="station"><span class="load">1 unit</span></span><span class="station"><span class="load">1 unit</span></span></div>
-        <div class="contact-line"><span>Later weak reading</span><span class="station sign">+</span><span class="station sign">−</span></div>
-      </div>
-      <figcaption>One possible comparison. The signs could also be − at A and + at B. A minus sign is a detector result. Each station still holds one unit. The same meter can also record that the local stock lies outside its weak range.</figcaption>
-    </figure>
-  </section>
-  <section class="overview-section" aria-labelledby="locate">
-    <h2 id="locate">Can another observer find the pairs without their labels?</h2>
-    <p class="mantra">Observation comes first. In OPH, the physical facts are what observers measure, compare and record by shared agreement.</p>
-    <p>In a Level 2 simulation, observer 0 could receive records from 317 stations, including its own. Its ordinary journal and the known wiring already identified eight of the 20 pairs. Other pairs were ambiguous. At stations 101 and 266, withholding consent for their contact prevented that pair from forming. Observer 0’s entire ordinary record was identical in the two runs.</p>
-    <p>For a second experiment, every station received the same added meter at release. The stations sent their signed results to observer 0. It could now compare every possible pair of addresses, <strong>50,086 comparisons</strong> in all. A single set of readings left 4,130 pairs with opposite signs. Repeating the preparation 13 times on each of three meter settings narrowed the list to 20 pairs that were opposite every time.</p>
-    <p>Only then were the original contact receipts opened. <strong>All 20 pairs on the list matched the recorded formations.</strong> Three had undergone two more contacts at each end. In a control, each individual station retained exactly the same sign probabilities, but its partner’s sign was sampled independently. Observer 0’s list then contained zero pairs.</p>
-    <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/336e146abe4ba2a94356e02384100f9d01f9bfa6/model/candidate_laws/reciprocal_seam/openwave/row_04/named-observer.json">Observer 0’s addresses and counts</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/336e146abe4ba2a94356e02384100f9d01f9bfa6/model/candidate_laws/reciprocal_seam/openwave/row_04/NAMED_OBSERVER.md">Inference, uncertainty and replay</a></p>
-  </section>
-  <section class="overview-section" aria-labelledby="swap">
-    <h2 id="swap">What if two neighbours quietly traded what they held?</h2>
-    <p>Imagine two stations, each holding one unit. They would both count one before and after an exchange. Could the weak meters tell that a partner had moved? We replayed the Level 2 contacts with one change to the rule. Whenever two single units met, the stations exchanged their entire stocks. The replay followed those exchanges and reused the same simulated meter draws for each stock. Observer 0 searched the same 317 stations in each arm.</p>
-    <table class="swap-table" aria-label="Blind search of pairs using the same three meter settings">
-      <thead><tr><th scope="col">Pairs found at release</th><th scope="col">Archived repair</th><th scope="col">Exchange rule</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Anywhere in the search</th><td>20 of 20</td><td>20 of 20</td></tr>
-        <tr><th scope="row">At their original two stations</th><td>20 of 20</td><td>5 of 20</td></tr>
-        <tr><th scope="row">At their original stations after further contacts at both ends</th><td>9 of 9</td><td>0 of 9</td></tr>
-      </tbody>
-    </table>
-    <p>The pair that formed at 166 and 167, for example, was found at 164 and 166 under the exchange rule. Fifteen pairs ended up at stations that were no longer neighbours. The meters distinguished retaining a correlation from retaining it <em>here</em>. That tells us which part of the ordinary rule its localization depends on.</p>
-    <p class="sources"><a href="data/reciprocal-seam-v3/row-4/quiet-swap-meter.json">Addresses under both rules</a><a href="data/reciprocal-seam-v3/row-4/release-readings.zip">Download the 317 stations’ readings and Python checker</a></p>
-  </section>
-  <section class="overview-section split-section" aria-labelledby="four-contacts">
-    <div class="section-copy">
-      <h2 id="four-contacts">What survives four more contacts?</h2>
-      <p>A strict repair requires neighbours’ loads to differ by two units. A station holding one can meet a zero, a one or a two. Each of those contacts follows the quiet rule, which returns the station’s material intact. In the archived replay, applying this rule at each later contact carried the original pair’s opposite-sign prediction through to release.</p>
-      <p>On a Level 202 patch, the meters covered 6,241 stations. The contact receipts identified 21 pairs that had each experienced four further contacts. An added meter read each end just before any final appointment with a reserved partner. The chart counts readings from 128 fresh preparations per setting on each of three settings.</p>
-      <p class="sources"><a href="data/reciprocal-seam-v3/row-4/WeakRelease.lean">Lean proof of the joint reading</a><a href="data/reciprocal-seam-v3/row-4/exact_release.py">Exact check against the repair and meters</a></p>
-    </div>
-    <figure class="journal-figure">
-      <div class="figure-heading"><strong>Opposite signs after four contacts</strong><span>Level 202</span></div>
-      <div class="meter-chart">
-        <div><div class="label"><span>Formed pairs</span><strong class="count">8,064 / 8,064</strong></div><div class="track" aria-hidden="true"><div class="fill"></div></div></div>
-        <div><div class="label"><span>Independent signs</span><strong class="count">4,074 / 8,064</strong></div><div class="track" aria-hidden="true"><div class="fill control"></div></div></div>
-      </div>
-      <figcaption>Each bar counts paired meter readings from fresh simulated copies of the recorded preparations. One end alone has the same statistics in both arms. <a href="data/reciprocal-seam-v3-free-meter.json">Counts by meter setting</a> · <a href="data/reciprocal-seam-v3-safe-zone.zip">Meter code and research replay</a></figcaption>
-    </figure>
-  </section>
-  <section class="overview-section" aria-labelledby="singlet-certificate">
-    <h2 id="singlet-certificate">Which excitation survived?</h2>
-    <p>Opposite signs on three settings tell the observers more than a repeated load reading. Together they give the probability of recognizing the specific weak singlet that the repair formed. Even allowing out-of-sector readings, the Level 202 panel gives at least <strong>97.04% singlet probability for each of the 21 pairs</strong> after four later contacts, at simultaneous 99% confidence.</p>
-    <p>The persistence proof uses the specified repair law directly. An exact control applies a different quiet operation at one later contact involving either member of the pair. It leaves both load readings and each station’s individual sign statistics unchanged. The joint singlet probability falls from 100% to 25%. This shows what the joint measurements establish beyond the load receipts.</p>
-    <p class="sources"><a href="data/reciprocal-seam-v3/row-4/release-certificate.json">Exact probabilities and Level 202 bounds</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/97abf81d868bea3e3a4753302094804e4798afdd/model/candidate_laws/reciprocal_seam/openwave/row_04/RELEASE_CERTIFICATE.md">Derivation and replay</a></p>
-  </section>
-  <section class="overview-section" aria-labelledby="neighbours">
-    <h2 id="neighbours">Can two neighbours detect the pair?</h2>
-    <p>On the 5,120-station sphere, stations 2184 and 2187 formed a pair. Each later met a different empty neighbour. Imagine those neighbours taking a reading while their own contact is in progress. On repeated simulated preparations their added meters can pick up both signs. Each meter can also report that its station is outside the weak sector. Keeping a reading can disturb the contact, so the experiment also checks whether each contact returns cleanly.</p>
-    <table class="swap-table" aria-label="What two empty neighbours can detect">
-      <thead><tr><th scope="col">When they read</th><th scope="col">Prediction for this replay</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">During the two contacts</th><td>Both neighbours get a sign and both contacts return cleanly on 1 in 16 preparations. The signs are always opposite on each of three aligned settings.</td></tr>
-        <tr><th scope="row">After two untouched returns</th><td>Both neighbours read outside the weak sector on every preparation.</td></tr>
-      </tbody>
-    </table>
-    <p>Replacing the pair with independent stocks preserves each neighbour’s individual statistics. Among trials with two signs and clean returns, only half the signs are then opposite. The signal is a property the two neighbours can recognize together. Their own empty stations carry it transiently during service.</p>
-    <p>A separate test gave stations 5 and 7 a private reference for each of their five-level stocks. After a quiet contact, both references recognized their original stock with probability one. Under a rule that exchanges the stocks, both pass with probability 1/25. This identifies what the quiet operation preserves at those addresses. A physical particle interpretation still needs an independently calibrated signature for that excitation.</p>
-    <p class="sources"><a href="data/reciprocal-seam-v3/particle-release-replay.zip" download>External meter outcomes, reference tests and replay</a><a href="reciprocal-seam-row-1.html">What charge crosses?</a><a href="reciprocal-seam-row-3.html">Does the pair tick?</a></p>
-  </section>
-  <section class="overview-section" aria-labelledby="electric-phase">
-    <h2 id="electric-phase">Where can the observers recover the pair’s phase?</h2>
-    <p>A strict repair gives two possible assignments of the charged member. For a sharp starting electric reading the two assignments leave different seam readings. If observers only compare the two material meters, ignoring that seam loses the phase between the assignments.</p>
-    <p>For both orientations of the strict contact, the exact joint measurement of the two stations and their electric seam gives opposite signs on all three aligned settings. Reversing just the relative phase changes the probability of opposite signs from one to zero on X and Y, while Z stays at one. Reading the material with the seam omitted gives a half on X and Y and one on Z. The comparison identifies a phase measurable on the joint birth record. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams">Electric seam rule</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_04/flux_phase.py">Exact phase records and controls</a></p>
-  </section>
-  <section class="overview-section" aria-labelledby="criterion">
-    <h2 id="criterion">Does that settle particle stability?</h2>
-    <p>OpenWave’s test is that “the particle state persists in free evolution.” A particle at rest can pass. The archived simulations establish a localized two-station correlation throughout the available ordinary contacts. The second station matters because it lets observers measure a relationship that neither end can read alone. Four further contacts are the maximum in this preparation. Later journal entries carry copies of earlier observations.</p>
-    <p>To credit that result as particle stability, observers need a measurement or finite implication identifying the surviving signal as the particle in their effective field description. For example, a detector response derived for that excitation could connect its identifying feature to the measured pair of signs, with a different prediction for a preparation missing the excitation. Then the persistence result could carry that identification through the tested release. Binding energy and a lifetime in seconds would each require a separate measurement.</p>
-    <p>OpenWave’s official partial mark belongs to Interval Echo. In its first filing the pair persisted at a coupling chosen after a sweep of nine values. In its next filing the pair persisted at every coupling on a board prepared with eleven chosen records. The reviewers reproduced the persistence in both cases. Their filing review asks whether the deciding law or preparation choices were made to obtain persistence. A documented independent design reason can satisfy that check.</p>
-    <p class="sources"><a href="https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L104">Official test</a><a href="https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L438">Official M10 mark and review links</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/336e146abe4ba2a94356e02384100f9d01f9bfa6/model/candidate_laws/reciprocal_seam/openwave/row_04/FREE_READOUT.md">Finite inference and control experiments</a><a href="reciprocal-seam-openwave.html#row-4">Back to the OpenWave table</a></p>
-  </section>
-</main>
-</body>
-</html>
+
+<section class="overview-section" id="electric-phase"><div class="section-copy"><p>When a strict repair creates a weak pair, each term of the pair shifts the seam by its own transferred charge. A connected phase comparison includes the compensating flux. It gives opposite readings on X, Y and Z in either birth orientation.</p><p>If the endpoints read the weak labels and discard the seam, their opposite-reading probabilities are one half on X and Y and one on Z. These observations identify the instrument needed to track the pair. Free propagation of an identified particle remains an open OpenWave premise.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/openwave/row_04/flux_phase.py">Replay both birth orientations</a> · <a href="lss202-data.html#query">Query a formed native pair</a></p></div></section></main></body></html>

@@ -1,110 +1,22 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Looking for a clock inside the released pair · OpenWave row 3</title>
-  <meta name="description" content="A comparison of two local detector settings distinguishes an internal phase change from a temporary change of location.">
-  <link rel="stylesheet" href="atlas-theme.css">
-  <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
-  <link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
-  <style>
-    .release-page .status {font:600 .86rem/1.4 var(--mono);color:var(--warning)}
-    .release-page .overview-section p {max-width:76ch}
-    .release-page .figure-body {padding:1.1rem;text-align:left}
-    .release-page .pair-row {display:grid;grid-template-columns:minmax(5rem, .8fr) 1.15fr auto;align-items:center;gap:.65rem;margin:.75rem 0}
-    .release-page .pair-row strong {font:.92rem var(--mono)}
-    .release-page .track {height:.65rem;background:var(--line);border-radius:4px;overflow:hidden}
-    .release-page .ink {display:block;height:100%;background:var(--accent)}
-    .release-page .rival {background:var(--muted)}
-    .release-page .phase-grid {display:grid;grid-template-columns:1.1fr 1fr 1fr;align-items:center;gap:.5rem;padding:.65rem .9rem}
-    .release-page .phase-grid+.phase-grid {border-top:1px solid var(--line)}
-    .release-page .hand {font-size:1.65rem;line-height:1;vertical-align:middle;color:var(--accent);margin-right:.3rem}
-    .release-page .phase-grid small {font:normal .85rem/1.4 var(--mono)}
-    .release-page .mantra {border-left:2px solid var(--accent);padding-left:1rem}
-    @media(max-width:30rem){.release-page .phase-grid {padding:.6rem .5rem;gap:.25rem}.release-page .phase-grid small{font-size:.74rem}}
-  </style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading a clock on a released pair · Observer Patch Holography experiments</title>
+<link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
 <link rel="stylesheet" href="openwave-lessons.css">
 <script defer src="openwave-lessons.js"></script>
-</head>
-<body class="atlas-page overview-page release-page">
-<main>
-  <header class="atlas-masthead">
-    <div class="atlas-brand"><a href="index.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a></div>
-    <nav aria-label="Atlas pages"><a href="index.html">Experiments</a><a href="lss202-data.html">Simulation data</a></nav>
-  </header>
-  <h1>Looking for a clock inside the released pair</h1>
-  <p class="rs3-subtitle">Reciprocal Seam Law</p>
-  <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html#row-3" aria-current="location">OpenWave</a></nav>
+</head><body class="atlas-page overview-page"><main>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav aria-label="Atlas pages"><a href="index.html" aria-current="page">Experiments</a><a href="lss202-data.html">Simulation data</a><a href="https://ldc.floatingpragma.ai/">Large Defect Collider</a></nav></header>
+<h1>Reading a clock on a released pair</h1><nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
 <section class="ow-lesson" aria-labelledby="effect-first"><h2 id="effect-first">What would an observer see an electron clock do?</h2>
 <p>A clock needs a repeatable signal and an independent measure of elapsed time. OpenWave asks for a signal that starts and keeps its rate during free evolution of the resting electron, with angular frequency ω satisfying ℏω = mc². A quantum energy E advances a phase at E/ℏ radians per unit time. Observers need a reference to see a phase change.</p>
 <p>Textbook <i>Zitterbewegung</i> is a different comparison. In the free Dirac equation, interference between positive- and negative-energy components can make the mean position oscillate. At fixed momentum the energy separation is 2E, giving angular frequency 2E/ℏ, or 2mc²/ℏ at rest. A trapped-ion simulation measured this interference. It does not by itself establish a ticking clock in a physical electron. <a href="https://www.nature.com/articles/nature08688">Gerritsma and colleagues’ Dirac simulation</a>.</p>
 <figure class="ow-steps"><figcaption>Separate a rest-energy clock from interference and an applied drive</figcaption>
 <div data-step="Rest-energy benchmark"><ol class="ow-flow"><li>Release the same excitation at measured rest</li><li>Compare its phase with an identified reference</li><li>Date each reading with the observer’s clock</li></ol><p>Row 3 asks whether the measured angular rate agrees with mc²/ℏ from an independent rest-energy comparison. A global phase on a single energy eigenstate supplies no observable hand by itself.</p></div>
 <div data-step="Dirac interference"><ol class="ow-flow"><li>Prepare positive- and negative-energy amplitudes</li><li>Their relative phase advances at 2E/ℏ</li><li>Measure the oscillatory position contribution</li></ol><p>The factor of two follows from the difference between +E and −E. Changing the prepared mixture can change or suppress this signal.</p></div>
-<div data-step="Read the OPH calibration"><div class="ow-bars"><label>Ordinary quiet return <meter min="0" max="10" value="0" aria-label="Ordinary quiet return">0</meter> <b>−0.0080 to +0.0079</b></label><label>Symmetric holding rail <meter min="0" max="10" value="8" aria-label="Symmetric holding rail">8</meter> <b>7.7099 to 8.3374</b></label><label>Antisymmetric holding rail <meter min="0" max="10" value="9" aria-label="Antisymmetric holding rail">9</meter> <b>8.6168 to 9.3110</b></label></div><p>Bars mark the target rates 0, 8 and 9 radians per booked exposure. Labels give the measured simultaneous 99% intervals. Two observers read independent clock hands and two settings of the phase detector. The driven apparatus produced a clear fringe where the quiet return was flat.</p></div>
+<div data-step="Read the two clocks"><ol class="ow-flow"><li>7,904 arrival versions at the selected radius-7,904 receiver</li><li>91,149,110 distinct first-origin reports</li><li>3,000 electric field steps on a separate radius-3,000 chart</li></ol><p>An arrival version tells the receiver which origins it first heard from at that step. A field tick dates a circulation on the declared faces. Timing a freely resting charged excitation would require repeated readings of a recognizable hand on that same excitation.</p></div>
 </figure>
-<p>The OPH comparison can turn a changing relative phase into a recorded frequency. A self-starting signal at rest, timed in proper time and tied to the same excitation’s rest energy, remains open on Reciprocal Seam. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe/README.md">Measurement and controls</a>.</p></section>
+<p>A rest-energy clock remains open on this preparation. <a href="lss202-data.html?run=level202-r7904#query">Read the radius-7,904 journal</a> · <a href="lss202-data.html?run=level202-r3000#query">Inspect the separate field clock</a>.</p></section>
+<p><a href="https://ldc.floatingpragma.ai/?experiment=row-3">Inspect the current clock evidence in the Collider</a>.</p>
 
-<p><a href="https://ldc.floatingpragma.ai/?experiment=row-3">Replay the local clock calibration in the Collider</a>.</p>
-
-  <section class="overview-hero" aria-labelledby="phase">
-    <div class="hero-copy">
-      <p class="status">OpenWave row 3 · Open on Reciprocal Seam</p>
-      <h2 id="phase">Does a stable pair also tick?</h2>
-      <p>A clock needs a hand that changes direction by itself. Two stations can look for one inside their shared weak pair. On repeated copies they turn their meters in two different ways and compare the signs they recorded. The two averages give a direction, like the horizontal and vertical coordinates of the tip of a clock hand.</p>
-      <p>At Level 2, stations 166 and 167 compared those coordinates after formation and after ordinary contacts. The hand kept pointing to the right. A deliberately applied turn changed the direction and made the same meters register a tick.</p>
-    </div>
-    <figure class="diagram-box">
-      <div class="figure-heading"><strong>Direction from the two meter readings</strong></div>
-      <div class="phase-grid"><strong>When</strong><strong>Ordinary</strong><strong>Driven</strong></div>
-      <div class="phase-grid"><span>Formation</span><span><b class="hand" aria-hidden="true">→</b><small>(1, 0)</small></span><span><b class="hand" aria-hidden="true">→</b><small>(1, 0)</small></span></div>
-      <div class="phase-grid"><span>One service</span><span><b class="hand" aria-hidden="true">→</b><small>(1, 0)</small></span><span><b class="hand" aria-hidden="true">↑</b><small>(0, 1)</small></span></div>
-      <div class="phase-grid"><span>Two services</span><span><b class="hand" aria-hidden="true">→</b><small>(1, 0)</small></span><span><b class="hand" aria-hidden="true">←</b><small>(−1, 0)</small></span></div>
-      <figcaption>Exact predictions for separate copies of the same preparation. In the driven comparison station 166 receives a quarter turn after each of its first two services.</figcaption>
-    </figure>
-  </section>
-  <section class="overview-section" aria-labelledby="weak">
-    <h2 id="weak">Why did the signal weaken halfway through?</h2>
-    <p>Station 166 met a vacant neighbour and then a neighbour carrying two units. Partway through either update, the local stock could be at the neighbour. When the two original stations checked for opposite signs in the first setting, they saw them in 510 of 1,024 simulated comparisons in the first contact and 496 of 1,024 in the next. The other comparisons recorded a result outside the weak meter’s range. After each completed contact, all 1,024 had opposite signs again.</p>
-    <p>The signal shortened to half its usual length while its direction stayed fixed. When the experiment instead fed the stations independent stocks with the same individual sign rates, both averages were zero. Comparing the two stations’ records reveals a property that each misses on its own.</p>
-  </section>
-  <section class="overview-section" aria-labelledby="exchange-clock">
-    <h2 id="exchange-clock">What starts the exchange beat?</h2>
-    <p>On separate copies of the Level 2 birth, we let the pair evolve with all 30 seams of one cell open. The two original meters sometimes found the stocks and sometimes missed them. Whenever they found both, their weak-phase comparison kept the same direction.</p>
-    <p>In a second experiment, a single reading at launch selected an upper or lower result on the partner. On an isolated seam the two signs then oscillated without further pulses. The launch result set the sign of the beat, and increasing the exchange strength by half increased its rate by half. The native birth by itself kept the weak comparison stationary.</p>
-    <p>The ordinary birth also starts motion when all 30 seams are open. Observers comparing where the two stocks arrive sometimes find them on neighbouring ports and sometimes farther apart. The chance of finding them adjacent drops and recovers. That signal contains several exchange frequencies. The separately booked hand reads the exposure in this test.</p>
-    <p>On Level 202, the two observers found their stocks on neighbouring ports in 72.20% of trials at 12 clock pulses and 91.33% at 24. Their weak phase stayed fixed. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_03/exchange_clock/LEVEL202_READOUT.md">Level 202 counts and collider replay</a></p>
-    <p>The Zitterbewegung results from <strong>interference between repair alternatives</strong>. In the Level 202 gateway replay, the two control arms start with the same 50/50 location probabilities. Three clock pulses later they give opposite positions. Pooling the arms erases the oscillation. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_03/exchange_clock/REPAIR_INTERFERENCE.md">Position counts and Lean proof</a></p>
-    <p>The LDC’s listed lepton candidate also gives repeated departures and returns on its open guide. The phase-erased comparison stays near 7.62% return. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_03/exchange_clock/LEPTON_CANDIDATE.md">Lepton candidate records</a></p>
-    <p>On the same lepton candidate, reversing the held flux reverses the phase slope when the action-based coupling is supplied. After free field updates, the early and late crossings leave distinct seam records. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_03/exchange_clock/FIELD_FEEDBACK.md">Field feedback experiment</a></p>
-    <p><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_03/exchange_clock">Joint detector counts, symmetry proof and replay</a></p>
-  </section>
-  <section class="overview-section" aria-labelledby="local-clock-fringe">
-    <h2 id="local-clock-fringe">Two local clocks time one tagged stock</h2>
-    <p>On fresh copies of a Level 202 birth, an added holding experiment lets one tagged stock take two alternatives before they reunite. Each station reads its own material hand. Making one wait longer changes the chance of reunion. Swapping the waits reverses the measured phase, and copying the route erases the fringe. A comparison with the original partner verifies the tag on successful returns.</p>
-    <p>The two holding modes differ by one unit on a separate work meter. Their fringe rates differ by the same amount in the apparatus’s time units. Proper time in OPH is local to an observer’s history. Here the hands read booked exposures. Attaching those readings to proper durations and identifying the excitation’s energy above vacuum are the remaining tests.</p>
-    <p><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe">Same-tag counts, work control and replay</a></p>
-  </section>
-  <section class="overview-section" aria-labelledby="clock-and-energy-check">
-    <h2 id="clock-and-energy-check">Check what the clocks and battery measure</h2>
-    <p>A faster local clock confirmed the two elapsed readings. An independent battery scan recovered 8 and 9 units for the same holding modes. The battery captures that energy when the tagged stock moves from its rail into a parked store.</p>
-    <p>The gateway echoes measure a route delay. At each station the echoes would put three neighbours one unit away and each pair of neighbours two units apart. Those six distances cannot all fit a flat spatial survey. The parked store also carries the same stock, so changing its reference energy together with the rail energy leaves the work readings unchanged. The experiment therefore verifies a chamber result in local clock units. The physical proper-time and vacuum-energy comparison remains open.</p>
-    <p><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe/ATTACHMENTS.md">Independent clock records and battery scan</a></p>
-  </section>
-  <section class="overview-section" aria-labelledby="carried-clock">
-    <h2 id="carried-clock">The observer times the excitation</h2>
-    <p>The Level 202 observer reads its own clock and compares two detector settings to recover the phase. After a detector selects the compact branch, its phase advances by 12.01 radians over 3.998 clock units. All 92,488 accepted position readings stay in the source cell.</p>
-    <p>The phase rate is 3.004 radians per clock unit, consistent with the separate energy reading of 3.026 above the guide reference. Independent measurements of the excitation’s rest frame and energy above physical vacuum would connect the same comparison to mass.</p>
-    <p><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe/OBSERVER_READOUT.md">Observer clock counts, phase readings and replay</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_03/local_clock_fringe/CLOCK_AUDIT.md">Earlier transport control</a></p>
-  </section>
-  <section class="overview-section" aria-labelledby="rest">
-    <h2 id="rest">Which measurement could connect this to mass?</h2>
-    <p class="mantra">Observation comes first. In OPH, the physical facts are what observers measure, compare and record by shared agreement.</p>
-    <p>The tested weak readout kept a fixed phase through the available free contacts on Levels 1, 2 and 202. The rest-frequency test asks whether observers can recover a recurring phase after ordinary formation. Once separate measurements identify the excitation’s rest frame, they can use their own calibrated clocks to compare the phase rate with rest energy divided by ℏ. The event order of these contacts supplies no elapsed time for that comparison.</p>
-    <p>The observer’s modular flow can provide a time reference when a readable clock hand tracks it. Here the three local weak settings each give equally likely signs. They fix a reference whose modular flow leaves those weak measurements unchanged. The material hand still turns. Its prepared reference supplies the corresponding modular rate.</p>
-    <p><a href="data/reciprocal-seam-v3/particle-release-replay.zip">Measurements and replay</a> · <a href="https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L103">Official row 3 test</a> · <a href="reciprocal-seam-row-2.html">Measuring rest energy</a> · <a href="reciprocal-seam-row-4.html">Testing the surviving pair</a></p>
-  </section>
-</main>
-</body>
-</html>
+<section class="overview-section" id="release"><div class="section-copy"><p>A clock record needs a preparation, two or more timed readings and a reference that identifies the same material at each reading. The signed formation and exchange rows locate the prepared material and the seam on which its charge moved.</p><p>A sequence of incoming journal readings establishes their order. Relating that order to an internal frequency requires a calibrated clock on the identified released pair. That measurement remains open.</p>
+<p class="sources"><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level2/observers/1?round=2">Read the material and electric comparisons</a> · <a href="reciprocal-seam-row-4.html">Compare phase at formation</a></p></div></section></main></body></html>

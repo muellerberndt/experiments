@@ -1,44 +1,10 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Measuring an observer’s horizon · OpenWave row 28 · Observer Patch Holography experiments</title>
-  <meta name="description" content="Follow seven timed beacon messages on the Level 202 slice and see what an observer still needs to measure the cosmological horizon.">
-  <link rel="stylesheet" href="atlas-theme.css">
-  <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
-  <link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
-  <style>
-    .beacon-page .overview-hero {margin-block:1.4rem 2rem}
-    .beacon-page .row-status {font:600 .9rem/1.5 var(--mono);color:var(--muted)}
-    .beacon-page .row-status strong {color:#ffba6b}
-    .beacon-page .rs3-tabs a[aria-current="location"] {color:var(--accent);background:var(--tint);border-bottom-color:currentColor}
-    .beacon-page .beacon-drawing {display:block;width:100%;max-width:36rem;margin:auto;height:auto}
-    .beacon-drawing text {font:600 14px var(--mono);fill:var(--ink)}
-    .beacon-drawing .path-label {font-size:12px;fill:var(--muted)}
-    .beacon-page .readout-grid {display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(1.1rem,4vw,4rem);align-items:start}
-    .beacon-page .tag-table {width:100%;border-collapse:collapse;line-height:1.4;font-variant-numeric:tabular-nums}
-    .beacon-page .tag-table caption {text-align:left;font:600 1rem/1.4 var(--mono);padding-bottom:.6rem}
-    .beacon-page .tag-table th,.beacon-page .tag-table td {text-align:right;padding:.38rem .65rem;border-bottom:1px solid var(--line)}
-    .beacon-page .tag-table th:first-child,.beacon-page .tag-table td:first-child {text-align:left}
-    .beacon-page .tag-table thead th {font:500 .88rem/1.4 var(--mono);color:var(--muted)}
-    .beacon-page .reading {border-left:2px solid var(--accent);padding-left:1.1rem;margin:1rem 0}
-    .beacon-page .reading strong {font:600 clamp(1.5rem,3vw,2rem)/1.25 var(--mono);color:var(--accent);display:block}
-    .beacon-page .reading span {font:.86rem/1.5 var(--mono);color:var(--muted)}
-    .beacon-page .source-list {display:flex;flex-wrap:wrap;gap:.45rem 1.4rem}
-    .beacon-page .mantra {font:600 1rem/1.6 var(--mono);color:var(--ink);max-width:74ch;margin:.2rem 0 1.2rem}
-    @media(max-width:52rem){.beacon-page .readout-grid {grid-template-columns:minmax(0,1fr)}}
-  </style>
-<link rel="stylesheet" href="openwave-lessons.css"><script defer src="openwave-lessons.js"></script></head>
-<body class="atlas-page overview-page beacon-page">
-<main>
-  <header class="atlas-masthead">
-    <div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a></div>
-    <nav aria-label="Atlas pages"><a href="index.html">Experiments</a><a href="lss202-data.html">Simulation data</a></nav>
-  </header>
-  <h1>Measuring an observer’s horizon</h1>
-  <p class="rs3-subtitle">Reciprocal Seam Law</p>
-  <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html#row-28" aria-current="location">OpenWave</a></nav>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clock and curvature comparisons · Observer Patch Holography experiments</title>
+<link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
+<link rel="stylesheet" href="openwave-lessons.css"><script defer src="openwave-lessons.js"></script></head><body class="atlas-page overview-page"><main>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav aria-label="Atlas pages"><a href="index.html" aria-current="page">Experiments</a><a href="lss202-data.html">Simulation data</a><a href="https://ldc.floatingpragma.ai/">Large Defect Collider</a></nav></header>
+<h1>Clock and curvature comparisons</h1><nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
 <section class="ow-lesson" aria-labelledby="expansion-effect">
 <h2 id="expansion-effect">What does accelerating expansion look like?</h2>
 <p>Imagine two distant galaxies moving with the expanding Universe. If their separation grows by a larger amount during each successive equal interval of time, their separation is accelerating. Astronomers infer the history of expansion by comparing the light and distances of many sources. OpenWave asks whether the model itself produces the acceleration. <a href="https://www.nobelprize.org/prizes/physics/2011/press-release/">The supernova distance evidence</a>.</p>
@@ -48,122 +14,11 @@
 <div data-step="Watch two freely moving beacons">
 <svg class="ow-chart" viewBox="0 0 360 100" role="img" aria-label="Schematic of a beacon receding from an observer at an increasing rate. The drawing has no measured distance or time scale."><path class="axis" d="M42 43 H325" stroke-dasharray="4 5"/><circle class="point" cx="47" cy="43" r="6"/><circle class="ow-receding-beacon" cx="181" cy="43" r="6" fill="#ffba6b"/><text x="14" y="78">Observer</text><text x="158" y="78">Beacon</text></svg>
 <p>This is the physical prediction on the expanding vacuum branch. A direct test needs the distance to the same freely moving beacon at successive readings of the observer’s clock.</p></div>
-<div data-step="Read the Level 202 clocks">
-<svg class="ow-chart" viewBox="0 0 420 106" role="img" aria-label="Measured clock ratio 0.99997528, with simultaneous 99 percent interval 0.99910304 to 1.00084828, including unity."><path class="axis" d="M48 62 H372"/><path class="reference" d="M210 16 V68"/><path class="interval" d="M89 43 H325"/><circle class="point" cx="207" cy="43" r="6"/><text x="48" y="82" text-anchor="middle">0.9988</text><text x="210" y="82" text-anchor="middle">1.0000</text><text x="372" y="82" text-anchor="middle">1.0012</text><text x="210" y="102" text-anchor="middle">Beacon / reference phase ratio</text></svg>
-<p>The seven-mark beacon gave a ratio of <strong>0.999975</strong>. Its 99% interval, 0.999103–1.000848, includes equal clock rates. This booked comparison reads a clock ratio. It supplies neither a surveyed horizon area nor a series of galaxy separations.</p></div>
+<div data-step="Read the Level 202 journals"><div class="ow-bars"><label>Radius 3,000 <meter min="0" max="91149110" value="13113716"></meter> <b>13,113,716 distinct origins</b></label><label>Radius 7,904 <meter min="0" max="91149110" value="91149110"></meter> <b>91,149,110 distinct origins</b></label></div><p>The selected receiver in each slice records an origin once, when its report first arrives. An acceleration test needs repeated distances to the same beacon at known proper times, or an independently identified horizon with a calibrated area.</p></div>
 <div data-step="Connect area to acceleration"><ol class="ow-flow"><li>Survey the proper area</li><li>Identify the causal horizon</li><li>Infer acceleration on the vacuum branch</li></ol>
 <p>On that branch, a horizon with area <i>A</i> gives Λ = 12π/<i>A</i>. A smaller horizon gives a larger acceleration at the same separation. The recorded Level 202 shell still lacks an independent area and horizon identification. The relation is established on its stated branch; applying it to this shard remains open. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_28/README.md">Finite inference and clock tests</a>.</p></div></figure>
 </section>
+<p><a href="https://ldc.floatingpragma.ai/?experiment=row-28">Inspect the current cosmology evidence in the Collider</a>.</p>
 
-<p><a href="https://ldc.floatingpragma.ai/?experiment=row-28">Replay the beacon-clock comparison in the Collider</a>.</p>
-  <section class="overview-hero" aria-labelledby="question">
-    <div class="hero-copy">
-      <p class="row-status">OpenWave row 28 · <strong>HOLD for submission</strong></p>
-      <h2 id="question">What can seven signals tell us?</h2>
-      <p>Row 28 asks whether the dynamics produces a cosmological constant that explains accelerated expansion. OPH connects that constant to the area of a cosmological horizon, the boundary beyond which signals can never reach an observer.</p>
-      <p>On the Level 202 slice, a neighbour acted as a beacon. The central observer identified seven messages and compared their spacing. Could those readings distinguish a universe with a cosmological horizon from one without it? We replayed the observations in three geometries to find out.</p>
-    </div>
-    <figure class="globe-figure">
-      <div class="figure-heading"><span>One beacon, two neighbours</span><span>Level 202 slice</span></div>
-      <svg class="beacon-drawing" role="img" viewBox="0 0 340 180" aria-labelledby="scheme-title scheme-desc">
-        <title id="scheme-title">Two recorded routes from the beacon</title>
-        <desc id="scheme-desc">The beacon sent seven identified tags to the central observer during the added clock experiment. Its original booked detector reading went to a different neighbour. Lines show who communicated.</desc>
-        <defs>
-          <marker id="tag-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6fdece"/></marker>
-          <marker id="book-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ffba6b"/></marker>
-        </defs>
-        <path d="M80 62H251" fill="none" stroke="#6fdece" stroke-width="2.4" marker-end="url(#tag-arrow)"/>
-        <path d="M69 76Q80 131 161 131" fill="none" stroke="#ffba6b" stroke-width="2.3" stroke-dasharray="5 4" marker-end="url(#book-arrow)"/>
-        <circle cx="66" cy="62" r="13" fill="#ddad6d" stroke="#fde0a8" stroke-width="2"/>
-        <circle cx="267" cy="62" r="13" fill="#207e77" stroke="#99f2e6" stroke-width="2"/>
-        <circle cx="177" cy="131" r="9" fill="#293d42" stroke="#dcb782" stroke-width="2"/>
-        <text x="66" y="36" text-anchor="middle">Beacon</text>
-        <text x="267" y="36" text-anchor="middle">Central observer</text>
-        <text x="168" y="55" text-anchor="middle" class="path-label">7 timed tags</text>
-        <text x="124" y="104" class="path-label">Booked reading</text>
-        <text x="177" y="160" text-anchor="middle">Other neighbour</text>
-      </svg>
-      <figcaption>The lines show which observers shared a record. Their lengths on the drawing are arbitrary.</figcaption>
-    </figure>
-  </section>
-  <section class="overview-section readout-grid" aria-labelledby="signals">
-    <div class="section-copy">
-      <h2 id="signals">What the clocks recorded</h2>
-      <p>In the added experiment, each observer gave a clock hand one pulse per local comparison that recorded something new. Whenever the beacon’s hand completed a turn, the beacon sent a tag bearing its address and turn number. The receiver read the tag at its next comparison. Two other neighbouring beacons reproduced this pattern.</p>
-      <div class="reading"><strong>0.999975</strong><span>Beacon period divided by central period</span></div>
-      <p>The 99% interval runs from <strong>0.999103 to 1.000848</strong> and includes equal periods. Doubling only the central clock’s exposure gave a ratio of <strong>0.499981</strong> for the same seven arrivals. Correcting for that known factor of two brings the ratio back to <strong>0.999961</strong>. To interpret a shift as gravity, each clock still needs an independent calibration to its observer’s elapsed time.</p>
-    </div>
-    <table class="tag-table">
-      <caption>Seven tag records from the added clock experiment</caption>
-      <thead><tr><th scope="col">Turn</th><th scope="col">Beacon comparison</th><th scope="col">Central comparison</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">1</th><td>9</td><td>10</td></tr>
-        <tr><th scope="row">2</th><td>18</td><td>19</td></tr>
-        <tr><th scope="row">3</th><td>27</td><td>28</td></tr>
-        <tr><th scope="row">4</th><td>35</td><td>36</td></tr>
-        <tr><th scope="row">5</th><td>44</td><td>45</td></tr>
-        <tr><th scope="row">6</th><td>53</td><td>54</td></tr>
-        <tr><th scope="row">7</th><td>61</td><td>62</td></tr>
-      </tbody>
-    </table>
-  </section>
-  <section class="overview-section readout-grid" id="clock-calibration" aria-labelledby="calibration-question">
-    <div class="section-copy">
-      <h2 id="calibration-question">Did the new clock calibration solve it?</h2>
-      <p>All 32 tested Level 202 detector counts fell within the bounds predicted by the Level 10 clock calibration. Changing the clock rate by 0.1% in either direction spoiled that agreement. This gives observers a common unit for the operations that were timed. <a href="data/reciprocal-seam-v3/frequency-transfer.json">Clock measurements</a></p>
-      <p>Now imagine converting both beacon periods from seconds to milliseconds. Each number gets a thousand times bigger. Their ratio stays exactly the same. Assigning a Planck time to each pulse likewise leaves the seven-message result compatible with clocks that run equally fast.</p>
-      <p>On the Level 202 patch, a flat spacetime and two example geometries with a horizon reproduced all 344 of observer 0’s original readings through version 16. They also gave the same 84 direct and 46 transverse returns in the added relay. Every message was ready by the time its recipient next checked. The seven-message period ratio is compatible with all three examples, even if both beacon clocks measure proper time. <a href="data/reciprocal-seam-v3/row-28-clock-curvature.json">Three-geometry replay</a></p>
-    </div>
-    <div>
-      <table class="tag-table">
-        <caption>One measurement that would tell the examples apart</caption>
-        <thead><tr><th scope="col">Example geometry</th><th scope="col">Predicted area ratio*</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Flat space, Λ = 0</th><td>4.000</td></tr>
-          <tr><th scope="row">De Sitter, horizon radius 2</th><td>2.716</td></tr>
-          <tr><th scope="row">De Sitter, horizon radius 4</th><td>3.560</td></tr>
-        </tbody>
-      </table>
-      <p>*Send a flash in all directions and allow time for a reply. The places light could visit and return from form a region called a causal diamond. Measure the area of its widest round cross section. Then double the time on the same central clock and measure the new area. The ratio in the table is the second area divided by the first.</p>
-      <p>The example durations are two and four time units. One unit of length is the distance light covers in one such time unit. The ratio needs no conversion to metres. The observers would have to survey both areas independently. Counting received messages measures something else.</p>
-    </div>
-  </section>
-  <section id="shell-survey" class="overview-section" aria-labelledby="shell-question">
-    <div class="section-copy repair-intro">
-      <h2 id="shell-question">Can two reflectors measure the size of their shell?</h2>
-      <p>Two neighbours of observer 0 both answered its challenge at journal version two. We installed a wave guide on two different routes between those same neighbours. From the first two measured wave amplitudes, the receiver inferred the length of each route and predicted a third amplitude. The independently sampled third reading agreed on both routes and on the two radial controls.</p>
-      <table class="tag-table">
-        <caption>Lengths measured with the added guide on the Level 202 slice</caption>
-        <thead><tr><th scope="col">Route</th><th scope="col">Guide seams</th><th scope="col">Joint 99% interval</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Centre to first reflector</th><td>1.10</td><td>0–2.01</td></tr>
-          <tr><th scope="row">Centre to second reflector</th><td>0.97</td><td>0–1.93</td></tr>
-          <tr><th scope="row">Between reflectors, short route</th><td>4.06</td><td>3.77–4.33</td></tr>
-          <tr><th scope="row">Between reflectors, long route</th><td>16.03</td><td>15.75–16.32</td></tr>
-        </tbody>
-      </table>
-      <p>Think of measuring two walks between the same houses. The walks can have different lengths even though the houses have a single separation. Here both walks left the echo shell. Across the 344-observer survey, every one of its 424 mutually enrolled links joined different receipt depths. To infer the shell’s area from a walk, observers would need to establish that the walk follows the shell and how much of its circumference it covers. <a href="data/reciprocal-seam-v3/row-28-transverse-guide.json">Detector measurements</a> · <a href="data/reciprocal-seam-v3/row-28-transverse-guide-replay.zip" download>Replay from the recorded counts</a></p>
-      <p>Could the receiver infer a straight line between the two reflectors from the directions of its ports? The cell’s two port responses make an angle of <strong>116.57°</strong>. Even granting Euclidean space and both radial ranges, that angle allows a straight separation of at most <strong>3.343 seams</strong>. The shorter guide measured at least <strong>3.774</strong>. So the hardware angle, the two radial ranges and the detour length cannot all describe that straight triangle. We also searched each of the eight echo depths, allowing relays one layer inward or outward. None of these bands had a closed loop from which to measure a circumference. <a href="data/reciprocal-seam-v3/row-28-staggered-chords.json">Angular and shell tests</a> · <a href="data/reciprocal-seam-v3/row-28-staggered-chords-replay.zip" download>Verify the bounds</a></p>
-    </div>
-  </section>
-  <section class="overview-section" aria-labelledby="area">
-    <div class="section-copy repair-intro">
-      <h2 id="area">Where the horizon measurement stands</h2>
-      <p class="mantra">IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.</p>
-      <p>Picture a spherical shell around the receiver with the beacon on its surface. In a static de Sitter patch, a model for an observer in a universe dominated by a positive cosmological constant, a stationary beacon’s clock runs slower farther from the centre. If observers measure that slowing on calibrated clocks and independently measure the proper area of the shell, the theorem gives the horizon area.</p>
-      <p class="count-formula"><strong>Horizon area = shell area / (1 − <i>q</i><sup>2</sup>)</strong><span><i>q</i> is the beacon’s proper period divided by the receiver’s proper period for the same signals.</span></p>
-      <p>For this beacon the clock interval includes <i>q</i> = 1, so the formula gives no finite upper bound. Of the <strong>84</strong> stations that returned echoes in the short area survey, <strong>zero</strong> booked clock links joined two stations on the same shell. A calibrated arc length between two beacons at a known angle on a round shell would give the missing area.</p>
-      <p>Once the full screen is identified with the observer’s de Sitter horizon of area <i>A</i>, OPH gives <strong>Λ = 12π/<i>A</i></strong>. The calibrated Level 202 screen would give <strong>1.07082 × 10<sup>−52</sup> m<sup>−2</sup></strong>. On the expanding flat vacuum Einstein solution this gives <i>H</i><sub>Λ</sub> = 55.27 km/s/Mpc and positive relative acceleration. The direct test is to compare the independently inferred horizon area with the predicted area of the whole screen. A disagreement outside the uncertainties would reject that identification. <a href="data/reciprocal-seam-v3-row28.json">Conditional prediction and astronomical comparison</a></p>
-    </div>
-    <nav class="sources source-list" aria-label="Evidence and further reading">
-      <a href="data/reciprocal-seam-v3-row28-beacon-replay.zip" download>Download records and replay (ZIP)</a>
-      <a href="data/reciprocal-seam-v3/row-28-clock-curvature-replay.zip" download>Replay the three geometries offline (ZIP)</a>
-      <a href="lss202-data.html#reciprocal-seam-v3-level202">Level 202 simulation downloads</a>
-      <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L99">Machine-checked shell-area proof</a>
-      <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L475">Horizon and acceleration theorem</a>
-      <a href="reciprocal-seam-openwave.html#row-28">Back to the 31 OpenWave rows</a>
-    </nav>
-  </section>
-</main>
-</body>
-</html>
+<section class="overview-section" id="curvature"><div class="section-copy"><p>Observers can compare which facts arrive and in what order. To infer curvature from a material source, a receiver also needs calibrated clocks or distances under matched source and control preparations.</p><p>The 3,000 field steps on the Level 202 chart measure electric circulation while preserving the enclosed charge. They carry their own clock. A gravitational curvature inference requires an independently established relation to the clock or route comparison on that same source.</p>
+<p class="sources"><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/journal/3000?limit=2">Read an ordered arrival</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/3000">Read the electric field clock</a></p></div></section></main></body></html>

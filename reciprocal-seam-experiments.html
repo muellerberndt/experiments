@@ -1,65 +1,9 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Experimental setups · Observer Patch Holography experiments</title>
-<meta name="description" content="How Reciprocal Seam observers record local material, tagged origins, clocked signals and work, with complete-sphere and safe-zone data.">
-<link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
-<style>
-.atlas-page main { width:min(84rem,calc(100% - 2rem)) }
-.atlas-page h1 { margin:1.3rem 0 .3rem }
-.atlas-page h2 { margin:0 0 .65rem }
-.atlas-page p { max-width:86ch; margin:.5rem 0 .85rem }
-.atlas-page .study { margin:1.25rem 0 1.8rem }
-.study + .study { border-top:1px solid var(--line); padding-top:1.15rem }
-.record-table { width:100%; border-collapse:collapse; text-align:left; font-size:.97rem; line-height:1.48 }
-.record-table th,.record-table td { padding:.7rem .7rem .75rem; border-bottom:1px solid var(--line); vertical-align:top }
-.record-table thead th { background:var(--tint); color:var(--muted); font:600 .82rem/1.4 var(--mono) }
-.record-table tbody th { width:16%; font-weight:650; color:var(--ink) }
-.record-table tbody td { background:var(--surface) }
-.record-table tbody td:nth-child(2) { width:49% }
-.record-table a { font-size:.9rem }
-.atlas-page .resources { display:flex; gap:.35rem 1.15rem; flex-wrap:wrap; font-size:.91rem }
-@media (max-width:47rem) {
- .record-table,.record-table tbody,.record-table tbody tr,.record-table th[scope="row"],.record-table td { display:block; width:100% !important }
- .record-table thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden }
- .record-table tbody tr { margin:.75rem 0; border:1px solid var(--line) }
- .record-table tbody th { background:var(--tint) }
- .record-table tbody td { border:0; padding:.45rem .7rem }
- .record-table tbody td:last-child { padding-bottom:.75rem }
- .record-table td::before { display:block; content:attr(data-label); color:var(--muted); font:600 .75rem/1.4 var(--mono); margin-bottom:.15rem }
-}
-</style>
-</head>
-<body class="atlas-page"><main>
-<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewbox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav aria-label="Atlas pages"><a href="index.html">Experiments</a><a href="lss202-data.html">Simulation data</a></nav></header>
-<h1>Observer Patch Holography experiments</h1>
-<p class="rs3-subtitle">Reciprocal Seam Law</p>
-<nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html" aria-current="page">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
-<section class="study" id="observer-interface" aria-labelledby="setups-title"><h2 id="setups-title">Experimental setups</h2>
-<p>One echosahedron is one native observer. At an enrolled seam, both endpoints record their own and their neighbour’s sharp load. A vacancy meeting a double leaves both observers with a single load. At a booked detector appointment, a receiver can compare its signed reading with the source copy and, for a formed pair, the original partner’s reading.</p>
-<p>A journal entry records an origin’s initial sharp value, its arrival version and the supplying gateway. A seal certifies that all reachable initial reports have arrived. The observer’s version orders its record. Inferring elapsed time requires a clock reading tied to that observation.</p>
-</section>
-<section class="study" id="domains" aria-labelledby="domains-title"><h2 id="domains-title">Which histories can you read?</h2>
-<table class="record-table" aria-labelledby="domains-title">
-<thead><tr><th scope="col">Simulation</th><th scope="col">Public coverage</th><th scope="col">Use and data</th></tr></thead><tbody>
-<tr><th scope="row">Levels 1–4</th><td data-label="Public coverage">Complete spheres of 80, 320, 1,280 and 5,120 observers. All observers’ journals are available through their seals.</td><td data-label="Use and data">Replay a source switch, verify both seam copies and check every receiver. <a href="lss202-data.html#reciprocal-seam-v3-small">Small-sphere downloads</a>.</td></tr>
-<tr><th scope="row">Levels 8, 10 and 13</th><td data-label="Public coverage">Complete spheres with a selected complete journal for observer 0. The Level 13 sphere has 1,342,177,280 observers. Its public archive also includes the first two comparisons across the sphere.</td><td data-label="Use and data">Compare one complete history across sizes and audit bookings on mutually enrolled seams. <a href="lss202-data.html#reciprocal-seam-v3-level8">Level 8</a> · <a href="lss202-data.html#reciprocal-seam-v3-level10">Level 10</a> · <a href="lss202-data.html#reciprocal-seam-v3-level13">Level 13</a>.</td></tr>
-<tr><th scope="row">Level 15 patch</th><td data-label="Public coverage">901 reporting observers inside a buffer of 8,326. The centre recovered 757 origins through version 24. Its first reachable halo is at version 25.</td><td data-label="Use and data">Test the interior before exterior inputs can contribute to this observer’s history. <a href="lss202-data.html#reciprocal-seam-v3-level15">Patch downloads</a>.</td></tr>
-<tr><th scope="row">Level 202 slice</th><td data-label="Public coverage">13,504,501 reporting observers. The central observer’s native key offset is 1,597,151,118. Its prefix includes 13,113,716 origins through version 3,000. Version 3,001 is the first with a reachable halo.</td><td data-label="Use and data">Use the certified central prefix for individual histories. Use reporting-core measurements for spatial comparisons. <a href="lss202-data.html#reciprocal-seam-v3-level202">Slice downloads</a>.</td></tr>
-</tbody></table>
-</section>
-<section class="study" id="measurements" aria-labelledby="measurements-title"><h2 id="measurements-title">Preparations and controls</h2>
-<table class="record-table" aria-labelledby="measurements-title">
-<thead><tr><th scope="col">Experiment</th><th scope="col">Preparation and readout</th><th scope="col">Interpretation and replay</th></tr></thead><tbody>
-<tr><th scope="row">Thermal history</th><td data-label="Preparation and readout">Compare each observer’s own load at its first, second and third accepted contacts. Separately count initial reports arriving in successive versions of one observer’s journal.</td><td data-label="Interpretation and replay">The local series measures relaxation. Arrival counts measure the growth of the receiver’s accessible history. <a href="data/reciprocal-seam-v3-thermal-history.zip">Thermal-history replay</a>.</td></tr>
-<tr><th scope="row">Charge and material response</th><td data-label="Preparation and readout">Switch the charge of a booked weak half, or exchange the charge assignments of two halves at formation. In a separate arm, change one initial sharp load. Keep enrollments and the matched baseline fixed.</td><td data-label="Interpretation and replay">Read the same near and far detectors in both arms. Direct delivery, a changed neighbour measurement and a named source report have separate witnesses. <a href="data/reciprocal-seam-v3-thermal-probes.zip">Source-switch replay</a>.</td></tr>
-<tr><th scope="row">Clock and distance</th><td data-label="Preparation and readout">Attach a calibrated non-feedback hand to each journal tap on the small sphere. For a spatial ruler, compare reciprocal echo paths on the central hand and use transverse paths as a control.</td><td data-label="Interpretation and replay">The added meter reports local exposure pulses. A physical expansion rate requires repeated proper-distance or redshift measurements and a compatible clock. <a href="data/reciprocal-seam-v3-transverse.json">Echo controls</a>.</td></tr>
-<tr><th scope="row">Available work</th><td data-label="Preparation and readout">Observer 10 on Level 13 recorded an early repair with 11, then a double at 57 and a vacancy at 13. Replay a reversible relay and weight with two energy assignments that give the same early work.</td><td data-label="Interpretation and replay">Read the weight gain and an independent receiving load. A direct work measurement at the held-out repair 613–634 would distinguish the assignments. <a href="data/reciprocal-seam-v3-thermal-probes.json">Measured and conditional outcomes</a>.</td></tr>
-</tbody></table>
-</section>
-<section class="study" id="reproduce" aria-labelledby="reproduce-title"><h2 id="reproduce-title">Read or replay an observation</h2>
-<p>The archive manifest identifies the law, the run and the input checksums. A paired replay holds the recorded preparation fixed except for its declared intervention. Added charge preparations, clock taps and work meters are named in each replay package.</p>
-<p class="resources"><a href="lss202-data.html#v3-query">API examples</a><a href="lss202-data.html#reciprocal-seam-v3">Run records and downloads</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Force assessments</a></p>
-</section>
-</main></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preparation and recording · Observer Patch Holography experiments</title>
+<link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
+</head><body class="atlas-page overview-page"><main>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav aria-label="Atlas pages"><a href="index.html" aria-current="page">Experiments</a><a href="lss202-data.html">Simulation data</a><a href="https://ldc.floatingpragma.ai/">Large Defect Collider</a></nav></header>
+<h1>Preparation and recording</h1><nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html" aria-current="page">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+<section class="overview-section" id="setups"><div class="section-copy"><p>The ten registered preparations and the larger Level 202 radius-7,904 slice use the same Reciprocal Seam rule. Each owner has a material row at three cuts and a sharp electric measurement on a matched preparation. The electric receipt records the seed, shot, units and field reference. The comparison after an idle full exchange and its inverse has its own record.</p><p>The central journal records the arrival of sealed facts. The face experiment begins with measured electric differences on an enrolled radius-ten Level 202 chart, closes the field boundary there and advances the faces independently of the journal. The Large Defect Collider executes the same local rule in its browser simulator.</p>
+<p class="sources"><a href="lss202-data.html#reciprocal-seam-v3">Download the preparations and receipts</a> · <a href="https://ldc.floatingpragma.ai/">Open the Large Defect Collider</a></p></div></section></main></body></html>

@@ -45,32 +45,20 @@
 <div data-step="Test for two halves"><ol class="ow-flow"><li>Read both boundaries on a trial</li><li>Multiply the two readings</li><li>Average the products</li></ol><div class="ow-bars"><label>Whole charge at one stop <meter min="0" max="0.25" value="0" aria-label="Whole charge at one stop">0</meter> <b>0 e²</b></label><label>A sharp half at each stop <meter min="0" max="0.25" value="0.25" aria-label="A sharp half at each stop">0.25</meter> <b>¼ e²</b></label></div><p>Both preparations can average −½ e at either stop. Their joint readings distinguish them. The half-charge preparation is a detector control.</p></div>
 </figure>
 <p>This verifies one indivisible unit on the specified charge-preserving release. The dossier retains its prospective confirmation and OpenWave pin requirements. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/README.md">Measurement and controls</a>.</p></section>
+<p><a href="https://ldc.floatingpragma.ai/?experiment=row-1">Inspect the enclosed-charge readings in the Collider</a>.</p>
 
-<p><a href="https://ldc.floatingpragma.ai/?experiment=row-1">Replay the enclosed-charge measurement in the Collider</a>.</p>
 
   <section class="overview-hero" aria-labelledby="crossing">
-    <div class="hero-copy">
-      <p class="status">OpenWave row 1 · Verified on the tested release · HOLD for submission</p>
-      <h2 id="crossing">What does half a charge reading mean?</h2>
-      <p>Imagine a meter that reads one unit half the time and zero the other half. Its average is half a unit. A source that gives exactly half a unit on every trial has the same average. There is a way to tell them apart. Square the readings before averaging. One squared is still one, but a half squared is a quarter.</p>
-      <p>The experiment asks which pattern a neighbouring station can see during a contact. Its electrical meter uses a calibrated sequence of pulses to obtain the two averages from separately prepared copies.</p>
-    </div>
-    <figure class="diagram-box">
-      <div class="figure-heading"><strong>What the electrical meter found</strong><span>Level 202</span></div>
-      <div class="figure-body">
-        <strong>Mean square in charge units²</strong>
-        <div class="pair-row"><span>Crossing stock</span><div class="track" aria-hidden="true"><i class="ink" style="width:50.43%"></i></div><strong>0.504</strong></div>
-        <div class="pair-row"><span>Half reference</span><div class="track" aria-hidden="true"><i class="ink rival" style="width:24.83%"></i></div><strong>0.248</strong></div>
-      </div>
-      <figcaption>The two mean charges were −0.494 and −0.509. The uncertainty across this panel was ±0.048 for each mean and ±0.039 for each mean square, at simultaneous 99% coverage.</figcaption>
-    </figure>
-  </section>
-  <section class="overview-section" aria-labelledby="neighbour">
-    <h2 id="neighbour">Who saw the crossing?</h2>
-    <p>Two stations first agreed that a pair had formed. An early reading at one end picked out whether the other carried the charged or the neutral component. That other station next met a vacant neighbour. In the ordinary update, the stock has equal weight at the two working ports partway through the contact. Completing the update restores the original arrangement.</p>
-    <p>The added meter probed the neighbour’s port at that intermediate step. The charged branch gave a mean square near ½. The neutral branch gave −0.005, within the uncertainty of zero. On separate copies probed after completion the neighbour’s mean charge was consistent with zero for either branch. Parking the stock at its starting address throughout the contact also removed the staged signal.</p>
-    <p>Reading during the contact has a cost. On the charged branch, 3,320 of 196,608 simulated probe trials failed the test that the working record returned to blank. Those outcomes are included in the result.</p>
-  </section>
+    <div class="hero-copy"><p class="status">OpenWave row 1 · Charge-preserving release</p>
+    <h2 id="crossing">Can two neighbours see the same charge move?</h2>
+    <p>At footprint 79044077649927 in the radius-7,904 slice, observers read the charge at both ends before and after a booked exchange. Their changes add to zero. The two ends of the seam also record opposite changes.</p></div>
+    <figure class="diagram-box"><div class="figure-heading"><strong>Charge at the two endpoints</strong><span>Level 202 · radius 7,904</span></div>
+    <div class="figure-body"><div class="pair-row"><span>Before exchange</span><span>First 0 e</span><strong>Second −1 e</strong></div>
+    <div class="pair-row"><span>After exchange</span><span>First −1 e</span><strong>Second 0 e</strong></div></div>
+    <figcaption>The stored charge is in thirds. A reading of −3 thirds is one negative unit.</figcaption></figure></section>
+  <section class="overview-section" aria-labelledby="neighbour"><h2 id="neighbour">Who saw the crossing?</h2>
+  <p>Open the footprint and compare the endpoint columns at storage rows 2 and 3. The same address pair appears in both rows. The enclosing experiment below uses a calibrated reference so a boundary observer can read the whole charge through several different cuts.</p>
+  <p><a href="https://ldc.floatingpragma.ai/catalogue.html?run=level202-r7904&amp;board=l202&amp;id=79044077649927">Open the recorded footprint in the Collider</a></p></section>
   <section class="overview-section" aria-labelledby="closed-cuts">
     <h2 id="closed-cuts">Read the same charge through two fences</h2>
     <p>In Reciprocal Seam, each electric seam carries a signed reading in thirds of a charge unit. A strict contact changes that reading by the electric charge transferred in each possible outcome. A completed quiet contact returns the same charge and leaves the seam reading unchanged. The two ends count the same reading with opposite signs. Adding the outward readings around a closed boundary cancels every seam inside it.</p>
@@ -79,20 +67,15 @@
     <p>A boundary observer can compare the change in its sum with the change in the independently calibrated enclosed charge. Assigning an absolute charge requires a common initial reference for those two readings. The replay establishes it using three compensating colour charges outside the measured contours. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams">Electric seams in the law</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_01/closed_cut/NATIVE_READOUT.md">Signed seam records, finite proof and replay</a>.</p>
     <p>The same comparison now follows the listed lepton booking. Before transfer, both source boundaries read −1. After transfer, both receiving boundaries read −1 and the two source boundaries read zero. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_01/LEPTON_CUT.md">Observer records on the lepton booking</a>.</p>
   </section>
-  <section class="overview-section" aria-labelledby="thirds">
-    <h2 id="thirds">Would the meters see a charge split into thirds?</h2>
-    <p>Three neighbours each start with a matter stock that reads +⅓. On fresh copies of one archived Level 202 repair, four observers read their own stock and compare the readings with that background. For the charged branch of the native repair, one observer reads a change of −1 and the other three see no change. With a different interaction, the same four meters read zero at the source and −⅓ at each of the other three stations.</p>
-    <p>This matters because the meters <em>can</em> see thirds. The native rule leaves each region’s remainder after counting whole units unchanged. The altered interaction does not, even though it keeps total charge and the number of stocks fixed. The three deficits are changes relative to the prepared background, not evidence of three free particles.</p>
-    <p><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_01/fragmentation">See the paired observer records and finite proof</a></p>
-  </section>
+  <section class="overview-section" aria-labelledby="thirds"><h2 id="thirds">What do the meters call one third?</h2>
+  <p>The radius-7,904 catalogue counts 40,172,245 prepared single stocks with charge +⅓ e. A stock count by itself leaves the species open. In the separate endpoint preparation, delivering two colour fillings gives an enclosing sum of +⅔ e around the receiver.</p>
+  <p><a href="reciprocal-seam-row-12.html">Follow the two fractional deliveries</a> · <a href="reciprocal-seam-particle-catalogue.html">Inspect the native catalogue</a></p></section>
   <section class="overview-section" aria-labelledby="enclose">
     <h2 id="enclose">Would a loop around the particle give the same answer?</h2>
     <p class="mantra">Observation comes first. In OPH, the physical facts are what observers measure, compare and record by shared agreement.</p>
-    <p>Imagine two fences around the charge. Move it across the inner fence but keep it inside the outer fence. In an earlier one-cell field experiment, the inner reading went from −1 to zero. The outer reading stayed at −1, even after the outer fence was reshaped. On seam 7–10, which never touched the excitation, the detector read a difference of −0.01232 ± 0.00514 in field units. Turning off propagation made that difference consistent with zero. The archived contact receipts gave identical readings for both charge placements.</p>
-    <p>The prototype also told one whole charge shared between two places from two sharp halves. Their average at either place was the same. Multiplying the two regional readings for each preparation gave an average near zero for the whole unit and near ¼ for the sharp halves.</p>
-    <p><strong>Why the unit survives release.</strong> Each observer’s outward flux and enclosed charge change by the same amount. Their difference starts at zero and stays there. The prepared half-flux example starts with a different balance and cannot be reached by those repair operations. In the matched release test, two disjoint boundaries read a whole unit at only one stop. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_01/CHARGE_SECTOR.md">Finite proof and Level 202 replay</a>.</p>
-    <p>On a separate archived Level 202 formation neither original partner got a terminal probe. A direct charge check on two matched copies gave 0 and −1 at the same station. The archived edge and journal readings have identical probabilities in those two copies. The electric seam readings supply a new comparison for that ambiguity. <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_01/fragmentation#why-the-native-records-do-not-yet-close-the-row">Exact archive comparison</a>.</p>
-    <p><a href="data/reciprocal-seam-v3/row-1-seam-field.json">One-cell detector records</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_01">Earlier RER row research</a> · <a href="https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L101">Official row 1 test</a></p>
+    <p>Draw two boundaries around the same stop. Every seam wholly inside each boundary appears twice with opposite signs. Summing all outward readings cancels those internal seams, even if the shapes of the boundaries differ.</p>
+  <p>In the calibrated release, a repair changes the enclosed charge and the outward flux sum by equal amounts. This preserves their initial agreement. The two disjoint boundaries then test whether a whole unit changed stops or both stops received a sharp half.</p>
+  <p><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_01/CHARGE_SECTOR.md">Finite implication and calibrated preparation</a> · <a href="https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L101">Official row 1 test</a></p>
   </section>
 </main>
 </body>

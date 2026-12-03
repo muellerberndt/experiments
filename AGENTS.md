@@ -2,6 +2,12 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+## Current Reciprocal Seam downloads
+
+The active simulation release is `20261203-electric-seams-v1`. Verify both the download manifest and the API response identify that release. Use the indexed API for individual readings and My Passport for whole arrays or journals. [Local archive and Collider instructions](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/RUNS.md#local-data-and-collider)
+
+Publish a particle exclusion with its independent check and its scope. Show tied candidates together whenever the measurements have the same predicted outcome.
+
 Structural is the active route. Smart and Showy are on HOLD. Retain their
 recorded comparisons, source links, row grades and deferred plans. Do not
 present deferred experiments or submissions as the next authorized work.
@@ -52,9 +58,9 @@ carry the wider OPH premise chain through its own observer records. Interval
 Echo remains the OpenWave pin pending review of the joined evidence.
 
 The public entry point is `index.html`, the Reciprocal Seam overview. The
-Simulation data page (`lss202-data.html`) owns the v3 run table, public
+Simulation data page (`lss202-data.html`) owns the archived run table, public
 download links, the interactive query console (`#query`) and the API
-examples. Preserve its run anchors and keep new v3 records in the
+examples. Preserve its run anchors and keep newly published records in the
 corresponding table rows. `reciprocal-seam.html`, `lss202-files.html` and
 `v3-query.html` are redirect stubs for published links; keep them. The Structural,
 Smart and Showy programme and its exporter belong to the sibling
