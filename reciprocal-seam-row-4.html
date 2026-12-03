@@ -45,8 +45,8 @@
     <div class="hero-copy">
       <p class="row-status">OpenWave row 4 · Open on Reciprocal Seam</p>
       <h2 id="release">How could two stations tell they still share a pair?</h2>
-      <p>Suppose two neighbouring stations compare what they hold. One counts two units and the other counts zero. The v3 rule redistributes that load. Each station now counts one. Later, each meets other neighbours. Seeing one unit at both addresses leaves a question. Could two unrelated units give the same readings?</p>
-      <p>Yes. So give each station a second kind of meter. Each measures a property of its unit called a <em>weak component</em>. Either station’s sign can vary from run to run. The two signs together tell a different story. After the ordinary contacts, the original partners still give opposite signs on all three shared meter settings.</p>
+      <p>Suppose two neighbouring stations compare what they hold. One counts two units and the other counts zero. Reciprocal Seam redistributes that load. Each station now counts one. Later, each meets other neighbours. Could two unrelated units give the same readings?</p>
+      <p>Yes. An earlier replay gave each station a second meter for a property called a <em>weak component</em>. Either station’s sign can vary from run to run. After ordinary contacts, the original partners still gave opposite signs on all three shared settings.</p>
     </div>
     <figure class="repair-example">
       <div class="figure-heading"><strong>One contact and its later readout</strong></div>
@@ -71,7 +71,7 @@
     <h2 id="swap">What if two neighbours quietly traded what they held?</h2>
     <p>Imagine two stations, each holding one unit. They would both count one before and after an exchange. Could the weak meters tell that a partner had moved? We replayed the Level 2 contacts with one change to the rule. Whenever two single units met, the stations exchanged their entire stocks. The replay followed those exchanges and reused the same simulated meter draws for each stock. Observer 0 searched the same 317 stations in each arm.</p>
     <table class="swap-table" aria-label="Blind search of pairs using the same three meter settings">
-      <thead><tr><th scope="col">Pairs found at release</th><th scope="col">Ordinary v3</th><th scope="col">Exchange rule</th></tr></thead>
+      <thead><tr><th scope="col">Pairs found at release</th><th scope="col">Archived repair</th><th scope="col">Exchange rule</th></tr></thead>
       <tbody>
         <tr><th scope="row">Anywhere in the search</th><td>20 of 20</td><td>20 of 20</td></tr>
         <tr><th scope="row">At their original two stations</th><td>20 of 20</td><td>5 of 20</td></tr>
@@ -84,7 +84,7 @@
   <section class="overview-section split-section" aria-labelledby="four-contacts">
     <div class="section-copy">
       <h2 id="four-contacts">What survives four more contacts?</h2>
-      <p>The v3 rule acts differently when two neighbours’ loads differ by two units. Only that difference triggers a repair. A station holding one can meet a zero, a one or a two. Each of those contacts follows the quiet rule, which returns the station’s stock intact, including its correlation with the other station. Applying the same rule at each later contact carries the original pair’s opposite-sign prediction through to release.</p>
+      <p>A strict repair requires neighbours’ loads to differ by two units. A station holding one can meet a zero, a one or a two. Each of those contacts follows the quiet rule, which returns the station’s material intact. In the archived replay, applying this rule at each later contact carried the original pair’s opposite-sign prediction through to release.</p>
       <p>On a Level 202 patch, the meters covered 6,241 stations. The contact receipts identified 21 pairs that had each experienced four further contacts. An added meter read each end just before any final appointment with a reserved partner. The chart counts readings from 128 fresh preparations per setting on each of three settings.</p>
       <p class="sources"><a href="data/reciprocal-seam-v3/row-4/WeakRelease.lean">Lean proof of the joint reading</a><a href="data/reciprocal-seam-v3/row-4/exact_release.py">Exact check against the repair and meters</a></p>
     </div>
@@ -107,7 +107,7 @@
     <h2 id="neighbours">Can two neighbours detect the pair?</h2>
     <p>On the 5,120-station sphere, stations 2184 and 2187 formed a pair. Each later met a different empty neighbour. Imagine those neighbours taking a reading while their own contact is in progress. On repeated simulated preparations their added meters can pick up both signs. Each meter can also report that its station is outside the weak sector. Keeping a reading can disturb the contact, so the experiment also checks whether each contact returns cleanly.</p>
     <table class="swap-table" aria-label="What two empty neighbours can detect">
-      <thead><tr><th scope="col">When they read</th><th scope="col">What v3 predicts</th></tr></thead>
+      <thead><tr><th scope="col">When they read</th><th scope="col">Prediction for this replay</th></tr></thead>
       <tbody>
         <tr><th scope="row">During the two contacts</th><td>Both neighbours get a sign and both contacts return cleanly on 1 in 16 preparations. The signs are always opposite on each of three aligned settings.</td></tr>
         <tr><th scope="row">After two untouched returns</th><td>Both neighbours read outside the weak sector on every preparation.</td></tr>
@@ -117,9 +117,14 @@
     <p>A separate test gave stations 5 and 7 a private reference for each of their five-level stocks. After a quiet contact, both references recognized their original stock with probability one. Under a rule that exchanges the stocks, both pass with probability 1/25. This identifies what the quiet operation preserves at those addresses. A physical particle interpretation still needs an independently calibrated signature for that excitation.</p>
     <p class="sources"><a href="data/reciprocal-seam-v3/particle-release-replay.zip" download>External meter outcomes, reference tests and replay</a><a href="reciprocal-seam-row-1.html">What charge crosses?</a><a href="reciprocal-seam-row-3.html">Does the pair tick?</a></p>
   </section>
+  <section class="overview-section" aria-labelledby="electric-phase">
+    <h2 id="electric-phase">Where can the observers recover the pair’s phase?</h2>
+    <p>A strict repair gives two possible assignments of the charged member. For a sharp starting electric reading the two assignments leave different seam readings. If observers only compare the two material meters, ignoring that seam loses the phase between the assignments.</p>
+    <p>For both orientations of the strict contact, the exact joint measurement of the two stations and their electric seam gives opposite signs on all three aligned settings. Reversing just the relative phase changes the probability of opposite signs from one to zero on X and Y, while Z stays at one. Reading the material with the seam omitted gives a half on X and Y and one on Z. The comparison identifies a phase measurable on the joint birth record. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams">Electric seam rule</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_04/flux_phase.py">Exact phase records and controls</a></p>
+  </section>
   <section class="overview-section" aria-labelledby="criterion">
     <h2 id="criterion">Does that settle particle stability?</h2>
-    <p>OpenWave’s test is that “the particle state persists in free evolution.” A particle at rest can pass. These simulations establish a localized two-station correlation throughout the available ordinary contacts. The second station matters because it lets observers measure a relationship that neither end can read alone. Four further contacts are the maximum in this preparation. Later journal entries carry copies of earlier observations.</p>
+    <p>OpenWave’s test is that “the particle state persists in free evolution.” A particle at rest can pass. The archived simulations establish a localized two-station correlation throughout the available ordinary contacts. The second station matters because it lets observers measure a relationship that neither end can read alone. Four further contacts are the maximum in this preparation. Later journal entries carry copies of earlier observations.</p>
     <p>To credit that result as particle stability, observers need a measurement or finite implication identifying the surviving signal as the particle in their effective field description. For example, a detector response derived for that excitation could connect its identifying feature to the measured pair of signs, with a different prediction for a preparation missing the excitation. Then the persistence result could carry that identification through the tested release. Binding energy and a lifetime in seconds would each require a separate measurement.</p>
     <p>OpenWave’s official partial mark belongs to Interval Echo. In its first filing the pair persisted at a coupling chosen after a sweep of nine values. In its next filing the pair persisted at every coupling on a board prepared with eleven chosen records. The reviewers reproduced the persistence in both cases. Their filing review asks whether the deciding law or preparation choices were made to obtain persistence. A documented independent design reason can satisfy that check.</p>
     <p class="sources"><a href="https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L104">Official test</a><a href="https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L438">Official M10 mark and review links</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/336e146abe4ba2a94356e02384100f9d01f9bfa6/model/candidate_laws/reciprocal_seam/openwave/row_04/FREE_READOUT.md">Finite inference and control experiments</a><a href="reciprocal-seam-openwave.html#row-4">Back to the OpenWave table</a></p>
