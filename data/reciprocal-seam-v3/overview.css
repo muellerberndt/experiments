@@ -72,3 +72,34 @@
  .journal-path li::before {content:"";width:.42rem;height:.42rem;border-radius:50%;background:var(--accent);position:absolute;left:-.27rem;top:1.25rem}
  .figure-heading {padding:.65rem .85rem}
 }
+
+.overview-page .echo-clock {
+ max-width:49rem;margin:1.2rem 0;background:var(--surface);
+ border:1px solid var(--line);border-radius:8px;padding:clamp(.85rem,3vw,1.5rem);
+}
+.overview-page .echo-clock figcaption {margin:0;display:grid;gap:.2rem}
+.echo-clock figcaption strong {font-size:1.15rem;color:var(--ink)}
+.echo-clock figcaption span,.echo-clock .echo-scale {font-size:.85rem;color:var(--muted)}
+.echo-trips {margin:1rem 0}
+.echo-trips p {margin:.7rem 0 .3rem}
+.echo-track {
+ position:relative;display:flex;height:2rem;overflow:hidden;border-radius:3px;
+ background:repeating-linear-gradient(to right,var(--line) 0 1px,transparent 1px 10%);
+ border:1px solid var(--line);
+}
+.echo-track::after {
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:repeating-linear-gradient(to right,rgba(6,28,31,.22) 0 1px,transparent 1px 10%);
+}
+.echo-track span {box-sizing:border-box;display:grid;place-items:center;font:600 .8rem/1 var(--mono);color:#10272a}
+.echo-flight {width:30%;background:#91d6cb}
+.echo-back {background:#b4dbe6;border-left:1px solid #315359}
+.echo-hold {width:20%;background:repeating-linear-gradient(135deg,#f1c789 0 5px,#f7d9b1 5px 9px)}
+.echo-clock [hidden] {display:none}
+.echo-scale {display:flex;justify-content:space-between}
+.echo-adjust {display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .75rem;padding:.65rem 0}
+.echo-adjust input {width:min(12rem,55%);accent-color:var(--accent)}
+.echo-adjust output {min-width:1.4rem;font:600 1rem var(--mono)}
+.echo-clock .echo-result {margin:.5rem 0 0;max-width:64ch}
+.explore-readings {margin:1.25rem 0}
+.explore-readings li {margin:.35rem 0}

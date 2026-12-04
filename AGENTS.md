@@ -68,7 +68,14 @@ main tabs to Overview, Universe History, Gravity and Dark Matter, and OpenWave.
 Use the same masthead, typography and page width for
 Simulation Data. Mark Collider links as external and open them in a new tab.
 Keep a plain-language visual on the main path and place technical measurements
-and controls under clearly labelled details where needed. Run
+and controls under clearly labelled details where needed. Start an explanation
+with the question a reader can picture and name who measures what. When an
+everyday comparison helps, map it to the specific reading. Label illustrated
+numbers separately from recorded runs. Give charts units, readable labels and
+a caption explaining what changes in the control. Keep the result and its
+scope readable with scripts off. Link the pertinent primary paper and the
+actual data or control next to the result. For an open test, describe the
+measurement still needed. Run
 `python3 tools/build-openwave-lessons.py` after editing the shared OpenWave
 lesson data or navigation.
 

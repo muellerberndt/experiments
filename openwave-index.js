@@ -11,7 +11,7 @@ if (filter) {
     }
     for (const table of groups) table.closest('section').hidden = !table.querySelector('tr[data-grade]:not([hidden])');
     buttons.forEach(button => button.setAttribute('aria-pressed', button.value === grade));
-    filter.querySelector('output').textContent = count + ' tests shown';
+    filter.querySelector('output').textContent = count + (count === 1 ? ' test shown' : ' tests shown');
   }
   buttons.forEach(button => button.addEventListener('click', () => select(button.value)));
   window.addEventListener('hashchange', () => {

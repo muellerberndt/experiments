@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
 <script defer src="data/reciprocal-seam-v3/moved-sections.js"></script>
 <script defer src="data/reciprocal-seam-v3/overview-sphere.js"></script>
+<script defer src="data/reciprocal-seam-v3/echo-clock.js"></script>
 <link rel="stylesheet" href="atlas-visuals.css">
 <link rel="stylesheet" href="openwave-lessons.css">
 <script defer src="openwave-lessons.js"></script>
@@ -26,9 +27,9 @@
 <section class="overview-hero" id="architecture" aria-labelledby="architecture-title">
 <div class="hero-copy">
 <h2 id="architecture-title">Observation comes first</h2>
-<p><strong>In OPH, the physical facts are what observers measure, compare and record by shared agreement.</strong> Spacetime is an effective description of those facts. It compresses many readings into physical laws that predict what another measurement will show.</p>
-<p>The sphere is a diagram of the simulator’s wiring. Each triangle houses an observer with a memory and three neighbors across shared edges, called <strong>seams</strong>. The program settles their shared records. Each observer gathers its own history one reading at a time. From that perspective, the world appears to change as its own clock advances.</p>
-<a class="chapter-link" href="#repair-law">Follow one recorded repair</a>
+<p><strong>An observer here is a measuring station with a memory.</strong> Imagine sending a parcel. You record when it leaves, your neighbor records when it arrives, and you can compare receipts. OPH starts with facts that observers can measure, compare and record together. It asks what those facts let you predict about the next delivery.</p>
+<p>The globe shows how the simulator connects these stations. Pick a triangle. Its three edges, called <strong>seams</strong>, connect it to three neighbors. Each station builds its own history from the readings that reach it. To work out a distance or a time, start with a reading one of them could actually take.</p>
+<a class="chapter-link" href="#repair-law">See what two neighbors recorded</a>
 </div>
 <figure class="globe-figure">
 <div class="figure-heading" aria-live="polite"><span id="globe-level">Level 2</span><span id="globe-count">320 observers</span></div>
@@ -40,14 +41,30 @@
 
 <section class="overview-section" id="observation-first" aria-labelledby="game-title">
 <h2 id="game-title">Picture a flash crossing a room</h2>
-<p class="plain-lead">Start with one observer, one lamp and a wall. The observer writes down a launch and a return on its own clock.</p>
+<p class="plain-lead">Imagine a lamp with a sender and a receiver beside it. On a stationary wall across the room, a device sees the flash and sends one back. The clock by the lamp reads 2 at launch and 8 at return. If the reply is immediate and light travels freely both ways, the trip takes six ticks. The wall is three light-ticks away, the distance light travels in three ticks.</p>
+<figure class="echo-clock" id="echo-clock" aria-labelledby="echo-caption">
+<figcaption id="echo-caption"><strong>Same wall, two different return times</strong><span>Illustrated example · Each division is one tick on the sender’s clock.</span></figcaption>
+<div class="echo-trips">
+<p><strong>Immediate reply</strong> · Returns at tick 8</p>
+<div class="echo-track" aria-hidden="true"><span class="echo-flight">Out</span><span class="echo-flight echo-back">Back</span></div>
+<p><strong>Adjustable reply</strong> · Returns at tick <span data-echo-return>10</span></p>
+<div class="echo-track" aria-hidden="true"><span class="echo-flight">Out</span><span class="echo-hold" data-echo-hold>Wait</span><span class="echo-flight echo-back">Back</span></div>
+<p class="echo-scale" aria-hidden="true"><span>2 · Launch</span><span>12 · Clock tick</span></p>
+</div>
+<div class="echo-adjust" hidden><label for="echo-delay">Wait at the wall (ticks)</label><input type="range" id="echo-delay" min="0" max="4" step="1" value="2"><output for="echo-delay">2</output></div>
+<p class="echo-result" aria-live="polite">The clock counts 8 ticks, including 2 spent waiting. Take away the wait and divide the 6 travel ticks by two. The wall is still 3 light-ticks away.</p>
+</figure>
+<details class="explain"><summary>Walk through the immediate reply</summary>
 <figure class="ow-steps">
 <figcaption>Send a flash and read the echo</figcaption>
 <div data-step="Send"><span class="visual-symbol" aria-hidden="true">2</span><ol class="ow-flow"><li>Observer sends a flash</li><li>Its clock reads 2</li></ol><p>The launch is a record on this observer’s clock.</p></div>
 <div data-step="Return"><span class="visual-symbol" aria-hidden="true">8</span><ol class="ow-flow"><li>Wall reflects the flash</li><li>Observer catches it</li><li>Its clock reads 8</li></ol><p>Subtract the recorded times. The whole trip took six clock units.</p></div>
 <div data-step="Infer distance"><span class="visual-symbol is-result" aria-hidden="true">3</span><ol class="ow-flow"><li>Six units out and back</li><li>Three units one way</li></ol><p>If the wall is still, reflection is prompt and light travels freely, the observer puts it three light-time units away. These numbers illustrate the method.</p></div>
 </figure>
-<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/paper/observers_are_all_you_need.tex#L351">OPH’s definition of an observer history</a></p>
+</details>
+<h3>Did waiting change a reading in the simulator?</h3>
+<p class="repair-intro">Yes. In a Level 202 experiment, one station sent a tagged unit of material around a loop and received it back. With the same stations and route, the instrument averaged 6.003 booked exposures for the ordinary trip and 7.002 when the far station added one wait. An exposure is one booked operation of this instrument. The extra reading tells us the instrument registered the wait. Measuring a distance in metres would require a separate calibration.</p>
+<p class="sources"><a href="https://raw.githubusercontent.com/FloatingPragma/observer-patch-holography/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/paper/observers_are_all_you_need.pdf">Paper · Observers Are All You Need (PDF)</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/model/candidate_laws/reciprocal_seam/openwave/row_26/held_ruler/README.md">Experiment and timing uncertainty</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/model/candidate_laws/reciprocal_seam/openwave/row_26/held_ruler/readouts.json">Recorded clock readings (JSON)</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/model/candidate_laws/reciprocal_seam/openwave/row_26/held_ruler/round-trip.json">Route and return receipts (JSON)</a></p>
 </section>
 
 <section id="cell-geometry" class="overview-section split-section" aria-labelledby="cell-title">
@@ -55,7 +72,7 @@
 <h2 id="cell-title">What is inside one observer?</h2>
 <p>Zoom in on one triangle. Inside its observer are twelve places where readings can be compared, called <strong>ports</strong>. They sit at the corners of an icosahedron, a shape with twenty triangular faces. OPH calls this local instrument an <strong>echosahedron</strong>.</p>
 <p>Each port has five neighbors inside the instrument and one directly opposite. The symmetry gives every port the same role. When all internal comparisons run at equal rates, three independent directional patterns persist longest. That gives the observer a way to distinguish three spatial directions. Three designated ports also serve as gateways to the cells next door.</p>
-<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/paper/screen_microphysics_and_observer_synchronization.tex#L44">Cell geometry and directional modes</a></p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/paper/screen_microphysics_and_observer_synchronization.tex#L44">Cell geometry and directional modes</a> · <a href="https://raw.githubusercontent.com/FloatingPragma/observer-patch-holography/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/paper/screen_microphysics_and_observer_synchronization.pdf">Paper · Screen Microphysics and Observer Synchronization (PDF)</a></p>
 </div>
 <figure class="diagram-box"><img loading="lazy" src="data/reciprocal-seam-v3/observer-ports.svg" width="880" height="342" alt="Left, a triangular observer cell shares three edges with three neighbors. Right, the icosahedral instrument inside one cell has twelve vertex ports."><div class="pair-labels"><span>On the screen</span><span>Inside one observer</span></div><figcaption>Left, the amber triangle and its three neighbors, unfolded flat. Right, the twelve ports of a single observer.</figcaption></figure>
 </section>
@@ -67,8 +84,8 @@
 <p class="count-formula"><span>Observers at level <i>L</i></span><strong>20 × 4<sup><i>L</i></sup></strong></p>
 </div><figure class="diagram-box"><img loading="lazy" src="data/reciprocal-seam-v3/screen-refinement.svg" width="880" height="342" alt="One of twenty faces at Level 0 becomes four of the eighty faces at Level 1. The corresponding local region is highlighted in amber."><div class="pair-labels"><span>Level 0 · 20 cells</span><span>Level 1 · 80 cells</span></div><figcaption>The amber patch occupies the same part of the screen after subdivision. It now contains four observers.</figcaption></figure></div>
 <div class="run-comparison" aria-label="What was simulated at each scale">
-<div><h3>Level 13 · Complete sphere</h3><p class="run-number">1,342,177,280 <small>cells</small></p><p>The run covers the whole sphere. Observer 0 eventually received every original reading that could reach it along enrolled seams, then sealed its journal.</p></div>
-<div><h3>Level 202 · Simulated slice</h3><p class="run-number">8.2632 × 10<sup>122</sup> <small>cells on the full sphere</small></p><p>The full sphere would contain exactly 20 × 4<sup>202</sup> observers. The largest published cut covers <strong>93,721,681 reporting observers</strong>. The central observer recorded 91,149,110 origins through its 7,904th journal version. The run checks the boundary of that recorded history.</p></div>
+<div><h3>Level 13 · Complete sphere</h3><p class="run-number">1,342,177,280 <small>cells</small></p><p>The run covers the whole sphere. Observer 0 eventually received every original reading that could reach it along enrolled seams, then sealed its journal. <a href="lss202-data.html#reciprocal-seam-v3-level13">Level 13 records and manifest</a>.</p></div>
+<div><h3>Level 202 · Simulated slice</h3><p class="run-number">8.2632 × 10<sup>122</sup> <small>cells on the full sphere</small></p><p>The full sphere would contain exactly 20 × 4<sup>202</sup> observers. The largest published cut covers <strong>93,721,681 reporting observers</strong>. The central observer recorded 91,149,110 origins through its 7,904th journal version. The run checks the boundary of that recorded history. <a href="lss202-data.html#reciprocal-seam-v3-level202-r7904">Level 202 slice records and manifest</a>.</p></div>
 </div>
 <div class="section-copy repair-intro"><h3>What does Level 202 predict?</h3><p>OPH takes Level 202 as the fixed input for our universe. If the calibrated screen is the physical horizon, its area fixes how fast empty space would expand. Getting a report from more stations is different from measuring that area. On two smaller spheres, <a href="reciprocal-seam-row-28.html#missed-origin">opening a single link was enough to hear a missing report</a>, without moving a station. <a href="reciprocal-seam-row-28.html#observer-future">See why even a bigger slice alone would not settle the horizon</a>.</p></div>
 <details class="explain"><summary>See the earlier sky check on Levels 201, 202 and 203</summary>
@@ -80,7 +97,7 @@
 
 <section class="overview-section" id="light-and-units" aria-labelledby="units-title">
 <h2 id="units-title">What is light, and where do metres come from?</h2>
-<div class="section-copy repair-intro"><p>In the reconstructed relativistic description, light is electromagnetic radiation. A photon is one quantum of that radiation. Observers identify a light signal through its emission, its effect on a detector and its travel time. The particle search is still testing whether a screen excitation gives those freely propagating light signals. <a href="reciprocal-seam-openwave.html#row-29">Radiation criterion</a>.</p>
+<div class="section-copy repair-intro"><p>Switch on a lamp and a detector across the room responds. Physicists describe light as an electromagnetic wave and call one quantum of that light a photon. A source, a detector and a clock let observers compare signals like this. The particle search is still testing whether a screen excitation gives those freely propagating light signals. <a href="reciprocal-seam-openwave.html#row-29">Radiation criterion</a>.</p>
 <p>In the model’s natural units, the vacuum speed of light is written <strong><i>c</i> = 1</strong>. Choose a unit of time, then use the distance light travels in that time as one unit of length. You could use seconds and light-seconds, or years and light-years. The two choices describe the same physics.</p>
 <ol class="visual-steps">
 <li><strong>Receive a pulse</strong><p>Record the time of flight on a named observer’s clock.</p></li>
@@ -105,12 +122,13 @@
 <div><span class="load-dots" aria-hidden="true"><i class="filled"></i><i></i></span><span>Cell 1 · <b>1</b></span></div>
 <div><span class="load-dots" aria-hidden="true"><i class="filled"></i><i></i></span><span>Cell 3 · <b>1</b></span></div></div></div>
 </div>
-<figcaption>Cells 1 and 3 jointly recorded the incoming pair and the repair. The dots count two units of load before and after. The strict repair shifts the shared seam flux in the same term as the two material readings. A connected phase detector compares the pair together with this flux.</figcaption>
+<figcaption>Cells 1 and 3 jointly recorded the incoming pair and the repair. Cell 1 started with two units, cell 3 with none. After one handoff, each held one. Count the dots in either picture and the total is still two.</figcaption>
 </figure>
 <div class="section-copy repair-intro"><h3 id="electric-seams">What a seam records about charge</h3>
-<p>Each electric seam carries a signed reading in thirds of a charge unit. When a strict contact moves electric charge, the same update changes the reading by the transferred amount. A completed quiet contact leaves the reading unchanged. The two ends use opposite signs. Observers can sum the outward seam readings around a region and compare the change with how much electric charge entered it. Reading an absolute charge requires an independently established starting reference. <a href="reciprocal-seam-row-1.html#closed-cuts">How boundary observers check the reading</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams">Executable repair law</a>.</p></div>
+<p>Think of a bank transfer. One account records money leaving and the other records the same amount arriving. A seam gives observers a similar two-ended receipt for an electric transfer. Its reading comes in thirds of a charge unit. When a strict contact moves electric charge, the same update changes the reading by the transferred amount. A completed quiet contact leaves the reading unchanged. The two ends use opposite signs. Observers can sum the outward seam readings around a region and compare the change with how much electric charge entered it. To find the total charge inside, they also need an independently checked starting balance. In the strict repair, the two material readings and the shared electric reading change together. A connected phase detector can test this joint change. <a href="reciprocal-seam-row-1.html#closed-cuts">How boundary observers check the reading</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams">Executable repair law</a>.</p></div>
 <div class="section-copy repair-intro"><h3>How a shared fact reaches another observer</h3>
-<p>Each observer starts a journal with its own original reading. It compares the previous entries with those of its enrolled neighbors and copies each newly seen origin once, along with who supplied it. When a comparison adds nothing new, the observer seals its journal. No global clock is required. Journal versions order the facts that reached this observer. Elapsed time requires readings from its own clock. OPH’s <strong>modular flow</strong> describes how local observables can evolve relative to the observer’s reference. A material clock hand supplies a measurable phase change. Its rate has been tested per applied exposure, and seconds per journal update remain uncalibrated. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/CLOCKS.md">Local clock measurements</a>.</p></div>
+<p>Sharing a record works like copying a receipt. If two neighbors show you copies of the same receipt, its original signature lets you count it once. In the example below, cell 0 learns how much material cell 1 started with, even while cell 0 itself stays empty.</p>
+<details class="explain"><summary>How the journals and clocks work</summary><p>Each observer starts a journal with its own original reading. It compares the previous entries with those of its enrolled neighbors and copies each newly seen origin once, along with who supplied it. When a comparison adds nothing new, the observer seals its journal. No global clock is required. Journal versions order the facts that reached this observer. Elapsed time requires readings from its own clock. OPH’s <strong>modular flow</strong> describes how local observables can evolve relative to the observer’s reference. A material clock hand supplies a measurable phase change. Its rate has been tested per applied exposure, and seconds per journal update remain uncalibrated. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/CLOCKS.md">Local clock measurements</a>.</p></details></div>
 <figure id="journal-example" class="journal-figure"><div class="figure-heading"><span>One fact across two seams</span><span>Same 80-cell run</span></div>
 <ol class="journal-path">
 <li><span class="journal-version">Version 0</span><strong>Cell 1</strong><span>Records its original load of <b>2</b>.</span></li>
@@ -122,10 +140,19 @@
 <section class="visual-section" aria-labelledby="readouts-title">
 <h2 id="readouts-title">Explore the experiments</h2>
 <div class="visual-deck">
-<article class="visual-card"><span class="visual-symbol" aria-hidden="true">19</span><h3><a href="reciprocal-seam-history.html">Universe History</a></h3><p>Start with 19 real records. Watch the same order fit two spacetime charts.</p></article>
-<article class="visual-card"><span class="visual-symbol" aria-hidden="true">↻</span><h3><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a></h3><p>Change a model orbit, compare joint readings and see what could establish the extra pull.</p></article>
+<article class="visual-card"><span class="visual-symbol" aria-hidden="true">19</span><h3><a href="reciprocal-seam-history.html">Universe History</a></h3><p>Can 19 recorded events tell a simulated observer how fast its universe expands? See two histories that fit the same order.</p></article>
+<article class="visual-card"><span class="visual-symbol" aria-hidden="true">↻</span><h3><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a></h3><p>Why do stars far from a galaxy’s centre orbit so quickly? Try an orbit and see which source measurement would test OPH’s explanation.</p></article>
 <article class="visual-card"><span class="visual-symbol" aria-hidden="true">31</span><h3><a href="reciprocal-seam-openwave.html">OpenWave</a></h3><p>Step through each benchmark and check what observers have measured.</p></article>
 </div>
+<details class="explain explore-readings"><summary>Follow an individual measurement</summary>
+<ul>
+<li><a href="reciprocal-seam-experiments.html">Follow a handoff from preparation to receipt.</a></li>
+<li><a href="reciprocal-seam-defects.html">See which neighbors agreed that a pair formed.</a></li>
+<li><a href="reciprocal-seam-holography.html">Move a charge and read three surrounding boundaries.</a></li>
+<li><a href="reciprocal-seam-forces.html">Compare when two electric meters first moved.</a></li>
+<li><a href="reciprocal-seam-particles.html">See how two detectors read the same prepared pair.</a></li>
+<li><a href="reciprocal-seam-particle-catalogue.html">Count distinct particle footprints on larger slices.</a></li>
+</ul></details>
 <footer class="atlas-footer"><a href="lss202-data.html">Simulation data and downloads</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider (external)</a></footer>
 </section>
 <nav class="rs3-moved-sections" aria-label="Moved sections">
