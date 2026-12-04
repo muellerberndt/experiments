@@ -1,0 +1,208 @@
+{
+  "scope": "Uses DESI's compressed distance estimates and released covariance as reproduced by the Atlas. Not a Layer 2 forward prediction or a fit to raw angle and wavelength records. The overlapping original and updated surveys are compared separately, not combined.",
+  "input_sha256": "526a9ce71762d0d258c2ba382b8da217693678aaee59290b33fed788bbfae49c",
+  "method": "DM/DH removes the common sound ruler and common expansion normalization. At fixed predicted ratio F, DM/rd - F DH/rd is an exact linear contrast of the compressed vector. The displayed error on the observed ratio uses first-order propagation with the pair covariance. Isotropic-only bin excluded.",
+  "DESI_DR2_methods": "https://arxiv.org/html/2503.14738v3#S3",
+  "results": {
+    "DESI_DR2_BAO": {
+      "pairs": [
+        {
+          "spectral_redshift": 0.51,
+          "observed_DM_over_DH": 0.6214891536,
+          "linearized_marginal_sigma": 0.017109146,
+          "both_benchmarks_DM_over_DH": 0.5936865279
+        },
+        {
+          "spectral_redshift": 0.706,
+          "observed_DM_over_DH": 0.8918211017,
+          "linearized_marginal_sigma": 0.0207761503,
+          "both_benchmarks_DM_over_DH": 0.8775956588
+        },
+        {
+          "spectral_redshift": 0.934,
+          "observed_DM_over_DH": 1.2230051932,
+          "linearized_marginal_sigma": 0.0191601712,
+          "both_benchmarks_DM_over_DH": 1.2518825552
+        },
+        {
+          "spectral_redshift": 1.321,
+          "observed_DM_over_DH": 1.9470100284,
+          "linearized_marginal_sigma": 0.0451428168,
+          "both_benchmarks_DM_over_DH": 1.9965013521
+        },
+        {
+          "spectral_redshift": 1.484,
+          "observed_DM_over_DH": 2.3805805951,
+          "linearized_marginal_sigma": 0.1358822075,
+          "both_benchmarks_DM_over_DH": 2.3504656113
+        },
+        {
+          "spectral_redshift": 2.33,
+          "observed_DM_over_DH": 4.5170326881,
+          "linearized_marginal_sigma": 0.0969390956,
+          "both_benchmarks_DM_over_DH": 4.5471306578
+        }
+      ],
+      "linear_null_contrast": [
+        0.6078473300054839,
+        0.27676095995821726,
+        -0.5094398271166867,
+        -0.7015900721656543,
+        0.38598373674085806,
+        -0.25979200026666405
+      ],
+      "linear_null_covariance": [
+        [
+          0.13189105465051487,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.1599021915611126,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1177944042997701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.42224494620512804,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.9831891111905358,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.7043034869064095
+        ]
+      ],
+      "linear_null_chi_squared_both_benchmarks": 6.795159782713922,
+      "contrasts": 6
+    },
+    "DESI_DR2_galaxies_plus_Lyman_alpha_full_shape": {
+      "pairs": [
+        {
+          "spectral_redshift": 0.51,
+          "observed_DM_over_DH": 0.6214891536,
+          "linearized_marginal_sigma": 0.017109146,
+          "both_benchmarks_DM_over_DH": 0.5936865279
+        },
+        {
+          "spectral_redshift": 0.706,
+          "observed_DM_over_DH": 0.8918211017,
+          "linearized_marginal_sigma": 0.0207761503,
+          "both_benchmarks_DM_over_DH": 0.8775956588
+        },
+        {
+          "spectral_redshift": 0.934,
+          "observed_DM_over_DH": 1.2230051932,
+          "linearized_marginal_sigma": 0.0191601712,
+          "both_benchmarks_DM_over_DH": 1.2518825552
+        },
+        {
+          "spectral_redshift": 1.321,
+          "observed_DM_over_DH": 1.9470100284,
+          "linearized_marginal_sigma": 0.0451428168,
+          "both_benchmarks_DM_over_DH": 1.9965013521
+        },
+        {
+          "spectral_redshift": 1.484,
+          "observed_DM_over_DH": 2.3805805951,
+          "linearized_marginal_sigma": 0.1358822075,
+          "both_benchmarks_DM_over_DH": 2.3504656113
+        },
+        {
+          "spectral_redshift": 2.33,
+          "observed_DM_over_DH": 4.5720930233,
+          "linearized_marginal_sigma": 0.0458008025,
+          "both_benchmarks_DM_over_DH": 4.5471306578
+        }
+      ],
+      "linear_null_contrast": [
+        0.6078473300054839,
+        0.27676095995821726,
+        -0.5094398271166867,
+        -0.7015900721656543,
+        0.38598373674085806,
+        0.21467634298887361
+      ],
+      "linear_null_covariance": [
+        [
+          0.13189105465051487,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.1599021915611126,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1177944042997701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.42224494620512804,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.9831891111905358,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.15439995870908335
+        ]
+      ],
+      "linear_null_chi_squared_both_benchmarks": 6.997816037431761,
+      "contrasts": 6
+    }
+  }
+}
