@@ -2,7 +2,9 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
-## Observer clocks
+## Emergent universe and observer clocks
+
+**For a specified set of observers, the emergent universe is the causal history they agree on.** Each observer can describe that history effectively from their own perspective. Their descriptions must agree wherever they can compare records, using the stated correspondence between them. Name the exact observer set and the domain of agreement. Smooth 3+1D spacetime is an effective description to establish from those records.
 
 **OPH has no global clock, universal time zero or observer-independent spacetime state.** On the Level 202 history page, observer 0 is the central receiver, and its first home record is zero on its own history. This is its view of the initialized network. Never call a scheduler step, repair rank or journal round a reading of a global clock. Label conversions to seconds as conditional unless the named observer's clock supplies them. Keep OPH's reconstructed relationships between observers distinct from the cosmic time of the idealized comoving clocks in ΛCDM.
 
