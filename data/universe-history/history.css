@@ -1,0 +1,30 @@
+.history-page .history-lead {max-width:75ch;font-size:1.13rem;line-height:1.65}
+.history-page .overview-section>p,.history-page article>p {max-width:82ch}
+.history-page .study-nav {margin:1.15rem 0 1.7rem;gap:.5rem 1.1rem}
+.history-page .two-col {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,3vw,3rem);align-items:start}
+.history-page .journal-panel {background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:clamp(.85rem,2.3vw,1.6rem);max-width:64rem}
+.journal-panel header,.journal-panel .scrub,.journal-panel .stats {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1rem}
+.journal-panel label {font-weight:600}
+.journal-panel input,.journal-panel select {accent-color:var(--accent);background:var(--tint);border:1px solid var(--line);color:var(--ink);font:inherit;border-radius:3px;padding:.3rem}
+.journal-panel input[type="number"] {width:6rem}
+.journal-panel input[type="range"] {width:clamp(9rem,45%,34rem);padding:0}
+.journal-panel canvas {display:block;width:100%;height:clamp(12rem,27vw,19rem)}
+.journal-panel .stats {margin:.6rem 0;gap:1rem 2rem;font-size:1rem}
+.journal-panel .stats strong {font:600 1.15rem var(--mono)}
+.journal-panel .plot-label {color:var(--muted);font:.9rem var(--mono);margin:1rem 0 0}
+.history-page table {border-collapse:collapse;width:100%;max-width:66rem;font-variant-numeric:tabular-nums;font-size:.96rem}
+.history-page th,.history-page td {text-align:right;padding:.42rem .65rem;border-bottom:1px solid var(--line);vertical-align:top}
+.history-page th:first-child,.history-page td:first-child {text-align:left}
+.history-page thead th {color:var(--muted);font-weight:600}
+.history-page caption {text-align:left;margin:.6rem 0;font-weight:600}
+.history-page .table-scroll {max-width:100%;overflow-x:auto}
+.history-page .science-plot {max-width:52rem;margin:1.15rem 0}
+.history-page .science-plot img {border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.history-page .science-plot figcaption {margin-top:.4rem}
+.history-page .two-col .science-plot {margin:0}
+.history-page .measure {border-inline-start:2px solid var(--accent);padding:.6rem 1rem;background:var(--surface);max-width:82ch}
+.history-page [hidden] {display:none}
+@media(max-width:52rem) {
+  .history-page .two-col {grid-template-columns:1fr}
+  .history-page th,.history-page td {padding:.38rem .4rem}
+}
