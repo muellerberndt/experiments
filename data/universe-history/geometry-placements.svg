@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="228" viewBox="0 0 710 228" role="img" aria-labelledby="title desc">
+  <title id="title">One order, two possible views</title>
+  <desc id="desc">The same receiver and two reference sources are shown in a plane. The target is in the plane in the first possible view and 28.1 degrees above it in the second. Both fit the same recorded causal order.</desc>
+  <rect width="710" height="228" rx="4" fill="#071115"/>
+  <path d="M355 18v174" stroke="#38555b"/>
+  <g font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#d9f7f7">
+    <text x="18" y="28">Flat view</text>
+    <text x="373" y="28">View with depth</text>
+  </g>
+  <g id="flat">
+    <path d="m40 122 121-59 156 51-122 56Z" fill="#10282e" stroke="#38555b"/>
+    <path d="m170 121-74-22m74 22-7 22" stroke="#83b8bf" stroke-width="2.5"/>
+    <circle cx="96" cy="99" r="4" fill="#83b8bf"/>
+    <circle cx="163" cy="143" r="4" fill="#83b8bf"/>
+    <circle cx="170" cy="121" r="5" fill="#e1f6f2"/>
+  </g>
+  <use href="#flat" x="355"/>
+  <path d="M170 121h99m256 0h99v-50" fill="none" stroke="#748c90" stroke-dasharray="4 4"/>
+  <path d="M170 121h99m256 0 99-50" stroke="#ffd29a" stroke-width="2.5"/>
+  <g fill="#ffd29a">
+    <circle cx="269" cy="121" r="5"/>
+    <circle cx="624" cy="71" r="5"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="15" fill="#d9f7f7">
+    <text x="223" y="149" fill="#ffd29a">0° up</text>
+    <text x="577" y="100" fill="#ffd29a">28.1° up</text>
+    <text x="18" y="172">Two reference sources fix the plane.</text>
+    <text x="373" y="172">The same target could be above it.</text>
+  </g>
+  <text x="355" y="211" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="650" fill="#85dbde">Both placements fit all 171 pair comparisons.</text>
+</svg>

@@ -17,12 +17,13 @@
 
 <header class="history-intro">
   <h1>Universe history</h1>
-  <p>An observer starts with its own reading. After 7,904 rounds, it knows what <strong>91,149,110 stations</strong> recorded. Here’s how those Reciprocal Seam results compare with ΛCDM, the standard cosmology.</p>
+  <p>An observer starts with its own reading. After 7,904 rounds, it knows what <strong>91,149,110 stations</strong> recorded. What can those records tell us about space, time and the first light?</p>
   <nav class="study-nav" aria-label="On this page">
     <a href="#expansion">Expansion</a>
-    <a href="#initial-size">Initial size</a>
-    <a href="#causal-geometry">Geometry</a>
-    <a href="#particles">Matter and light</a>
+    <a href="#initial-size">Size</a>
+    <a href="#observer-clock">The clock</a>
+    <a href="#causal-geometry">Shape</a>
+    <a href="#cmb-comparison">First light</a>
     <a href="#early-universe">Big Bang comparison</a>
     <a href="#sphere-sizes">Compare sizes</a>
     <a href="#observer-history">Explore the journal</a>
@@ -37,9 +38,9 @@
       <p>From round 3,952 to 7,904, the count rose from 22.77 million stations to 91.15 million. A replay on a fixed network gave the very same arrivals. The observer can see farther as reports come in. It would take a ruler and a clock to see whether the same stations move apart.</p>
     </div>
     <div>
-      <h3>Today’s rate in the models and the sky</h3>
-      <p>If the whole OPH screen is a calibrated cosmic horizon, the theorem fixes a vacuum rate of <strong>55.27</strong> km/s/Mpc. Add matter using Planck’s estimate and OPH gives <strong>66.79</strong> today. Planck’s flat ΛCDM fit gives <strong>67.4 ± 0.5</strong>. DESI with an early-element calibration gives <strong>68.51 ± 0.58</strong>. A local distance study gives <strong>73.50 ± 0.81</strong>.</p>
-      <p class="sources"><a href="https://arxiv.org/abs/1807.06209">Planck</a> · <a href="https://arxiv.org/html/2503.14738">DESI</a> · <a href="https://arxiv.org/abs/2510.23823">Local Distance Network</a> · <a href="#lcdm-data">See the distance comparison</a></p>
+      <h3>How fast is real space expanding?</h3>
+      <p>Today, Planck’s standard fit gives <strong>67.4 ± 0.5</strong> km/s/Mpc. The OPH calculation gives <strong>66.79</strong> if the full screen is one cosmic horizon and we use Planck’s matter share. That comparison comes from the horizon calculation, not the count of arrivals.</p>
+      <p class="sources"><a href="https://arxiv.org/abs/1807.06209">Planck</a> · <a href="#constants">Horizon and other measurements</a></p>
     </div>
   </div>
 <details class="history-detail">
@@ -110,7 +111,7 @@
   <div class="comparison">
     <div>
       <h3>OPH</h3>
-      <p>The first entry contains one reading. Later reports show that <strong>at least 91,149,110 stations</strong> were in its connected region at the start. No clock or ruler in this journal tells us when that was in cosmic time or how far apart those stations were.</p>
+      <p>The first entry contains one reading. Later reports show that <strong>at least 91,149,110 stations</strong> were in its connected region at the start. That is a count, not a size in metres. We can <a href="#observer-clock">try a clock setting</a> to put the journal rounds in seconds.</p>
     </div>
     <div>
       <h3>ΛCDM</h3>
@@ -126,27 +127,52 @@
 </div>
 </details>
 
+<details class="history-detail" id="observer-clock">
+<summary>How long are the first rounds in seconds?</summary>
+<div class="detail-body">
+<p><strong>About 4.26 × 10<sup>−40</sup> seconds</strong> from the first home reading to the edge of the saved window, <em>if</em> each round takes one Planck time. This is the trial clock already proposed in the OPH paper. Another OPH clock uses the time light would take to cross one assigned cell length. It makes the same rounds about 28% longer.</p>
+<div class="table-scroll"><table><caption>Elapsed seconds under two clock settings</caption>
+<thead><tr><th scope="col">Observer’s record</th><th scope="col">Rounds</th><th scope="col">One Planck time each</th><th scope="col">One cell crossing each</th></tr></thead>
+<tbody>
+<tr><th scope="row">Small geometry test</th><td>4</td><td>2.16 × 10<sup>−43</sup> s</td><td>2.75 × 10<sup>−43</sup> s</td></tr>
+<tr><th scope="row">Larger geometry test</th><td>48</td><td>2.59 × 10<sup>−42</sup> s</td><td>3.30 × 10<sup>−42</sup> s</td></tr>
+<tr><th scope="row">Edge of saved history</th><td>7,904</td><td>4.26 × 10<sup>−40</sup> s</td><td>5.44 × 10<sup>−40</sup> s</td></tr>
+</tbody></table></div>
+<p>A separate beacon experiment really does count 52 booked pulses between two shared tagged replies with a material clock hand. Its phase readings agree with both settings. The saved journal has no clock reading on each round. To call these numbers <em>time since the Big Bang</em>, we would need both a clock on those rounds and a link between the first home reading and a cosmic starting event. Inflation and reheating do not supply one model-independent date for that link.</p>
+<p>One check we can make anyway. If we assign both the Planck clock and the separate OPH vacuum expansion rate, a distance following that expansion would grow by a fraction of only about 8 × 10<sup>−58</sup>. That cannot explain the burst of arrivals. It says nothing about the much faster expansion an inflation model could predict.</p>
+<p class="sources"><a href="data/universe-history/readout-geometry.json">Conversions and checks</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/57c18a7c0883645039afec08b8c854b7ba29caff/paper/executable_observer_construction.tex#L703-L712">OPH’s clock assumption</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/57c18a7c0883645039afec08b8c854b7ba29caff/model/candidate_laws/reciprocal_seam/clocks/UNITS.md#trying-one-native-pulse-per-planck-time">Both settings and the beacon</a> · <a href="https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf#page=45">CODATA Planck time</a> · <a href="https://arxiv.org/abs/2108.06612">Inflation and reheating</a></p>
+</div>
+</details>
 </section>
 
 <section class="history-section" id="causal-geometry">
-  <h2>What shape does the observer see?</h2>
+  <h2>Can the observer see a third direction?</h2>
   <div class="comparison">
     <div>
-      <h3>OPH</h3>
-      <p>Each new report names the neighbour that passed it on. Follow those links and count who can pass a report to whom. The larger groups look closer to <strong>two directions in space plus time</strong>. One small group of 19 events fits both two and three space dimensions exactly. We can map which reports reach whom. A separate ruler would tell us how far apart the sources are.</p>
+      <h3>What the records allow</h3>
+      <p>Over four rounds, 19 events connect the observer’s first and last readings. A flat view and a view with depth both fit every pair. This gives us a concrete way a third direction <em>could</em> appear. The records alone do not tell us which view the observer sees.</p>
     </div>
     <div>
-      <h3>ΛCDM</h3>
-      <p>The standard model describes light travelling through <strong>three directions in space plus time</strong>. A direct OPH test would time light signals and measure distances to the same sources from several viewpoints.</p>
+      <h3>What would distinguish the views?</h3>
+      <p>Use two familiar sources to mark a plane. Look for the third source. In one fit it is level with that plane. In the other it is <strong>28° above</strong>. A calibrated angle would be enough to test this without knowing the length of a second.</p>
     </div>
   </div>
+  <details class="history-detail" id="depth-test">
+  <summary>See the two views and the test</summary>
+  <div class="detail-body">
+  <figure class="science-plot"><img loading="lazy" src="data/universe-history/geometry-placements.svg" width="710" height="228" alt="The same three sources can be drawn with the target in the reference plane, or elevated by 28.1 degrees. Those two drawings give exactly the same record order."><figcaption>Two candidate placements. The journal records who passed along a reading. It has not measured these angles. <a href="data/universe-history/geometry-placements.svg">Full size</a></figcaption></figure>
+  <p>With all three pair angles in hand, we can test more than these two drawings. If their calibrated uncertainty bands lie within 2° of the raised-view predictions, <strong>no flat arrangement can fit those angles</strong> in a common local Euclidean frame.</p>
+  <p>We checked a fifth source. Its reports favour the raised view if we hold its assumed position fixed. Move that assumed position a little and the flat view fits again. Rounded arrivals and the current echo service do not give the missing angle. The useful next experiment is a directional detector tested on two reference sources first, then on the third source without refitting.</p>
+  <p class="sources"><a href="data/universe-history/readout-geometry.json">Exact placements and angle tolerance</a> · <a href="data/universe-history/causal-four-step-audit.json">Independent 19-event audit</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/57c18a7c0883645039afec08b8c854b7ba29caff/model/candidate_laws/reciprocal_seam/observer_tests/causality/ORDER.md#a-fifth-landmark-distinguishes-the-two-fixed-ranges">Fifth source and echo controls</a></p>
+  </div>
+  </details>
 <details class="history-detail">
-<summary>Causal order, dimension measurements and the chart</summary>
+<summary>What the larger set of records says</summary>
 <div class="detail-body">
 <p>The centre’s readout starts after primary settlement and learns the initial sharp readings from one preparation. Later versions rank when those readings first reach the centre. To construct a causal set, we take each local snapshot as an event and follow its previous local snapshot and the earlier peer snapshots that gave it new information. The reconstruction matches every one of the 3,207 central first receipts through version 48 on both nested cuts. The centre’s full version-48 past has 48,836 observer snapshots. Its interval from its own first snapshot to that tip contains <strong>11,691 interior events</strong>.</p>
 <div class="two-col"><article>
-<p>Doubling that interval’s span from 24 to 48 gives a count exponent of <strong>2.956</strong> and an ordering fraction of <strong>0.2389</strong> at the longer span. Counting every eligible consultation gives a second order. Its 128-version interval gives <strong>0.2202</strong> and a late exponent of <strong>3.037</strong>. The corresponding flat, uniformly sampled references are exponent 3 and fraction 8/35 for 2+1D, and exponent 4 and fraction 1/10 for 3+1D. These finite journal counts are closer to the 2+1D references. A physical dimension comparison needs measured proper durations, volume sampling and a check that missing provenance links also mean no physical causal contact.</p>
-<p>Every 16-version interval on the central chain from version 0 through version 48 has 453 interior events and 28,775 comparable pairs, even as the cumulative catalogue grows. The version-four interval of 19 events has both planar and nonplanar flat Lorentz placements with exactly the same order. On each of Levels 1–4, three neighbours are one hop from observer 0 and two from one another. Those four observers’ archived records exclude treating each hop as a fixed straight-line length. Together these tests establish the geometry of who can learn what from whom, and identify what must be measured to reconstruct physical position and time.</p>
+<p>Doubling that interval’s span from 24 to 48 gives a count exponent of <strong>2.956</strong> and an ordering fraction of <strong>0.2389</strong> at the longer span. Counting every eligible consultation gives a second order. Its 128-version interval gives <strong>0.2202</strong> and a late exponent of <strong>3.037</strong>. The corresponding flat, uniformly sampled references are exponent 3 and fraction 8/35 for 2+1D, and exponent 4 and fraction 1/10 for 3+1D. These journal counts sit closer to the 2+1D reference. Giving every round the same duration in seconds leaves both tests unchanged. To compare the underlying space, we still need clocks, distances and a check that the events sample physical volume.</p>
+<p>Every 16-version interval on the central chain from version 0 through version 48 has 453 interior events and 28,775 comparable pairs, even as the cumulative catalogue grows. On each of Levels 1–4, three neighbours are one hop from observer 0 and two from one another. Those four observers’ archived records exclude treating each hop as a fixed straight-line length. In the four-round test, changing which neighbour gets credit for a tied report changes the list of events, even though the centre learns the same facts. Together these tests establish the geometry of who can learn what from whom, and identify what must be measured to reconstruct physical position and time.</p>
 </article><figure class="science-plot"><img loading="lazy" src="data/universe-history/causal-fractions.png" width="1116" height="604" alt="At longer spans both journal ordering fractions lie near the flat 2 plus 1 dimensional reference and remain well above the flat 3 plus 1 dimensional reference."><figcaption>Comparable pairs divided by all pairs of interior events. The comparison lines use uniform sampling of a flat causal diamond. Journal versions provide the horizontal axis.</figcaption></figure></div>
 <p class="sources"><a href="data/universe-history/causal.json">Measured handoffs, interval counts and controls</a> · <a href="data/universe-history/causal-order.json.gz">Download the finite order</a> · <a href="data/universe-history/sphere-intervals.json">Complete-sphere controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/Geometry/OrderingFractionFourDimensional.lean">Finite comparison formulas</a></p>
 </div>
@@ -194,25 +220,39 @@
 <h3>What can we compare with the microwave sky?</h3>
 <p>The centre’s three gateways delivered 66.10%, 22.12% and 11.78% of incoming reports. When several shortest routes tie, the lowest eligible slot wins. For 50,497,947 origins (55.40% of all nonlocal reports), at least two gateways could deliver the reading equally early. Crediting the highest eligible port instead reduces the middle port’s count from 20,161,107 to just two, with every load and arrival version preserved.</p>
 <p>We located each origin on the native triangular chart by its address and divided the plane around the centre into six equal-angle sectors. At versions 4,097–7,904, each sector contains about 11.11 million origins. The sector mean initial loads range from 1.000032 to 1.000330. Their exposure-weighted root-mean-square variation is <strong>0.00009254 load units</strong>. Uniformly shuffling the observed loads with the six sector sizes held fixed gives a reference of 0.00014635 load units, the square root of the expected squared variation. Across the seven arrival bands the observed-to-reference ratio ranges from about 0.50 to 1.25.</p>
-<p>ACT and Planck compare microwave temperature and polarization correlations across calibrated sky directions. To compare the slice to their spectra, observers would need a calibrated radiation map, or a finite implication from these measured loads through radiation transport to the same sky readings. The native chart supplies positions and a material comparison. Cooke and colleagues also infer primordial D/H = (2.527 ± 0.030) × 10<sup>−5</sup> from absorption spectra. Testing that benchmark requires isotope-sensitive records. The HotQCD calculation gives a chiral crossover at 156.5 ± 1.5 MeV at zero chemical potential. Comparing local relaxation to that calculation requires a temperature calibration and a chiral response.</p>
+<p>ACT and Planck compare microwave temperature and polarization correlations across calibrated sky directions. To compare the slice to their spectra, observers would need a calibrated radiation map, or a proof that connects these readings to what the telescope sees. The native chart supplies positions and a material comparison. Cooke and colleagues also infer primordial D/H = (2.527 ± 0.030) × 10<sup>−5</sup> from absorption spectra. Testing that benchmark requires isotope-sensitive records. The HotQCD calculation gives a chiral crossover at 156.5 ± 1.5 MeV at zero chemical potential. Comparing local relaxation to that calculation requires a temperature calibration and a chiral response.</p>
 <p class="sources"><a href="data/universe-history/defects.json">Sector counts, local charges and exposure controls</a> · <a href="https://act.princeton.edu/sites/g/files/toruqf1171/files/documents/act_dr6_lcdm.pdf">ACT DR6 spectra</a> · <a href="https://arxiv.org/abs/1907.12875">Planck temperature and polarization spectra</a> · <a href="https://arxiv.org/abs/1710.11129">Primordial deuterium</a> · <a href="https://arxiv.org/abs/1812.08235">HotQCD crossover</a></p>
 </div>
 </details>
 
 
 <details class="history-detail" id="cmb-comparison">
-<summary>The microwave sky and what OPH still needs to measure</summary>
+<summary>First light. What would a telescope see?</summary>
 <div class="detail-body">
-<p>The dots are Planck’s measured microwave-temperature pattern. The line is the standard model fitted to the sky. The diamonds show a narrower OPH test. It supplies a value for how the initial fluctuations vary with scale, then borrows the standard starting amplitude and radiation model to predict selected peaks.</p>
+<p>The dots show how strongly the sky temperature varies at different angles. The line is the standard model fitted to Planck’s data. For the diamonds, the OPH calculation changes one starting input, the tilt, and uses the same standard physics for the light.</p>
 <figure class="science-plot"><img loading="lazy" src="data/universe-history/early_universe_cmb.png" width="1304" height="648" alt="Microwave temperature power measured by Planck, with the standard fit and OPH's conditional prediction for selected peaks."><figcaption>The OPH comparison uses its conditional fluctuation slope of 0.9660. The diamonds use the same standard radiation transfer as the comparison model. In the joint ACT, Planck and distance fit, about 0.61% of the tilt distribution lies at or below that value. This is tension with that fit under the supplied assumptions. It does not distinguish OPH from inflation by itself.</figcaption></figure>
 <ol class="comparison-steps" aria-label="From an initial reading to a sky comparison">
-<li><strong>Initial readings</strong>Map the OPH load and charge records to physical density fluctuations, including their strength and scale.</li>
-<li><strong>Travel of light</strong>Show how photons and ordinary matter interact, and when light can escape the cooling gas.</li>
-<li><strong>Sky readings</strong>Predict temperature and polarization across the sky, then compare the same angles and uncertainties as Planck and ACT.</li>
+<li><strong>Start with matter</strong>Measure how much energy a change in the load and charge records carries.</li>
+<li><strong>Follow the light</strong>Measure what light picks up from that matter and when it escapes.</li>
+<li><strong>Read the sky</strong>Compare temperature and polarization at the same angles as the telescope.</li>
 </ol>
-<p>A new finite theorem narrows the job. To predict one sky band, we only need source measurements that fix <em>that band</em>. We don’t have to recover the whole early universe. Even positive source models can match the two separate powers and disagree on how temperature and polarization are correlated.</p>
-<p>On the sealed Level 4 sphere, we joined the centre’s <strong>5,113</strong> initial load reports to separate local charge readings. The paired records recover the mixed reading exactly. All of it comes from 116 charge-moving repairs. Next, we need an energy reading on the same material and a calibrated light path with two independent polarization readings.</p>
-<p class="sources"><a href="data/universe-history/cmb-record-bridge.json">Exact Level 4 readings and counterexamples</a> · <a href="#replay">Finite proof and replay</a></p>
+<p>The finite theorem lets us aim for one sky measurement at a time. Knowing the temperature pattern and the polarization pattern separately does not always tell us how the two vary together. That is a useful test to hold back until the detector is calibrated.</p>
+<p>On Level 4, the two ends of the seam account for the load–charge link across 5,113 reports. On Level 2, we can now separate those changes at one station. Two outcomes of the same repair move the same amount of load, but only one moves charge.</p>
+<details class="history-detail" id="source-for-light">
+<summary>See the small test that separates load, charge and field</summary>
+<div class="detail-body">
+<div class="table-scroll"><table><caption>What changes at one end of the same Level 2 repair</caption>
+<thead><tr><th scope="col">Reading</th><th scope="col">Load</th><th scope="col">Charge</th><th scope="col">Electric reading on this link</th></tr></thead>
+<tbody>
+<tr><th scope="row">Charge stays put</th><td>Falls</td><td>Same</td><td>Same</td></tr>
+<tr><th scope="row">Charge moves to the neighbour</th><td>Same fall</td><td>Changes</td><td>Changes</td></tr>
+<tr><th scope="row">Then circulate the field around a loop</th><td>No further change</td><td>No further change</td><td>Changes again</td></tr>
+</tbody></table></div>
+<p>Count the two stations together and no load or charge goes missing. To know how much energy moved, we need a work or stress meter that can read what happens at one end, with a separate check on the cost of making the repair. To know what reaches the telescope, we still need calibrated light and angles.</p>
+<p class="sources"><a href="data/universe-history/native-source-calibration.json">The three exact source readings</a> · <a href="#depth-test">What would calibrate an angle?</a></p>
+</div>
+</details>
+<p class="sources"><a href="data/universe-history/cmb-record-bridge.json">Level 4 readings and exact sky counterexamples</a> · <a href="#replay">Proofs and replay</a></p>
 <p class="sources"><a href="data/universe-history/early-universe.json">Inputs and measured spectrum</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/tilt_posterior#planck-acoustic-peak-comparison">OPH peak and slope calculation</a> · <a href="https://arxiv.org/abs/1907.12875">Planck microwave spectra</a></p>
 </div>
 </details>
@@ -353,7 +393,7 @@
 <div class="detail-body">
 <p>All eleven runs carry release <code>20261203-electric-seams-v1</code>. The mounted and published manifests match byte for byte. Each run names the same native and electric kernels, whose SHA-256 digests match the source files in the downloadable scientific bundle. The three Level 202 cuts repeat one preparation at different apertures. The complete spheres and Level 15 patch share a different seed. Counts are exact for their specified receiver, preparation and window. Variation across these cuts cannot estimate uncertainty across independent seeds or uncertainty in a physical calibration.</p>
 <p>Independent breadth-first replays match all 91,149,110 first receipts on the largest slice and all 9,710,871 on the radius-2,582 slice. On each of the smaller slice’s 2,583 cuts the change in enclosed charge equals the independently summed signed flux across the enrolled boundary. At the final cut both readers give +45 units of e/3. The initial-load scan checks only composition across arrival order. The material relaxation and electric sign changes have separate paired records.</p>
-<p class="sources"><a href="data/universe-history/replay.zip">Download history analysis and replay</a> · <a href="data/universe-history/cosmology-comparisons.zip">Download cosmology comparisons and two-sphere tests</a> · <a href="data/universe-history/early-history-replay.zip">Download the first-light theorem and size study</a> · <a href="data/universe-history/provenance.json">Manifest and kernel hashes for each run</a> · <a href="data/universe-history/independent-audit.json">Independent charge-cut and journal totals</a> · <a href="lss202-data.html#reciprocal-seam-v3">Original arrays, journals and source</a></p>
+<p class="sources"><a href="data/universe-history/replay.zip">Download history analysis and replay</a> · <a href="data/universe-history/cosmology-comparisons.zip">Download cosmology comparisons and two-sphere tests</a> · <a href="data/universe-history/early-history-replay.zip">Download the first-light theorem and size study</a> · <a href="data/universe-history/geometry-clock-replay.zip">Download the depth, clock and light-source tests</a> · <a href="data/universe-history/provenance.json">Manifest and kernel hashes for each run</a> · <a href="data/universe-history/independent-audit.json">Independent charge-cut and journal totals</a> · <a href="lss202-data.html#reciprocal-seam-v3">Original arrays, journals and source</a></p>
 </div>
 </details>
 
