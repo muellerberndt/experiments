@@ -34,6 +34,7 @@
   <p>Our notebook belongs to <strong>observer 0</strong>, the receiver at the centre of the Level 202 slice. Its first home entry is time zero on its own clock. After 7,904 journal rounds it has heard from <strong>91,149,110 stations</strong>. The rounds count updates. To test whether a distance has changed, the receiver can send a signal to the same neighbour twice and compare the two round-trip times on a calibrated clock.</p>
   <p class="sources"><a href="data/universe-history/causal-chart.json">Inspect a 19-event sample from the journal</a> · <a href="data/universe-history/comoving-echo.json">See two receivers’ echo timings</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/flagship/from_observer_consensus_to_standard_physics.tex#L1517">Read the OPH paper on reconstructing spacetime</a></p>
   <nav class="study-nav" aria-label="On this page">
+    <a href="#layer2-predictions">What the sky tests</a>
     <a href="#causal-geometry">Records to spacetime</a>
     <a href="#expansion">Expansion</a>
     <a href="#bao-mechanism">Λ and galaxy distances</a>
@@ -49,6 +50,26 @@
     <a href="#observer-history">Explore the journal</a>
   </nav>
 </header>
+
+<section class="history-section" id="layer2-predictions">
+  <h2>What would a late observer actually measure?</h2>
+  <p>An astronomer using a telescope is a late <strong>Layer 2 observer</strong> in OPH. That observer uses the physics that arises from native observers’ comparisons. It records what arrives, from which direction, and when on its own clock. Earlier events reach it as signals. It never sees a simultaneous snapshot of the universe.</p>
+  <p><strong>What OPH adds.</strong> On the branch where the Level 202 screen is the measured vacuum horizon, its information capacity fixes Λ. ΛCDM fits that number instead. That is an explanation with an exact prediction on its stated branch, <strong>not yet a better fit to the sky</strong>.</p>
+  <div class="table-scroll"><table class="stage-comparison"><caption>The same late-observer comparisons for both models</caption>
+    <thead><tr><th scope="col">What the observer compares</th><th scope="col">OPH number or tested mechanism</th><th scope="col">What beats what?</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Horizon and expansion</th><td>Λ = 1.0708228 × 10<sup>−52</sup> m<sup>−2</sup> and vacuum expansion rate 55.26745 km/s/Mpc if Level 202 is the physical horizon. Add Planck’s matter fraction and the present rate is 66.79 km/s/Mpc.</td><td>Planck’s standard fit gives 67.4 ± 0.5 today. The fixed vacuum value is close to the microwave-only estimate but low compared with the joint DESI and microwave fit. The archive has not independently identified the physical horizon.</td></tr>
+      <tr><th scope="row">Galaxy-pair angles and wavelengths</th><td>Put the OPH vacuum rate into the usual distance calculation, with the same sound ruler.</td><td>The fixed Planck curve does better, χ² 29.42 vs 65.73. Fit a ruler scale to 11 lower-redshift distance entries and both predict the two withheld high-redshift entries equally well, χ² 3.88 each. This is a check on already public data, not a blind native forecast.</td></tr>
+      <tr><th scope="row">Microwave temperature and polarization</th><td>Conditional OPH scalar tilt 0.96602. Both test curves use the same standard model of how light reaches the telescope.</td><td>Planck’s fixed joint scores are 445.19 and 445.06 (OPH tilt, standard tilt). In this test, even the best weighting of all the measured bins separates the two curves by only 0.30 noise standard deviations.</td></tr>
+      <tr><th scope="row">Extra gravity</th><td>In a native test, late readers distinguish two preparations by their joint record even when their individual tallies agree. OPH proposes that such overlap contributes stress rather than introducing dark particles.</td><td>The test measures the overlap, not how much it gravitates. A calibrated stress measurement could close that premise by theorem. Then test a distinct lensing prediction on data not used to calibrate it.</td></tr>
+    </tbody>
+  </table></div>
+  <h3 id="layer2-duration">Could a second clock settle the galaxy test?</h3>
+  <p>Measure a spectral line from one source, then observe it again years later. That tells you how the line shifts. For the specific power-law clock proposal, even that repeat measurement can match an ordinary, freely adjusted expansion history at one observing epoch. It need not match fixed ΛCDM.</p>
+  <p>Now time an event from the same source with a known duration that is independent of that line. At spectral redshift one, a ten-day event takes <strong>20 days</strong> with ordinary redshift. The exploratory clock fit gives <strong>19.80 days</strong>. It was fit to the sky, not derived from native records. Supernova timings are consistent with ordinary stretching, but the expected source duration is a statistical calibration.</p>
+  <p><strong>What could win the comparison?</strong> First predict whether the line and the independently timed signal stretch by the same amount on the current native law. Keep the two linked at the receiver. Then freeze the calibration and predict new galaxy-pair counts by angle and wavelength, or a new lensing or polarization reading. Changing the ruler after seeing the data cannot count as a prediction.</p>
+  <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3b1c0ee61e84a850c5e3ff64c6fb6b67ade9c8ed/model/candidate_laws/reciprocal_seam/openwave/row_28/layer2_predictions/README.md">Derivations, covariance scores and replay</a> · <a href="#native-line-receiver">What the native light receiver already reads</a> · <a href="https://arxiv.org/abs/2406.05050">DES supernova clocks</a> · <a href="https://arxiv.org/html/2607.27410v3">DESI galaxy-distance update</a> · <a href="https://doi.org/10.1051/0004-6361/201936386">Planck sky spectra</a></p>
+</section>
 
 <section class="history-section" id="causal-geometry">
   <h2>How do shared records become spacetime?</h2>
@@ -204,6 +225,7 @@
 <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/49c3b35578d76ec5ff983e0beaa75931d813183c/model/candidate_laws/reciprocal_seam/openwave/row_29/two_clock_line/README.md">Replay and limits</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/49c3b35578d76ec5ff983e0beaa75931d813183c/model/candidate_laws/reciprocal_seam/openwave/row_29/two_clock_line/line-transfer.json">Exact receiver readings</a></p>
 <h3 id="two-clock-test">How could observers tell the difference?</h3>
 <p>Compare a source’s spectral redshift with how much a separately calibrated event slows down. With ordinary redshift, a ten-day event at redshift one takes twenty days to watch. If the source’s spectral transition shifts relative to its event clock, the same spectrum can imply the wrong distance. The exploratory clock fit that keeps the Level 202 Λ needs <strong>19.80 days</strong> instead of twenty.</p>
+<p>A repeat spectrum alone cannot settle this power-law version against a freely varying ordinary expansion curve at one observing epoch. <a href="#layer2-duration">Why the independent duration matters</a>.</p>
 <p>That 1% difference was inferred from fitting the sky. One separate Mamenas–Visser experiment predicts a shift the other way, and those model clocks have not been tied to astronomical sources. To claim a win, predict the sign and size from the native source, then check them on independent spectral and duration records and predict new galaxy distances without refitting. If the sky instead confirms evolving dark energy with ordinary clocks, that would challenge both ΛCDM and this fixed-capacity OPH branch.</p>
 <p class="sources"><a href="data/universe-history/level202-bao.json">Numbers and covariance</a> · <a href="https://arxiv.org/html/2503.14738v3#S6">DESI and microwave comparison</a> · <a href="https://arxiv.org/html/2607.27410v3#S5.SS3">Improved forest distances</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/f647eb41e7ed375a2f37b772c4b8b34eaf335a34/model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/observer_comparisons/README.md">Clock fit and separate Mamenas–Visser tests</a> · <a href="https://arxiv.org/html/2406.05050v2#S4">Measured supernova clocks</a></p>
 </div>
