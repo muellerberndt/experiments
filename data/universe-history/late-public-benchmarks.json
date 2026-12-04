@@ -73,6 +73,11 @@
       },
       "scope": "Planck baseline table BBN predictions. The helium nucleon fraction is defined separately. Later nuclear rates give differing deuterium predictions."
     },
+    "helium_bbn_reference_matched_to_aver_2026": {
+      "value": 0.2467,
+      "error": 0.0002,
+      "source": "https://arxiv.org/html/2601.22238v1#S7.SS4"
+    },
     "standard_relic_neutrino_radiation_neff": 3.044,
     "planck_plus_bao_effective_relativistic_density": {
       "value": 2.99,
