@@ -1,35 +1,49 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Universe history · Observer Patch Holography experiments</title>
-<link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
-<link rel="stylesheet" href="data/universe-history/history.css">
-<script defer src="data/universe-history/journals.js"></script>
-</head><body class="atlas-page overview-page history-page"><main>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Universe history · Observer Patch Holography experiments</title>
+  <meta name="description" content="What one Reciprocal Seam observer measured, compared with standard cosmology.">
+  <link rel="stylesheet" href="atlas-theme.css">
+  <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
+  <link rel="stylesheet" href="data/universe-history/history.css?v=2">
+  <script defer src="data/universe-history/journals.js?v=2"></script>
+</head>
+<body class="atlas-page history-page">
+<main>
 <header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav aria-label="Atlas pages"><a href="index.html" aria-current="page">Experiments</a><a href="lss202-data.html">Simulation data</a><a href="https://ldc.floatingpragma.ai/">Large Defect Collider</a></nav></header>
-<h1>Universe history</h1><nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html" aria-current="page">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+<nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html" aria-current="page">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
 
-<p class="history-lead">The centre of the Level 202 slice starts with its own reading. By journal version 7,904 it can name <strong>91,149,110 origins</strong> and say what each measured at preparation. Its observable region grows almost quadratically in journal versions. A replay on fixed gateways reproduces that growth, giving a direct test of what these records can tell us about the expansion of space.</p>
-<nav class="study-nav" aria-label="History measurements"><a href="#observer-history">Explore a journal</a><a href="#expansion">Expansion and initial size</a><a href="#causal-geometry">Causal geometry</a><a href="#thermal-history">Settled spheres</a><a href="#particles">Matter and the microwave sky</a><a href="#electric-history">Electric evolution</a><a href="#constants">Cosmological benchmark</a></nav>
+<header class="history-intro">
+  <h1>Universe history</h1>
+  <p>An observer starts with its own reading. After 7,904 rounds, it knows what <strong>91,149,110 stations</strong> recorded. Here’s how those Reciprocal Seam results compare with ΛCDM, the standard cosmology.</p>
+  <nav class="study-nav" aria-label="On this page">
+    <a href="#expansion">Expansion</a>
+    <a href="#initial-size">Initial size</a>
+    <a href="#causal-geometry">Geometry</a>
+    <a href="#particles">Matter and light</a>
+    <a href="#thermal-history">Early changes</a>
+    <a href="#observer-history">Explore the journal</a>
+  </nav>
+</header>
 
-<section class="overview-section" id="observer-history">
-<h2>What could one observer see?</h2>
-<p>A journal records an origin once, when the receiver first learns its initial load. Each nonlocal entry names the supplying neighbour and the version it forwarded. A version counts one step of forwarding through mutually enrolled gateways. The centre of the largest slice has certified readings through 7,904 such steps. Version 7,905 can reach the buffer. Two recorded origins can be at most 15,808 enrolled steps apart via the centre. Their physical separation needs a ranging measurement.</p>
-<div id="journal-viewer" class="journal-panel" hidden>
-<header><label for="journal-run">Receiver history</label><select id="journal-run">
-<option value="level202-r7904">Level 202 · radius 7,904</option><option value="level202-r3000">Level 202 · radius 3,000</option><option value="level202-r2582">Level 202 · radius 2,582</option><option value="level15-patch">Level 15 · central patch</option><option value="level13">Level 13 · observer 0</option><option value="level10">Level 10 · observer 0</option><option value="level8">Level 8 · observer 0</option><option value="level4">Level 4 · observer 0</option><option value="level3">Level 3 · observer 0</option><option value="level2">Level 2 · observer 0</option><option value="level1">Level 1 · observer 0</option>
-</select></header>
-<p class="plot-label">First reports received per version</p>
-<canvas id="journal-plot" role="img" aria-label="First reports by journal version. Use the version control for the exact values."></canvas>
-<div class="scrub"><label for="journal-version">Version</label><input id="journal-version" type="number" min="0" step="1" value="7904"><input id="journal-range" aria-label="Explore journal version" type="range" min="0" step="1" value="7904"></div>
-<div class="stats"><span>Arriving <strong id="arrivals-value">23,099</strong></span><span>Known origins <strong id="total-value">91,149,110</strong></span></div>
-<p id="journal-end"></p><a id="journal-readings" href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r7904/journal/7904?limit=3">Inspect the supplier and origin records</a>
-</div>
-<p id="journal-error" hidden>The interactive series could not load. The table and downloadable measurements give the receiver histories.</p>
-<p class="sources"><a href="data/universe-history/arrivals.json">Exact first-arrival counts for all eleven receivers</a> · <a href="lss202-data.html?run=level202-r7904#query">Inspect a Level 202 observer</a></p>
-</section>
-
-<section class="overview-section" id="expansion">
-<h2>How fast does the observable region grow?</h2>
+<section class="history-section" id="expansion">
+  <h2>Does space expand?</h2>
+  <div class="comparison">
+    <div>
+      <h3>What the OPH observer sees</h3>
+      <p>From round 3,952 to 7,904, the count rose from 22.77 million stations to 91.15 million. A replay on a fixed network gave the very same arrivals. The observer can see farther as reports come in. It would take a ruler and a clock to see whether the same stations move apart.</p>
+    </div>
+    <div>
+      <h3>Today’s rate in the models and the sky</h3>
+      <p>If the whole OPH screen is a calibrated cosmic horizon, the theorem fixes a vacuum rate of <strong>55.27</strong> km/s/Mpc. Add matter using Planck’s estimate and OPH gives <strong>66.79</strong> today. Planck’s flat ΛCDM fit gives <strong>67.4 ± 0.5</strong>. DESI with an early-element calibration gives <strong>68.51 ± 0.58</strong>. A local distance study gives <strong>73.50 ± 0.81</strong>.</p>
+      <p class="sources"><a href="https://arxiv.org/abs/1807.06209">Planck</a> · <a href="https://arxiv.org/html/2503.14738">DESI</a> · <a href="https://arxiv.org/abs/2510.23823">Local Distance Network</a></p>
+    </div>
+  </div>
+<details class="history-detail">
+<summary>Measured growth, predictions and the test for expansion</summary>
+<div class="detail-body">
 <p>Let <i>N</i> be the number of distinct preparations the centre can identify. It reads a double load at home at version 0. It knows four origins at version 1, nine at version 2 and 22,768,107 at version 3,952. Doubling that last window to 7,904 multiplies <i>N</i> by 4.0034. The measured exponent, log₂ of the count ratio, is <strong>2.0012</strong>.</p>
 <div class="table-scroll"><table>
 <caption>Growth on two successive doublings of the same receiver’s window</caption>
@@ -41,29 +55,138 @@
 <p>The observer-shell theorem says that the receiver knows exactly the origins within its current number of enrolled hops. The complete native hop disk, before filtering by enrollment, has 1 + 3<i>k</i>(<i>k</i> + 1)/2 sites at version <i>k</i>. Over versions 3,952–7,904 this predicts an apparent radius log rate of <strong>0.000175375 per version</strong>, compared with <strong>0.000175498</strong> measured from the known origins. The difference follows from the reachable fraction growing from 97.1610% to 97.2551%. Keeping the same aperture geometry and the final reach fraction to version 15,808 would give about 364.57 million known origins. This continuation lies outside the certified record.</p>
 <p>On the calibrated flat de Sitter branch the physical rate is constant at 55.26745 km/s/Mpc. A flat dust-plus-vacuum history with the supplied matter fraction gives 80.10 at a proper age of 10 Gyr, 66.79 at 13.918 Gyr and 59.12 at 20 Gyr, tending to the vacuum rate. An independent proper age or redshift would select a point on this curve. The observer’s versions have no such measurement.</p>
 <p class="sources"><a href="data/universe-history/predictions.json">Native predictions, continuation and proper-clock curves</a></p>
-<h3>How large was it at the start?</h3>
-<p>The smallest recorded view is one home reading. Its apparent volume is one unit if the reconstruction above is normalized there. Observer 0 on each of Levels 1–4 records the same home vacancy and learns three origins at version 1, although those spheres contain 80, 320, 1,280 and 5,120 owners. The centre’s earliest count cannot distinguish those sizes. Its later receipts establish a lower bound on the original Level 202 population. At least 91,149,110 distinct originating observers were present at preparation in its enrolled component. The Level 202 parent has 20 × 4<sup>202</sup> cells by construction. An initial proper diameter or volume in metres has no determination from these first arrivals.</p>
-<p class="sources"><a href="data/universe-history/central.json">Growth, static forwarding control and input hashes</a> · <a href="data/universe-history/central-series.tsv">Every Level 202 version (TSV)</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/Geometry/ObserverReceiptShells.lean">Finite observer shell theorem</a></p>
+</div>
+</details>
+<details class="history-detail" id="constants">
+<summary>Horizon theorem, cosmic ages and the clock test</summary>
+<div class="detail-body">
+<p>On the specified whole-screen branch, the calibrated cell area gives <i>A</i> = 3.52057 × 10<sup>53</sup> m². Identifying that screen with one de Sitter horizon gives Λ = 12π/<i>A</i> = <strong>1.070823 × 10<sup>−52</sup> m<sup>−2</sup></strong>. The horizon radius is 1.67379 × 10<sup>26</sup> m and the vacuum rate is <strong>55.26745 km/s/Mpc</strong>. This radius belongs to the assumed whole horizon. The finite identity specifies exactly which area and clock observations establish the inference.</p>
+<p>With flat dust-plus-vacuum evolution and the external Planck matter fraction Ω<sub>m0</sub> = 0.3153, the model gives a present rate of <strong>66.7912 km/s/Mpc</strong> and an age of 13.9183 Gyr. The registered BAO-distance and stellar-age band admits Level 202 alone on the integer grid under this calibration. Its vacuum amplitude lies 4.28 posterior standard deviations below the registered flat DESI DR2 BAO+CMB mean. For comparison, Planck infers a present rate of 67.4 ± 0.5 in flat ΛCDM. The Local Distance Network measures 73.50 ± 0.81 km/s/Mpc. The Planck matter fraction also enters the model calculation. The journal comparison yields a growth rate per version and supplies neither an independent horizon-area measurement nor a conversion to those astronomical units.</p>
+<p>Using the standard flat model, the DESI galaxy map plus an early-element calibration gives 68.51 ± 0.58 km/s/Mpc. Some combinations of DESI data and supernovae also favour dark energy that changes over time. <a href="https://arxiv.org/html/2503.14738">DESI results</a></p>
+<p>A replay of the radius-3,000 clock-and-reflector instrument tests one proposed horizon reader. Counting equal proper area per returning reflector gives a waist ratio of 22/5 = 4.4. The finite de Sitter waist theorem and measured clock interval limit it to 4.14161. This rules out that area calibration for these returns. The clock ratio itself is compatible with flat space and both of the tested de Sitter controls. A verified proper area and clock lapse on the same round shell would decide a different premise of the horizon proof.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean">Horizon theorem and hypotheses</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/cosmology.py">Cosmological calculation</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/level202_screen">OPH astronomical comparison</a> · <a href="data/universe-history/beacon-clock-audit.json">Electric-release clock replay</a> · <a href="data/universe-history/beacon-area-audit.json">Echo and shell records</a> · <a href="https://arxiv.org/abs/2503.14738">DESI DR2</a> · <a href="https://arxiv.org/abs/1807.06209">Planck</a> · <a href="https://arxiv.org/abs/2510.23823">Local Distance Network</a></p>
+</div>
+</details>
+
 </section>
 
-<section class="overview-section" id="causal-geometry">
-<h2>What spacetime geometry do the records support?</h2>
+<section class="history-section" id="initial-size">
+  <h2>How big was it at the start?</h2>
+  <div class="comparison">
+    <div>
+      <h3>OPH</h3>
+      <p>The first entry contains one reading. Later reports show that <strong>at least 91,149,110 stations</strong> were in its connected region at the start. No clock or ruler in this journal tells us when that was in cosmic time or how far apart those stations were.</p>
+    </div>
+    <div>
+      <h3>ΛCDM</h3>
+      <p>Run the expansion backwards and the same places get closer together. The total size of the universe depends on how space connects on the largest scales. Planck looked for repeating patterns in the microwave sky. It found none for the shapes and sizes it tested.</p>
+      <p class="sources"><a href="https://arxiv.org/abs/1502.01593">Planck’s search</a></p>
+    </div>
+  </div>
+<details class="history-detail">
+<summary>The smallest view and the full Level 202 screen</summary>
+<div class="detail-body">
+<p>The smallest recorded view is one home reading. Its apparent volume is one unit if the reconstruction above is normalized there. Observer 0 on each of Levels 1–4 records the same home vacancy and learns three origins at version 1, although those spheres contain 80, 320, 1,280 and 5,120 owners. The centre’s earliest count cannot distinguish those sizes. Its later receipts establish a lower bound on the original Level 202 population. At least 91,149,110 distinct originating observers were present at preparation in its enrolled component. The Level 202 parent has 20 × 4<sup>202</sup> cells by construction. An initial proper diameter or volume in metres has no determination from these first arrivals.</p>
+<p class="sources"><a href="data/universe-history/central.json">Growth, static forwarding control and input hashes</a> · <a href="data/universe-history/central-series.tsv">Every Level 202 version (TSV)</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/Geometry/ObserverReceiptShells.lean">Finite observer shell theorem</a></p>
+</div>
+</details>
+
+</section>
+
+<section class="history-section" id="causal-geometry">
+  <h2>What shape does the observer see?</h2>
+  <div class="comparison">
+    <div>
+      <h3>OPH</h3>
+      <p>Each new report names the neighbour that passed it on. Follow those links and count who can pass a report to whom. The larger groups look closer to <strong>two directions in space plus time</strong>. One small group of 19 events fits both two and three space dimensions exactly. We can map which reports reach whom. A separate ruler would tell us how far apart the sources are.</p>
+    </div>
+    <div>
+      <h3>ΛCDM</h3>
+      <p>The standard model describes light travelling through <strong>three directions in space plus time</strong>. A direct OPH test would time light signals and measure distances to the same sources from several viewpoints.</p>
+    </div>
+  </div>
+<details class="history-detail">
+<summary>Causal order, dimension measurements and the chart</summary>
+<div class="detail-body">
 <p>The centre’s readout starts after primary settlement and learns the initial sharp readings from one preparation. Later versions rank when those readings first reach the centre. To construct a causal set, we take each local snapshot as an event and follow its previous local snapshot and the earlier peer snapshots that gave it new information. The reconstruction matches every one of the 3,207 central first receipts through version 48 on both nested cuts. The centre’s full version-48 past has 48,836 observer snapshots. Its interval from its own first snapshot to that tip contains <strong>11,691 interior events</strong>.</p>
 <div class="two-col"><article>
 <p>Doubling that interval’s span from 24 to 48 gives a count exponent of <strong>2.956</strong> and an ordering fraction of <strong>0.2389</strong> at the longer span. Counting every eligible consultation gives a second order. Its 128-version interval gives <strong>0.2202</strong> and a late exponent of <strong>3.037</strong>. The corresponding flat, uniformly sampled references are exponent 3 and fraction 8/35 for 2+1D, and exponent 4 and fraction 1/10 for 3+1D. These finite journal counts are closer to the 2+1D references. A physical dimension comparison needs measured proper durations, volume sampling and a check that missing provenance links also mean no physical causal contact.</p>
 <p>Every 16-version interval on the central chain from version 0 through version 48 has 453 interior events and 28,775 comparable pairs, even as the cumulative catalogue grows. The version-four interval of 19 events has both planar and nonplanar flat Lorentz placements with exactly the same order. On each of Levels 1–4, three neighbours are one hop from observer 0 and two from one another. Those four observers’ archived records exclude treating each hop as a fixed straight-line length. Together these tests establish the geometry of who can learn what from whom, and identify what must be measured to reconstruct physical position and time.</p>
-</article><figure class="science-plot"><img src="data/universe-history/causal-fractions.png" width="1116" height="604" alt="At longer spans both journal ordering fractions lie near the flat 2 plus 1 dimensional reference and remain well above the flat 3 plus 1 dimensional reference."><figcaption>Comparable pairs divided by all pairs of interior events. The comparison lines use uniform sampling of a flat causal diamond. Journal versions provide the horizontal axis.</figcaption></figure></div>
+</article><figure class="science-plot"><img loading="lazy" src="data/universe-history/causal-fractions.png" width="1116" height="604" alt="At longer spans both journal ordering fractions lie near the flat 2 plus 1 dimensional reference and remain well above the flat 3 plus 1 dimensional reference."><figcaption>Comparable pairs divided by all pairs of interior events. The comparison lines use uniform sampling of a flat causal diamond. Journal versions provide the horizontal axis.</figcaption></figure></div>
 <p class="sources"><a href="data/universe-history/causal.json">Measured handoffs, interval counts and controls</a> · <a href="data/universe-history/causal-order.json.gz">Download the finite order</a> · <a href="data/universe-history/sphere-intervals.json">Complete-sphere controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/Geometry/OrderingFractionFourDimensional.lean">Finite comparison formulas</a></p>
+</div>
+</details>
+
 </section>
 
-<section class="overview-section" id="thermal-history">
-<h2>What changes on a fully settled sphere?</h2>
+<section class="history-section" id="particles">
+  <h2>What about matter and the first light?</h2>
+  <div class="comparison">
+    <div>
+      <h3>OPH</h3>
+      <p>At the stations this observer heard from, local readers found about <strong>3.91 million charged</strong> and <strong>3.91 million neutral</strong> halves of the pairs formed during repairs, plus <strong>39.07 million</strong> singles with a charge of +⅓ of the elementary charge. These readings pin down charge. Identifying individual particle species needs further tests.</p>
+    </div>
+    <div>
+      <h3>The sky</h3>
+      <p>The microwave sky averages about <strong>2.725 K</strong>. Planck and ACT map its tiny temperature and polarization patterns. OPH’s map counts initial material readings in six directions. To compare them, we need a light reading or a proof that connects those counts to one.</p>
+      <p class="sources"><a href="https://arxiv.org/abs/0911.1955">Microwave temperature</a> · <a href="https://arxiv.org/abs/2503.14452">ACT spectra</a></p>
+    </div>
+  </div>
+<details class="history-detail">
+<summary>Particle counts, the six-sector map and early-element comparisons</summary>
+<div class="detail-body">
+<p>A message supplies its origin address and that station’s initial material load. At the same address we can look up the station’s own settled charge and its booked detector comparisons on matched preparations. The table joins those local measurements to the centre’s list of known origins.</p>
+<div class="table-scroll"><table><caption>Largest Level 202 slice. Each column counts distinct station addresses.</caption><thead><tr><th scope="col">Local reading</th><th scope="col">Address in the central journal</th><th scope="col">All reporting addresses</th></tr></thead><tbody>
+<tr><th scope="row">All stations</th><td>91,149,110</td><td>93,721,681</td></tr>
+<tr><th scope="row">Newly formed weak half, charge −e</th><td>3,908,637</td><td>4,009,968</td></tr>
+<tr><th scope="row">Newly formed weak half, neutral</th><td>3,908,648</td><td>4,009,973</td></tr>
+<tr><th scope="row">Retained single, charge +e/3</th><td>39,071,044</td><td>40,172,245</td></tr>
+<tr><th scope="row">Formed source with lower / upper Z on a distinct booked route</th><td>83,715 / 83,686</td><td>85,821 / 85,805</td></tr>
+</tbody></table></div>
+<p>The lower and upper Z detector outcomes identify charged and neutral weak branches. The +e/3 singles already had this charge at preparation. Three colour basis states give the same electric reading. Counting electrons, muons or taus requires physical spin and flavour-sensitive measurements on the formed source. Counting quark species additionally requires a colour-representation measurement and flavour-sensitive reactions or spectroscopy on the retained stock.</p>
+<p>A strict repair joins a double and a vacancy and produces one −e and one neutral weak half on the joint electric read. Each end can form only once. Therefore the measured <strong>57,481,380 strict seams on the complete Level 13 sphere</strong> give exactly that many newly formed halves of each charge. An aperture can include just one end of a pair. On the largest Level 202 slice, formed halves account for <strong>8.576% of reached addresses</strong> and <strong>7.878% of the 2,572,571 reporting addresses still outside the centre’s certified prefix</strong>.</p>
+<details class="history-detail"><summary>Compare formation and charge on smaller spheres</summary>
+<p>Across whole spheres, the newly formed share is 7.50%, 12.50%, 9.531% and 8.516% at Levels 1–4. Levels 8, 10 and 13 give 8.545%, 8.582% and 8.565%. The full Level 202 reporting core gives 8.557%. A common radius of 96 native gateway steps also allows a direct comparison of the signed readings near each designated observer.</p>
+<div class="table-scroll"><table><caption>Local sharp charge census inside radius 96. The three Level 202 apertures share these records.</caption><thead><tr><th scope="col">Run</th><th scope="col">Stations</th><th scope="col">Retained +e/3</th><th scope="col">Formed −e / neutral</th></tr></thead><tbody>
+<tr><th scope="row">Level 8</th><td>11,713</td><td>5,065</td><td>488 / 487</td></tr>
+<tr><th scope="row">Level 10</th><td>11,713</td><td>4,999</td><td>501 / 500</td></tr>
+<tr><th scope="row">Level 13</th><td>11,713</td><td>5,020</td><td>511 / 509</td></tr>
+<tr><th scope="row">Level 202</th><td>13,969</td><td>6,035</td><td>601 / 599</td></tr>
+</tbody></table></div>
+<p>The large slice also has 3,668,264 fully enclosed formations or connected groups of formations, called footprints. Their original partners and third receivers corroborate 85,776 lower and 85,748 upper Z deliveries. Across the three increasing apertures, 7, 11 and 62 hexagons have three alternating formations and a corroborated lower Z delivery. In the largest aperture 2,129 of 46,843,056 fully covered hexagons have the three alternating formations. These are places where a phase-sensitive family measurement could distinguish candidates.</p>
+<p class="sources"><a href="data/universe-history/settled.json">Whole-sphere repairs and matched local charge panels</a> · <a href="reciprocal-seam-particle-catalogue.html">Inspect the three formation searches</a></p>
+</details>
+<h3>What can we compare with the microwave sky?</h3>
+<p>The centre’s three gateways delivered 66.10%, 22.12% and 11.78% of incoming reports. When several shortest routes tie, the lowest eligible slot wins. For 50,497,947 origins (55.40% of all nonlocal reports), at least two gateways could deliver the reading equally early. Crediting the highest eligible port instead reduces the middle port’s count from 20,161,107 to just two, with every load and arrival version preserved.</p>
+<p>We located each origin on the native triangular chart by its address and divided the plane around the centre into six equal-angle sectors. At versions 4,097–7,904, each sector contains about 11.11 million origins. The sector mean initial loads range from 1.000032 to 1.000330. Their exposure-weighted root-mean-square variation is <strong>0.00009254 load units</strong>. Uniformly shuffling the observed loads with the six sector sizes held fixed gives a reference of 0.00014635 load units, the square root of the expected squared variation. Across the seven arrival bands the observed-to-reference ratio ranges from about 0.50 to 1.25.</p>
+<p>ACT and Planck compare microwave temperature and polarization correlations across calibrated sky directions. To compare the slice to their spectra, observers would need a calibrated radiation map, or a finite implication from these measured loads through radiation transport to the same sky readings. The native chart supplies positions and a material comparison. Cooke and colleagues also infer primordial D/H = (2.527 ± 0.030) × 10<sup>−5</sup> from absorption spectra. Testing that benchmark requires isotope-sensitive records. The HotQCD calculation gives a chiral crossover at 156.5 ± 1.5 MeV at zero chemical potential. Comparing local relaxation to that calculation requires a temperature calibration and a chiral response.</p>
+<p class="sources"><a href="data/universe-history/defects.json">Sector counts, local charges and exposure controls</a> · <a href="https://act.princeton.edu/sites/g/files/toruqf1171/files/documents/act_dr6_lcdm.pdf">ACT DR6 spectra</a> · <a href="https://arxiv.org/abs/1907.12875">Planck temperature and polarization spectra</a> · <a href="https://arxiv.org/abs/1710.11129">Primordial deuterium</a> · <a href="https://arxiv.org/abs/1812.08235">HotQCD crossover</a></p>
+</div>
+</details>
+
+</section>
+
+<section class="history-section" id="thermal-history">
+  <h2>What settles down?</h2>
+  <div class="comparison">
+    <div>
+      <h3>OPH</h3>
+      <p>When a double meets an empty station in an allowed repair, both become singles. Across three local checks, the share of empty or double stations fell from about <strong>28% to 22%</strong>. Two electric readings kept changing after these repairs stopped.</p>
+    </div>
+    <div>
+      <h3>The early universe</h3>
+      <p>In standard cosmology the early universe cools as it expands. Astronomers test that history with light and element abundances. The OPH load changes can be counted exactly. A temperature or radiation reading would tell us whether they track the same kind of cooling.</p>
+    </div>
+  </div>
+<details class="history-detail">
+<summary>Settled spheres, eleven run totals and the phase-change test</summary>
+<div class="detail-body">
 <div class="two-col"><article>
 <h3>When a receiver stops learning</h3>
 <p>Observer 0 on Levels 8, 10 and 13 learns one final origin. Its next comparison is empty. The three journals seal at versions 1,536, 6,144 and 49,152. Their arrival distributions nearly coincide when each history is divided into sixteen equal intervals of its own length. The largest pairwise difference in the share that would need to move between bins to match the distributions is 0.34%.</p>
 <p>At the same version, 7,904, Level 13 has heard from 75,956,708 origins and Level 202 from 91,149,110. The latter receives 23,099 reports at that version. We see its boundary cutoff while reports are arriving. On complete Level 4, individual seals range from version 1 to 100. Seven owners can learn only their own preparation.</p>
-</article><figure class="science-plot"><img src="data/universe-history/journal-growth.png" width="1116" height="589" alt="The three sealed histories approach their total with diminishing arrivals. The Level 202 prefix is still gaining arrivals at its cutoff."><figcaption>Each curve uses its receiver’s recorded total and last observed version. The open slice ends at a buffer. Fractions of the displayed windows have no shared cosmic-time calibration.</figcaption></figure></div>
-<details class="explain"><summary>Eleven run totals and their endpoints</summary>
+</article><figure class="science-plot"><img loading="lazy" src="data/universe-history/journal-growth.png" width="1116" height="589" alt="The three sealed histories approach their total with diminishing arrivals. The Level 202 prefix is still gaining arrivals at its cutoff."><figcaption>Each curve uses its receiver’s recorded total and last observed version. The open slice ends at a buffer. Fractions of the displayed windows have no shared cosmic-time calibration.</figcaption></figure></div>
+<details class="history-detail"><summary>Eleven run totals and their endpoints</summary>
 <div class="table-scroll"><table><caption>Selected receiver on each preparation</caption><thead><tr><th scope="col">Run</th><th scope="col">Known origins</th><th scope="col">Last productive version</th><th scope="col">Arriving there</th><th scope="col">Seal version</th></tr></thead><tbody>
 <tr><th scope="row">Level 1</th><td>80</td><td>11</td><td>2</td><td>12</td></tr>
 <tr><th scope="row">Level 2</th><td>317</td><td>24</td><td>1</td><td>25</td></tr>
@@ -82,57 +205,50 @@
 <p>Separately, we tested the incoming <em>initial</em> loads for a sustained change. At seven divisions of each journal, we compared the share of vacancy and double reports to shuffles within the same supplying port. The per-run probabilities, adjusted for searching the seven divisions, ranged from 0.086 to 0.843. Swapping early singles with late nonunit labels for 0.5% of the first-half arrivals crossed the eleven-run threshold (0.05/11) on Levels 8, 10, 13 and the three Level 202 cuts. Levels 1–4 and the short Level 15 patch missed that threshold in this sensitivity control. The scan tests the persistence of the initial-load mixture across arrival order. The pre-contact readings measure local relaxation, and the empty comparison identifies the seal. A thermodynamic transition needs a repeatable temperature or collective response on the same material.</p>
 <p>Flux changes the interpretation of one proposed thermometer. In the Level 13 idle formed pairs, facing observers read opposite signs in 11,552 of 11,552 Z comparisons, 5,843 of 11,501 X comparisons and 5,760 of 11,463 Y comparisons. On the largest slice the same counts are 784/784, 394/765 and 411/836. The material-only detector leaves the electric link unread. Its axis dependence prevents assigning a temperature from perfect three-axis anticorrelation.</p>
 <p class="sources"><a href="data/universe-history/settled.json">All cohorts, phase tests, sensitivity controls and pair readings</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level13/journal/49152?limit=1">Inspect the Level 13 seal</a></p>
-</section>
-<section class="overview-section" id="particles">
-<h2>Which matter records reach the centre?</h2>
-<p>A message supplies its origin address and that station’s initial material load. At the same address we can look up the station’s own settled charge and its booked detector comparisons on matched preparations. The table joins those local measurements to the centre’s list of known origins.</p>
-<div class="table-scroll"><table><caption>Largest Level 202 slice. Each column counts distinct station addresses.</caption><thead><tr><th scope="col">Local reading</th><th scope="col">Address in the central journal</th><th scope="col">All reporting addresses</th></tr></thead><tbody>
-<tr><th scope="row">All stations</th><td>91,149,110</td><td>93,721,681</td></tr>
-<tr><th scope="row">Newly formed weak half, charge −e</th><td>3,908,637</td><td>4,009,968</td></tr>
-<tr><th scope="row">Newly formed weak half, neutral</th><td>3,908,648</td><td>4,009,973</td></tr>
-<tr><th scope="row">Retained single, charge +e/3</th><td>39,071,044</td><td>40,172,245</td></tr>
-<tr><th scope="row">Formed source with lower / upper Z on a distinct booked route</th><td>83,715 / 83,686</td><td>85,821 / 85,805</td></tr>
-</tbody></table></div>
-<p>The lower and upper Z detector outcomes identify charged and neutral weak branches. The +e/3 singles already had this charge at preparation. Three colour basis states give the same electric reading. Counting electrons, muons or taus requires physical spin and flavour-sensitive measurements on the formed source. Counting quark species additionally requires a colour-representation measurement and flavour-sensitive reactions or spectroscopy on the retained stock.</p>
-<p>A strict repair joins a double and a vacancy and produces one −e and one neutral weak half on the joint electric read. Each end can form only once. Therefore the measured <strong>57,481,380 strict seams on the complete Level 13 sphere</strong> give exactly that many newly formed halves of each charge. An aperture can include just one end of a pair. On the largest Level 202 slice, formed halves account for <strong>8.576% of reached addresses</strong> and <strong>7.878% of the 2,572,571 reporting addresses still outside the centre’s certified prefix</strong>.</p>
-<details class="explain"><summary>Compare formation and charge on smaller spheres</summary>
-<p>Across whole spheres, the newly formed share is 7.50%, 12.50%, 9.531% and 8.516% at Levels 1–4. Levels 8, 10 and 13 give 8.545%, 8.582% and 8.565%. The full Level 202 reporting core gives 8.557%. A common radius of 96 native gateway steps also allows a direct comparison of the signed readings near each designated observer.</p>
-<div class="table-scroll"><table><caption>Local sharp charge census inside radius 96. The three Level 202 apertures share these records.</caption><thead><tr><th scope="col">Run</th><th scope="col">Stations</th><th scope="col">Retained +e/3</th><th scope="col">Formed −e / neutral</th></tr></thead><tbody>
-<tr><th scope="row">Level 8</th><td>11,713</td><td>5,065</td><td>488 / 487</td></tr>
-<tr><th scope="row">Level 10</th><td>11,713</td><td>4,999</td><td>501 / 500</td></tr>
-<tr><th scope="row">Level 13</th><td>11,713</td><td>5,020</td><td>511 / 509</td></tr>
-<tr><th scope="row">Level 202</th><td>13,969</td><td>6,035</td><td>601 / 599</td></tr>
-</tbody></table></div>
-<p>The large slice also has 3,668,264 fully enclosed formations or connected groups of formations, called footprints. Their original partners and third receivers corroborate 85,776 lower and 85,748 upper Z deliveries. Across the three increasing apertures, 7, 11 and 62 hexagons have three alternating formations and a corroborated lower Z delivery. In the largest aperture 2,129 of 46,843,056 fully covered hexagons have the three alternating formations. These are places where a phase-sensitive family measurement could distinguish candidates.</p>
-<p class="sources"><a href="data/universe-history/settled.json">Whole-sphere repairs and matched local charge panels</a> · <a href="reciprocal-seam-particle-catalogue.html">Inspect the three formation searches</a></p>
+</div>
 </details>
-<h3>What can we compare with the microwave sky?</h3>
-<p>The centre’s three gateways delivered 66.10%, 22.12% and 11.78% of incoming reports. When several shortest routes tie, the lowest eligible slot wins. For 50,497,947 origins (55.40% of all nonlocal reports), at least two gateways could deliver the reading equally early. Crediting the highest eligible port instead reduces the middle port’s count from 20,161,107 to just two, with every load and arrival version preserved.</p>
-<p>We located each origin on the native triangular chart by its address and divided the plane around the centre into six equal-angle sectors. At versions 4,097–7,904, each sector contains about 11.11 million origins. The sector mean initial loads range from 1.000032 to 1.000330. Their exposure-weighted root-mean-square variation is <strong>0.00009254 load units</strong>. Uniformly shuffling the observed loads with the six sector sizes held fixed gives a reference of 0.00014635 load units, the square root of the expected squared variation. Across the seven arrival bands the observed-to-reference ratio ranges from about 0.50 to 1.25.</p>
-<p>ACT and Planck compare microwave temperature and polarization correlations across calibrated sky directions. To compare the slice to their spectra, observers would need a calibrated radiation map, or a finite implication from these measured loads through radiation transport to the same sky readings. The native chart supplies positions and a material comparison. Cooke and colleagues also infer primordial D/H = (2.527 ± 0.030) × 10<sup>−5</sup> from absorption spectra. Testing that benchmark requires isotope-sensitive records. The HotQCD calculation gives a chiral crossover at 156.5 ± 1.5 MeV at zero chemical potential. Comparing local relaxation to that calculation requires a temperature calibration and a chiral response.</p>
-<p class="sources"><a href="data/universe-history/defects.json">Sector counts, local charges and exposure controls</a> · <a href="https://act.princeton.edu/sites/g/files/toruqf1171/files/documents/act_dr6_lcdm.pdf">ACT DR6 spectra</a> · <a href="https://arxiv.org/abs/1907.12875">Planck temperature and polarization spectra</a> · <a href="https://arxiv.org/abs/1710.11129">Primordial deuterium</a> · <a href="https://arxiv.org/abs/1812.08235">HotQCD crossover</a></p>
-</section>
-
-<section class="overview-section two-col" id="electric-history">
-<article><h2>Electric readings keep changing after material settlement</h2>
-<p>Two receiver seams inside the radius-3,000 preparation were read repeatedly. This separate experiment starts with the settled primary electric readings on 193 seams, zero face field and 27 closed faces. The first changes occur at field ticks 2 and 3. Over 3,000 ticks the two outward signals reverse sign <strong>717 and 869 times</strong>. Both retain a peak-to-peak excursion above 0.71 units of e/3 over the final 500 ticks.</p>
+<details class="history-detail" id="electric-history">
+<summary>Electric changes after the repairs stop</summary>
+<div class="detail-body">
+<article><p>Two receiver seams inside the radius-3,000 preparation were read repeatedly. This separate experiment starts with the settled primary electric readings on 193 seams, zero face field and 27 closed faces. The first changes occur at field ticks 2 and 3. Over 3,000 ticks the two outward signals reverse sign <strong>717 and 869 times</strong>. Both retain a peak-to-peak excursion above 0.71 units of e/3 over the final 500 ticks.</p>
 <p>Facing observers record the opposite sign at all 6,002 paired readings. An exact recurrence reconstructs each one from the initial chart. The curl-off control leaves both receiver readings at zero. The chart’s finite oscillations distinguish continuing local field evolution from exhaustion of the primary repairs. Its ticks have a separate clock from journal versions. Relating these modes to a cosmological acoustic scale would require a measured length and propagation law on the corresponding material.</p>
 <p class="sources"><a href="data/universe-history/field.json">Two receiver histories and modal prediction error</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/3000">Inspect the final facing readings</a></p></article>
-<figure class="science-plot"><img src="data/universe-history/receiver-flux.png" width="1116" height="589" alt="Two measured electric fluxes oscillate above and below zero throughout field ticks 2900 to 3000."><figcaption>The last 101 recorded field ticks. The two traces are measurements at different seams. Each seam also has a facing record with the reciprocal sign.</figcaption></figure>
+<figure class="science-plot"><img loading="lazy" src="data/universe-history/receiver-flux.png" width="1116" height="589" alt="Two measured electric fluxes oscillate above and below zero throughout field ticks 2900 to 3000."><figcaption>The last 101 recorded field ticks. The two traces are measurements at different seams. Each seam also has a facing record with the reciprocal sign.</figcaption></figure>
+</div>
+</details>
+
 </section>
 
-<section class="overview-section" id="constants">
-<h2>The expansion rate from the Level 202 horizon theorem</h2>
-<p>On the specified whole-screen branch, the calibrated cell area gives <i>A</i> = 3.52057 × 10<sup>53</sup> m². Identifying that screen with one de Sitter horizon gives Λ = 12π/<i>A</i> = <strong>1.070823 × 10<sup>−52</sup> m<sup>−2</sup></strong>. The horizon radius is 1.67379 × 10<sup>26</sup> m and the vacuum rate is <strong>55.26745 km/s/Mpc</strong>. This radius belongs to the assumed whole horizon. The finite identity specifies exactly which area and clock observations establish the inference.</p>
-<p>With flat dust-plus-vacuum evolution and the external Planck matter fraction Ω<sub>m0</sub> = 0.3153, the model gives a present rate of <strong>66.7912 km/s/Mpc</strong> and an age of 13.9183 Gyr. The registered BAO-distance and stellar-age band admits Level 202 alone on the integer grid under this calibration. Its vacuum amplitude lies 4.28 posterior standard deviations below the registered flat DESI DR2 BAO+CMB mean. For comparison, Planck infers a present rate of 67.4 ± 0.5 in flat ΛCDM. The Local Distance Network measures 73.50 ± 0.81 km/s/Mpc. The Planck matter fraction also enters the model calculation. The journal comparison yields a growth rate per version and supplies neither an independent horizon-area measurement nor a conversion to those astronomical units.</p>
-<p>A replay of the radius-3,000 clock-and-reflector instrument tests one proposed horizon reader. Counting equal proper area per returning reflector gives a waist ratio of 22/5 = 4.4. The finite de Sitter waist theorem and measured clock interval limit it to 4.14161. This rules out that area calibration for these returns. The clock ratio itself is compatible with flat space and both of the tested de Sitter controls. A verified proper area and clock lapse on the same round shell would decide a different premise of the horizon proof.</p>
-<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean">Horizon theorem and hypotheses</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/cosmology.py">Cosmological calculation</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/level202_screen">OPH astronomical comparison</a> · <a href="data/universe-history/beacon-clock-audit.json">Electric-release clock replay</a> · <a href="data/universe-history/beacon-area-audit.json">Echo and shell records</a> · <a href="https://arxiv.org/abs/2503.14738">DESI DR2</a> · <a href="https://arxiv.org/abs/1807.06209">Planck</a> · <a href="https://arxiv.org/abs/2510.23823">Local Distance Network</a></p>
-</section>
-
-<section class="overview-section" id="replay">
-<h2>Reproduce the measurements</h2>
+<section class="history-section history-resources" aria-labelledby="records-title">
+  <h2 id="records-title">Explore the records</h2>
+<details class="history-detail" id="observer-history">
+<summary>Open the interactive journal</summary>
+<div class="detail-body">
+<p>A journal records an origin once, when the receiver first learns its initial load. Each nonlocal entry names the supplying neighbour and the version it forwarded. A version counts one step of forwarding through mutually enrolled gateways. The centre of the largest slice has certified readings through 7,904 such steps. Version 7,905 can reach the buffer. Two recorded origins can be at most 15,808 enrolled steps apart via the centre. Their physical separation needs a ranging measurement.</p>
+<div id="journal-viewer" class="journal-panel" hidden>
+<header><label for="journal-run">Receiver history</label><select id="journal-run">
+<option value="level202-r7904">Level 202 · radius 7,904</option><option value="level202-r3000">Level 202 · radius 3,000</option><option value="level202-r2582">Level 202 · radius 2,582</option><option value="level15-patch">Level 15 · central patch</option><option value="level13">Level 13 · observer 0</option><option value="level10">Level 10 · observer 0</option><option value="level8">Level 8 · observer 0</option><option value="level4">Level 4 · observer 0</option><option value="level3">Level 3 · observer 0</option><option value="level2">Level 2 · observer 0</option><option value="level1">Level 1 · observer 0</option>
+</select></header>
+<p class="plot-label">First reports received per version</p>
+<canvas id="journal-plot" role="img" aria-label="First reports by journal version. Use the version control for the exact values."></canvas>
+<div class="scrub"><label for="journal-version">Version</label><input id="journal-version" type="number" min="0" step="1" value="7904"><input id="journal-range" aria-label="Explore journal version" type="range" min="0" step="1" value="7904"></div>
+<div class="stats"><span>Arriving <strong id="arrivals-value">23,099</strong></span><span>Known origins <strong id="total-value">91,149,110</strong></span></div>
+<p id="journal-end"></p><a id="journal-readings" href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r7904/journal/7904?limit=3">Inspect the supplier and origin records</a>
+</div>
+<p id="journal-error" hidden>The interactive series could not load. The table and downloadable measurements give the receiver histories.</p>
+<p class="sources"><a href="data/universe-history/arrivals.json">Exact first-arrival counts for all eleven receivers</a> · <a href="lss202-data.html?run=level202-r7904#query">Inspect a Level 202 observer</a></p>
+</div>
+</details>
+<details class="history-detail" id="replay">
+<summary>Audit, data and replay files</summary>
+<div class="detail-body">
 <p>All eleven runs carry release <code>20261203-electric-seams-v1</code>. The mounted and published manifests match byte for byte. Each run names the same native and electric kernels, whose SHA-256 digests match the source files in the downloadable scientific bundle. The three Level 202 cuts repeat one preparation at different apertures. The complete spheres and Level 15 patch share a different seed. Counts are exact for their specified receiver, preparation and window. Variation across these cuts cannot estimate uncertainty across independent seeds or uncertainty in a physical calibration.</p>
 <p>Independent breadth-first replays match all 91,149,110 first receipts on the largest slice and all 9,710,871 on the radius-2,582 slice. On each of the smaller slice’s 2,583 cuts the change in enclosed charge equals the independently summed signed flux across the enrolled boundary. At the final cut both readers give +45 units of e/3. The initial-load scan checks only composition across arrival order. The material relaxation and electric sign changes have separate paired records.</p>
 <p class="sources"><a href="data/universe-history/replay.zip">Download analysis code, methods and results</a> · <a href="data/universe-history/provenance.json">Manifest and kernel hashes for each run</a> · <a href="data/universe-history/independent-audit.json">Independent charge-cut and journal totals</a> · <a href="lss202-data.html#reciprocal-seam-v3">Original arrays, journals and source</a></p>
+</div>
+</details>
+
 </section>
-</main></body></html>
+</main>
+</body>
+</html>

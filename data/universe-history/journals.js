@@ -17,6 +17,7 @@ async function openJournals() {
   function draw() {
     const width = canvas.clientWidth;
     const height = canvas.clientHeight;
+    if (!width || !height) return;
     const scale = window.devicePixelRatio || 1;
     canvas.width = Math.round(width * scale);
     canvas.height = Math.round(height * scale);
@@ -102,7 +103,27 @@ async function openJournals() {
   new ResizeObserver(draw).observe(canvas);
 }
 
-openJournals().catch(() => {
-  document.getElementById("journal-viewer").hidden = true;
-  document.getElementById("journal-error").hidden = false;
+const journal = document.getElementById("observer-history");
+journal.addEventListener("toggle", function loadJournal() {
+  if (!journal.open) return;
+  journal.removeEventListener("toggle", loadJournal);
+  openJournals().catch(() => {
+    document.getElementById("journal-viewer").hidden = true;
+    document.getElementById("journal-error").hidden = false;
+  });
 });
+
+function revealLinkedDetails() {
+  const target = document.getElementById(location.hash.slice(1));
+  const disclosure = target?.closest("details");
+  if (!disclosure || disclosure.open) return;
+  disclosure.open = true;
+  requestAnimationFrame(() => target.scrollIntoView());
+}
+
+window.addEventListener("hashchange", revealLinkedDetails);
+document.querySelector(".study-nav").addEventListener("click", event => {
+  const link = event.target.closest("a");
+  if (link && link.hash === location.hash) revealLinkedDetails();
+});
+revealLinkedDetails();

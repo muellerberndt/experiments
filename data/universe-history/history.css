@@ -1,30 +1,202 @@
-.history-page .history-lead {max-width:75ch;font-size:1.13rem;line-height:1.65}
-.history-page .overview-section>p,.history-page article>p {max-width:82ch}
-.history-page .study-nav {margin:1.15rem 0 1.7rem;gap:.5rem 1.1rem}
-.history-page .two-col {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,3vw,3rem);align-items:start}
-.history-page .journal-panel {background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:clamp(.85rem,2.3vw,1.6rem);max-width:64rem}
-.journal-panel header,.journal-panel .scrub,.journal-panel .stats {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1rem}
-.journal-panel label {font-weight:600}
-.journal-panel input,.journal-panel select {accent-color:var(--accent);background:var(--tint);border:1px solid var(--line);color:var(--ink);font:inherit;border-radius:3px;padding:.3rem}
-.journal-panel input[type="number"] {width:6rem}
-.journal-panel input[type="range"] {width:clamp(9rem,45%,34rem);padding:0}
-.journal-panel canvas {display:block;width:100%;height:clamp(12rem,27vw,19rem)}
-.journal-panel .stats {margin:.6rem 0;gap:1rem 2rem;font-size:1rem}
-.journal-panel .stats strong {font:600 1.15rem var(--mono)}
-.journal-panel .plot-label {color:var(--muted);font:.9rem var(--mono);margin:1rem 0 0}
-.history-page table {border-collapse:collapse;width:100%;max-width:66rem;font-variant-numeric:tabular-nums;font-size:.96rem}
-.history-page th,.history-page td {text-align:right;padding:.42rem .65rem;border-bottom:1px solid var(--line);vertical-align:top}
-.history-page th:first-child,.history-page td:first-child {text-align:left}
-.history-page thead th {color:var(--muted);font-weight:600}
-.history-page caption {text-align:left;margin:.6rem 0;font-weight:600}
-.history-page .table-scroll {max-width:100%;overflow-x:auto}
-.history-page .science-plot {max-width:52rem;margin:1.15rem 0}
-.history-page .science-plot img {border:1px solid var(--line);border-radius:6px;background:var(--surface)}
-.history-page .science-plot figcaption {margin-top:.4rem}
-.history-page .two-col .science-plot {margin:0}
-.history-page .measure {border-inline-start:2px solid var(--accent);padding:.6rem 1rem;background:var(--surface);max-width:82ch}
-.history-page [hidden] {display:none}
-@media(max-width:52rem) {
-  .history-page .two-col {grid-template-columns:1fr}
-  .history-page th,.history-page td {padding:.38rem .4rem}
+.history-page main {
+  width: min(65rem, calc(100% - 2.5rem));
+}
+
+.history-intro {
+  padding: clamp(1.7rem, 4vw, 3rem) 0 1.4rem;
+}
+.history-intro h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+.history-page .history-intro p {
+  max-width: 61ch;
+  margin: .9rem 0 1.2rem;
+  font-size: clamp(1.06rem, 1.8vw, 1.15rem);
+  line-height: 1.65;
+}
+.history-page .study-nav {
+  gap: .45rem 1.05rem;
+}
+.history-page .study-nav a {
+  color: var(--muted);
+}
+.history-page .study-nav a:hover {
+  color: var(--accent);
+}
+
+.history-page .history-section {
+  border-top: 1px solid var(--line);
+  margin: 0;
+  padding: clamp(1.35rem, 3vw, 2.1rem) 0;
+}
+.history-section h2 {
+  margin: 0 0 .75rem;
+  font-size: clamp(1.3rem, 2.7vw, 1.85rem);
+}
+.history-section .comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1rem clamp(1.5rem, 4vw, 3.8rem);
+  margin: .95rem 0 1.05rem;
+}
+.comparison h3 {
+  margin: 0;
+  font: 600 .87rem/1.4 var(--mono);
+  color: var(--muted);
+}
+.history-page p {
+  margin: .55rem 0;
+}
+.history-page .sources {
+  color: var(--muted);
+  font-size: .88rem;
+}
+.history-page .comparison .sources {
+  margin: .5rem 0 0;
+}
+
+.history-detail {
+  border-top: 1px solid var(--line);
+}
+.history-detail > summary {
+  color: var(--accent);
+  padding: .65rem 0;
+  font-size: .93rem;
+  font-weight: 600;
+}
+.history-detail > summary:hover {
+  color: #fff;
+}
+.history-detail[open] > summary {
+  margin-bottom: .4rem;
+}
+.detail-body {
+  padding: 0 0 1rem;
+}
+.detail-body > p,
+.detail-body article > p {
+  max-width: 77ch;
+}
+.detail-body h3 {
+  margin: 1.18rem 0 .35rem;
+}
+.detail-body .measure {
+  border-inline-start: 2px solid var(--accent);
+  padding: .65rem .95rem;
+  background: var(--surface);
+}
+.history-page .two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: start;
+}
+.history-page .science-plot {
+  margin: 1rem 0;
+  max-width: 42rem;
+}
+.history-page .science-plot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+.history-page .science-plot figcaption {
+  color: var(--muted);
+  font-size: .87rem;
+  margin-top: .35rem;
+}
+.history-page .table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.history-page table {
+  border-collapse: collapse;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+  font-size: .92rem;
+}
+.history-page th,
+.history-page td {
+  text-align: right;
+  padding: .4rem .55rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.history-page th:first-child,
+.history-page td:first-child,
+.history-page caption {
+  text-align: left;
+}
+.history-page thead th {
+  color: var(--muted);
+}
+.history-page caption {
+  margin: .6rem 0;
+}
+
+.history-page .journal-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: clamp(.75rem, 2.3vw, 1.25rem);
+}
+.journal-panel header,
+.journal-panel .scrub,
+.journal-panel .stats {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+}
+.journal-panel label {
+  font-weight: 600;
+}
+.journal-panel input,
+.journal-panel select {
+  accent-color: var(--accent);
+  background: var(--tint);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font: inherit;
+  border-radius: 3px;
+  padding: .3rem;
+}
+.journal-panel input[type="number"] {
+  width: 6rem;
+}
+.journal-panel input[type="range"] {
+  width: clamp(9rem, 45%, 34rem);
+  padding: 0;
+}
+.journal-panel canvas {
+  display: block;
+  width: 100%;
+  height: clamp(12rem, 27vw, 18rem);
+}
+.journal-panel .stats {
+  margin: .6rem 0;
+  gap: .5rem 1.6rem;
+}
+.journal-panel .stats strong {
+  font: 600 1.1rem var(--mono);
+}
+.history-page .journal-panel .plot-label {
+  color: var(--muted);
+  font: .86rem var(--mono);
+  margin: 1rem 0 0;
+}
+.history-page [hidden] {
+  display: none;
+}
+@media (max-width: 47rem) {
+  .history-page main {
+    width: calc(100% - 1.5rem);
+  }
+  .history-page .comparison,
+  .history-page .two-col {
+    grid-template-columns: 1fr;
+  }
+  .history-page .comparison {
+    gap: .6rem;
+  }
 }
