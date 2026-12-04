@@ -11,6 +11,16 @@
   <script defer src="data/universe-history/journals.js?v=2"></script>
 <link rel="stylesheet" href="atlas-visuals.css">
 <script defer src="causal-view.js"></script>
+<style>
+  .bao-shape { max-width: 40rem; }
+  .bao-shape .ratio-label { margin: .8rem 0 0; font-weight: 600; }
+  .bao-shape .ratio-track { position: relative; height: 1.25rem; border-bottom: 1px solid var(--muted); }
+  .bao-shape .ratio-range, .bao-shape .ratio-point { position: absolute; bottom: -.23rem; color: var(--accent); }
+  .bao-shape .ratio-range { left: 23.8%; width: 38.3%; height: .5rem; border: 2px solid currentColor; background: var(--surface); }
+  .bao-shape .ratio-point { left: 43%; width: .75rem; height: .75rem; bottom: -.37rem; transform: translateX(-50%); background: currentColor; border-radius: 50%; }
+  .bao-shape .control-point { left: 71.9%; border-radius: 0; transform: translateX(-50%) rotate(45deg); color: var(--warning); }
+  .bao-shape .ratio-scale { display: flex; justify-content: space-between; margin: .4rem 0; font: .83rem var(--mono); }
+</style>
 </head>
 <body class="atlas-page history-page">
 <main>
@@ -20,7 +30,9 @@
 
 <header class="history-intro">
   <h1>Universe history</h1>
-  <p>We follow observer 0, at the centre of the slice. Its first home record is its own time zero. After 7,904 journal rounds, it knows what <strong>91,149,110 stations</strong> recorded. What can those records tell us about space, time and the first light?</p>
+  <p>Picture neighbours passing notes along a street. A note from next door reaches you first. A note from the far end takes more handoffs. Your notebook can fill up this way even when everyone stays put.</p>
+  <p>Our notebook belongs to <strong>observer 0</strong>, the receiver at the centre of the Level 202 slice. Its first home entry is time zero on its own clock. After 7,904 journal rounds it has heard from <strong>91,149,110 stations</strong>. The rounds count updates. To test whether a distance has changed, the receiver can send a signal to the same neighbour twice and compare the two round-trip times on a calibrated clock.</p>
+  <p class="sources"><a href="data/universe-history/causal-chart.json">Inspect a 19-event sample from the journal</a> · <a href="data/universe-history/comoving-echo.json">See two receivers’ echo timings</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/flagship/from_observer_consensus_to_standard_physics.tex#L1517">Read the OPH paper on reconstructing spacetime</a></p>
   <nav class="study-nav" aria-label="On this page">
     <a href="#causal-geometry">Records to spacetime</a>
     <a href="#expansion">Expansion</a>
@@ -168,7 +180,17 @@
 </tbody></table></div>
 <h3 id="layer2-desi">What does a late, layer 2 observer record?</h3>
 <p>DESI observers record where light comes from and which wavelengths arrive. They compare galaxy pairs across the sky and along the line of sight. Their observation is late. The light they collect tells them about earlier events in their accessible past, not a simultaneous view of a settled universe. The published distance table compresses these measurements using an acoustic template.</p>
-<p>One check cancels the common sound ruler and the overall expansion scale. Divide the across-sky distance by the line-of-sight distance. At redshift 0.934 the DESI estimates give <strong>1.223 ± 0.019</strong>. Both fixed curves give <strong>1.252</strong>. In this check, changing the vacuum rate alone changes neither curve’s shape. At redshift 2.33 the improved across-to-along result is 4.578 ± 0.052, close to both fixed curves’ 4.547. The lower-redshift disagreement needs a change that affects the directions differently. It is not fixed by picking a different value for Λ.</p>
+<p>Enlarge a photograph to twice its size. Its width and height double, but width divided by height stays the same. Astronomers can make a similar check with one pattern in the spacing between galaxies. They use that pattern as a ruler across the sky and along the line of sight. Dividing the two distance estimates cancels any common change of scale.</p>
+<figure class="visual-card bao-shape" aria-labelledby="bao-shape-title">
+  <h4 id="bao-shape-title">How does the galaxy ruler look in two directions?</h4>
+  <p class="ratio-label">DESI at redshift 0.934 · 1.223 ± 0.019</p>
+  <div class="ratio-track" aria-hidden="true"><span class="ratio-range"></span><span class="ratio-point"></span></div>
+  <p class="ratio-label">Both fixed calculations · 1.252</p>
+  <div class="ratio-track" aria-hidden="true"><span class="ratio-point control-point"></span></div>
+  <div class="ratio-scale" aria-hidden="true"><span>1.18</span><span>1.23</span><span>1.28</span></div>
+  <figcaption>Across-sky distance divided by line-of-sight distance. The dot is DESI’s estimate and the short bar shows one standard deviation, including the correlation between the two readings. The diamond marks two coincident predictions. Both use the standard distance calculation and the same matter share. Replacing Planck’s vacuum rate with the OPH value gives the same shape.</figcaption>
+</figure>
+<p>At redshift 2.33 the improved across-to-along result is 4.578 ± 0.052, close to both fixed curves’ 4.547. To account for the offset at 0.934, a proposed change would have to affect the directions differently. The native OPH prediction for that comparison remains open.</p>
 <p>The OPH test is to predict how often a late observer sees galaxy pairs at given angles and wavelength shifts. Start with named emitters and the receiving instrument. Prove how their native records produce the same two comparisons, then test another set of sources without recalibrating. This can be a finite implication. It doesn’t require building a whole telescope in the slice.</p>
 <p class="sources"><a href="data/universe-history/layer2-bao-shape.json">All six directional comparisons and their covariance</a> · <a href="data/universe-history/layer2_bao_shape.py">Replay the ruler-free calculation</a> · <a href="https://arxiv.org/html/2503.14738v3#S3">How DESI builds the distance estimates</a> · <a href="https://arxiv.org/html/2503.14742v3#S7.SS3">DESI checks its reference cosmology</a></p>
 <h4 id="native-line-receiver">Can a receiver tell which face was driven?</h4>
