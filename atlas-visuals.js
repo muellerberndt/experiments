@@ -108,3 +108,18 @@ for (const figure of document.querySelectorAll('[data-agreement]')) {
   figure.querySelector('.visual-controls').hidden = false;
   update(buttons[0]);
 }
+
+for (const figure of document.querySelectorAll('[data-source-score]')) {
+  const buttons = [...figure.querySelectorAll('[data-pair-share]')];
+  const bars = [...figure.querySelectorAll('.ow-bars label')];
+  for (const button of buttons) button.addEventListener('click', () => {
+    const f = Number(button.dataset.pairShare);
+    const scores = [f / 4 * Math.log((2 + f) / (2 - f)), f / 4 * Math.log(3)];
+    buttons.forEach(choice => choice.setAttribute('aria-pressed', choice === button));
+    bars.forEach((bar, i) => {
+      bar.querySelector('meter').value = scores[i];
+      bar.querySelector('b').textContent = scores[i].toFixed(4);
+    });
+  });
+  figure.querySelector('.visual-controls').hidden = false;
+}
