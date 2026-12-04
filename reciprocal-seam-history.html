@@ -7,7 +7,7 @@
   <meta name="description" content="What one Reciprocal Seam observer measured, compared with standard cosmology.">
   <link rel="stylesheet" href="atlas-theme.css">
   <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
-  <link rel="stylesheet" href="data/universe-history/history.css?v=4">
+  <link rel="stylesheet" href="data/universe-history/history.css?v=5">
   <script defer src="data/universe-history/journals.js?v=2"></script>
 <link rel="stylesheet" href="atlas-visuals.css">
 <script defer src="causal-view.js"></script>
@@ -32,7 +32,7 @@
     <a href="#thermal-history">Cooling and heat death</a>
     <a href="#particles">Particle types</a>
     <a href="#dark-source">Extra gravity</a>
-    <a href="#early-universe">Early history</a>
+    <a href="#early-universe">Inflation comparison</a>
     <a href="#sphere-sizes">Compare sizes</a>
     <a href="#observer-history">Explore the journal</a>
   </nav>
@@ -400,32 +400,49 @@
 </section>
 
 <section class="history-section" id="early-universe">
-  <h2>How do the early histories compare?</h2>
+  <h2 id="inflation-comparison">Could OPH explain what inflation explains?</h2>
+  <p>Inflation was proposed to explain why distant parts of the universe look so alike, why space looks nearly flat, and why the heavy magnetic monopoles predicted by some theories have not turned up. Later inflation models also explained how tiny early fluctuations could seed galaxies. The test for OPH is to get <strong>both the smooth sky and the pattern of tiny departures</strong> from the same law.</p>
   <div class="comparison">
     <div>
-      <h3>OPH</h3>
-      <p>Observer 0’s first record tells it what it read at home in the starting preparation. Other stations have their own histories. They use the same starting recipe, and their later reports show that repair smooths nearby differences while leaving much larger averages nearly unchanged.</p>
+      <h3>Inflation</h3>
+      <p>A brief burst of expansion stretches one small, causally connected region. That gives widely separated patches a shared history. In simple models, small quantum fluctuations are stretched too. The hot gas later turns them into the peaks we see in microwave light.</p>
     </div>
     <div>
-      <h3>Big Bang + inflation</h3>
-      <p>Standard cosmology describes early epochs on a common cosmic-time axis. In an inflation model, inflation stretches small fluctuations to large scales. After reheating, the hot plasma cools, makes light nuclei and eventually lets light travel freely. The microwave sky and early element abundances test different parts of that story.</p>
+      <h3>OPH</h3>
+      <p>Local observers follow the same rules. They repair nearby differences and can check where their shared reports came from. That makes similar local readings natural under the same preparation. It does not, by itself, make two far-apart sky readings fluctuate together. OPH has no global clock or observer-independent snapshot.</p>
     </div>
   </div>
-<details class="history-detail" id="early-models">
-<summary>Compare the predictions and the readings, stage by stage</summary>
-<div class="detail-body">
-<div class="table-scroll"><table class="stage-comparison"><caption>Compare what each model says observers would read. Observer 0’s time is not ΛCDM cosmic time.</caption>
-<thead><tr><th scope="col">Question</th><th scope="col">Big Bang + inflation</th><th scope="col">Reciprocal Seam records and predictions</th></tr></thead>
-<tbody>
-<tr><th scope="row">How do far places line up?</th><td>Inflation lets fluctuations with a shared origin reach large scales. Simple models predict almost the same curvature power at each logarithmic scale.</td><td>Stations eventually share old reports. Trades across a patch can only pass through its boundary. Neither reading establishes an inflationary expansion or a physical horizon.</td></tr>
-<tr><th scope="row">How does fluctuation strength change with scale?</th><td>Planck infers a tilt of 0.9649 ± 0.0042. A joint ACT, Planck, lensing and distance fit gives about 0.974 ± 0.003.</td><td>One OPH derivation gives 0.9660 if a particular physical scaling relation holds. That relation has not been measured on these spheres. The chart below measures native load rather than curvature.</td></tr>
-<tr><th scope="row">What does the hot mix become?</th><td>The plasma cools. Nuclear reactions later make a little deuterium and leave roughly a quarter of ordinary matter as helium-4 by mass.</td><td>Empty and double stations become less common. The readers count signed charges and newly formed pairs. Measuring heat or identifying nuclei would test a different premise.</td></tr>
-<tr><th scope="row">What would light record?</th><td>Sound waves in the plasma produce peaks in light gathered by telescopes. Photons last scatter around redshift 1,090.</td><td>A conditional calculation uses standard radiation physics to compare a few temperature peaks. An exact native prediction of temperature or polarization still requires calibrated energy and radiation measurements.</td></tr>
-</tbody></table></div>
-<figure class="science-plot"><img loading="lazy" src="data/universe-history/block-fluctuations.png" width="1404" height="573" alt="Initial load averages vary less in larger native triangles. Settling reduces variation at individual stations, but makes little difference to the average load on the largest triangles."><figcaption>Same stations before and after repair. At one station the fluctuation falls by about 16% on the larger runs. Across groups of 16,384 stations it changes by less than 1.3%. These are load units, with no assignment to a physical wavelength. <a href="data/universe-history/block-fluctuations.png">Full size</a></figcaption></figure>
-<p class="sources"><a href="data/universe-history/block-fluctuations.json">Load measurements by patch size</a> · <a href="https://arxiv.org/abs/1807.06211">Planck on inflation</a> · <a href="https://arxiv.org/abs/2503.14452">ACT DR6</a> · <a href="https://arxiv.org/abs/1807.06209">The standard background</a> · <a href="#early-abundances">Measured light elements</a></p>
-</div>
-</details>
+  <ol class="comparison-steps" aria-label="The OPH route from local repair to a microwave sky">
+    <li><strong>1 · Local records</strong>Stations record load, charge and electric flux. We can already replay those repairs.</li>
+    <li><strong>2 · Common causes</strong>Trace both signals to shared inputs. Calibrate what those inputs do to density, geometry and the emitting gas.</li>
+    <li><strong>3 · The late sky</strong>A receiver compares light at named angles on its own clock. Predict how temperature and polarization vary together.</li>
+  </ol>
+  <p class="measure"><strong>The key distinction.</strong> Identical recipes can make two places look alike on average. If the two signal paths have independent inputs and do not affect each other, their fluctuations are independent too. In a two-seam test, each receiver reads a repair half the time. With independent sources, both read it on one launch in four. With a shared source, they both read it on one launch in two.</p>
+  <p class="sources"><a href="https://doi.org/10.1103/PhysRevD.23.347">Guth’s original three puzzles</a> · <a href="https://arxiv.org/abs/1807.06211">Planck’s inflation tests</a> · <a href="https://arxiv.org/abs/astro-ph/0302225">The observed temperature–polarization pattern</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/16a369d8e1f450b76338e897d1f45b4c392b2b05/model/candidate_laws/reciprocal_seam/openwave/row_28/inflation_comparison/README.md">OPH derivations, exact controls and replay</a></p>
+  <div class="two-col">
+    <figure class="science-plot"><img loading="lazy" src="data/universe-history/inflation-native-contrast.svg" width="533" height="382" alt="Primary repairs reduce single-station load variation to about 84 percent, while 16,384-station patches on Levels 8, 10, 13 and 202 stay near 100 percent."><figcaption><strong>What repair actually smooths.</strong> The same observers report about 16% less typical load variation at individual stations. Averages over groups of 16,384 stations barely change. These are native patch sizes, not wavelengths. <a href="data/universe-history/block-fluctuations.json">Measurements</a></figcaption></figure>
+    <figure class="science-plot"><img loading="lazy" src="data/universe-history/inflation-scalar-tilt.svg" width="533" height="382" alt="A conditional OPH tilt of 0.9660 sits near the Planck estimate of 0.9649 and below the joint ACT estimate of 0.9743."><figcaption><strong>How strength changes with scale.</strong> One OPH derivation gives a tilt of 0.9660 if its physical ruler and scaling rule apply. It falls inside Planck’s quoted range and below the joint ACT fit’s one-standard-deviation range. Both fits use standard light and gravity modelling and share data. The OPH line has no measured error bar. <a href="https://arxiv.org/abs/2503.14452">ACT DR6</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/49c3b35578d76ec5ff983e0beaa75931d813183c/code/cosmology/tilt_posterior/README.md">Fit audit</a></figcaption></figure>
+  </div>
+  <details class="history-detail" id="early-models">
+  <summary>Compare each prediction with the readings</summary>
+  <div class="detail-body">
+  <div class="table-scroll"><table class="stage-comparison">
+  <caption>What a late observer can compare. Values inferred with a cosmology fit are labelled as such.</caption>
+  <thead><tr><th scope="col">What needs explaining?</th><th scope="col">Inflation and the data</th><th scope="col">OPH’s mechanism and its test</th></tr></thead>
+  <tbody>
+  <tr><th scope="row">A smooth sky</th><td>Widely separated microwave directions are nearly the same temperature. After removing the dipole and foregrounds, the departures are of order one part in 100,000. Inflation supplies a shared past.</td><td>The same local preparation and repairs give similar readings across native regions. An all-double patch of about a million stations would still average at least 1.997 out of 2 after primary repair. Repair does not erase a large imposed contrast. A sky prediction needs shared inputs in the causal pasts of the relevant signals, with the receiving clock and emission geometry calibrated.</td></tr>
+  <tr><th scope="row">Nearly flat space</th><td>Accelerated expansion makes curvature less important. Planck plus BAO gives Ω<sub>K</sub> = 0.0007 ± 0.0019 when curvature is allowed in the fit.</td><td>On the reconstructed cosmology branch, carry a direction around small calibrated loops in different planes. If the twist per area goes to zero as the loops shrink in the theorem’s domain, the space there is flat. Neither a native triangular chart nor the 19-event fit measures that twist.</td></tr>
+  <tr><th scope="row">Scarce heavy relics</th><td>If monopoles formed before inflation and were not produced again, stretching dilutes them. Searches give upper limits, not a measured zero.</td><td>Primary repairs remove neighbouring load extremes. That does not determine which physically detectable, topologically stable relics can form, survive and reach a detector. There is no OPH monopole abundance prediction yet.</td></tr>
+  <tr><th scope="row">The strength and tilt of the seeds</th><td>Simple inflation gives nearly equal seed strength per logarithmic scale, with a small tilt. Planck’s standard fit gives a strength of about 2.10 × 10<sup>−9</sup> at its reference scale.</td><td>Given a quadratic cost for calibrated geometric fluctuations, the finite theorem gives the covariance from the inverse cost matrix. A separate scaling rule gives the 0.9660 tilt. The actual cost, release energy and radial ruler must come from the native records. The slope does not set the strength.</td></tr>
+  <tr><th scope="row">Peaks and shared timing</th><td>Common initial phases let the hot gas ring together. Simple models start the various forms of matter and radiation in step, with their disturbances in fixed ratios. The measured peaks and the negative temperature–polarization band test that timing.</td><td>A single physically shared release source could give the same type of start. Shared journals alone do not show this. Compare two source species against the same local clock, then predict one held-out temperature–polarization band. Matching each signal separately does not determine their link.</td></tr>
+  <tr><th scope="row">Nearly Gaussian seeds</th><td>Planck’s local-shape test gives <i>f</i><sub>NL</sub> = −0.9 ± 5.1, consistent with zero. Different inflation models can give different shapes.</td><td>The quadratic maximum-entropy branch gives Gaussian geometric seeds exactly before subsequent evolution. It needs that physical quadratic cost and ensemble. Similar load histograms cannot establish the three-point sky signal.</td></tr>
+  <tr><th scope="row">Primordial gravity waves</th><td>BICEP/Keck with Planck and WMAP gives <i>r</i><sub>0.05</sub> &lt; 0.036 at 95% confidence. There is no detection. The predicted strength depends on the model.</td><td>In the linear scalar-only branch, zero incoming tensor displacement, zero tensor velocity and zero tensor forcing imply no linear primordial tensor signal. Those are testable premises, not a measured OPH value of <i>r</i>.</td></tr>
+  <tr><th scope="row">A hot beginning after inflation</th><td>Reheating in inflation models supplies a hot bath. Light elements and the microwave spectrum test the subsequent hot history. Reheating and nuclear yields are not fixed by inflation alone.</td><td>Load settlement and electric oscillations are measured. Two independent probes agreeing on a temperature would test for a hot bath. The radiation spectrum and nuclear abundances need their own checks. <a href="#early-abundances">Compare actual abundances</a>.</td></tr>
+  </tbody></table></div>
+  <p class="sources"><a href="https://arxiv.org/abs/1807.06209">Planck parameters</a> · <a href="https://doi.org/10.1051/0004-6361/201936386">Measured sky spectra</a> · <a href="https://doi.org/10.1016/j.jheap.2025.100500">Monopole search</a> · <a href="https://arxiv.org/abs/1905.05697">Non-Gaussianity</a> · <a href="https://arxiv.org/abs/2110.00483">Tensor limit</a> · <a href="data/universe-history/block-fluctuations.png">Native block fluctuations by size</a></p>
+  </div>
+  </details>
+  <p class="measure"><strong>Next useful test.</strong> Give two angular channels on one late receiver the same local calibration. Compare a source pair with a shared upstream input against a matched pair without one. After that two-channel test, use the same frozen clock, angle and energy conversions to predict the sign and size of one held-out temperature–polarization band. There is already a <a href="#cmb-comparison">comparison with the measured sky</a> using borrowed standard light physics. This test is about predicting it without borrowing that step.</p>
 </section>
 
 <section class="history-section" id="thermal-history">

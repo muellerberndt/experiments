@@ -80,7 +80,8 @@
 .detail-body h3 {
   margin: 1.18rem 0 .35rem;
 }
-.detail-body .measure {
+.detail-body .measure,
+#early-universe > .measure {
   border-inline-start: 2px solid var(--accent);
   padding: .65rem .95rem;
   background: var(--surface);
