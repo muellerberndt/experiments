@@ -102,7 +102,7 @@ for (const figure of document.querySelectorAll('[data-agreement]')) {
       );
     });
     figure.querySelector('[data-match]').textContent = counts[0] + counts[3] + ' of 16';
-    figure.querySelector('[data-entropy]').textContent = button.dataset.entropy;
+    figure.querySelector('dd[data-entropy]').textContent = button.dataset.entropy;
   }
   buttons.forEach(button => button.addEventListener('click', () => update(button)));
   figure.querySelector('.visual-controls').hidden = false;
