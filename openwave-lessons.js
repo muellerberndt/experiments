@@ -47,3 +47,21 @@ for (const figure of document.querySelectorAll('.ow-steps')) {
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
   show(0);
 }
+
+function revealLinkedEvidence() {
+  if (!location.hash) return;
+  let id;
+  try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+  const target = document.getElementById(id);
+  if (!target) return;
+  let revealed = false;
+  for (let item = target; item; item = item.parentElement) {
+    if (item instanceof HTMLDetailsElement && !item.open) {
+      item.open = true;
+      revealed = true;
+    }
+  }
+  if (revealed) target.scrollIntoView();
+}
+window.addEventListener('hashchange', revealLinkedEvidence);
+revealLinkedEvidence();

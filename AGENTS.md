@@ -63,8 +63,16 @@ one-cell tests for each declared construction. Choose the construction that can
 carry the wider OPH premise chain through its own observer records. Interval
 Echo remains the OpenWave pin pending review of the joined evidence.
 
-The public entry point is `index.html`, the Reciprocal Seam overview. The
-Simulation data page (`lss202-data.html`) owns the archived run table, public
+The public entry point is `index.html`, the Reciprocal Seam overview. Keep the
+main tabs to Overview, Universe History, Gravity and Dark Matter, and OpenWave.
+Use the same masthead, typography and page width for
+Simulation Data. Mark Collider links as external and open them in a new tab.
+Keep a plain-language visual on the main path and place technical measurements
+and controls under clearly labelled details where needed. Run
+`python3 tools/build-openwave-lessons.py` after editing the shared OpenWave
+lesson data or navigation.
+
+The Simulation Data page (`lss202-data.html`) owns the archived run table, public
 download links, the interactive query console (`#query`) and the API
 examples. Preserve its run anchors and keep newly published records in the
 corresponding table rows. `reciprocal-seam.html`, `lss202-files.html` and

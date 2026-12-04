@@ -12,18 +12,22 @@
 <link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
 <script defer src="data/reciprocal-seam-v3/moved-sections.js"></script>
 <script defer src="data/reciprocal-seam-v3/overview-sphere.js"></script>
+<link rel="stylesheet" href="atlas-visuals.css">
+<link rel="stylesheet" href="openwave-lessons.css">
+<script defer src="openwave-lessons.js"></script>
 </head>
 <body class="atlas-page overview-page">
 <main>
-<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav aria-label="Atlas pages"><a href="index.html" aria-current="page">Experiments</a><a href="lss202-data.html">Simulation data</a><a href="https://ldc.floatingpragma.ai/">Large Defect Collider</a></nav></header>
-<h1>Observer Patch Holography experiments</h1>
-<p class="rs3-subtitle">Reciprocal Seam Law</p>
-<nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html" aria-current="page">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html" aria-current="page">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+<header class="atlas-intro"><h1>Observer Patch Holography experiments</h1>
+<p class="rs3-subtitle">Reciprocal Seam Law</p></header>
+
 <section class="overview-hero" id="architecture" aria-labelledby="architecture-title">
 <div class="hero-copy">
 <h2 id="architecture-title">Observation comes first</h2>
 <p><strong>In OPH, the physical facts are what observers measure, compare and record by shared agreement.</strong> Spacetime is an effective description of those facts. It compresses many readings into physical laws that predict what another measurement will show.</p>
-<p>The sphere is a diagram of the simulator’s wiring. Each triangle houses an observer with a memory and three neighbors across shared edges, called <strong>seams</strong>. The program settles their shared records. Each observer reads its completed history in sequence. From that perspective, the world appears to change as its own clock advances.</p>
+<p>The sphere is a diagram of the simulator’s wiring. Each triangle houses an observer with a memory and three neighbors across shared edges, called <strong>seams</strong>. The program settles their shared records. Each observer gathers its own history one reading at a time. From that perspective, the world appears to change as its own clock advances.</p>
 <a class="chapter-link" href="#repair-law">Follow one recorded repair</a>
 </div>
 <figure class="globe-figure">
@@ -36,17 +40,19 @@
 
 <section class="overview-section" id="observation-first" aria-labelledby="game-title">
 <h2 id="game-title">Picture a flash crossing a room</h2>
-<div class="run-comparison perspective-comparison">
-<div><h3>A frame-by-frame game</h3><p>A typical game engine gives the lamp, wall and camera positions in a room. It advances the scene each frame and renders the camera’s view. The engine can draw where the flash is halfway to the wall, even when nobody is watching.</p></div>
-<div><h3>An OPH observer</h3><p>The simulator supplies answers to measurements its observers can make. Imagine one observer recording “pulse sent” at clock reading 2 and “echo received” at 8. Those two readings are its evidence. The computer’s memory tracks the repair. The observer’s “now” is a point in its own readout. The wall’s distance and the path between these two events belong to its reconstructed picture of the room.</p></div>
-</div>
-<p class="section-copy repair-intro">Suppose the wall and observer are at rest, reflection is prompt and light travels freely in a locally flat room. The round trip took six clock units. Half of that is three, so the observer assigns the wall a distance of <strong>three light-time units</strong>. That description predicts when a second echo should arrive. These clock readings illustrate the method. <a href="reciprocal-seam-openwave.html#row-28">Archived echo tests</a>.</p>
+<p class="plain-lead">Start with one observer, one lamp and a wall. The observer writes down a launch and a return on its own clock.</p>
+<figure class="ow-steps">
+<figcaption>Send a flash and read the echo</figcaption>
+<div data-step="Send"><span class="visual-symbol" aria-hidden="true">2</span><ol class="ow-flow"><li>Observer sends a flash</li><li>Its clock reads 2</li></ol><p>The launch is a record on this observer’s clock.</p></div>
+<div data-step="Return"><span class="visual-symbol" aria-hidden="true">8</span><ol class="ow-flow"><li>Wall reflects the flash</li><li>Observer catches it</li><li>Its clock reads 8</li></ol><p>Subtract the recorded times. The whole trip took six clock units.</p></div>
+<div data-step="Infer distance"><span class="visual-symbol is-result" aria-hidden="true">3</span><ol class="ow-flow"><li>Six units out and back</li><li>Three units one way</li></ol><p>If the wall is still, reflection is prompt and light travels freely, the observer puts it three light-time units away. These numbers illustrate the method.</p></div>
+</figure>
 <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/paper/observers_are_all_you_need.tex#L351">OPH’s definition of an observer history</a></p>
 </section>
 
 <section id="cell-geometry" class="overview-section split-section" aria-labelledby="cell-title">
 <div class="section-copy">
-<h2 id="cell-title">Why an icosahedral cell?</h2>
+<h2 id="cell-title">What is inside one observer?</h2>
 <p>Zoom in on one triangle. Inside its observer are twelve places where readings can be compared, called <strong>ports</strong>. They sit at the corners of an icosahedron, a shape with twenty triangular faces. OPH calls this local instrument an <strong>echosahedron</strong>.</p>
 <p>Each port has five neighbors inside the instrument and one directly opposite. The symmetry gives every port the same role. When all internal comparisons run at equal rates, three independent directional patterns persist longest. That gives the observer a way to distinguish three spatial directions. Three designated ports also serve as gateways to the cells next door.</p>
 <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/3318f625489d51c5a17bfb2be1b1d381b24f28f2/paper/screen_microphysics_and_observer_synchronization.tex#L44">Cell geometry and directional modes</a></p>
@@ -62,9 +68,9 @@
 </div><figure class="diagram-box"><img loading="lazy" src="data/reciprocal-seam-v3/screen-refinement.svg" width="880" height="342" alt="One of twenty faces at Level 0 becomes four of the eighty faces at Level 1. The corresponding local region is highlighted in amber."><div class="pair-labels"><span>Level 0 · 20 cells</span><span>Level 1 · 80 cells</span></div><figcaption>The amber patch occupies the same part of the screen after subdivision. It now contains four observers.</figcaption></figure></div>
 <div class="run-comparison" aria-label="What was simulated at each scale">
 <div><h3>Level 13 · Complete sphere</h3><p class="run-number">1,342,177,280 <small>cells</small></p><p>The run covers the whole sphere. Observer 0 eventually received every original reading that could reach it along enrolled seams, then sealed its journal.</p></div>
-<div><h3>Level 202 · Simulated slice</h3><p class="run-number">8.2632 × 10<sup>122</sup> <small>cells on the full sphere</small></p><p>The full sphere would contain exactly 20 × 4<sup>202</sup> observers. The run covers a small patch with <strong>13,504,501 reporting observers</strong>. The central observer recorded 13,113,716 origins through its 3,000th journal version. Up to that point, a report from outside the patch could not have reached it.</p></div>
+<div><h3>Level 202 · Simulated slice</h3><p class="run-number">8.2632 × 10<sup>122</sup> <small>cells on the full sphere</small></p><p>The full sphere would contain exactly 20 × 4<sup>202</sup> observers. The largest published cut covers <strong>93,721,681 reporting observers</strong>. The central observer recorded 91,149,110 origins through its 7,904th journal version. The run checks the boundary of that recorded history.</p></div>
 </div>
-<div class="section-copy repair-intro"><h3>Why choose 202?</h3><p>OPH gives each cell a calibrated area. If the entire screen corresponds to one cosmic horizon, its area predicts how fast empty space would expand. Level 202 is the only integer level that falls within the range inferred from one comparison of astronomical distances and stellar ages, under the model’s assumptions.</p></div>
+<div class="section-copy repair-intro"><h3>Why choose 202?</h3><p>The proposed physical calibration assigns each cell an area. If the entire screen corresponds to one cosmic horizon, its area predicts how fast empty space would expand. Level 202 is the only integer level that falls within the range inferred from one comparison of astronomical distances and stellar ages, under the model’s assumptions.</p></div>
 <details class="explain"><summary>Compare Levels 201, 202 and 203</summary>
 <p>At this calibration, each step up in level halves the predicted vacuum expansion rate.</p>
 <p>A comparison using astronomical distances and the ages of stars gives a range of 34.51–94.55 km/s/Mpc in the assumed flat matter-plus-vacuum cosmology. Levels 201, 202 and 203 predict 110.53, 55.27 and 27.63, respectively. Only Level 202 falls inside that interval. A separate, more precise astronomical fit shows tension with its predicted rate. Identifying the full screen as the physical horizon of a simulated observer is an open experimental question.</p>
@@ -76,8 +82,13 @@
 <h2 id="units-title">What is light, and where do metres come from?</h2>
 <div class="section-copy repair-intro"><p>In the reconstructed relativistic description, light is electromagnetic radiation. A photon is one quantum of that radiation. Observers identify a light signal through its emission, its effect on a detector and its travel time. The particle search is still testing whether a screen excitation gives those freely propagating light signals. <a href="reciprocal-seam-openwave.html#row-29">Radiation criterion</a>.</p>
 <p>In the model’s natural units, the vacuum speed of light is written <strong><i>c</i> = 1</strong>. Choose a unit of time, then use the distance light travels in that time as one unit of length. You could use seconds and light-seconds, or years and light-years. The two choices describe the same physics.</p>
+<ol class="visual-steps">
+<li><strong>Receive a pulse</strong><p>Record the time of flight on a named observer’s clock.</p></li>
+<li><strong>Use a light-time unit</strong><p>One light-second is the distance light travels in one second.</p></li>
+<li><strong>Calibrate seconds</strong><p>A local duration standard connects the reading to laboratory units.</p></li>
+</ol>
 <p><strong>SI</strong> is the International System of Units used in laboratories. It defines the second using a specified transition of a caesium atom and fixes the vacuum speed of light at exactly 299,792,458 metres per second. If each clock unit in the room example were one SI second, the inferred distance would be three light-seconds, or 899,377,374 metres. A journal version gives an order of arrival. Converting a simulated clock reading into seconds requires its own calibration. <a href="https://www.bipm.org/en/measurement-units/si-defining-constants">SI definitions</a>.</p></div>
-<p class="section-copy repair-intro"><strong>The Atlas uses the Planck length as its ruler.</strong> The constants table assigns 1.6309682414 Planck areas to each screen cell and uses 1.616255 × 10<sup>−35</sup> metres per Planck length. If the whole Level 202 screen represents one round horizon, this gives a radius of 1.67379 × 10<sup>26</sup> metres. That number is a calibrated prediction. The simulated central observer has yet to measure its horizon radius. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex">Screen area calibration</a>.</p>
+<p class="section-copy repair-intro"><strong>A conditional physical scale.</strong> The constants table assigns 1.6309682414 Planck areas to each screen cell and uses 1.616255 × 10<sup>−35</sup> metres per Planck length. If the whole Level 202 screen represents one round horizon, this gives a radius of 1.67379 × 10<sup>26</sup> metres. That number is a calibrated prediction. The simulated central observer has yet to measure its horizon radius. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex">Screen area calibration</a>.</p>
 </section>
 
 <section id="repair-law" class="overview-section" aria-labelledby="repair-title">
@@ -108,8 +119,14 @@
 </ol><figcaption>Cell 0 stayed vacant throughout. A fact about material two seams away became part of its history. It eventually recorded all 80 origins and sealed at version 12.</figcaption></figure>
 <p class="sources"><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level1/observers/0/journal/2">Read the arrivals at cell 0</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/161baf823dbdb809627b254cf5c2020964460dc2/model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams">Electric repair specification</a></p>
 </section>
-<section class="overview-section readouts" aria-labelledby="readouts-title"><h2 id="readouts-title">Explore the recorded universe</h2><p>Follow a central observer’s history, see which particle properties have been measured, or inspect how the detectors work.</p>
-<nav aria-label="Explore measurements"><a href="reciprocal-seam-history.html#observer-history">Observer histories</a><a href="reciprocal-seam-particles.html">Particle catalogue</a><a href="reciprocal-seam-experiments.html">Experimental setups</a><a href="lss202-data.html#reciprocal-seam-v3">Download the simulation data</a></nav>
+<section class="visual-section" aria-labelledby="readouts-title">
+<h2 id="readouts-title">Explore the experiments</h2>
+<div class="visual-deck">
+<article class="visual-card"><span class="visual-symbol" aria-hidden="true">19</span><h3><a href="reciprocal-seam-history.html">Universe History</a></h3><p>Start with 19 real records. Watch the same order fit two spacetime charts.</p></article>
+<article class="visual-card"><span class="visual-symbol" aria-hidden="true">↻</span><h3><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a></h3><p>Change a model orbit, compare joint readings and see what could establish the extra pull.</p></article>
+<article class="visual-card"><span class="visual-symbol" aria-hidden="true">31</span><h3><a href="reciprocal-seam-openwave.html">OpenWave</a></h3><p>Step through each benchmark and check what observers have measured.</p></article>
+</div>
+<footer class="atlas-footer"><a href="lss202-data.html">Simulation data and downloads</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider (external)</a></footer>
 </section>
 <nav class="rs3-moved-sections" aria-label="Moved sections">
 <a id="thermal-history" href="reciprocal-seam-history.html#observer-history">Open the universe history at this section</a>

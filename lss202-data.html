@@ -69,6 +69,8 @@
   .data-page .table-wrap table { min-width:30rem; }
 }
 </style>
+<link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
+<link rel="stylesheet" href="atlas-visuals.css">
 </head><body class="atlas-page data-page"><main>
 <header class="atlas-masthead">
   <div class="atlas-brand">
@@ -78,15 +80,22 @@
       </svg>
       Observer Patch Holography experiments
     </a>
-  </div>
-  <nav aria-label="Atlas pages"><a href="index.html">Experiments</a><a href="lss202-data.html" aria-current="page">Simulation data</a><a href="https://ldc.floatingpragma.ai/">Large Defect Collider</a></nav>
+  </div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html" aria-current="page">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+
+<header class="atlas-intro">
+<h1>Simulation Data</h1>
+<p class="plain-lead">Open the records behind the Reciprocal Seam experiments. Start with one observer’s journal or download a whole run.</p>
+<p class="test-links"><a href="#query">Look up a reading</a><a href="#reciprocal-seam-v3">Browse the runs</a><a href="#v3-query">API and Python examples</a></p>
 </header>
-<div class="atlas-page-heading"><h1>Reciprocal Seam simulation data</h1></div>
 <section id="reciprocal-seam-v3" aria-labelledby="reciprocal-seam-v3-title">
-<h2 id="reciprocal-seam-v3-title"><span id="reciprocal-seam-v3-file-title">Final-law observer records</span></h2>
-<p>All eleven runs on this page use <code>20261203-electric-seams-v1</code>.</p>
-<p>Each archived journal entry identifies the observer who first made a reading, its measured load and the gateway that supplied it. A journal version groups the entries a receiver learned at one comparison. Material rows give what an observer measured at a particular stage of repair. Fresh electric seam comparisons use archived preparations as source and geometry. <a href="reciprocal-seam-row-1.html#closed-cuts">Electric seam measurements and replay</a>.</p>
-<p class="commands"><a class="query-link" href="#query">Query a run</a><a href="#v3-query">API examples and Python client</a></p>
+<h2 id="reciprocal-seam-v3-title"><span id="reciprocal-seam-v3-file-title">Choose a run</span></h2>
+<ol class="visual-steps">
+<li><strong>Pick a slice or sphere</strong><p>The links open the same reader with the run already selected.</p></li>
+<li><strong>Choose what to read</strong><p>A journal shows what a receiver learned and who supplied it. A material row shows one observer’s preparation or detector readings.</p></li>
+<li><strong>Check the source</strong><p>The run manifest identifies the release and lists the checksums for its downloadable files.</p></li>
+</ol>
+<p>All eleven runs below use <code>20261203-electric-seams-v1</code>. A journal version labels one reader’s comparison.</p>
 <table class="run-table" role="table" aria-labelledby="reciprocal-seam-v3-title">
   <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Run</th><th scope="col" role="columnheader">Journal coverage</th><th scope="col" role="columnheader">Material rows via API</th><th scope="col" role="columnheader">AWS downloads</th></tr></thead>
   <tbody role="rowgroup">

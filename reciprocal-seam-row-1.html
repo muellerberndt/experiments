@@ -26,16 +26,16 @@
   </style>
 <link rel="stylesheet" href="openwave-lessons.css">
 <script defer src="openwave-lessons.js"></script>
+<link rel="stylesheet" href="atlas-visuals.css">
 </head>
 <body class="atlas-page overview-page release-page">
 <main>
   <header class="atlas-masthead">
-    <div class="atlas-brand"><a href="index.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a></div>
-    <nav aria-label="Atlas pages"><a href="index.html">Experiments</a><a href="lss202-data.html">Simulation data</a></nav>
-  </header>
+    <div class="atlas-brand"><a href="index.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html" aria-current="location">OpenWave</a></nav>
   <h1>Measuring electric charge across a boundary</h1>
   <p class="rs3-subtitle">Reciprocal Seam Law</p>
-  <nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html#row-1" aria-current="location">OpenWave</a></nav>
+
 <section class="ow-lesson" aria-labelledby="effect-first"><h2 id="effect-first">How can observers tell that one charge arrived whole?</h2>
 <p>An electron carries one negative unit of electric charge. If different observers surround the same electron with different closed boundaries, they should agree about how much charge is inside. An average of half a unit could mean that a whole charge arrived on half the trials or that a half charge arrived every time.</p>
 <p>In Reciprocal Seam each end of a connection records the same electric transfer with opposite signs. When observers add the readings around an enclosed group, every internal transfer cancels. With a common starting charge reference, the sum over the boundary then gives the charge inside. Whether that charge split during release can be checked by comparing two disjoint boundaries on the same trial.</p>
@@ -45,7 +45,7 @@
 <div data-step="Test for two halves"><ol class="ow-flow"><li>Read both boundaries on a trial</li><li>Multiply the two readings</li><li>Average the products</li></ol><div class="ow-bars"><label>Whole charge at one stop <meter min="0" max="0.25" value="0" aria-label="Whole charge at one stop">0</meter> <b>0 e²</b></label><label>A sharp half at each stop <meter min="0" max="0.25" value="0.25" aria-label="A sharp half at each stop">0.25</meter> <b>¼ e²</b></label></div><p>Both preparations can average −½ e at either stop. Their joint readings distinguish them. The half-charge preparation is a detector control.</p></div>
 </figure>
 <p>This verifies one indivisible unit on the specified charge-preserving release. The dossier retains its prospective confirmation and OpenWave pin requirements. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/README.md">Measurement and controls</a>.</p></section>
-<p><a href="https://ldc.floatingpragma.ai/?experiment=row-1">Inspect the enclosed-charge readings in the Collider</a>.</p>
+<p><a href="https://ldc.floatingpragma.ai/?experiment=row-1" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Inspect the enclosed-charge readings in the Collider</a>.</p>
 
 
   <section class="overview-hero" aria-labelledby="crossing">
@@ -56,9 +56,10 @@
     <div class="figure-body"><div class="pair-row"><span>Before exchange</span><span>First 0 e</span><strong>Second −1 e</strong></div>
     <div class="pair-row"><span>After exchange</span><span>First −1 e</span><strong>Second 0 e</strong></div></div>
     <figcaption>The stored charge is in thirds. A reading of −3 thirds is one negative unit.</figcaption></figure></section>
-  <section class="overview-section" aria-labelledby="neighbour"><h2 id="neighbour">Who saw the crossing?</h2>
+  <details class="visual-detail"><summary>See the measurements and controls in detail</summary>
+<section class="overview-section" aria-labelledby="neighbour"><h2 id="neighbour">Who saw the crossing?</h2>
   <p>Open the footprint and compare the endpoint columns at storage rows 2 and 3. The same address pair appears in both rows. The enclosing experiment below uses a calibrated reference so a boundary observer can read the whole charge through several different cuts.</p>
-  <p><a href="https://ldc.floatingpragma.ai/catalogue.html?run=level202-r7904&amp;board=l202&amp;id=79044077649927">Open the recorded footprint in the Collider</a></p></section>
+  <p><a href="https://ldc.floatingpragma.ai/catalogue.html?run=level202-r7904&amp;board=l202&amp;id=79044077649927" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Open the recorded footprint in the Collider</a></p></section>
   <section class="overview-section" aria-labelledby="closed-cuts">
     <h2 id="closed-cuts">Read the same charge through two fences</h2>
     <p>In Reciprocal Seam, each electric seam carries a signed reading in thirds of a charge unit. A strict contact changes that reading by the electric charge transferred in each possible outcome. A completed quiet contact returns the same charge and leaves the seam reading unchanged. The two ends count the same reading with opposite signs. Adding the outward readings around a closed boundary cancels every seam inside it.</p>
@@ -77,6 +78,7 @@
   <p>In the calibrated release, a repair changes the enclosed charge and the outward flux sum by equal amounts. This preserves their initial agreement. The two disjoint boundaries then test whether a whole unit changed stops or both stops received a sharp half.</p>
   <p><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_01/CHARGE_SECTOR.md">Finite implication and calibrated preparation</a> · <a href="https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L101">Official row 1 test</a></p>
   </section>
+</details>
 </main>
 </body>
 </html>

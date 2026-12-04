@@ -9,20 +9,23 @@
   <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
   <link rel="stylesheet" href="data/universe-history/history.css?v=4">
   <script defer src="data/universe-history/journals.js?v=2"></script>
+<link rel="stylesheet" href="atlas-visuals.css">
+<script defer src="causal-view.js"></script>
 </head>
 <body class="atlas-page history-page">
 <main>
-<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav aria-label="Atlas pages"><a href="index.html" aria-current="page">Experiments</a><a href="lss202-data.html">Simulation data</a><a href="https://ldc.floatingpragma.ai/">Large Defect Collider</a></nav></header>
-<nav class="rs3-tabs" aria-label="Reciprocal Seam views"><a href="index.html">Overview</a><a href="reciprocal-seam-holography.html">Holography</a><a href="reciprocal-seam-particles.html">Particles</a><a href="reciprocal-seam-history.html" aria-current="page">Universe history</a><a href="reciprocal-seam-forces.html">Forces</a><a href="reciprocal-seam-experiments.html">Setups</a><a href="reciprocal-seam-defects.html">Defect census</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html" aria-current="page">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+
 
 <header class="history-intro">
   <h1>Universe history</h1>
   <p>We follow observer 0, at the centre of the slice. Its first home record is its own time zero. After 7,904 journal rounds, it knows what <strong>91,149,110 stations</strong> recorded. What can those records tell us about space, time and the first light?</p>
   <nav class="study-nav" aria-label="On this page">
+    <a href="#causal-geometry">Records to spacetime</a>
     <a href="#expansion">Expansion</a>
     <a href="#initial-size">Size</a>
     <a href="#observer-clock">The clock</a>
-    <a href="#causal-geometry">Shape</a>
     <a href="#surface-uniformity">Uniformity</a>
     <a href="#late-observer">First light</a>
     <a href="#thermal-history">Cooling and heat death</a>
@@ -32,6 +35,71 @@
     <a href="#observer-history">Explore the journal</a>
   </nav>
 </header>
+
+<section class="history-section" id="causal-geometry">
+  <h2>How do shared records become spacetime?</h2>
+  <p>In OPH, the emergent universe is the history these particular observers agree on. Each can describe it from their own perspective. Where they can compare records, their descriptions must agree. A smooth spacetime is one effective description they can test against that history.</p>
+<ol class="visual-steps">
+<li><strong>List the events</strong><p>Keep the observer’s address and the record number together. The first home record belongs to observer 0.</p></li>
+<li><strong>Mark who read whom</strong><p>Draw a line to each earlier record an observer used. A chain of lines puts two events in order.</p></li>
+<li><strong>Fit a spacetime chart</strong><p>Try three directions of space plus one of time. Check that every pair keeps the same order or separation.</p></li>
+</ol>
+<figure class="causal-widget" data-causal-view>
+<div class="visual-controls" data-view-ui hidden>
+<label>Read through record <output data-version-label>4</output><input data-version type="range" min="0" max="4" value="4"></label>
+<label>Highlight an event <select aria-label="Select an event to see its sources"></select></label>
+</div>
+<div class="visual-controls" data-view-ui hidden>
+<button type="button" data-placement="planar" aria-pressed="false">Use a flat spatial plane</button>
+<button type="button" data-placement="raised" aria-pressed="true">Give one observer depth</button>
+<output data-count>19 of 19 events shown</output>
+</div>
+<div class="causal-pair" data-view-ui hidden>
+<div><h3>Who read whose record</h3><canvas data-plot="order" width="420" height="283" role="img" aria-label="The selected causal order, grouped by observer and record number. The event picker lists the direct sources."></canvas></div>
+<div><h3>Same events in a spacetime chart</h3><canvas data-plot="chart" width="420" height="283" role="img" aria-label="A projection of the same events into the selected chart. The chart time is assigned."></canvas></div>
+</div>
+<p data-view-message role="status">The saved chart fits 81 ordered and 90 unordered event pairs exactly.</p>
+<figcaption><span class="causal-key"><span><b class="observer-zero">Amber</b> observer 0</span><span><b>Cyan</b> the other observers</span><span><b>Bright lines</b> the selected event’s sources</span></span> Both charts pass all 171 comparisons. A causal set is the event list together with this order. Their positions and time coordinates are supplied to test the fit. The original record numbers tell us succession.</figcaption>
+</figure>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/observer_tests/causality/CAUSAL_READING.md">How both Level 202 slices reproduce the order</a> · <a href="data/universe-history/causal-chart.json">The 19 events, their links and chart coordinates</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/flagship/from_observer_consensus_to_standard_physics.tex#L1517">Why causal order and calibrated counts can recover smooth 3+1D</a></p>
+  <div class="comparison">
+    <div>
+      <h3>What the records allow</h3>
+      <p>Over four rounds, 19 events connect the observer’s first and last readings. A flat view and a view with depth both fit every pair. This gives us a concrete way a third direction <em>could</em> appear. The records alone do not tell us which view the observer sees.</p>
+    </div>
+    <div>
+      <h3>What would distinguish the views?</h3>
+      <p>Use two familiar sources to mark a plane. Look for the third source. In one fit it is level with that plane. In the other it is <strong>28° above</strong>. A calibrated angle would be enough to test this without knowing the length of a second.</p>
+    </div>
+  </div>
+  <div class="visual-card">
+    <h3>At record six, one distinction becomes visible</h3>
+    <dl class="visual-metrics"><div><dt>Events in either reading</dt><dd>43</dd></div><div><dt>Pairs ordered by new reports</dt><dd>381</dd></div><div><dt>Extra pairs when every consultation counts</dt><dd>3</dd></div></dl>
+    <p>One receiver checked a neighbour’s report but already had the information by the time it reached that slot. Counting that consultation adds a link. A fresh tag timed on the same seam could tell whether the receiver can detect a change from that link.</p>
+    <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/observer_tests/causality/causal-reading.json">Replay the named comparison at both slice sizes</a></p>
+  </div>
+  <details class="history-detail" id="depth-test">
+  <summary>See the two views and the test</summary>
+  <div class="detail-body">
+  <figure class="science-plot"><img loading="lazy" src="data/universe-history/geometry-placements.svg" width="710" height="228" alt="The same three sources can be drawn with the target in the reference plane, or elevated by 28.1 degrees. Those two drawings give exactly the same record order."><figcaption>Two candidate placements. The journal records who passed along a reading. It has not measured these angles. <a href="data/universe-history/geometry-placements.svg">Full size</a></figcaption></figure>
+  <p>With all three pair angles in hand, we can test more than these two drawings. If their calibrated uncertainty bands lie within 2° of the raised-view predictions, <strong>no flat arrangement can fit those angles</strong> in a common local Euclidean frame.</p>
+  <p>We checked a fifth source. Its reports favour the raised view if we hold its assumed position fixed. Move that assumed position a little and the flat view fits again. Rounded arrivals and the current echo service do not give the missing angle. The useful next experiment is a directional detector tested on two reference sources first, then on the third source without refitting.</p>
+  <p class="sources"><a href="data/universe-history/readout-geometry.json">Exact placements and angle tolerance</a> · <a href="data/universe-history/causal-four-step-audit.json">Independent 19-event audit</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/57c18a7c0883645039afec08b8c854b7ba29caff/model/candidate_laws/reciprocal_seam/observer_tests/causality/ORDER.md#a-fifth-landmark-distinguishes-the-two-fixed-ranges">Fifth source and echo controls</a></p>
+  </div>
+  </details>
+<details class="history-detail">
+<summary>What the larger set of records says</summary>
+<div class="detail-body">
+<p>The centre’s readout starts after primary settlement and learns the initial sharp readings from one preparation. Later versions rank when those readings first reach the centre. To construct a causal set, we take each local snapshot as an event and follow its previous local snapshot and the earlier peer snapshots that gave it new information. The reconstruction matches every one of the 3,207 central first receipts through version 48 on both nested cuts. The centre’s full version-48 past has 48,836 observer snapshots. Its interval from its own first snapshot to that tip contains <strong>11,691 interior events</strong>.</p>
+<div class="two-col"><article>
+<p>Doubling that interval’s span from 24 to 48 gives a count exponent of <strong>2.956</strong> and an ordering fraction of <strong>0.2389</strong> at the longer span. Counting every eligible consultation gives a second order. Its 128-version interval gives <strong>0.2202</strong> and a late exponent of <strong>3.037</strong>. The corresponding flat, uniformly sampled references are exponent 3 and fraction 8/35 for 2+1D, and exponent 4 and fraction 1/10 for 3+1D. These journal counts sit closer to the 2+1D reference. Giving every round the same duration in seconds leaves both tests unchanged. To compare the underlying space, we still need clocks, distances and a check that the events sample physical volume.</p>
+<p>Every 16-version interval on the central chain from version 0 through version 48 has 453 interior events and 28,775 comparable pairs, even as the cumulative catalogue grows. On each of Levels 1–4, three neighbours are one hop from observer 0 and two from one another. Those four observers’ archived records exclude treating each hop as a fixed straight-line length. In the four-round test, changing which neighbour gets credit for a tied report changes the list of events, even though the centre learns the same facts. Together these tests establish the geometry of who can learn what from whom, and identify what must be measured to reconstruct physical position and time.</p>
+</article><figure class="science-plot"><img loading="lazy" src="data/universe-history/causal-fractions.png" width="1116" height="604" alt="At longer spans both journal ordering fractions lie near the flat 2 plus 1 dimensional reference and remain well above the flat 3 plus 1 dimensional reference."><figcaption>Comparable pairs divided by all pairs of interior events. The comparison lines use uniform sampling of a flat causal diamond. Journal versions provide the horizontal axis.</figcaption></figure></div>
+<p class="sources"><a href="data/universe-history/causal.json">Measured handoffs, interval counts and controls</a> · <a href="data/universe-history/causal-order.json.gz">Download the finite order</a> · <a href="data/universe-history/sphere-intervals.json">Complete-sphere controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/Geometry/OrderingFractionFourDimensional.lean">Finite comparison formulas</a></p>
+</div>
+</details>
+
+</section>
 
 <section class="history-section" id="expansion">
   <h2>Does space expand?</h2>
@@ -150,41 +218,7 @@
 </details>
 </section>
 
-<section class="history-section" id="causal-geometry">
-  <h2>Can the observer see a third direction?</h2>
-  <p>In OPH, the emergent universe is the history these particular observers agree on. Each can describe it from their own perspective. Where they can compare records, their descriptions must agree. A smooth spacetime is one effective description they can test against that history.</p>
-  <div class="comparison">
-    <div>
-      <h3>What the records allow</h3>
-      <p>Over four rounds, 19 events connect the observer’s first and last readings. A flat view and a view with depth both fit every pair. This gives us a concrete way a third direction <em>could</em> appear. The records alone do not tell us which view the observer sees.</p>
-    </div>
-    <div>
-      <h3>What would distinguish the views?</h3>
-      <p>Use two familiar sources to mark a plane. Look for the third source. In one fit it is level with that plane. In the other it is <strong>28° above</strong>. A calibrated angle would be enough to test this without knowing the length of a second.</p>
-    </div>
-  </div>
-  <details class="history-detail" id="depth-test">
-  <summary>See the two views and the test</summary>
-  <div class="detail-body">
-  <figure class="science-plot"><img loading="lazy" src="data/universe-history/geometry-placements.svg" width="710" height="228" alt="The same three sources can be drawn with the target in the reference plane, or elevated by 28.1 degrees. Those two drawings give exactly the same record order."><figcaption>Two candidate placements. The journal records who passed along a reading. It has not measured these angles. <a href="data/universe-history/geometry-placements.svg">Full size</a></figcaption></figure>
-  <p>With all three pair angles in hand, we can test more than these two drawings. If their calibrated uncertainty bands lie within 2° of the raised-view predictions, <strong>no flat arrangement can fit those angles</strong> in a common local Euclidean frame.</p>
-  <p>We checked a fifth source. Its reports favour the raised view if we hold its assumed position fixed. Move that assumed position a little and the flat view fits again. Rounded arrivals and the current echo service do not give the missing angle. The useful next experiment is a directional detector tested on two reference sources first, then on the third source without refitting.</p>
-  <p class="sources"><a href="data/universe-history/readout-geometry.json">Exact placements and angle tolerance</a> · <a href="data/universe-history/causal-four-step-audit.json">Independent 19-event audit</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/57c18a7c0883645039afec08b8c854b7ba29caff/model/candidate_laws/reciprocal_seam/observer_tests/causality/ORDER.md#a-fifth-landmark-distinguishes-the-two-fixed-ranges">Fifth source and echo controls</a></p>
-  </div>
-  </details>
-<details class="history-detail">
-<summary>What the larger set of records says</summary>
-<div class="detail-body">
-<p>The centre’s readout starts after primary settlement and learns the initial sharp readings from one preparation. Later versions rank when those readings first reach the centre. To construct a causal set, we take each local snapshot as an event and follow its previous local snapshot and the earlier peer snapshots that gave it new information. The reconstruction matches every one of the 3,207 central first receipts through version 48 on both nested cuts. The centre’s full version-48 past has 48,836 observer snapshots. Its interval from its own first snapshot to that tip contains <strong>11,691 interior events</strong>.</p>
-<div class="two-col"><article>
-<p>Doubling that interval’s span from 24 to 48 gives a count exponent of <strong>2.956</strong> and an ordering fraction of <strong>0.2389</strong> at the longer span. Counting every eligible consultation gives a second order. Its 128-version interval gives <strong>0.2202</strong> and a late exponent of <strong>3.037</strong>. The corresponding flat, uniformly sampled references are exponent 3 and fraction 8/35 for 2+1D, and exponent 4 and fraction 1/10 for 3+1D. These journal counts sit closer to the 2+1D reference. Giving every round the same duration in seconds leaves both tests unchanged. To compare the underlying space, we still need clocks, distances and a check that the events sample physical volume.</p>
-<p>Every 16-version interval on the central chain from version 0 through version 48 has 453 interior events and 28,775 comparable pairs, even as the cumulative catalogue grows. On each of Levels 1–4, three neighbours are one hop from observer 0 and two from one another. Those four observers’ archived records exclude treating each hop as a fixed straight-line length. In the four-round test, changing which neighbour gets credit for a tied report changes the list of events, even though the centre learns the same facts. Together these tests establish the geometry of who can learn what from whom, and identify what must be measured to reconstruct physical position and time.</p>
-</article><figure class="science-plot"><img loading="lazy" src="data/universe-history/causal-fractions.png" width="1116" height="604" alt="At longer spans both journal ordering fractions lie near the flat 2 plus 1 dimensional reference and remain well above the flat 3 plus 1 dimensional reference."><figcaption>Comparable pairs divided by all pairs of interior events. The comparison lines use uniform sampling of a flat causal diamond. Journal versions provide the horizontal axis.</figcaption></figure></div>
-<p class="sources"><a href="data/universe-history/causal.json">Measured handoffs, interval counts and controls</a> · <a href="data/universe-history/causal-order.json.gz">Download the finite order</a> · <a href="data/universe-history/sphere-intervals.json">Complete-sphere controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/Geometry/OrderingFractionFourDimensional.lean">Finite comparison formulas</a></p>
-</div>
-</details>
 
-</section>
 
 <section class="history-section" id="surface-uniformity">
   <h2>Does each patch look alike?</h2>
@@ -467,6 +501,7 @@
 </details>
 
 </section>
+<footer class="atlas-footer"><a href="lss202-data.html">Simulation data and downloads</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider (external)</a></footer>
 </main>
 </body>
 </html>
