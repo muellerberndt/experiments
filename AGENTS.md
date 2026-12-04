@@ -2,6 +2,10 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+## Observer clocks
+
+**OPH has no global clock, universal time zero or observer-independent spacetime state.** On the Level 202 history page, observer 0 is the central receiver, and its first home record is zero on its own history. This is its view of the initialized network. Never call a scheduler step, repair rank or journal round a reading of a global clock. Label conversions to seconds as conditional unless the named observer's clock supplies them. Keep OPH's reconstructed relationships between observers distinct from the cosmic time of the idealized comoving clocks in ΛCDM.
+
 ## Current Reciprocal Seam downloads
 
 The active simulation release is `20261203-electric-seams-v1`. Verify both the download manifest and the API response identify that release. Use the indexed API for individual readings and My Passport for whole arrays or journals. [Local archive and Collider instructions](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/RUNS.md#local-data-and-collider)
