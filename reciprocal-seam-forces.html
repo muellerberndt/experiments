@@ -2,8 +2,33 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Electric flux at a shared seam · Observer Patch Holography experiments</title>
 <link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
+<link rel="stylesheet" href="atlas-visuals.css">
+<style>
+.visual-card table, #lepton-triple table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.visual-card :is(th, td), #lepton-triple :is(th, td) { text-align: left; padding: .48rem .4rem; border-bottom: 1px solid var(--line); }
+.visual-card caption, #lepton-triple caption { text-align: left; color: var(--ink); font-weight: 600; padding-bottom: .55rem; }
+</style>
 </head><body class="atlas-page overview-page"><main>
-<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div></header>
-<h1>Electric flux at a shared seam</h1><nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
-<section class="overview-section" id="forces"><div class="section-copy"><p>Choose either end of an enrolled seam. If a repair moves charge into that observer, the same term increases its outward electric reading by that amount. The other observer reports the opposite sign. Adding the outward flux around a charge-balanced region recovers its enclosed charge.</p><p>On the registered Level 202 face chart the field circulates around complete oriented faces. The circulation changes the individual seam readings and preserves their outward sum. The field clock advances in steps of one third. On this fresh primary preparation the first receiver changed at tick 2 and the second at tick 3. Each recorded tick gives the exact flux on both orientations of the two seams.</p>
-<p class="sources"><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/1">Read both ends at face tick 1</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/3000">Read both ends at face tick 3,000</a></p></div></section></main></body></html>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+<header class="atlas-intro">
+<h1>Electric flux at a shared seam</h1>
+<p class="plain-lead">Two people keeping accounts of the same transfer write opposite signs. At a seam, the two observers do this with electric charge. Even when the total stays fixed, an individual seam meter can change.</p>
+</header>
+<section class="visual-section" id="forces">
+<h2>When did each meter first move?</h2>
+<figure class="visual-card">
+<table><caption>Two receiver seams in the Level 202 face experiment</caption><thead><tr><th scope="col">Field tick</th><th scope="col">First seam</th><th scope="col">Second seam</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td>Zero</td><td>Zero</td></tr>
+<tr><th scope="row">2</th><td>First change</td><td>Zero</td></tr>
+<tr><th scope="row">3</th><td>Still changed</td><td>First change</td></tr></tbody></table>
+<figcaption>On this radius-3,000 preparation the first changes reached the two receiver seams one model step apart. Each far-end reader reported the opposite sign.</figcaption>
+</figure>
+<p class="visual-copy">The experiment starts with measured electric differences, then lets the field circulate around closed faces. Circulation can change a seam reading while leaving the outward total around a region intact. A force on a test charge would require a further comparison of how that charge moves.</p>
+<details class="visual-detail"><summary>Read the signed values and the field clock</summary>
+<p>The field advances by ⅓ per model step. At tick 2 the two outward readings are −3/81 and 0 in units of <i>e</i>/3. At tick 3 they are −96/729 and +3/729. The archive stores their numerators in hexadecimal and supplies the reverse orientation for each. A conversion to elapsed seconds would require calibration against a named observer’s clock.</p>
+</details>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/paper/executable_observer_construction.tex#L429">Paper · Electric seams and face evolution</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/1">Data · Tick 1</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/2">Data · Tick 2</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/3">Data · Tick 3</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/3000">Data · Tick 3,000</a></p>
+</section>
+</main></body></html>

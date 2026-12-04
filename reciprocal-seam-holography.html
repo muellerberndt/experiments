@@ -2,8 +2,34 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>What can a boundary observer measure? · Observer Patch Holography experiments</title>
 <link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
+<link rel="stylesheet" href="atlas-visuals.css">
+<style>
+.visual-card table, #lepton-triple table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.visual-card :is(th, td), #lepton-triple :is(th, td) { text-align: left; padding: .48rem .4rem; border-bottom: 1px solid var(--line); }
+.visual-card caption, #lepton-triple caption { text-align: left; color: var(--ink); font-weight: 600; padding-bottom: .55rem; }
+@media (max-width: 28rem) {
+  .visual-card :is(th, td) { font-size: .88rem; padding: .42rem .18rem; }
+}
+</style>
 </head><body class="atlas-page overview-page"><main>
-<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div></header>
-<h1>What can a boundary observer measure?</h1><nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
-<section class="overview-section" id="holography"><div class="section-copy"><p>A closed boundary can answer a question about its interior using signed readings made at its perimeter. An interior seam contributes twice with opposite signs. Only the outward readings at the boundary survive the sum.</p><p>When the initial preparation balances charge and flux, this sum gives the enclosed charge. A prepared seam reference also lets the observer measure the change between two readings. The same local cancellation holds when the registered faces circulate the field.</p>
-<p class="sources"><a href="reciprocal-seam-row-1.html#closed-cuts">See how two boundaries compare charges</a> · <a href="reciprocal-seam-row-12.html">Follow a prepared two-colour endpoint</a></p></div></section></main></body></html>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+<header class="atlas-intro">
+<h1>What can a boundary observer measure?</h1>
+<p class="plain-lead">To count people entering or leaving a building, staff can watch its outside doors. Someone moving between two rooms leaves one and enters the other. Those two entries cancel in the building’s tally. Electric charge at a closed boundary works by the same signed addition.</p>
+</header>
+<section class="visual-section" id="holography">
+<h2>Move one charge across the boundary</h2>
+<figure class="visual-card">
+<table><caption>Signed charge totals in the Level 202 replay</caption><thead><tr><th scope="col">Position of charge</th><th scope="col">Inner fence<br>(6 seams)</th><th scope="col">Wider fence<br>(7 seams)</th><th scope="col">Fence at outside stop<br>(6 seams)</th></tr></thead>
+<tbody>
+<tr><th scope="row">Before formation</th><td>0</td><td>0</td><td>0</td></tr>
+<tr><th scope="row">Inside both original fences</th><td>−1</td><td>−1</td><td>0</td></tr>
+<tr><th scope="row">At the outside stop</th><td>0</td><td>0</td><td>−1</td></tr></tbody></table>
+<figcaption>Each fence is a closed ring of shared seams. The entries are charges in units of <i>e</i>. All three fences stay clear of both stops.</figcaption>
+</figure>
+<p class="visual-copy">At each seam the two owners first check that their meters give opposite signs. When the observers combine their records for a region, the readings at shared interior seams cancel. With charge and flux balanced at the start, the remaining outward readings add up to the charge inside. With a known starting reference, a second reading measures the change. Sending a circulation around a closed face changes individual meters while preserving the boundary total.</p>
+<p class="visual-copy">This replay used one archived source and its wiring, then simulated a new preparation, six booked swaps and the meter comparisons. The fences agree on where this prepared unit went. The totals alone leave its path between the stops unresolved.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/paper/executable_observer_construction.tex#L1634">Paper · Gauss’s law and closed boundaries</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/model/candidate_laws/reciprocal_seam/openwave/row_01/closed_cut/results.json">Data · Sources, controls and signed comparisons</a> · <a href="reciprocal-seam-row-1.html#closed-cuts">Read the full charge experiment</a> · <a href="reciprocal-seam-row-12.html">Read a prepared two-colour endpoint</a></p>
+</section>
+</main></body></html>

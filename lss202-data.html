@@ -85,16 +85,24 @@
 
 <header class="atlas-intro">
 <h1>Simulation Data</h1>
-<p class="plain-lead">Open the records behind the Reciprocal Seam experiments. Start with one observer’s journal or download a whole run.</p>
+<p class="plain-lead">Think of each observer as keeping a notebook. A journal entry tells you what that observer learned, who first read it and which neighbour passed it on. You can follow a single reading or download the whole run.</p>
 <p class="test-links"><a href="#query">Look up a reading</a><a href="#reciprocal-seam-v3">Browse the runs</a><a href="#v3-query">API and Python examples</a></p>
 </header>
+<section class="visual-section" aria-labelledby="worked-reading">
+<h2 id="worked-reading">Follow one reading through three notebooks</h2>
+<figure class="visual-card">
+<ol class="visual-steps">
+<li><strong><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level1/observers/7/journal/0">Observer 7 · version 0</a></strong><p>Observer 7 reads its own starting load as 1.</p></li>
+<li><strong><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level1/observers/4/journal/1">Observer 4 · version 1</a></strong><p>Observer 4 receives the value 1 from observer 7 and records where it came from.</p></li>
+<li><strong><a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level1/observers/0/journal/2">Observer 0 · version 2</a></strong><p>Observer 0 receives the value 1 from observer 4. The journal still names observer 7 as the origin.</p></li>
+</ol>
+<figcaption>Open any step to inspect its Level 1 record. The version numbers count comparisons in each observer’s own notebook. They give the order of this relay. Converting them to elapsed time requires a separate clock calibration.</figcaption>
+</figure>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/paper/executable_observer_construction.tex#L502">Paper · How the observer journal works</a> · <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level1/manifest.json">Data · Level 1 run manifest</a></p>
+</section>
 <section id="reciprocal-seam-v3" aria-labelledby="reciprocal-seam-v3-title">
 <h2 id="reciprocal-seam-v3-title"><span id="reciprocal-seam-v3-file-title">Choose a run</span></h2>
-<ol class="visual-steps">
-<li><strong>Pick a slice or sphere</strong><p>The links open the same reader with the run already selected.</p></li>
-<li><strong>Choose what to read</strong><p>A journal shows what a receiver learned and who supplied it. A material row shows one observer’s preparation or detector readings.</p></li>
-<li><strong>Check the source</strong><p>The run manifest identifies the release and lists the checksums for its downloadable files.</p></li>
-</ol>
+<p>Use the journal for a receiver’s incoming records. Use a material row for an owner’s preparation and detector readings. Each run manifest lists the downloadable files and their checksums.</p>
 <p>All eleven runs below use <code>20261203-electric-seams-v1</code>. A journal version labels one reader’s comparison.</p>
 <table class="run-table" role="table" aria-labelledby="reciprocal-seam-v3-title">
   <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Run</th><th scope="col" role="columnheader">Journal coverage</th><th scope="col" role="columnheader">Material rows via API</th><th scope="col" role="columnheader">AWS downloads</th></tr></thead>

@@ -2,9 +2,31 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Reading a prepared pair · Observer Patch Holography experiments</title>
 <link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css"><link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
+<link rel="stylesheet" href="atlas-visuals.css">
+<style>
+.visual-card table, #lepton-triple table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.visual-card :is(th, td), #lepton-triple :is(th, td) { text-align: left; padding: .48rem .4rem; border-bottom: 1px solid var(--line); }
+.visual-card caption, #lepton-triple caption { text-align: left; color: var(--ink); font-weight: 600; padding-bottom: .55rem; }
+</style>
 </head><body class="atlas-page overview-page"><main>
-<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div></header>
-<h1>Reading a prepared pair</h1><nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
-<section class="overview-section" id="particles"><div class="section-copy"><p>A strict double–vacancy repair leaves two single loads. Its oriented collar identifies the side that originally held the double. The electric transfer depends on the weak labels of that particular term. The pair and the compensating flux together carry the phase.</p><p>On a newly formed pair a connected comparison reads opposite outcomes along each of the three weak axes. If the instrument reads only the material, those probabilities are one half on X and Y and one on Z. To assign a particle identity an observer also needs the measurements named in its physical criterion.</p>
-<p>On the radius-3,000 Level 202 slice the archived material-only detector compared a formed stock with its original partner after a compensated idle booking. It recorded opposite signs in 56 of 98 X trials, 59 of 124 Y trials and all 119 Z trials. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/runs/level202-r3000/signed-detector-summary.json">Detector counts and material digest</a>.</p>
-<p class="sources"><a href="reciprocal-seam-row-4.html">Compare the two phase instruments</a> · <a href="reciprocal-seam-row-12.html">Read the fractional electric winding</a></p></div></section></main></body></html>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
+<header class="atlas-intro">
+<h1>Reading a prepared pair</h1>
+<p class="plain-lead">Hold two striped cards side by side. Counting stripes on each card misses whether the dark bands line up. To check their alignment you have to compare the pair. A newly formed pair in Reciprocal Seam has a similar relation, called a phase, shared with the electric seam.</p>
+</header>
+<section class="visual-section" id="particles">
+<h2>How often do the two ends give opposite signs?</h2>
+<figure class="visual-card">
+<table><caption>Chance of opposite signs at birth, from the finite pair calculation</caption><thead><tr><th scope="col">Detector setting</th><th scope="col">Material only</th><th scope="col">Material and seam</th></tr></thead>
+<tbody>
+<tr><th scope="row">X</th><td>½</td><td>1</td></tr>
+<tr><th scope="row">Y</th><td>½</td><td>1</td></tr>
+<tr><th scope="row">Z</th><td>1</td><td>1</td></tr></tbody></table>
+<figcaption>Each row uses the same setting at both ends. A value of 1 means every ideal comparison gives opposite signs. A value of ½ means opposite signs occur on half the preparations on average.</figcaption>
+</figure>
+<p class="visual-copy">One neighbour starts with a double load and the other with a vacancy. Their repair leaves one load at each end. The formation collar remembers which side held the double. The material-only detector reads the two loads. The connected detector also compares the electric flux of their forming seam, which lets it distinguish the relative phase on X and Y.</p>
+<p class="visual-copy">Observers also counted outcomes on actual archived simulated pairs after a compensated idle booking. The material-only detector recorded opposite signs in 56 of 98 X trials, 59 of 124 Y trials and all 119 Z trials. The connected column above comes from the ideal birth calculation. Identifying a particle species requires additional readings on the same excitation.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/paper/executable_observer_construction.tex#L1765">Paper · Two readers of a strict birth</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/model/candidate_laws/reciprocal_seam/runs/level202-r3000/signed-detector-summary.json">Data · Level 202 detector counts</a> · <a href="reciprocal-seam-row-4.html">Compare the two phase instruments</a> · <a href="reciprocal-seam-row-12.html">Read the fractional electric winding</a></p>
+</section>
+</main></body></html>
