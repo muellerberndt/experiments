@@ -245,3 +245,9 @@
     content: none;
   }
 }
+
+.history-page .causal-widget .visual-controls label {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.history-page .causal-widget select { max-width: 100%; }
