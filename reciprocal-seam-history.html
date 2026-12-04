@@ -7,7 +7,7 @@
   <meta name="description" content="What one Reciprocal Seam observer measured, compared with standard cosmology.">
   <link rel="stylesheet" href="atlas-theme.css">
   <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
-  <link rel="stylesheet" href="data/universe-history/history.css?v=3">
+  <link rel="stylesheet" href="data/universe-history/history.css?v=4">
   <script defer src="data/universe-history/journals.js?v=2"></script>
 </head>
 <body class="atlas-page history-page">
@@ -23,7 +23,8 @@
     <a href="#initial-size">Initial size</a>
     <a href="#causal-geometry">Geometry</a>
     <a href="#particles">Matter and light</a>
-    <a href="#thermal-history">Early changes</a>
+    <a href="#early-universe">Big Bang comparison</a>
+    <a href="#sphere-sizes">Compare sizes</a>
     <a href="#observer-history">Explore the journal</a>
   </nav>
 </header>
@@ -203,13 +204,15 @@
 <summary>The microwave sky and what OPH still needs to measure</summary>
 <div class="detail-body">
 <p>The dots are Planck’s measured microwave-temperature pattern. The line is the standard model fitted to the sky. The diamonds show a narrower OPH test. It supplies a value for how the initial fluctuations vary with scale, then borrows the standard starting amplitude and radiation model to predict selected peaks.</p>
-<figure class="science-plot"><img loading="lazy" src="data/universe-history/early_universe_cmb.png" width="1304" height="648" alt="Microwave temperature power measured by Planck, with the standard fit and OPH's conditional prediction for selected peaks."><figcaption>The OPH comparison uses its conditional fluctuation slope of 0.9660. The diamonds use the same standard radiation transfer as the comparison model. In the joint ACT, Planck and distance analysis, about 0.61% of the fitted tilt distribution lies at or below that value.</figcaption></figure>
+<figure class="science-plot"><img loading="lazy" src="data/universe-history/early_universe_cmb.png" width="1304" height="648" alt="Microwave temperature power measured by Planck, with the standard fit and OPH's conditional prediction for selected peaks."><figcaption>The OPH comparison uses its conditional fluctuation slope of 0.9660. The diamonds use the same standard radiation transfer as the comparison model. In the joint ACT, Planck and distance fit, about 0.61% of the tilt distribution lies at or below that value. This is tension with that fit under the supplied assumptions. It does not distinguish OPH from inflation by itself.</figcaption></figure>
 <ol class="comparison-steps" aria-label="From an initial reading to a sky comparison">
 <li><strong>Initial readings</strong>Map the OPH load and charge records to physical density fluctuations, including their strength and scale.</li>
 <li><strong>Travel of light</strong>Show how photons and ordinary matter interact, and when light can escape the cooling gas.</li>
 <li><strong>Sky readings</strong>Predict temperature and polarization across the sky, then compare the same angles and uncertainties as Planck and ACT.</li>
 </ol>
-<p>OPH’s present six-sector measurement is in units of material load. The missing comparison is the physical connection from those measured sources to the same radiation readings, by experiment or a finite theorem.</p>
+<p>A new finite theorem narrows the job. To predict one sky band, we only need source measurements that fix <em>that band</em>. We don’t have to recover the whole early universe. Even positive source models can match the two separate powers and disagree on how temperature and polarization are correlated.</p>
+<p>On the sealed Level 4 sphere, we joined the centre’s <strong>5,113</strong> initial load reports to separate local charge readings. The paired records recover the mixed reading exactly. All of it comes from 116 charge-moving repairs. Next, we need an energy reading on the same material and a calibrated light path with two independent polarization readings.</p>
+<p class="sources"><a href="data/universe-history/cmb-record-bridge.json">Exact Level 4 readings and counterexamples</a> · <a href="#replay">Finite proof and replay</a></p>
 <p class="sources"><a href="data/universe-history/early-universe.json">Inputs and measured spectrum</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/tilt_posterior#planck-acoustic-peak-comparison">OPH peak and slope calculation</a> · <a href="https://arxiv.org/abs/1907.12875">Planck microwave spectra</a></p>
 </div>
 </details>
@@ -226,18 +229,64 @@
 </details>
 </section>
 
+<section class="history-section" id="early-universe">
+  <h2>What happens first?</h2>
+  <div class="comparison">
+    <div>
+      <h3>OPH</h3>
+      <p>Nearby stations trade load. Farther reports arrive later. The measured trades smooth out differences between neighbours. On the largest patches we compared, the overall spread in average load barely changes.</p>
+    </div>
+    <div>
+      <h3>Big Bang + inflation</h3>
+      <p>Inflation stretches small fluctuations to large scales. Afterward, a hot plasma expands, cools, makes light nuclei and eventually lets light travel freely. The microwave sky and early element abundances test different parts of that story.</p>
+    </div>
+  </div>
+<details class="history-detail" id="early-models">
+<summary>Compare the predictions and the readings, stage by stage</summary>
+<div class="detail-body">
+<div class="table-scroll"><table class="stage-comparison"><caption>The stages answer similar questions. They have no shared time scale yet.</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">Big Bang + inflation</th><th scope="col">Reciprocal Seam records and predictions</th></tr></thead>
+<tbody>
+<tr><th scope="row">How do far places line up?</th><td>Inflation lets fluctuations with a shared origin reach large scales. Simple models predict almost the same curvature power at each logarithmic scale.</td><td>Stations eventually share old reports. Trades across a patch can only pass through its boundary. Neither reading establishes an inflationary expansion or a physical horizon.</td></tr>
+<tr><th scope="row">How does fluctuation strength change with scale?</th><td>Planck infers a tilt of 0.9649 ± 0.0042. A joint ACT, Planck, lensing and distance fit gives about 0.974 ± 0.003.</td><td>One OPH derivation gives 0.9660 if a particular physical scaling relation holds. That relation has not been measured on these spheres. The chart below measures native load rather than curvature.</td></tr>
+<tr><th scope="row">What does the hot mix become?</th><td>The plasma cools. Nuclear reactions later make a little deuterium and leave roughly a quarter of ordinary matter as helium-4 by mass.</td><td>Empty and double stations become less common. The readers count signed charges and newly formed pairs. Measuring heat or identifying nuclei would test a different premise.</td></tr>
+<tr><th scope="row">What would light record?</th><td>Sound waves in the plasma produce peaks in light gathered by telescopes. Photons last scatter around redshift 1,090.</td><td>A conditional calculation uses standard radiation physics to compare a few temperature peaks. An exact native prediction of temperature or polarization still requires calibrated energy and radiation measurements.</td></tr>
+</tbody></table></div>
+<figure class="science-plot"><img loading="lazy" src="data/universe-history/block-fluctuations.png" width="1404" height="573" alt="Initial load averages vary less in larger native triangles. Settling reduces variation at individual stations, but makes little difference to the average load on the largest triangles."><figcaption>Same stations before and after repair. At one station the fluctuation falls by about 16% on the larger runs. Across groups of 16,384 stations it changes by less than 1.3%. These are load units, with no assignment to a physical wavelength. <a href="data/universe-history/block-fluctuations.png">Full size</a></figcaption></figure>
+<p class="sources"><a href="data/universe-history/block-fluctuations.json">Load measurements by patch size</a> · <a href="https://arxiv.org/abs/1807.06211">Planck on inflation</a> · <a href="https://arxiv.org/abs/2503.14452">ACT DR6</a> · <a href="https://arxiv.org/abs/1807.06209">The standard background</a> · <a href="#early-abundances">Measured light elements</a></p>
+</div>
+</details>
+</section>
+
 <section class="history-section" id="thermal-history">
   <h2>What settles down?</h2>
   <div class="comparison">
     <div>
       <h3>OPH</h3>
-      <p>When a double meets an empty station in an allowed repair, both become singles. Across three local checks, the share of empty or double stations fell from about <strong>28% to 22%</strong>. Two electric readings kept changing after these repairs stopped.</p>
+      <p>When a double meets an empty station in an allowed repair, both become singles. Across three local checks, the share of empty or double stations on the same three-contact cohort fell from about <strong>28% to 19%</strong> by settlement. Two electric readings kept changing after these repairs stopped.</p>
     </div>
     <div>
       <h3>The early universe</h3>
       <p>In standard cosmology the early universe cools as it expands. Astronomers test that history with light and element abundances. The OPH load changes can be counted exactly. A temperature or radiation reading would tell us whether they track the same kind of cooling.</p>
     </div>
   </div>
+<details class="history-detail" id="sphere-sizes">
+<summary>Compare sphere sizes, matter and the apparent circumference</summary>
+<div class="detail-body">
+<p>On the larger complete spheres, the centre learns half of what it will ever hear at about halfway to the seal. Level 202 is still receiving reports at the edge of the saved slice. Local matter settles in much the same way in both, even though the centres see different boundaries.</p>
+<figure class="science-plot"><img loading="lazy" src="data/universe-history/sphere_scale.png" width="1456" height="1050" alt="Across sphere sizes, the share of known origins follows similar normalized curves in the large sealed spheres. Closed and open preparations differ in their counts of crossing seams."><figcaption>At the Level 4 seal, the number of known origins has grown, but there are zero enrolled links left to unreached stations. The same chart still has 21 wired crossings. If we give each known station one area unit and draw the area as a flat disk, its inferred circumference grows from about 217 to 253 units between version 64 and the seal. That number depends on the chosen ruler and shape. <a href="data/universe-history/sphere_scale.png">Full size</a></figcaption></figure>
+<div class="table-scroll"><table><caption>At 96 steps on the native chart. Load changes compare the same three-contact observers within each row.</caption><thead><tr><th scope="col">Run</th><th scope="col">Known origins</th><th scope="col">Enrolled links out</th><th scope="col">Empty or double, before → settled</th></tr></thead>
+<tbody>
+<tr><th scope="row">Level 8</th><td>10,872</td><td>318</td><td>28.04% → 18.72%</td></tr>
+<tr><th scope="row">Level 10</th><td>10,960</td><td>303</td><td>29.06% → 19.33%</td></tr>
+<tr><th scope="row">Level 13</th><td>10,926</td><td>295</td><td>28.43% → 18.99%</td></tr>
+<tr><th scope="row">Level 202 slice</th><td>13,129</td><td>374</td><td>28.49% → 18.82%</td></tr>
+</tbody></table></div>
+<p>With that same disk convention, at 96 steps Levels 8, 10 and 13 all give roughly 370 length units around the edge. Level 202 gives 406. This compares the reach of different receivers under one chosen convention.</p>
+<figure class="science-plot"><img loading="lazy" src="data/universe-history/sphere_material.png" width="1488" height="704" alt="Load readings on the same stations show fewer empty and double stations after each contact. The frequency of load symbols also becomes less varied."><figcaption>The horizontal marks are counts of that station’s own contacts. The drop in the variety of load readings measures relaxation. A thermometer would need its own calibration. <a href="data/universe-history/sphere_material.png">Full size</a></figcaption></figure>
+<p>More than 94% of the surviving empty and double stations in the Level 13 and Level 202 panels never had an enrolled partner with the opposite starting load. Some still have one two links away. That tells us why the local rule stops, without requiring a change of phase.</p>
+<p class="sources"><a href="data/universe-history/sphere_scale.json">Receipt curves, boundary and flux counts</a> · <a href="data/universe-history/sphere_material.json">Matter, charge and contact data</a></p>
+</div></details>
 <details class="history-detail">
 <summary>Settled spheres, eleven run totals and the phase-change test</summary>
 <div class="detail-body">
@@ -304,7 +353,7 @@
 <div class="detail-body">
 <p>All eleven runs carry release <code>20261203-electric-seams-v1</code>. The mounted and published manifests match byte for byte. Each run names the same native and electric kernels, whose SHA-256 digests match the source files in the downloadable scientific bundle. The three Level 202 cuts repeat one preparation at different apertures. The complete spheres and Level 15 patch share a different seed. Counts are exact for their specified receiver, preparation and window. Variation across these cuts cannot estimate uncertainty across independent seeds or uncertainty in a physical calibration.</p>
 <p>Independent breadth-first replays match all 91,149,110 first receipts on the largest slice and all 9,710,871 on the radius-2,582 slice. On each of the smaller slice’s 2,583 cuts the change in enclosed charge equals the independently summed signed flux across the enrolled boundary. At the final cut both readers give +45 units of e/3. The initial-load scan checks only composition across arrival order. The material relaxation and electric sign changes have separate paired records.</p>
-<p class="sources"><a href="data/universe-history/replay.zip">Download history analysis and replay</a> · <a href="data/universe-history/cosmology-comparisons.zip">Download cosmology comparisons and two-sphere tests</a> · <a href="data/universe-history/provenance.json">Manifest and kernel hashes for each run</a> · <a href="data/universe-history/independent-audit.json">Independent charge-cut and journal totals</a> · <a href="lss202-data.html#reciprocal-seam-v3">Original arrays, journals and source</a></p>
+<p class="sources"><a href="data/universe-history/replay.zip">Download history analysis and replay</a> · <a href="data/universe-history/cosmology-comparisons.zip">Download cosmology comparisons and two-sphere tests</a> · <a href="data/universe-history/early-history-replay.zip">Download the first-light theorem and size study</a> · <a href="data/universe-history/provenance.json">Manifest and kernel hashes for each run</a> · <a href="data/universe-history/independent-audit.json">Independent charge-cut and journal totals</a> · <a href="lss202-data.html#reciprocal-seam-v3">Original arrays, journals and source</a></p>
 </div>
 </details>
 

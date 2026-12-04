@@ -201,6 +201,10 @@
   }
 }
 
+.history-page .stage-comparison :is(th, td) {
+  text-align: left;
+  vertical-align: top;
+}
 .history-page .comparison-steps {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
