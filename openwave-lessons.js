@@ -18,7 +18,7 @@ for (const figure of document.querySelectorAll('.ow-steps')) {
   const previous = button('Previous');
   const play = button('Play');
   const next = button('Next');
-  figure.querySelector('figcaption').after(controls);
+  frames[0].before(controls);
   figure.classList.add('is-stepped');
 
   let index = 0;

@@ -39,3 +39,10 @@
   .ow-flow { flex-direction:column; align-items:flex-start; padding-bottom:.2rem; gap:1.25rem; }
   .ow-flow li:not(:last-child)::after { content:"↓"; top:auto; left:.65rem; right:auto; bottom:-1.35rem; transform:none; }
 }
+.ow-bars .ow-bar { display:grid; grid-template-columns:minmax(8rem,1fr) minmax(3rem,1.35fr) minmax(3rem,auto); align-items:center; gap:.65rem; font:.87rem/1.5 var(--mono); }
+.ow-chart-note { color:var(--muted); font-size:.94rem; }
+.ow-sources { margin:1.25rem 0; }
+.ow-sources a { overflow-wrap:anywhere; }
+@media(max-width:36rem) {
+  .ow-bars .ow-bar { grid-template-columns:minmax(0,1.3fr) minmax(2rem,1fr) auto; font-size:.77rem; }
+}
