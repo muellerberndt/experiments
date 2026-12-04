@@ -7,7 +7,7 @@
   <meta name="description" content="What one Reciprocal Seam observer measured, compared with standard cosmology.">
   <link rel="stylesheet" href="atlas-theme.css">
   <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
-  <link rel="stylesheet" href="data/universe-history/history.css?v=2">
+  <link rel="stylesheet" href="data/universe-history/history.css?v=3">
   <script defer src="data/universe-history/journals.js?v=2"></script>
 </head>
 <body class="atlas-page history-page">
@@ -38,7 +38,7 @@
     <div>
       <h3>Today’s rate in the models and the sky</h3>
       <p>If the whole OPH screen is a calibrated cosmic horizon, the theorem fixes a vacuum rate of <strong>55.27</strong> km/s/Mpc. Add matter using Planck’s estimate and OPH gives <strong>66.79</strong> today. Planck’s flat ΛCDM fit gives <strong>67.4 ± 0.5</strong>. DESI with an early-element calibration gives <strong>68.51 ± 0.58</strong>. A local distance study gives <strong>73.50 ± 0.81</strong>.</p>
-      <p class="sources"><a href="https://arxiv.org/abs/1807.06209">Planck</a> · <a href="https://arxiv.org/html/2503.14738">DESI</a> · <a href="https://arxiv.org/abs/2510.23823">Local Distance Network</a></p>
+      <p class="sources"><a href="https://arxiv.org/abs/1807.06209">Planck</a> · <a href="https://arxiv.org/html/2503.14738">DESI</a> · <a href="https://arxiv.org/abs/2510.23823">Local Distance Network</a> · <a href="#lcdm-data">See the distance comparison</a></p>
     </div>
   </div>
 <details class="history-detail">
@@ -68,6 +68,40 @@
 </div>
 </details>
 
+
+<details class="history-detail" id="lcdm-data">
+<summary>How the models compare with DESI distances</summary>
+<div class="detail-body">
+<p>The telescope measures distances along and across the sky relative to the same early-universe sound scale. Give both models the same ruler and matter share, and the fixed OPH curve fits these distances worse than the Planck curve. Free the length of the ruler and the two curves fit equally well. The comparison uses the improved 2026 distance pair at redshift 2.33 in place of the older pair from the same survey.</p>
+<figure class="science-plot"><img loading="lazy" src="data/universe-history/level202-bao.png" width="1100" height="899" alt="DESI distance measurements and error bars compared with a zero line for Planck and a slightly higher line for conditional OPH. The greatest departures are in the lower-redshift radial points."><figcaption>Difference from Planck as a percent. The errors shown are for each point. The calculation also uses the measured correlations between the points.</figcaption></figure>
+<div class="table-scroll"><table><caption>Distance comparison with the improved DESI pair. Smaller χ² means closer agreement.</caption><thead><tr><th scope="col">Comparison</th><th scope="col">χ² across 13 readings</th></tr></thead><tbody>
+<tr><th scope="row">OPH horizon prediction with the supplied ruler</th><td>65.73</td></tr>
+<tr><th scope="row">Planck flat ΛCDM with the same ruler</th><td>29.42</td></tr>
+<tr><th scope="row">Either curve with its ruler scale fitted to DESI</th><td>15.65</td></tr>
+<tr><th scope="row">Flat ΛCDM with its matter share and ruler scale fitted</th><td>12.69</td></tr>
+<tr><th scope="row">Flat matter-only universe with its ruler scale fitted</th><td>1,698.29</td></tr>
+</tbody></table></div>
+<p class="sources"><a href="data/universe-history/level202-bao.json">Numbers and covariance</a> · <a href="https://arxiv.org/html/2503.14738v3">DESI galaxy distances</a> · <a href="https://arxiv.org/html/2607.27410#S5.SS3">DESI improved forest distances</a></p>
+</div>
+</details>
+
+<details class="history-detail" id="structure-growth">
+<summary>Acceleration and how matter clumps</summary>
+<div class="detail-body">
+<p>In the shared flat matter-and-vacuum model the expansion speeds up below redshift <strong>0.632</strong>. Matter clumping is a different measurement. The standard growth equation with Planck’s starting amplitude gives <strong>0.445</strong> for the growth statistic at redshift 0.07. DESI’s nearby galaxy and velocity data give <strong>0.450 ± 0.055</strong>. An independent OPH test needs its own measurements of density and motion, or a proof that connects its records to those readings.</p>
+<figure class="science-plot"><img loading="lazy" src="data/universe-history/level202-growth.png" width="1100" height="775" alt="The model changes from deceleration to acceleration near redshift 0.63. The predicted growth statistic at redshift 0.07 lies within the DESI error bars."><figcaption>Both curves use standard gravity for matter. The clumping curve also uses Planck’s normalization. The dot is DESI’s measurement.</figcaption></figure>
+<p class="sources"><a href="https://arxiv.org/abs/2512.03230">DESI galaxy and velocity growth</a> · <a href="data/universe-history/level202-bao.json">Background and growth calculations</a></p>
+</div>
+</details>
+
+<details class="history-detail" id="ow28">
+<summary>OpenWave 28 and the two-sphere tests</summary>
+<div class="detail-body">
+<p>A calibrated OPH horizon would fix Λ and the outward acceleration of freely falling observers. The Level 13 and Level 202 journals pass the rule for how reports spread. They fail a proposed physical ruler. Counting equal area per known station gives the wrong growth of a horizon cross-section on either sphere.</p>
+<p>In a separate replay, each observer repeatedly times echoes from one fixed tagged neighbour. If the added clock measures proper time and the reflector follows the expansion, the prompt-flight theorem allows at most about <strong>1.17% and 1.20%</strong> growth over those appointments, at 99% coverage. The bounds include zero. OpenWave asks for Λ from the model itself. A measured expansion on its own would still need to be linked to the model’s mechanism. On Level 13, independently measure two round cross-sections of the same causal region and time them with calibrated clocks. Those areas can identify a horizon on the tested branch. A third area then tests the prediction.</p>
+<p class="sources"><a href="data/universe-history/waist-series.json">Journal area test</a> · <a href="data/universe-history/comoving-echo.json">Two-sphere echo records</a> · <a href="https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L132">OpenWave criterion</a></p>
+</div>
+</details>
 </section>
 
 <section class="history-section" id="initial-size">
@@ -129,7 +163,7 @@
     <div>
       <h3>The sky</h3>
       <p>The microwave sky averages about <strong>2.725 K</strong>. Planck and ACT map its tiny temperature and polarization patterns. OPH’s map counts initial material readings in six directions. To compare them, we need a light reading or a proof that connects those counts to one.</p>
-      <p class="sources"><a href="https://arxiv.org/abs/0911.1955">Microwave temperature</a> · <a href="https://arxiv.org/abs/2503.14452">ACT spectra</a></p>
+      <p class="sources"><a href="https://arxiv.org/abs/0911.1955">Microwave temperature</a> · <a href="https://arxiv.org/abs/2503.14452">ACT spectra</a> · <a href="#cmb-comparison">See the microwave chart</a> · <a href="#early-abundances">See early abundances</a></p>
     </div>
   </div>
 <details class="history-detail">
@@ -164,6 +198,32 @@
 </div>
 </details>
 
+
+<details class="history-detail" id="cmb-comparison">
+<summary>The microwave sky and what OPH still needs to measure</summary>
+<div class="detail-body">
+<p>The dots are Planck’s measured microwave-temperature pattern. The line is the standard model fitted to the sky. The diamonds show a narrower OPH test. It supplies a value for how the initial fluctuations vary with scale, then borrows the standard starting amplitude and radiation model to predict selected peaks.</p>
+<figure class="science-plot"><img loading="lazy" src="data/universe-history/early_universe_cmb.png" width="1304" height="648" alt="Microwave temperature power measured by Planck, with the standard fit and OPH's conditional prediction for selected peaks."><figcaption>The OPH comparison uses its conditional fluctuation slope of 0.9660. The diamonds use the same standard radiation transfer as the comparison model. In the joint ACT, Planck and distance analysis, about 0.61% of the fitted tilt distribution lies at or below that value.</figcaption></figure>
+<ol class="comparison-steps" aria-label="From an initial reading to a sky comparison">
+<li><strong>Initial readings</strong>Map the OPH load and charge records to physical density fluctuations, including their strength and scale.</li>
+<li><strong>Travel of light</strong>Show how photons and ordinary matter interact, and when light can escape the cooling gas.</li>
+<li><strong>Sky readings</strong>Predict temperature and polarization across the sky, then compare the same angles and uncertainties as Planck and ACT.</li>
+</ol>
+<p>OPH’s present six-sector measurement is in units of material load. The missing comparison is the physical connection from those measured sources to the same radiation readings, by experiment or a finite theorem.</p>
+<p class="sources"><a href="data/universe-history/early-universe.json">Inputs and measured spectrum</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/tilt_posterior#planck-acoustic-peak-comparison">OPH peak and slope calculation</a> · <a href="https://arxiv.org/abs/1907.12875">Planck microwave spectra</a></p>
+</div>
+</details>
+
+<details class="history-detail" id="early-abundances">
+<summary>How much radiation, dark matter and ordinary matter was there?</summary>
+<div class="detail-body">
+<p>In the standard model, radiation dominates first. By the time the microwave light escapes, the model puts roughly <strong>24%</strong> of the energy in radiation, <strong>12%</strong> in ordinary matter and <strong>64%</strong> in other matter, mostly cold dark matter. Planck’s fit has about <strong>5.36 times</strong> as much cold dark matter as ordinary matter by density.</p>
+<figure class="science-plot"><img loading="lazy" src="data/universe-history/early_universe_components.png" width="1304" height="648" alt="Radiation dominates earlier, matter dominates around the release of the microwave sky, and dark energy dominates today."><figcaption>Standard cosmology inferred from Planck. These are shares of total energy at each epoch.</figcaption></figure>
+<p>The standard nuclear calculation leaves about three quarters hydrogen and one quarter helium by mass in ordinary matter. Observers infer about <strong>24.58%</strong> helium-4 by mass and <strong>2.527</strong> deuterium nuclei per 100,000 hydrogen nuclei. The OPH archive counts charge and occupancy. A comparison to ordinary matter needs identified nuclei and isotope ratios. A comparison to cold dark matter needs mass per measured volume and a test of how that mass gravitates and clumps.</p>
+<figure class="science-plot"><img loading="lazy" src="data/universe-history/early_universe_abundances.png" width="1304" height="680" alt="Observed helium mass fraction and deuterium-to-hydrogen ratio, each alongside its standard early-universe value."></figure>
+<p class="sources"><a href="https://arxiv.org/abs/1807.06209">Planck abundances and composition</a> · <a href="https://arxiv.org/abs/1710.11129">Deuterium observations</a> · <a href="https://arxiv.org/abs/2601.22238">Helium observations</a> · <a href="data/universe-history/early-universe.json">Chart data</a></p>
+</div>
+</details>
 </section>
 
 <section class="history-section" id="thermal-history">
@@ -244,7 +304,7 @@
 <div class="detail-body">
 <p>All eleven runs carry release <code>20261203-electric-seams-v1</code>. The mounted and published manifests match byte for byte. Each run names the same native and electric kernels, whose SHA-256 digests match the source files in the downloadable scientific bundle. The three Level 202 cuts repeat one preparation at different apertures. The complete spheres and Level 15 patch share a different seed. Counts are exact for their specified receiver, preparation and window. Variation across these cuts cannot estimate uncertainty across independent seeds or uncertainty in a physical calibration.</p>
 <p>Independent breadth-first replays match all 91,149,110 first receipts on the largest slice and all 9,710,871 on the radius-2,582 slice. On each of the smaller slice’s 2,583 cuts the change in enclosed charge equals the independently summed signed flux across the enrolled boundary. At the final cut both readers give +45 units of e/3. The initial-load scan checks only composition across arrival order. The material relaxation and electric sign changes have separate paired records.</p>
-<p class="sources"><a href="data/universe-history/replay.zip">Download analysis code, methods and results</a> · <a href="data/universe-history/provenance.json">Manifest and kernel hashes for each run</a> · <a href="data/universe-history/independent-audit.json">Independent charge-cut and journal totals</a> · <a href="lss202-data.html#reciprocal-seam-v3">Original arrays, journals and source</a></p>
+<p class="sources"><a href="data/universe-history/replay.zip">Download history analysis and replay</a> · <a href="data/universe-history/cosmology-comparisons.zip">Download cosmology comparisons and two-sphere tests</a> · <a href="data/universe-history/provenance.json">Manifest and kernel hashes for each run</a> · <a href="data/universe-history/independent-audit.json">Independent charge-cut and journal totals</a> · <a href="lss202-data.html#reciprocal-seam-v3">Original arrays, journals and source</a></p>
 </div>
 </details>
 
