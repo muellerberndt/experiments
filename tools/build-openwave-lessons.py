@@ -49,8 +49,9 @@ def status_line(number, grade):
 
 
 def source_links(number, revision, sources):
-    paper, page, section, label, record = sources[str(number)]
-    paper_url = f"https://cdn.jsdelivr.net/gh/FloatingPragma/observer-patch-holography@{revision}/paper/{paper}.pdf#page={page}"
+    paper, page, section, label, record, *paper_pin = sources[str(number)]
+    paper_revision = paper_pin[0] if paper_pin else revision
+    paper_url = f"https://cdn.jsdelivr.net/gh/FloatingPragma/observer-patch-holography@{paper_revision}/paper/{paper}.pdf#page={page}"
     record_url = f"https://github.com/FloatingPragma/observer-patch-holography/blob/{revision}/model/candidate_laws/reciprocal_seam/{record}"
     return (f'<nav class="test-links ow-sources" aria-label="Paper and experiment records">'
             f'<a href="{escape(paper_url)}">Paper · {escape(section)} (PDF, p. {page})</a>'
