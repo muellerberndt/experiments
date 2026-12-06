@@ -9,7 +9,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/"
-M10 = "https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#oph-m10"
+M10 = "https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/MODELS.md#oph-m10"
 
 
 class Tests(HTMLParser):
@@ -38,13 +38,19 @@ class Tests(HTMLParser):
             self.test["test"] += data
 
 
-def status_line(number, grade):
+def audit_link(number, revision):
+    return (f"https://github.com/FloatingPragma/observer-patch-holography/blob/{revision}"
+            f"/model/candidate_laws/reciprocal_seam/openwave/solutions/row_{number:02d}.md")
+
+
+def status_line(number, grade, audit_revision):
     official = "Partial" if number == 4 else "Not yet tested"
     return (
         f'<p class="test-links" data-row-standing="{number}">'
         f'<a href="reciprocal-seam-openwave.html#row-{number}">OpenWave row {number}</a>'
         f'<span class="test-grade" data-grade="{grade}">{grade} on Reciprocal Seam</span>'
-        f'<a href="{M10}">Official M10 · {official} on Interval Echo</a></p>'
+        f'<a href="{M10}">Official M10 · {official} on Interval Echo</a>'
+        f'<a href="{audit_link(number, audit_revision)}">Audited evidence and open steps</a></p>'
     )
 
 
@@ -72,7 +78,7 @@ def overview(visual):
     return f'<div class="ow-bars">{bars}</div><p class="ow-chart-note">{escape(chart["note"])}</p>'
 
 
-def render(number, lesson, test, header, tabs, sources):
+def render(number, lesson, test, header, tabs, sources, audit_revision):
     title, introduction, source, steps, *extras = lesson
     evidence = RESEARCH + (source or "SCORECARD.md")
     stages = "\n".join(
@@ -116,7 +122,7 @@ def render(number, lesson, test, header, tabs, sources):
 {header}
 {tabs}
 <section class="visual-copy">
-{status_line(number, test["grade"])}
+{status_line(number, test["grade"], audit_revision)}
 <h1>{escape(title)}</h1>
 <p class="plain-lead">{escape(introduction)}</p>
 </section>
@@ -146,16 +152,22 @@ def main():
     tabs = re.search(r'<nav class="rs3-tabs".*?</nav>', index, re.S).group()
     tabs = tabs.replace('aria-current="page"', 'aria-current="location"')
     catalogue = json.loads((ROOT / "data/openwave/lessons.json").read_text())
+    audit_revision = catalogue["audit_revision"]
+    if not re.fullmatch(r"[0-9a-f]{40}", audit_revision):
+        raise SystemExit("The OpenWave audit must cite an immutable source revision")
+    for number, row in re.findall(r'<tr id="row-(\d+)"[^>]*>(.*?)</tr>', index, re.S):
+        if row.count(f'<a href="{audit_link(int(number), audit_revision)}">Full audit for this row</a>') != 1:
+            raise SystemExit(f"OpenWave index row {number} must link to its audited evidence")
     mismatches = []
     for number, test in tests.rows.items():
         path = ROOT / f"reciprocal-seam-row-{number}.html"
         sources = source_links(number, catalogue["revision"], catalogue["sources"])
         if str(number) in catalogue["lessons"]:
-            page = render(number, catalogue["lessons"][str(number)], test, header, tabs, sources)
+            page = render(number, catalogue["lessons"][str(number)], test, header, tabs, sources, audit_revision)
         else:
             page, count = re.subn(
                 rf'<p class="test-links" data-row-standing="{number}">.*?</p>',
-                status_line(number, test["grade"]), path.read_text(), flags=re.S,
+                status_line(number, test["grade"], audit_revision), path.read_text(), flags=re.S,
             )
             if count != 1:
                 raise SystemExit(f"Expected one row standing in {path.name}")
