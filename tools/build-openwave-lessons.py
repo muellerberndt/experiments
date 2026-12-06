@@ -159,6 +159,9 @@ def main():
     summary = ", ".join(f"{grades.count(grade)} {grade}" for grade in ("Demonstrated", "Partial", "Open"))
     pattern = r'(<strong id="grade-counts">)[^<]*(</strong>)'
     rebuilt, matches = re.subn(pattern, lambda m: m[1] + summary + m[2], index)
+    tallies = re.findall(r"\b\d+ demonstrated, \d+ partial(?:,| and) \d+ open\b", rebuilt, re.I)
+    if len(tallies) != 1:
+        raise SystemExit("Keep one grade tally on the OpenWave index")
     if matches != 1:
         raise SystemExit("The OpenWave index needs one grade summary")
     if rebuilt != index:
