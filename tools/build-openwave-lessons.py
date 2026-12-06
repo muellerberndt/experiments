@@ -155,9 +155,10 @@ def main():
     audit_revision = catalogue["audit_revision"]
     if not re.fullmatch(r"[0-9a-f]{40}", audit_revision):
         raise SystemExit("The OpenWave audit must cite an immutable source revision")
+    # A row of the index carries its summary and the Collider replay of the effect. Its explainer links the audit.
     for number, row in re.findall(r'<tr id="row-(\d+)"[^>]*>(.*?)</tr>', index, re.S):
-        if row.count(f'<a href="{audit_link(int(number), audit_revision)}">Full audit for this row</a>') != 1:
-            raise SystemExit(f"OpenWave index row {number} must link to its audited evidence")
+        if row.count(f'href="https://ldc.floatingpragma.ai/?experiment=row-{number}"') != 1:
+            raise SystemExit(f"OpenWave index row {number} must link to its Collider replay")
     mismatches = []
     for number, test in tests.rows.items():
         path = ROOT / f"reciprocal-seam-row-{number}.html"
