@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
+LOCAL_EVALUATION = ROOT.parent / "reverse-engineering-reality/model/candidate_laws/reciprocal_seam/EVALUATION.json"
 RESEARCH = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/"
 M10 = "https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/MODELS.md#oph-m10"
 
@@ -23,6 +24,8 @@ class Tests(HTMLParser):
         attrs = dict(attributes)
         if tag == "tr" and attrs.get("id", "").startswith("row-"):
             self.current = int(attrs["id"].removeprefix("row-"))
+            if self.current in self.rows:
+                raise ValueError(f"Duplicate OpenWave index row {self.current}")
             self.rows[self.current] = {"grade": attrs["data-grade"], "test": ""}
         if tag == "span" and "openwave-criterion" in attrs.get("class", "").split():
             self.test = self.rows[self.current]
@@ -44,13 +47,14 @@ def audit_link(number, revision):
 
 
 def status_line(number, grade, audit_revision):
+    evidence_label = "Evidence at the December audit" if number == 4 else "Audited evidence and open steps"
     official = "Partial" if number == 4 else "Not yet tested"
     return (
         f'<p class="test-links" data-row-standing="{number}">'
         f'<a href="reciprocal-seam-openwave.html#row-{number}">OpenWave row {number}</a>'
         f'<span class="test-grade" data-grade="{grade}">{grade} on Reciprocal Seam</span>'
         f'<a href="{M10}">Official M10 · {official} on Interval Echo</a>'
-        f'<a href="{audit_link(number, audit_revision)}">Audited evidence and open steps</a></p>'
+        f'<a href="{audit_link(number, audit_revision)}">{evidence_label}</a></p>'
     )
 
 
@@ -142,12 +146,24 @@ def render(number, lesson, test, header, tabs, sources, audit_revision):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--evaluation", type=Path,
+                        default=LOCAL_EVALUATION if LOCAL_EVALUATION.is_file() else None,
+                        help="Compare grades with this law evaluation. By default use the adjacent research checkout when available.")
     args = parser.parse_args()
     index = (ROOT / "reciprocal-seam-openwave.html").read_text()
     tests = Tests()
     tests.feed(index)
     if set(tests.rows) != set(range(1, 32)):
         raise SystemExit("The OpenWave index must contain all 31 tests")
+    if args.evaluation:
+        evaluation = json.loads(args.evaluation.read_text())
+        if evaluation["candidate"] != "reciprocal_seam":
+            raise SystemExit("The Atlas requires the Reciprocal Seam evaluation")
+        group = next(g for g in evaluation["requirements"] if g["id"] == "openwave")
+        expected = {int(c["id"][3:]): c["status"].capitalize() for c in group["criteria"]}
+        actual = {n: r["grade"] for n, r in tests.rows.items()}
+        if actual != expected:
+            raise SystemExit(f"OpenWave grade mismatch on rows {sorted(n for n in actual.keys() | expected.keys() if actual.get(n) != expected.get(n))}")
     header = re.search(r'<header class="atlas-masthead">.*?</header>', index, re.S).group()
     tabs = re.search(r'<nav class="rs3-tabs".*?</nav>', index, re.S).group()
     tabs = tabs.replace('aria-current="page"', 'aria-current="location"')
@@ -175,6 +191,8 @@ def main():
             page, count = re.subn(r'<nav class="test-links ow-sources".*?</nav>', sources, page, flags=re.S)
             if count != 1:
                 raise SystemExit(f"Expected one paper and record navigation in {path.name}")
+        if f'href="https://ldc.floatingpragma.ai/?experiment=row-{number}"' not in page:
+            raise SystemExit(f"{path.name} must link to its Collider replay")
         if args.check:
             if not path.is_file() or path.read_text() != page:
                 mismatches.append(path.name)
