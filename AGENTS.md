@@ -37,8 +37,9 @@ massive excitation and the excess gravity inferred from clocks, orbits and
 lensing. Each has its own evidence.
 
 Give each completed OpenWave row its own beginner’s explainer and make the
-row title in the OpenWave tab link to it. Each solved row also links its
-submission package at
+row title in the OpenWave tab link to it. Each row graded Partial or
+Demonstrated also links its submission package, and says when its filing is
+on hold, at
 `https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/<n>`,
 where `<n>` is the bare row number. The evidence column is headed
 “Experimental evidence” and links the RER repository. Above the tables the

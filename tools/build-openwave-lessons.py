@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 LOCAL_EVALUATION = ROOT.parent / "reverse-engineering-reality/model/candidate_laws/reciprocal_seam/EVALUATION.json"
 RESEARCH = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/"
 M10 = "https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/MODELS.md#oph-m10"
+PACKAGES = "https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/"
+PACKAGE_ROWS = set()
 COLLIDER = "https://ldc.floatingpragma.ai/?experiment=row-{}"
 EVIDENCE = "https://ldc.floatingpragma.ai/evidence.html#{}"
 EXTERNAL = ' class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab"'
@@ -39,10 +41,12 @@ class Tests(HTMLParser):
             self.current = int(attrs["id"].removeprefix("row-"))
             if self.current in self.rows:
                 raise ValueError(f"Duplicate OpenWave index row {self.current}")
-            self.rows[self.current] = {"grade": attrs["data-grade"], "test": "", "name": "", "replay": ""}
+            self.rows[self.current] = {"grade": attrs["data-grade"], "test": "", "name": "", "replay": "", "package": False}
         if self.current is None:
             return
         classes = attrs.get("class", "").split()
+        if tag == "a" and attrs.get("href") == f"{PACKAGES}{self.current}":
+            self.rows[self.current]["package"] = True
         if tag == "span" and "openwave-criterion" in classes:
             self.field = "test"
         elif tag == "strong" and not self.rows[self.current]["name"]:
@@ -74,7 +78,9 @@ def status_line(number, grade, audit_revision):
         f'<a href="reciprocal-seam-openwave.html#row-{number}">OpenWave row {number}</a>'
         f'<span class="test-grade" data-grade="{grade}">{grade} on Reciprocal Seam</span>'
         f'<a href="{M10}">Official M10 · {official} on Interval Echo</a>'
-        f'<a href="{audit_link(number, audit_revision)}">{evidence_label}</a></p>'
+        f'<a href="{audit_link(number, audit_revision)}">{evidence_label}</a>'
+        + (f'<a href="{PACKAGES}{number}">Submission package · on hold</a>' if number in PACKAGE_ROWS else "")
+        + "</p>"
     )
 
 
@@ -650,6 +656,11 @@ def main():
         actual = {n: r["grade"] for n, r in tests.rows.items()}
         if actual != expected:
             raise SystemExit(f"OpenWave grade mismatch on rows {sorted(n for n in actual.keys() | expected.keys() if actual.get(n) != expected.get(n))}")
+    # A row graded Partial or Demonstrated links its package. An Open row has none.
+    unlinked = sorted(n for n, r in tests.rows.items() if r["package"] != (r["grade"] != "Open"))
+    if unlinked:
+        raise SystemExit(f"OpenWave index rows {unlinked}: a package link goes with a Partial or Demonstrated grade")
+    PACKAGE_ROWS.update(n for n, r in tests.rows.items() if r["package"])
     header = re.search(r'<header class="atlas-masthead">.*?</header>', index, re.S).group()
     tabs = re.search(r'<nav class="rs3-tabs".*?</nav>', index, re.S).group()
     tabs = tabs.replace('aria-current="page"', 'aria-current="location"')
