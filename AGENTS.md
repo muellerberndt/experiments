@@ -42,8 +42,12 @@ submission package at
 `https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/<n>`,
 where `<n>` is the bare row number. The evidence column is headed
 “Experimental evidence” and links the RER repository. Above the tables the
-OpenWave tab carries only a short description of OpenWave and a link to
-https://github.com/openwave-labs/openwave. State the row’s status for the named law, tell
+OpenWave tab carries only one short paragraph: an internal evaluation of the
+OpenWave criteria under the linked Reciprocal Seam law, a link to
+https://github.com/openwave-labs/openwave, and the statement that the grades
+do not represent what the OpenWave team has verified. No counts, tallies or
+highlights go there. On that tab each status badge is the bare grade
+(Demonstrated, Partial or Open), since the intro names the law. State the row’s status for the named law, tell
 what a particular observer measured, and connect those readings to the proof
 and its consequence in ordinary language. Link the measurements and replay.
 Each row and its explainer link to the matching Collider experiment. Name the observable or prerequisite that its replay demonstrates. Begin an explainer with the physical effect, give the OPH mechanism in plain language, and illustrate the measured steps with a diagram, chart and accessible playback.

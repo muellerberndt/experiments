@@ -155,20 +155,8 @@ def main():
     tests.feed(index)
     if set(tests.rows) != set(range(1, 32)):
         raise SystemExit("The OpenWave index must contain all 31 tests")
-    grades = [row["grade"] for row in tests.rows.values()]
-    summary = ", ".join(f"{grades.count(grade)} {grade}" for grade in ("Demonstrated", "Partial", "Open"))
-    pattern = r'(<strong id="grade-counts">)[^<]*(</strong>)'
-    rebuilt, matches = re.subn(pattern, lambda m: m[1] + summary + m[2], index)
-    tallies = re.findall(r"\b\d+ demonstrated, \d+ partial(?:,| and) \d+ open\b", rebuilt, re.I)
-    if len(tallies) != 1:
-        raise SystemExit("Keep one grade tally on the OpenWave index")
-    if matches != 1:
-        raise SystemExit("The OpenWave index needs one grade summary")
-    if rebuilt != index:
-        if args.check:
-            raise SystemExit("The OpenWave grade summary is out of date")
-        (ROOT / "reciprocal-seam-openwave.html").write_text(rebuilt)
-        index = rebuilt
+    if re.search(r"\b\d+ demonstrated, \d+ partial(?:,| and) \d+ open\b", index, re.I):
+        raise SystemExit("Keep grade tallies off the OpenWave index")
     if args.evaluation:
         evaluation = json.loads(args.evaluation.read_text())
         if evaluation["candidate"] != "reciprocal_seam":
