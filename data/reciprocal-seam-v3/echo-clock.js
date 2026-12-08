@@ -12,7 +12,7 @@ if (echoClock) {
     control.querySelector('output').value = wait;
     echoClock.querySelector('.echo-result').textContent = wait === 0
       ? 'The reply is immediate. The clock counts 6 travel ticks. Divide by two to get 3 light-ticks to the wall.'
-      : 'The clock counts ' + (6 + wait) + ' ticks, including ' + wait + ' spent waiting. Take away the wait and divide the 6 travel ticks by two. The wall is still 3 light-ticks away.';
+      : 'The clock counts ' + (6 + wait) + ' ticks, including ' + wait + ' spent waiting. Take away the wait and divide the 6 travel ticks by two. The wall is 3 light-ticks away.';
   }
   delay.addEventListener('input', updateEcho);
   updateEcho();

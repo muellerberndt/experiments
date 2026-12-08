@@ -1,0 +1,64 @@
+{
+ "schema": "oph-atlas.small-universe.observers.v1",
+ "law": "Reciprocal Seam",
+ "release": "20261203-electric-seams-v1",
+ "registered_seed": "2026120113",
+ "census": [
+  {"level": 1, "observers": 80, "strict_gateways": 3, "quiet_gateways": 102, "abstained_gateways": 15, "repaired_pairs": 3, "owners_in_component_of_observer_0": 80, "observer_0_seal_tick": 12},
+  {"level": 2, "observers": 320, "strict_gateways": 20, "quiet_gateways": 391, "abstained_gateways": 69, "repaired_pairs": 20, "owners_in_component_of_observer_0": 317, "observer_0_seal_tick": 25, "note": "Archived Level 2 preparation used by the sharp charge camera."},
+  {"level": 3, "observers": 1280, "strict_gateways": 61, "quiet_gateways": 1610, "abstained_gateways": 249, "repaired_pairs": 61, "owners_in_component_of_observer_0": 1278, "observer_0_seal_tick": 49},
+  {"level": 4, "observers": 5120, "strict_gateways": 218, "quiet_gateways": 6571, "abstained_gateways": 891, "repaired_pairs": 218, "owners_in_component_of_observer_0": 5113, "observer_0_seal_tick": 96}
+ ],
+ "journal_example": "Level 1 owner 5 holds 79 remote home records after eleven productive records and seals at its twelfth record.",
+ "shared_order_level1": {
+  "observer_pasts": 80, "local_occurrences": 39020, "events": 978, "direct_dependencies_all_consultations": 3249,
+  "direct_dependencies_credited_suppliers": 3036, "strict_pairs": 159908, "unordered_pairs_checked": 477753,
+  "comparable_pairs": 159908, "incomparable_pairs": 317845, "rank_span_D": 13,
+  "timelike_margin_at_least": "1/26", "spacelike_margin_greater_than": "67/52",
+  "evidence": "https://ldc.floatingpragma.ai/evidence.html#E13"
+ },
+ "three_read_tree": {
+  "protocol": "Read the link. After a hit read the link again; after a miss read the phase. Then read the link.",
+  "on_the_birth": {"link_hit": "1/2", "link_miss": "1/2", "phase_hit": "1", "phase_miss": "0"},
+  "branches": [
+   {"reads": ["link hit", "link hit", "link hit"], "probability": "1/2"},
+   {"reads": ["link hit", "link miss"], "probability": "0"},
+   {"reads": ["link miss", "phase +", "link hit"], "probability": "1/8"},
+   {"reads": ["link miss", "phase +", "link miss"], "probability": "1/8"},
+   {"reads": ["link miss", "phase -", "link hit"], "probability": "1/8"},
+   {"reads": ["link miss", "phase -", "link miss"], "probability": "1/8"}
+  ],
+  "third_read_hit_for_a_recipient_without_the_outcomes": "3/4",
+  "next_instrument": "Z (link) after a first hit, X (phase) after a first miss"
+ },
+ "reader_controls": {
+  "phase_hit_at_birth_with_the_specified_reader": "1",
+  "wrong_strict_column": "0",
+  "sign_stripped_reader": "0",
+  "premature_pointer_copy": "1/2",
+  "one_bit_device_memory_countermodel_third_read": "1/2"
+ },
+ "executions": {
+  "preparations": 51,
+  "description": "Registered seed plus the sixteen fresh seeds 2026120800 to 2026120815 at each of Levels 1, 3 and 4",
+  "strict_pairs": 4683,
+  "exact_adaptive_branch_records": 37464,
+  "charge_replay_alternative_histories": 9366,
+  "local_charge_records_with_peer_receipts": 56196,
+  "result": "Every pair: phase hit 1 at birth, link 1/2, third read 3/4. Exact branch enumeration in rational arithmetic; no sampled shots.",
+  "evidence": "https://ldc.floatingpragma.ai/evidence.html#E17"
+ },
+ "charge_camera_level2": {
+  "cells": 320,
+  "final_charge_minus_e": 102,
+  "final_charge_zero": 93,
+  "final_charge_plus_e_over_3": 125,
+  "cells_where_charge_change_equals_outward_link_change": 320,
+  "repaired_gateways": 20,
+  "repaired_gateways_recording_plus_e_at_former_double_and_minus_e_at_peer": 12,
+  "repaired_gateways_recording_zero_at_both_ends": 8,
+  "quiet_gateways_recording_zero": 391,
+  "abstained_gateways": 69,
+  "evidence": "https://ldc.floatingpragma.ai/evidence.html#E22"
+ }
+}

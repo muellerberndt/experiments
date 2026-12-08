@@ -1,0 +1,412 @@
+{
+ "schema": "oph-atlas.small-universe.source-phase.v1",
+ "law": "Reciprocal Seam with a declared source-phase law",
+ "release": "20261203-electric-seams-v1",
+ "declared_design": {
+  "source_mass": "3/8",
+  "G": "1",
+  "radial_balance": "r (1 - f) = 2 G M",
+  "receiver_radii": [
+   "1",
+   "25/12"
+  ],
+  "phase_per_ADVANCE_write": "theta = Omega h sqrt(f), Omega h = pi/2",
+  "tick": "one committed local record write",
+  "scheduler_round": "dispatch only, no physical time",
+  "source_word_transport": "one enrolled edge per predecessor round",
+  "feedback": "an X = +1 record selects HOLD; an X = -1 record selects ADVANCE by one further gate before the Y read"
+ },
+ "exact_reference": {
+  "phase_factors": [
+   "1/2",
+   "4/5"
+  ],
+  "phase_per_ADVANCE_tick_ratio": "8/5",
+  "record_tick_ratio": "1",
+  "source_off_ratio": "1",
+  "swapped_radii_ratio": "5/8"
+ },
+ "interval_note": "Joint 99 percent Hoeffding interval from the four quadrature estimates within one arm, under the stated independent trial law. These are simulator-generated observations.",
+ "evidence": "https://ldc.floatingpragma.ai/evidence.html#E21",
+ "simulator_commit": "1b9758b644a0da8408e3016a0f63827647534f6b",
+ "runs": [
+  {
+   "level": 1,
+   "seed": "2026120113",
+   "source_owner": 0,
+   "owners": 80,
+   "reached_owners": 80,
+   "readers": [
+    {
+     "clock": 0,
+     "owners": [
+      1,
+      3
+     ],
+     "radius": "1",
+     "activation_round": 2
+    },
+    {
+     "clock": 1,
+     "owners": [
+      10,
+      11
+     ],
+     "radius": "25/12",
+     "activation_round": 4
+    }
+   ],
+   "exact_phase_ratio_B_over_A": 1.6,
+   "exact_source_off_ratio": 1.0,
+   "exact_swapped_radius_ratio": 0.625,
+   "arrivals_equal_graph_distance": true,
+   "controls": {
+    "no_response_before_local_receipt": true,
+    "coupling_off_quadratures_equal_source_off": true,
+    "missing_second_receipt_keeps_reference_phase": true,
+    "conflicting_payloads_keep_reference_phase": true,
+    "unexpected_epoch_keeps_reference_phase": true
+   },
+   "arms": {
+    "source": {
+     "received_phase_ratio_B_over_A": 1.603968,
+     "joint_99_percent_interval": [
+      1.499016,
+      1.718122
+     ],
+     "record_tick_increment_ratio_B_over_A": 1.0,
+     "trials_per_quadrature_and_reader": 25000,
+     "records_added_per_reader": 150002,
+     "comparison_journal": [
+      {
+       "tick": 1,
+       "write": "receive_A_summary"
+      },
+      {
+       "tick": 2,
+       "write": "receive_B_summary"
+      },
+      {
+       "tick": 3,
+       "write": "compare_phase_frequencies"
+      },
+      {
+       "tick": 4,
+       "write": "choose_next_program",
+       "command": "rephase_B"
+      }
+     ],
+     "outcome_seeds": [
+      202612080101,
+      202612080111
+     ],
+     "source_word": [
+      [
+       1,
+       "3/8"
+      ],
+      [
+       1,
+       "3/8"
+      ]
+     ]
+    },
+    "control": {
+     "received_phase_ratio_B_over_A": 0.987879,
+     "joint_99_percent_interval": [
+      0.947821,
+      1.029621
+     ],
+     "record_tick_increment_ratio_B_over_A": 1.0,
+     "trials_per_quadrature_and_reader": 25000,
+     "records_added_per_reader": 150002,
+     "comparison_journal": [
+      {
+       "tick": 1,
+       "write": "receive_A_summary"
+      },
+      {
+       "tick": 2,
+       "write": "receive_B_summary"
+      },
+      {
+       "tick": 3,
+       "write": "compare_phase_frequencies"
+      },
+      {
+       "tick": 4,
+       "write": "choose_next_program",
+       "command": "hold"
+      }
+     ],
+     "outcome_seeds": [
+      202612080100,
+      202612080110
+     ],
+     "source_word": [
+      [
+       1,
+       "0"
+      ],
+      [
+       1,
+       "0"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "level": 3,
+   "seed": "2026120113",
+   "source_owner": 0,
+   "owners": 1280,
+   "reached_owners": 1278,
+   "readers": [
+    {
+     "clock": 0,
+     "owners": [
+      1,
+      3
+     ],
+     "radius": "1",
+     "activation_round": 2
+    },
+    {
+     "clock": 1,
+     "owners": [
+      193,
+      204
+     ],
+     "radius": "25/12",
+     "activation_round": 5
+    }
+   ],
+   "exact_phase_ratio_B_over_A": 1.6,
+   "exact_source_off_ratio": 1.0,
+   "exact_swapped_radius_ratio": 0.625,
+   "arrivals_equal_graph_distance": true,
+   "controls": {
+    "no_response_before_local_receipt": true,
+    "coupling_off_quadratures_equal_source_off": true,
+    "missing_second_receipt_keeps_reference_phase": true,
+    "conflicting_payloads_keep_reference_phase": true,
+    "unexpected_epoch_keeps_reference_phase": true
+   },
+   "arms": {
+    "source": {
+     "received_phase_ratio_B_over_A": 1.618611,
+     "joint_99_percent_interval": [
+      1.513312,
+      1.733119
+     ],
+     "record_tick_increment_ratio_B_over_A": 1.0,
+     "trials_per_quadrature_and_reader": 25000,
+     "records_added_per_reader": 150002,
+     "comparison_journal": [
+      {
+       "tick": 1,
+       "write": "receive_A_summary"
+      },
+      {
+       "tick": 2,
+       "write": "receive_B_summary"
+      },
+      {
+       "tick": 3,
+       "write": "compare_phase_frequencies"
+      },
+      {
+       "tick": 4,
+       "write": "choose_next_program",
+       "command": "rephase_B"
+      }
+     ],
+     "outcome_seeds": [
+      202612080301,
+      202612080311
+     ],
+     "source_word": [
+      [
+       1,
+       "3/8"
+      ],
+      [
+       1,
+       "3/8"
+      ]
+     ]
+    },
+    "control": {
+     "received_phase_ratio_B_over_A": 0.994915,
+     "joint_99_percent_interval": [
+      0.954284,
+      1.037272
+     ],
+     "record_tick_increment_ratio_B_over_A": 1.0,
+     "trials_per_quadrature_and_reader": 25000,
+     "records_added_per_reader": 150002,
+     "comparison_journal": [
+      {
+       "tick": 1,
+       "write": "receive_A_summary"
+      },
+      {
+       "tick": 2,
+       "write": "receive_B_summary"
+      },
+      {
+       "tick": 3,
+       "write": "compare_phase_frequencies"
+      },
+      {
+       "tick": 4,
+       "write": "choose_next_program",
+       "command": "hold"
+      }
+     ],
+     "outcome_seeds": [
+      202612080300,
+      202612080310
+     ],
+     "source_word": [
+      [
+       1,
+       "0"
+      ],
+      [
+       1,
+       "0"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "level": 4,
+   "seed": "2026120113",
+   "source_owner": 0,
+   "owners": 5120,
+   "reached_owners": 5113,
+   "readers": [
+    {
+     "clock": 0,
+     "owners": [
+      1,
+      3
+     ],
+     "radius": "1",
+     "activation_round": 2
+    },
+    {
+     "clock": 1,
+     "owners": [
+      770,
+      1025
+     ],
+     "radius": "25/12",
+     "activation_round": 4
+    }
+   ],
+   "exact_phase_ratio_B_over_A": 1.6,
+   "exact_source_off_ratio": 1.0,
+   "exact_swapped_radius_ratio": 0.625,
+   "arrivals_equal_graph_distance": true,
+   "controls": {
+    "no_response_before_local_receipt": true,
+    "coupling_off_quadratures_equal_source_off": true,
+    "missing_second_receipt_keeps_reference_phase": true,
+    "conflicting_payloads_keep_reference_phase": true,
+    "unexpected_epoch_keeps_reference_phase": true
+   },
+   "arms": {
+    "source": {
+     "received_phase_ratio_B_over_A": 1.592979,
+     "joint_99_percent_interval": [
+      1.489213,
+      1.705772
+     ],
+     "record_tick_increment_ratio_B_over_A": 1.0,
+     "trials_per_quadrature_and_reader": 25000,
+     "records_added_per_reader": 150002,
+     "comparison_journal": [
+      {
+       "tick": 1,
+       "write": "receive_A_summary"
+      },
+      {
+       "tick": 2,
+       "write": "receive_B_summary"
+      },
+      {
+       "tick": 3,
+       "write": "compare_phase_frequencies"
+      },
+      {
+       "tick": 4,
+       "write": "choose_next_program",
+       "command": "rephase_B"
+      }
+     ],
+     "outcome_seeds": [
+      202612080401,
+      202612080411
+     ],
+     "source_word": [
+      [
+       1,
+       "3/8"
+      ],
+      [
+       1,
+       "3/8"
+      ]
+     ]
+    },
+    "control": {
+     "received_phase_ratio_B_over_A": 1.01186,
+     "joint_99_percent_interval": [
+      0.970668,
+      1.05481
+     ],
+     "record_tick_increment_ratio_B_over_A": 1.0,
+     "trials_per_quadrature_and_reader": 25000,
+     "records_added_per_reader": 150002,
+     "comparison_journal": [
+      {
+       "tick": 1,
+       "write": "receive_A_summary"
+      },
+      {
+       "tick": 2,
+       "write": "receive_B_summary"
+      },
+      {
+       "tick": 3,
+       "write": "compare_phase_frequencies"
+      },
+      {
+       "tick": 4,
+       "write": "choose_next_program",
+       "command": "hold"
+      }
+     ],
+     "outcome_seeds": [
+      202612080400,
+      202612080410
+     ],
+     "source_word": [
+      [
+       1,
+       "0"
+      ],
+      [
+       1,
+       "0"
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

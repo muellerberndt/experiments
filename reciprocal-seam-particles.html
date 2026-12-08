@@ -13,7 +13,7 @@
 <nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
 <header class="atlas-intro">
 <h1>Reading a prepared pair</h1>
-<p class="plain-lead">Hold two striped cards side by side. Counting stripes on each card misses whether the dark bands line up. To check their alignment you have to compare the pair. A newly formed pair in Reciprocal Seam has a similar relation, called a phase, shared with the electric seam.</p>
+<p class="plain-lead">Hold two striped cards side by side. Counting stripes on each card misses whether the dark bands line up. To check their alignment you have to compare the pair. A pair formed by one repair in Reciprocal Seam has a similar relation, called a phase, shared with the electric seam.</p>
 </header>
 <section class="visual-section" id="particles">
 <h2>How often do the two ends give opposite signs?</h2>
@@ -28,5 +28,29 @@
 <p class="visual-copy">One neighbour starts with a double load and the other with a vacancy. Their repair leaves one load at each end. The formation collar remembers which side held the double. The material-only detector reads the two loads. The connected detector also compares the electric flux of their forming seam, which lets it distinguish the relative phase on X and Y.</p>
 <p class="visual-copy">Observers also counted outcomes on actual archived simulated pairs after a compensated idle booking. The material-only detector recorded opposite signs in 56 of 98 X trials, 59 of 124 Y trials and all 119 Z trials. The connected column above comes from the ideal birth calculation. Identifying a particle species requires additional readings on the same excitation.</p>
 <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/paper/executable_observer_construction.tex#L1765">Paper · Two readers of a strict birth</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/model/candidate_laws/reciprocal_seam/runs/level202-r3000/signed-detector-summary.json">Data · Level 202 detector counts</a> · <a href="reciprocal-seam-row-4.html">Compare the two phase instruments</a> · <a href="reciprocal-seam-row-12.html">Read the fractional electric winding</a></p>
+</section>
+<section class="visual-section" id="first-read">
+<h2>What does the first read change?</h2>
+<p class="visual-copy">An observer at a formed pair can ask two questions. The link read asks which way the repair wrote. The phase read asks how the two ways combine. Right after the repair the link read hits half the time and the phase read hits every time.</p>
+<p class="visual-copy">In the three-read protocol the first result picks the next instrument. After a link hit the observer reads the link again. After a miss it reads the phase. Then it reads the link a third time. Because the content of the first read decides the next measurement, the read is an observation.</p>
+<figure class="visual-card">
+<table><caption>Chance of each complete branch for the observer who writes all three results</caption><thead><tr><th scope="col">First read</th><th scope="col">Second read</th><th scope="col">Third read</th><th scope="col">Chance</th></tr></thead>
+<tbody>
+<tr><th scope="row">Link hit</th><td>Link hit</td><td>Link hit</td><td>1/2</td></tr>
+<tr><th scope="row">Link hit</th><td>Link miss</td><td>none</td><td>0</td></tr>
+<tr><th scope="row">Link miss</th><td>Phase +</td><td>Link hit</td><td>1/8</td></tr>
+<tr><th scope="row">Link miss</th><td>Phase +</td><td>Link miss</td><td>1/8</td></tr>
+<tr><th scope="row">Link miss</th><td>Phase −</td><td>Link hit</td><td>1/8</td></tr>
+<tr><th scope="row">Link miss</th><td>Phase −</td><td>Link miss</td><td>1/8</td></tr></tbody></table>
+<figcaption>Exact calculation for the declared reader apparatus. Another observer who has not received the first two results predicts a third hit with chance 1/2 + 1/8 + 1/8 = 3/4. The controls change one part of the apparatus. A wrong strict column or a reader without signs drops the phase read at birth from 1 to 0, and copying the pointer too early drops it to 1/2.</figcaption>
+</figure>
+<p class="visual-copy">The protocol ran on all 4,683 formed pairs of 51 preparations on Levels 1, 3 and 4 and wrote 37,464 exact branch records. Every pair gave phase 1 at birth, link 1/2 and third read 3/4.</p>
+<p class="sources"><a href="index.html#quantum-readers">Reader tree and controls on the Overview</a> · <a href="https://ldc.floatingpragma.ai/evidence.html#E17" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Observer protocol on every repaired pair (E17)</a> · <a href="https://ldc.floatingpragma.ai/evidence.html#E09" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Quantum readers (E09)</a> · <a href="data/small-universe/observers.json">Data · Tree, controls and executions (JSON)</a></p>
+</section>
+<section class="visual-section" id="pair-in-field">
+<h2>What does a pair read inside the field?</h2>
+<p class="visual-copy">A formed pair sits inside the electric field of the screen. The probabilities of its endpoint charges stay fixed while its phase reading follows the field. That makes the pair particle-like in a measurable sense. After <i>n</i> field steps the phase read hits with chance (1 + <i>V</i> cos Θ)/2. The visibility <i>V</i> and the angle Θ follow from the field modes the pair couples to. Fock-space controls with 48 levels per mode agree with this formula to better than 8 × 10<sup>−15</sup>.</p>
+<p class="visual-copy">Two pairs read a joint phase. Its cross term is exactly zero for fewer than <i>r</i> + 2 field steps, where <i>r</i> is their ring distance. Until then each pair reads its single-pair value.</p>
+<p class="sources"><a href="reciprocal-seam-history.html#pair-in-field">The pair in the field, in the Universe History</a> · <a href="https://ldc.floatingpragma.ai/evidence.html#E09" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Quantum readers and Fock controls (E09)</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf">Paper · Executable observer construction (PDF)</a></p>
 </section>
 </main></body></html>

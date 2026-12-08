@@ -18,24 +18,33 @@
 <section class="visual-section" id="forces">
 <h2>When did each meter first move?</h2>
 <figure class="visual-card">
-<table><caption>Two receiver seams in the Level 202 face experiment</caption><thead><tr><th scope="col">Field tick</th><th scope="col">First seam</th><th scope="col">Second seam</th></tr></thead>
+<table><caption>Two receiver seams in the Level 202 face experiment</caption><thead><tr><th scope="col">Field step</th><th scope="col">First seam</th><th scope="col">Second seam</th></tr></thead>
 <tbody>
 <tr><th scope="row">1</th><td>Zero</td><td>Zero</td></tr>
 <tr><th scope="row">2</th><td>First change</td><td>Zero</td></tr>
-<tr><th scope="row">3</th><td>Still changed</td><td>First change</td></tr></tbody></table>
-<figcaption>On this radius-3,000 preparation the first changes reached the two receiver seams one model step apart. Each far-end reader reported the opposite sign.</figcaption>
+<tr><th scope="row">3</th><td>Changed</td><td>First change</td></tr></tbody></table>
+<figcaption>On this radius-3,000 preparation the first changes reached the two receiver seams one field step apart. Each far-end reader reported the opposite sign.</figcaption>
 </figure>
 <p class="visual-copy">The experiment starts with measured electric differences, then lets the field circulate around closed faces. Circulation can change a seam reading while leaving the outward total around a region intact. A force on a test charge would require a further comparison of how that charge moves.</p>
-<details class="visual-detail"><summary>Read the signed values and the field clock</summary>
-<p>The field advances by ⅓ per model step. At tick 2 the two outward readings are −3/81 and 0 in units of <i>e</i>/3. At tick 3 they are −96/729 and +3/729. The archive stores their numerators in hexadecimal and supplies the reverse orientation for each. A conversion to elapsed seconds would require calibration against a named observer’s clock.</p>
+<details class="visual-detail"><summary>Read the signed values and the step schedule</summary>
+<p>The field step has size <i>h</i> = ⅓. At step 2 the two outward readings are −3/81 and 0 in units of <i>e</i>/3. At step 3 they are −96/729 and +3/729. The archive stores their numerators in hexadecimal and supplies the reverse orientation for each. The declared schedule runs one field step per comparison round of the observers. Seconds need a calibration of a named observer’s clock.</p>
 </details>
-<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/paper/executable_observer_construction.tex#L429">Paper · Electric seams and face evolution</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/1">Data · Tick 1</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/2">Data · Tick 2</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/3">Data · Tick 3</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/3000">Data · Tick 3,000</a></p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d/paper/executable_observer_construction.tex#L429">Paper · Electric seams and face evolution</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/1">Data · Step 1</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/2">Data · Step 2</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/3">Data · Step 3</a> · <a href="https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level202-r3000/face-field/3000">Data · Step 3,000</a></p>
+</section>
+<section class="visual-section" id="signed-pulses">
+<h2>How far can one field step reach?</h2>
+<p class="visual-copy">A kick on one seam spreads face by face. After <i>n</i> field steps it can change only the faces within <i>n</i> − 1 rings of the kicked seam and the seams around them. An observer farther away reads nothing caused by the kick before that.</p>
+<figure class="visual-card">
+<dl class="visual-metrics"><div><dt>Paired tests, kick on minus kick off</dt><dd>48</dd></div><div><dt>Owner 1 reads towards owner 3</dt><dd>−1/9</dd></div><div><dt>Owner 3 reads towards owner 1</dt><dd>+1/9</dd></div></dl>
+<figcaption>Recorded runs on seeds 2026120113 to 2026120128 at Levels 1, 3 and 4. Observer 0 adds one unit to its first seam that is no bridge. The neighbouring receiving seam records the signed change the field step predicts, on the empty background and with that seam loaded by one unit. The two values are the registered Level 4 example, a kick at seam (0, 1024), in units of <i>e</i>/3. The control is the same run without the kick.</figcaption>
+</figure>
+<p class="sources"><a href="https://ldc.floatingpragma.ai/evidence.html#E20" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Signed field pulses (E20)</a> · <a href="reciprocal-seam-history.html#field">How the field moves</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf">Paper · Executable observer construction (PDF)</a></p>
 </section>
 <section class="visual-section" id="two-current-readers">
 <h2>How many current directions can the two readers distinguish?</h2>
 <p>Imagine two cameras with different blind spots. Each one misses some motions. Combine their views and a motion hidden from one can appear in the other. Here the two views are detector settings applied to the same calibrated signed-current experiment.</p>
 <figure class="visual-card"><dl class="visual-metrics"><div><dt>Exact calibrated directions per view, on two charts</dt><dd>10</dd></div><div><dt>Exact calibrated directions in both views together</dt><dd>12</dd></div><div><dt>Directions certified from the simulated counts</dt><dd>At least 5</dd></div></dl>
-<figcaption>The count result has simultaneous 95% confidence under the stated simulated detector model. A corrected single-chart control also certifies five. These are directions in the set of detector responses.</figcaption></figure>
+<figcaption>The count result has simultaneous 95% confidence under the stated simulated detector model. A control on one chart, with the frame turn undone before the return, also certifies five. These are directions in the set of detector responses.</figcaption></figure>
 <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/coupled/ELECTRIC_READERS.md">Exact detector model and blind spots</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/coupled/joint-detector.json">Count certificate and controls (JSON)</a></p>
 </section>
 </main></body></html>

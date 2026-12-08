@@ -2,26 +2,1702 @@
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "a5c0f5c2e669b47691dd4168f480da0bdae2a66b",
   "lessons": {
-    "5": ["Can a resting charge act like a tiny magnet?", "A compass needle beside a bar magnet keeps pointing the same way after your hand lets go. Could a resting charge keep a magnetic influence of its own? The one-cell receiver saw a pulse that faded while the charge stayed put. A lasting dipole and its turning rate in an applied field are still open.", "openwave/row_05/README.md", [["Prepare one charge", "A formed charge stayed at port 1 while nearby field readings changed."], ["Read the field", "A receiver detected a temporary magnetic contribution as the electric field changed."], ["Test a lasting magnet", "For the same resting charge, measure a steady dipole, its turning rate in a known field, and the gyromagnetic factor that relates its moment to angular momentum. OpenWave asks for a factor near two."]], {"caption": "A receiver follows one resting charge", "flow": ["Park a charge", "Wait five field updates", "Compare the magnetic readings"]}],
-    "6": ["Can the field carry half a unit of spin?", "Imagine two envelopes that always contain opposite arrows. Opening them tells you how the labels are paired. A spin detector must answer a different question. How much angular momentum do the fields around that same electron carry? The weak-sign readings alone leave that quantity unmeasured.", "", [["Read both ends", "The two ends of a newly formed pair can report opposite signs on a shared weak-axis test."], ["Measure a spatial response", "Choose a spatial reference and calibrate a detector of field angular momentum on the same identified excitation."], ["Weigh the spin", "A field angular-momentum reading of half a quantum is still open."]], {"caption": "Two different readings enter the spin test", "flow": ["Read the partners’ signs", "Calibrate a spatial reference", "Measure field angular momentum"]}],
-    "7": ["Does exchanging two particles flip their sign?", "Two equal waves can brighten a detector when their crests arrive together or leave it dark when a crest meets a trough. Use the bright and dark outcomes to ask whether swapping two charged objects reverses the sign of their shared wave. The booked route that restored the electric field gave 8,192 bright results in 8,192 trials.", "openwave/row_07/README.md", [["Identify both objects", "Prepare two charged cores and retain records identifying each one."], ["Swap and restore the field", "A booked Level 202 route exchanged the cores and restored the electric field."], ["Compare the returned phase", "All 8,192 simulated trials were bright on the field-restoring route. A separately prepared electric field can produce an almost dark fringe on five other routes. The intrinsic minus sign is still open."], ["Compare opposite seams after a birth", "Six stations compare signed readings in opposite pairs around the same circuit. The largest mismatch stays between 1.947 and 3.000 thirds of a charge unit over seven readings. A prepared two-ended pattern returns at all seven. Moving one of its charges away breaks the return."]], {"caption": "Interference reads the sign of a swap", "flow": ["Exchange the two cores", "Restore the original field", "Count bright and dark outcomes"]}, {"companion": ["Detector controls and independent replay", "https://github.com/FloatingPragma/observer-patch-holography/blob/0dc457ecbfc55308e485cc9a5ffeb80c9f0c17dc/model/candidate_laws/reciprocal_seam/openwave/experiments/charge_turn_collision/README.md#row-7--can-a-directional-reader-recognize-a-half-turn"]}],
-    "8": ["What would count as an antimatter annihilation?", "A zero balance can hide equal credits and debts. In the same way, two opposite charges can cancel on a meter even while both remain present. Follow the local readings and the outgoing pulse together.", "openwave/row_08/README.md", [["Send opposite charge changes toward a meeting", "The apparatus moves a negative weak-stock excess toward a positive vacancy excess. The scheduled contact uses the ordinary local rule."], ["Read the two ends and a distant seam", "Both charge readings return to their starting values on the clearing branch. Seven remote readings give 35/408 field-energy units. Withholding the contact gives no outgoing wave."], ["Identify the partners and measure their energy", "The detected wave and the clearing of opposite charges support Partial. The particle interpretation needs an independently balanced matter and field energy measurement. Counting two and three photons from a bound pair is a follow-on test."], ["Reverse the incoming field", "On a separate six-edge face, a material meter loses 32 exchange units for each of three preparations. On the clearing branch the electric field changes by −⅔, +⅓ and +1⅓ field units. Local current and flux predict each change. An independent reading of the remaining work is required to balance the two meters."], ["Keep every outcome", "Give two copies equally energetic circulations in opposite directions. The material observers record the same mix of outcomes. Over all four outcomes the mean field changes are −7/3 and +8/3 field units. If one store starts at the same reading and supplies the difference, its final readings must span at least five field units. The collider still needs to measure what supplies that work."]], {"caption": "Outgoing field energy on the declared preparation", "chart": {"max": 0.1, "unit": "native squared-field energy units", "bars": [["Charge-clearing branch", 0.0857843], ["Contact withheld", 0]], "note": "The clearing branch gives 35/408 native field-energy units, rounded above. These readings use the same remote seam."}}, {"companion": ["Detector controls and independent replay", "https://github.com/FloatingPragma/observer-patch-holography/blob/1085fc3a8965a2c6fc5f07b9044bb6f9fca8f861/model/candidate_laws/reciprocal_seam/openwave/experiments/charge_turn_collision/README.md#row-8--what-supplies-the-field-work-at-contact"]}, {"companion": ["Lean proof of the five-unit bound", "https://github.com/FloatingPragma/observer-patch-holography/blob/1085fc3a8965a2c6fc5f07b9044bb6f9fca8f861/model/candidate_laws/reciprocal_seam/openwave/experiments/charge_turn_collision/MeterBounds.lean"]}],
-    "10": ["Can a neutrino change its flavour in flight?", "Set flavour-sensitive counters at two stops along a neutrino’s route. If one kind leaves the source, does the fraction counted as another kind change with distance in a predictable way? This test needs the launch label, distance, energy and arrival counts. A changing flavour mix is still unmeasured here.", "", [["Mark the launch", "Prepare a neutrino-like tag with one identified flavour and a measured energy."], ["Change the flight distance", "Use calibrated distances and retain the launch and arrival records for the same tag."], ["Read all three flavours", "Count the three detector outcomes at different distances and energies. Infer the mixing angles that relate the three flavours to the travelling modes, then predict counts at a held-out setting. The available weak signs have yet to establish this oscillation."]], {"caption": "How a flavour change would show up", "flow": ["Prepare a known flavour", "Vary its flight distance", "Count each arriving flavour"]}],
-    "11": ["What separates an electron from its heavier relatives?", "Three parcels can carry the same postage stamp and weigh very different amounts. An electron, a muon and a tau likewise carry the same electric charge. The Level 202 charge detector found a possible family member. An independent reaction or mass measurement must say which one it is.", "", [["Compare the charge", "A charged lead on the radius-7,904 cut passes charge, custody and controlled release checks."], ["Use a family-sensitive detector", "Passing those checks identifies a family lead. The generation still needs an independent discriminator."], ["Read three rest energies", "Identify exactly three stable charged energy minima and compare them on one scale. OpenWave asks whether their masses are in the approximate ratio 1 to 207 to 3,477. These energies remain open."]], {"caption": "From a charged lead to a family label", "flow": ["Locate a charged lead", "Test which generation it is", "Compare three rest energies"]}],
+    "1": {
+      "title": "Can charge arrive as a whole unit?",
+      "picture": "A coin handed between two purses arrives whole or not at all. Here the coin is one unit of charge, and each purse is a closed boundary around an observer’s home.",
+      "caption": "One birth read through two closed boundaries.",
+      "steps": [
+                 {
+                   "text": "Two observers each add up the signed seam readings on a closed boundary around their own home.",
+                   "art": [
+                            ["loop", 58, 62, 30, 28],
+                            ["q", 58, 62, "−e", "neg", 11],
+                            ["eye", 58, 25],
+                            ["t", 58, 105, "donor"],
+                            ["loop", 182, 62, 30, 28],
+                            ["q", 182, 62, "0", "zero", 11],
+                            ["eye", 182, 25],
+                            ["t", 182, 105, "target"],
+                            ["link", 88, 62, 152, 62],
+                            ["t", 120, 54, "seam", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "After the strict repair one boundary reads the whole −e and the other 0, each with probability ½.",
+                   "art": [
+                            ["box", 8, 20, 106, 84],
+                            ["t", 61, 36, "outcome 1", "ts"],
+                            ["loop", 38, 62, 19, 17],
+                            ["q", 38, 62, "−e", "neg", 9],
+                            ["loop", 84, 62, 19, 17],
+                            ["q", 84, 62, "0", "zero", 9],
+                            ["t", 61, 96, "p = ½", "tb"],
+                            ["box", 126, 20, 106, 84, {"a": "in", "d": 0.5}],
+                            ["t", 179, 36, "outcome 2", "ts", {"a": "in", "d": 0.5}],
+                            ["loop", 156, 62, 19, 17, {"a": "in", "d": 0.5}],
+                            ["q", 156, 62, "0", "zero", 9, {"a": "in", "d": 0.5}],
+                            ["loop", 202, 62, 19, 17, {"a": "in", "d": 0.5}],
+                            ["q", 202, 62, "−e", "neg", 9, {"a": "in", "d": 0.5}],
+                            ["t", 179, 96, "p = ½", "tb", {"a": "in", "d": 0.5}]
+                          ]
+                 },
+                 {
+                   "text": "A control writing half the current makes both boundaries read −½, so the readers can see a fraction.",
+                   "art": [
+                            ["loop", 58, 62, 30, 28],
+                            ["q", 58, 62, "−½", "half", 11],
+                            ["eye", 58, 25],
+                            ["t", 58, 105, "donor"],
+                            ["loop", 182, 62, 30, 28],
+                            ["q", 182, 62, "−½", "half", 11],
+                            ["eye", 182, 25],
+                            ["t", 182, 105, "target"],
+                            ["link", 88, 62, 152, 62, true, {"a": "draw"}],
+                            ["t", 120, 52, "½ current", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "No outcome of this Reciprocal Seam preparation splits the unit, while the same readers resolve a half written on purpose. Each boundary sum is Gauss’s comparison from the observers’ own records.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Charge read on the two boundaries",
+                 "unit": "e",
+                 "series": [["main", "Donor boundary"], ["warm", "Target boundary"]],
+                 "bars": [
+                           ["Donor", -1, "−1", "main", "Outcome 1, p = ½"],
+                           ["Target", 0, "0", "warm", "Outcome 1, p = ½"],
+                           ["Donor", 0, "0", "main", "Outcome 2, p = ½"],
+                           ["Target", -1, "−1", "warm", "Outcome 2, p = ½"],
+                           ["Donor", -0.5, "−½", "main", "Half-current control"],
+                           ["Target", -0.5, "−½", "warm", "Half-current control"]
+                         ],
+                 "note": "Exact Collider readings. The control writes half a unit of current on the birth seam."
+               },
+      "open": "The literal test asks for a topological charge, which the declared field lacks, so it is open. The OPH gauge-group account is tracked apart and passes no literal test.",
+      "research": "rs:openwave/row_01/README.md",
+      "links": [
+                 [
+                   "Row 1 evidence package",
+                   "https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/1"
+                 ]
+               ],
+      "details": [
+                   {
+                     "id": "closed-cuts",
+                     "title": "Read the same charge through two fences",
+                     "text": "Each seam carries a signed reading that its two ends count with opposite signs, so a boundary sum cancels every inner seam. On the rank-10 Level 202 birth two disjoint contours read −1 and 0, and 0 and −1 after six booked swaps moved the charge out; [E22](E22) checks the same balance at every cell of a whole Level 2 sphere. [Seam records, proof and replay](rs:openwave/row_01/closed_cut/NATIVE_READOUT.md) · [Finite implication](rs:openwave/row_01/CHARGE_SECTOR.md) · [Official row 1 test](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#L101)"
+                   }
+                 ]
+    },
+    "2": {
+      "title": "What does it cost to make an electron at rest?",
+      "picture": "A cloakroom ticket says which coat is yours, and only a scale says what it weighs. OpenWave asks for the weight, the electron’s rest energy of 511 keV.",
+      "caption": "One charged single from birth to a material meter.",
+      "steps": [
+                 {
+                   "text": "The two endpoints of every birth agree which end keeps the −e single, on all 419 births of the face cut.",
+                   "art": [
+                            ["q", 70, 60, "−e", "neg", 13],
+                            ["q", 170, 60, "0", "zero", 13],
+                            ["link", 83, 60, 157, 60],
+                            ["eye", 70, 26],
+                            ["eye", 170, 26],
+                            ["check", 120, 44, 6, {"a": "in", "d": 0.4}],
+                            ["t", 120, 102, "419 of 419 births agree", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Every later contact at a charged home reads one load and moves no charge, 408 of 408.",
+                   "art": [
+                            ["q", 66, 58, "−e", "neg", 13],
+                            ["arrow", 84, 52, 140, 52, "dim"],
+                            ["arrow", 140, 64, 84, 64, "dim"],
+                            ["cell", 164, 58, 0],
+                            ["t", 112, 42, "contact", "ts"],
+                            ["t", 120, 102, "charge stays · 408 of 408", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "A material meter reads 25.5 exchange units for either single, 51 for both and 34 side by side.",
+                   "art": [
+                            ["meter", 42, 62, "25.5", "first"],
+                            ["t", 81, 66, "+", "tb"],
+                            ["meter", 120, 62, "25.5", "second"],
+                            ["t", 159, 66, "=", "tb"],
+                            ["meter", 198, 62, "51", "both", 44, {"a": "in", "d": 0.4}],
+                            ["t", 120, 102, "side by side · 34", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "The Reciprocal Seam law selects a localized charge that stays home under ordinary contacts, and the meter adds separate charges. Adding one energy per load keeps that doubling, so no rest energy is fixed.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Material meter readings at two charged homes",
+                 "unit": "exchange units",
+                 "bars": [
+                           ["First single alone", 25.5, "25.5"],
+                           ["Second single alone", 25.5, "25.5"],
+                           ["Both, ten gateways apart", 51, "51"],
+                           ["Two tags side by side", 34, "34", "gray"]
+                         ],
+                 "note": "Two archive-tagged charges read against an all-vacant copy. Side by side, fewer contacts contribute."
+               },
+      "open": "Open is an energy reading of this excitation above a calibrated empty reference, such as its recoil at two momenta, and a second quantity predicted from the [measured 511 keV](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=45).",
+      "research": "rs:openwave/row_02/README.md",
+      "details": [
+                   {
+                     "title": "Births and the electric meter",
+                     "text": "In the radius-3,000 census 288,965 of 577,724 formations leave a charged single at the formerly vacant end. One single’s settled field reads 0.405 or 0.586 field units as the grounded rim moves from 6 to 12 gateways, so it gives no rest energy. [Complete census](rs:openwave/row_02/electric_localization/full-r3000.json) · [Both meters and controls](https://github.com/FloatingPragma/observer-patch-holography/blob/0dc457ecbfc55308e485cc9a5ffeb80c9f0c17dc/model/candidate_laws/reciprocal_seam/openwave/experiments/charge_turn_collision/README.md#row-2--can-the-charge-selected-by-repair-be-weighed-twice)"
+                   },
+                   {
+                     "id": "charge-or-mass",
+                     "title": "Guide inertia and orbital phase",
+                     "text": "On 18- and 30-port guides the charged excitation shows inertias of 0.994 and 0.991 guide mass units, and a radius-3,000 guide reads a phase of 6.509 ± 0.056 radians between two orbital patterns of one tagged charge. [Energy versus momentum](rs:openwave/row_02/GUIDE_INERTIAL_MASS.md) · [Recoil calibration](https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release) · [Orbital phase records](data/electron-candidate-orbital-phase.json)"
+                   }
+                 ]
+    },
+    "3": {
+      "title": "Can a particle act as a clock?",
+      "picture": "A pendulum keeps time with no one pushing it. OpenWave asks whether a resting electron has such a beat, with a rate fixed by its rest energy through ħω = mc².",
+      "caption": "A receiver seam after two kinds of birth.",
+      "steps": [
+                 {
+                   "text": "Observers prepare a charged and a neutral birth on the same face and leave the field undriven.",
+                   "art": [
+                            ["cell", 70, 54, 0, null, true, 22],
+                            ["q", 70, 54, "−e", "neg", 11],
+                            ["cell", 170, 54, 0, null, false, 22],
+                            ["q", 170, 54, "0", "zero", 11],
+                            ["t", 70, 96, "charged birth", "ts"],
+                            ["t", 170, 96, "neutral birth", "ts"],
+                            ["t", 120, 112, "no drive", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "A receiver reads a beat after the charged birth and no change after the neutral one.",
+                   "art": [
+                            ["eye", 18, 40],
+                            ["wave", 36, 40, 190, 15, 1.9, "wave", 0, 0, {"a": "draw"}],
+                            ["t", 131, 16, "after the charged birth", "ts"],
+                            ["eye", 18, 92],
+                            ["flat", 36, 92, 190],
+                            ["t", 131, 112, "after the neutral birth", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Halving the declared face step from 1/3 to 1/6 slows the beat from 7.47 to 15.28 face steps.",
+                   "art": [
+                            ["wave", 20, 40, 200, 13, 2.7],
+                            ["t", 120, 16, "step 1/3 · period 7.47", "ts"],
+                            ["wave", 20, 88, 200, 13, 1.32, "wave", 0, 0, {"a": "draw"}],
+                            ["t", 120, 113, "step 1/6 · period 15.28", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "The receiver reads the beat from its own records, and its rate follows the declared face step, so it is a rhythm of the field chart. On the declared quantized field of the Reciprocal Seam law each strict pair gives its owner a beat at the pair’s field energy over one action unit ([E09](E09)).",
+      "open": "Open is an energy reading of the same released excitation, independent of the beat, that identifies the beat with the rest energy that [row 2](reciprocal-seam-row-2.html) weighs.",
+      "research": "rs:openwave/row_03/README.md",
+      "details": [
+                   {
+                     "title": "Receiver readings",
+                     "text": "After the charged birth the receiver changes by 0.000, 0.333, 0.778, 1.037, 0.938, 0.547, 0.125 and −0.048 thirds of e at face steps 0 to 7, and after the neutral birth by 0 at every step. One exact recurrence gives cos θ = 2/3 and a period of 7.47 steps, and with step 1/6 cos θ = 11/12 and 15.28 steps."
+                   },
+                   {
+                     "title": "The cell clock and Zitterbewegung",
+                     "text": "Each observer reads a beat at (5 − √5)/2 per unit of booked exposure between two port-zero modes of its cell, and the Level 10 rate predicts 32 held-out Level 202 counts within a rate ratio of 0.999752 to 1.000186; it prices no energy. In Dirac’s equation interference of positive and negative energies moves the mean position at 2mc²/ħ, which a [trapped-ion simulation](https://www.nature.com/articles/nature08688) measured without a ticking clock."
+                   }
+                 ]
+    },
+    "5": {
+      "title": "Can a resting charge act like a tiny magnet?",
+      "picture": "A compass needle points north because the magnet inside it never switches off. An electron acts like such a magnet, and OpenWave asks for that steady moment, with g near 2.",
+      "caption": "The magnetic register of one face after a birth.",
+      "steps": [
+                 {
+                   "text": "A birth puts a −e single on the face, and the face’s magnetic register starts at zero.",
+                   "art": [
+                            ["cell", 80, 58, 0, null, true, 26],
+                            ["q", 80, 58, "−e", "neg", 12],
+                            ["meter", 178, 58, "0", "magnetic register", 48],
+                            ["t", 80, 104, "fresh birth", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "The magnetic reading then swings back and forth with no drive.",
+                   "art": [
+                            ["q", 30, 60, "−e", "neg", 11],
+                            ["wave", 52, 60, 176, 24, 1.6, "wave", 0, 0, {"a": "draw"}],
+                            ["t", 140, 16, "1.00, 1.33, 0.78, −0.30, …", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Over 10,000 face steps the swing averages 0.0002, and in its settled field the same charge reads 0.",
+                   "art": [
+                            ["wave", 20, 44, 200, 15, 5.2, "dim"],
+                            ["flat", 20, 44, 200, "mean"],
+                            ["t", 120, 16, "mean over 10,000 steps 0.0002", "ts"],
+                            ["flat", 20, 94, 200],
+                            ["t", 120, 112, "settled field · 0 for 48 steps", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law a resting charge makes a passing magnetic swing from the current of its birth and no steady magnet, which a Lean proof confirms for source-free waits.",
+      "open": "The literal dipole, g near 2 and Larmor turn are not read. The OPH alternative, g = 2 from a two-valued record that turns with the observer’s directions, is proved in Lean, has no deciding measurement and passes no literal test.",
+      "research": "rs:openwave/row_05/README.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "The magnetic readings at face steps 1 to 6 are 1.000, 1.333, 0.778, −0.296, −1.173 and −1.267. Over 10,000 steps the largest running sum is 3.143 and the mean 0.0002, since the recurrence has no constant mode. With the circulating part removed, which leaves every cut unchanged, the register reads 0 for 48 steps. Beyond one cell the declared field has two spatial directions ([E16](E16))."
+                   }
+                 ]
+    },
+    "6": {
+      "title": "Can the field carry half a unit of spin?",
+      "picture": "Two sealed envelopes always hold opposite arrows, so opening one tells you the other. Spin asks how much turning the electron’s field carries when observers measure it against directions in space.",
+      "caption": "The two partners of one strict birth.",
+      "steps": [
+                 {
+                   "text": "At every strict birth the two partners hold opposite values on an internal weak axis.",
+                   "art": [
+                            ["ring", 78, 58, 18],
+                            ["arrow", 78, 72, 78, 44, "acc"],
+                            ["ring", 162, 58, 18],
+                            ["arrow", 162, 44, 162, 72, "warm"],
+                            ["link", 96, 58, 144, 58],
+                            ["t", 78, 98, "partner A", "ts"],
+                            ["t", 162, 98, "partner B", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Reading both partners with their electric link finds them opposite on X, Y and Z, and without the link X and Y fall to chance.",
+                   "art": [
+                            ["box", 18, 22, 56, 56],
+                            ["t", 46, 46, "X", "tb"],
+                            ["check", 46, 62, 6, {"a": "in", "d": 0.2}],
+                            ["box", 92, 22, 56, 56],
+                            ["t", 120, 46, "Y", "tb"],
+                            ["check", 120, 62, 6, {"a": "in", "d": 0.5}],
+                            ["box", 166, 22, 56, 56],
+                            ["t", 194, 46, "Z", "tb"],
+                            ["check", 194, 62, 6, {"a": "in", "d": 0.8}],
+                            ["t", 120, 102, "link unread · X and Y at 50%", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "A booked swap of the partners returns the pair with a minus sign, a sign of the internal pair.",
+                   "art": [
+                            ["ring", 70, 62, 16],
+                            ["ring", 170, 62, 16],
+                            ["curve", 82, 48, 158, 48, -16, "acc"],
+                            ["curve", 158, 76, 82, 76, -16, "acc"],
+                            ["t", 120, 108, "pair × (−1)", "tb"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law every strict pair carries an internal two-valued record that its observers read without fail, on 4,683 pairs in 51 preparations ([E17](E17)). Its axes are internal, so it measures no angular momentum in space.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Partners read opposite along three axes",
+                 "unit": "% of outcomes",
+                 "series": [["main", "Electric link read"], ["gray", "Link left unread"]],
+                 "bars": [
+                           ["Link read", 100, "100%", "main", "X axis"],
+                           ["Link unread", 50, "50%", "gray", "X axis"],
+                           ["Link read", 100, "100%", "main", "Y axis"],
+                           ["Link unread", 50, "50%", "gray", "Y axis"],
+                           ["Link read", 100, "100%", "main", "Z axis"],
+                           ["Link unread", 100, "100%", "gray", "Z axis"]
+                         ],
+                 "note": "Exact probabilities at a fresh birth. Without the link reading, X and Y drop to chance."
+               },
+      "open": "The literal ħ/2 carried by the field is open. The OPH alternative, ½ as a two-valued record turned by the observer’s own sky, needs a record at fixed charge that those turns move; none is on record, and it passes no literal test.",
+      "research": "rs:SCORECARD.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "Exact enumeration of 37,464 branch records at Levels 1, 3 and 4 gives phase hit 1 at birth, link 1/2 and third read 3/4 on every pair ([E17](E17)). The charge-identified excitation’s weak pair turns with ratio 0.385, against 0.382 for the weak frame and 2.618 for spin ½, and its loop phases around the twenty faces of the receiver’s cell sum to 0, where a planted unit of face flux reads 2π."
+                   }
+                 ]
+    },
+    "7": {
+      "title": "Does exchanging two particles flip their sign?",
+      "picture": "Two equal waves brighten a screen where crests meet and darken it where a crest meets a trough. Swapping two electrons should flip their shared wave and turn a bright fringe dark.",
+      "caption": "An interferometer with a swap arm and a held arm.",
+      "steps": [
+                 {
+                   "text": "Two −e singles sit on neighbouring owners, and an interferometer compares an arm that swaps them with one that holds them.",
+                   "art": [
+                            ["q", 40, 46, "−e", "neg", 10],
+                            ["q", 40, 76, "−e", "neg", 10],
+                            ["curve", 54, 46, 196, 61, -16, "acc"],
+                            ["curve", 54, 76, 196, 61, 16, "dim"],
+                            ["eye", 212, 61],
+                            ["t", 124, 18, "swap arm", "ts"],
+                            ["t", 124, 110, "held arm", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "The swap returns the same records, and the detector reads bright on 8,192 of 8,192 Level 202 trials.",
+                   "art": [
+                            ["curve", 30, 46, 186, 61, -16, "acc"],
+                            ["curve", 30, 76, 186, 61, 16, "dim"],
+                            ["burst", 204, 61, 11, {"a": "pulse", "o": [204, 61]}],
+                            ["t", 110, 110, "bright · 8,192 of 8,192", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "A planted minus sign on the swap arm makes the same detector read dark.",
+                   "art": [
+                            ["curve", 30, 46, 186, 61, -16, "acc"],
+                            ["curve", 30, 76, 186, 61, 16, "dim"],
+                            ["box", 92, 16, 34, 20, "−1"],
+                            ["dark", 204, 61, 8],
+                            ["t", 110, 110, "dark", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law swapping two identical charges gives +1, where the detector would read −1 as dark. The quantized field of the declared construction is bosonic.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Probability of a bright detector",
+                 "unit": "%",
+                 "bars": [
+                           ["Booked swap", 100, "100%"],
+                           ["Swap with a planted minus sign", 0, "0%"],
+                           ["Swap around the whole face", 50, "50%", "gray"]
+                         ],
+                 "note": "The planted sign shows the detector can read −1. A swap around the face leaves circulation behind and fades the fringe."
+               },
+      "open": "A −1 needs a two-valued record at fixed charge with antisymmetric occupations. Six receivers find no half-turn return at any of seven updates, where a prepared two-ended pattern returns at all seven.",
+      "research": "rs:openwave/row_07/README.md",
+      "links": [
+                 [
+                   "Detector controls and independent replay",
+                   "https://github.com/FloatingPragma/observer-patch-holography/blob/0dc457ecbfc55308e485cc9a5ffeb80c9f0c17dc/model/candidate_laws/reciprocal_seam/openwave/experiments/charge_turn_collision/README.md#row-7--can-a-directional-reader-recognize-a-half-turn"
+                 ]
+               ],
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "Swap and held arms overlap 1, bright probability 1; with the planted sign overlap −1 and bright 0; around the face the swap leaves 6 e of circulation, overlap 0 and bright ½. Around the rank-10 birth face the largest opposite mismatch over steps 0 to 6 lies between 1.947 and 3.000 thirds of e, against 0.000 for a second charge placed opposite."
+                   }
+                 ]
+    },
+    "8": {
+      "title": "What would count as an antimatter annihilation?",
+      "picture": "A zero balance can mean equal credits and debts or a closed account. When a charge meets its opposite both readings return to zero, and annihilation also sends the energy away as light.",
+      "caption": "A conjugate pair, its contact and a remote receiver.",
+      "steps": [
+                 {
+                   "text": "Observers prepare a −e and a +e defect side by side.",
+                   "art": [
+                            ["q", 86, 58, "−e", "neg", 13],
+                            ["q", 154, 58, "+e", "pos", 13],
+                            ["link", 99, 58, 141, 58],
+                            ["eye", 86, 24],
+                            ["eye", 154, 24],
+                            ["t", 120, 100, "conjugate pair", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "One strict repair joins them, and on half the outcomes both charges clear to zero.",
+                   "art": [
+                            ["box", 8, 20, 106, 80],
+                            ["q", 40, 54, "0", "zero", 10],
+                            ["q", 82, 54, "0", "zero", 10],
+                            ["t", 61, 88, "clear · ½", "tb"],
+                            ["box", 126, 20, 106, 80],
+                            ["q", 158, 54, "−e", "neg", 10],
+                            ["q", 200, 54, "+e", "pos", 10],
+                            ["t", 179, 88, "persist · ½", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "On the clearing outcome a receiver six gateways away reads an outgoing wave, and otherwise nothing.",
+                   "art": [
+                            ["q", 28, 46, "0", "zero", 9],
+                            ["wave", 42, 46, 152, 14, 2.4, "wave", 0.9, 0, {"a": "draw"}],
+                            ["eye", 214, 46],
+                            ["q", 28, 92, "±", "zero", 9],
+                            ["flat", 42, 92, 152],
+                            ["eye", 214, 92],
+                            ["t", 120, 16, "clearing outcome", "ts"],
+                            ["t", 120, 113, "persisting outcome", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law opposite charges clear together with probability ½, on 161 of 302 contacts on complete spheres and 20 of 37 on a Level 202 camera. A remote observer recovers the outgoing field energy, 35/408 units, from seven of its readings.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Outgoing field energy at the remote seam",
+                 "unit": "native field-energy units",
+                 "bars": [["Charges clear", 0.0857843, "35/408 ≈ 0.0858"], ["Contact withheld", 0, "0"]],
+                 "note": "The same remote seam in both arms. Withholding the contact sends no wave."
+               },
+      "open": "Open are one energy ledger for the pair and its outgoing field, photons with two polarizations, which need a field in three directions, and positronium.",
+      "research": "rs:openwave/row_08/README.md",
+      "links": [
+                 [
+                   "Detector controls and independent replay",
+                   "https://github.com/FloatingPragma/observer-patch-holography/blob/1085fc3a8965a2c6fc5f07b9044bb6f9fca8f861/model/candidate_laws/reciprocal_seam/openwave/experiments/charge_turn_collision/README.md#row-8--what-supplies-the-field-work-at-contact"
+                 ],
+                 [
+                   "Lean proof of the five-unit bound",
+                   "https://github.com/FloatingPragma/observer-patch-holography/blob/1085fc3a8965a2c6fc5f07b9044bb6f9fca8f861/model/candidate_laws/reciprocal_seam/openwave/experiments/charge_turn_collision/MeterBounds.lean"
+                 ]
+               ],
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "On a patch of 207 owners the remote seam first reads the wave at face step 2 and peaks at 0.1335 thirds of e, and on the persisting outcome it reads 0 at every step. Incoming circulations of −1, 0 and +1 per edge change the field by −⅔, +⅓ and +4/3 units on clearing, as the written current times the local flux predicts. A single store paying the work of opposite five-unit circulations must span five field units, against four available."
+                   },
+                   {
+                     "title": "Pairs in the quantized field",
+                     "text": "On the declared construction one pair’s word changes another pair’s phase only once the field’s cone joins them ([E09](E09)); that field has bosonic quanta, two directions and one polarization."
+                   }
+                 ]
+    },
+    "9": {
+      "title": "Where does the neutral daughter go?",
+      "picture": "A motion sensor stays dark for an empty room and for someone standing motionless. A charge meter has the same problem with a neutrino, and a second calibrated test tells the cases apart.",
+      "caption": "One archived birth, a booked delivery and a probe.",
+      "steps": [
+                 {
+                   "text": "A birth turns a double beside a vacancy into a −e product and a neutral one, on all 426 archived births.",
+                   "art": [
+                            ["cell", 40, 56, 2],
+                            ["cell", 84, 56, 0],
+                            ["arrow", 108, 56, 132, 56, "acc"],
+                            ["q", 158, 56, "−e", "neg", 12],
+                            ["q", 204, 56, "0", "zero", 12],
+                            ["t", 62, 90, "double · vacancy", "ts"],
+                            ["t", 181, 90, "charged · neutral", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "A booked exchange carries the neutral to a receiver recorded as empty, while ordinary repair leaves it empty.",
+                   "art": [
+                            ["ring", 40, 62, 10, "dim"],
+                            ["curve", 54, 58, 176, 58, -26, "acc"],
+                            ["cell", 196, 62, 0],
+                            ["eye", 196, 26],
+                            ["q", 196, 62, "0", "zero", 9, {"a": "move", "dx": -156, "dy": 0}],
+                            ["t", 116, 104, "booked exchange", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "A probe holding a double reacts every time at the empty receiver and never at the neutral, and charge reads 0 at both.",
+                   "art": [
+                            ["cell", 64, 66, 0],
+                            ["burst", 64, 28, 10, {"a": "pulse", "o": [64, 28]}],
+                            ["t", 64, 104, "empty · 100%", "ts"],
+                            ["cell", 176, 66, 1],
+                            ["dark", 176, 28, 7],
+                            ["t", 176, 104, "neutral · 0%", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "For these observers the neutral daughter is a recorded fact, here and on all 20 births of the complete Level 2 sphere. Calling the Reciprocal Seam birth a decay is a declared identification.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Strict response of the probe at the receiver",
+                 "unit": "% of trials",
+                 "bars": [
+                           ["Receiver empty, ordinary repair", 100, "100%"],
+                           ["Neutral delivered, booked exchange", 0, "0%"]
+                         ],
+                 "note": "The electric transfer is zero in both arms."
+               },
+      "open": "The records fix the sum of the products’ energies and leave the split open. An energy difference on the same pair or a recoil on one mass shell decides the neutral’s lightness.",
+      "research": "rs:openwave/row_09/README.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "Across the 426 births, 210 put the neutral at the former double and 216 at the former vacancy. Formation costs 2 half-units of work, and a uniform energy per component cancels from every difference, so a compensated reference fits a 0.1% and a 50% daughter share alike. [Receiver record and replay checks](rs:openwave/row_09/SHARD_RECEIVER.md) · [Phase detector](rs:openwave/row_09/COMPENSATED_REFERENCE.md) · [Matched chamber](rs:openwave/row_09/DAUGHTER_CHAMBER.md)"
+                   }
+                 ]
+    },
+    "10": {
+      "title": "Can a neutrino change its flavour in flight?",
+      "picture": "Picture a ball that leaves red and is more likely to arrive green the farther it flies. Neutrinos do this among three flavours.",
+      "caption": "The neutral product of a birth along a route.",
+      "steps": [
+                 {
+                   "text": "Every strict birth gives one neutral single beside the charged one, on all 419 births of the face cut.",
+                   "art": [
+                            ["q", 80, 58, "−e", "neg", 13],
+                            ["q", 160, 58, "0", "zero", 13],
+                            ["link", 93, 58, 147, 58],
+                            ["t", 120, 100, "one neutral per birth", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Booked exchanges carry the neutral six gateways, and every receiver on the way reads the same label.",
+                   "art": [
+                            ["cell", 30, 58, 0, null, false, 12],
+                            ["cell", 66, 58, 0, null, false, 12],
+                            ["cell", 102, 58, 0, null, false, 12],
+                            ["cell", 138, 58, 0, null, false, 12],
+                            ["cell", 174, 58, 0, null, false, 12],
+                            ["cell", 210, 58, 0, null, false, 12],
+                            ["q", 210, 58, "0", "zero", 8, {"a": "move", "dx": -180, "dy": 0}],
+                            ["t", 120, 98, "same label at gateways 1 to 6", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "The native alphabet has one occupied neutral level, so nothing can oscillate here.",
+                   "art": [
+                            ["levels", 30, 34, 90, [0]],
+                            ["dot", 75, 34, 4.5],
+                            ["t", 132, 38, "1 neutral level", "ts", "start"],
+                            ["ask", 75, 66, null, 9],
+                            ["ask", 75, 98, null, 9],
+                            ["t", 132, 86, "no other labels", "tw", "start"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law a neutral partner appears at every birth and travels unchanged. The papers place the family label on a three-fold port band of the cell, which arrives as one conserved record with one rate.",
+      "open": "Three labels whose rates change with distance, and their mixing angles, are open. The family-rate test shared with rows [11](reciprocal-seam-row-11.html) and [24](reciprocal-seam-row-24.html) decides first whether the band carries three rates.",
+      "research": "rs:SCORECARD.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "All 419 neutral partners read 0, all 4 kernel branches give exactly one neutral, and the label read at gateways 1 to 6 is the upper single with probability 1 at every distance. A flavour is the charged partner’s family record read at production and at detection, and oscillation is the change of their joint frequencies with range over energy."
+                   }
+                 ]
+    },
+    "11": {
+      "title": "What separates an electron from its heavier relatives?",
+      "picture": "Three parcels can carry the same stamp and weigh very different amounts. The electron, muon and tau share one charge, with masses in the ratio 1 to 207 to 3,477.",
+      "caption": "The charged product delivered through three exits.",
+      "steps": [
+                 {
+                   "text": "Every strict birth leaves its −e at one home, with the same charged stock on every branch.",
+                   "art": [
+                            ["q", 42, 56, "−e", "neg", 11],
+                            ["q", 94, 56, "−e", "neg", 11],
+                            ["q", 146, 56, "−e", "neg", 11],
+                            ["q", 198, 56, "−e", "neg", 11],
+                            ["t", 120, 96, "four branches · one charged stock", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "A −e single leaves through each of three gateway slots, and each receiver reads the same whole charge.",
+                   "art": [
+                            ["cell", 52, 60, 1],
+                            ["arrow", 72, 52, 166, 24, "acc"],
+                            ["arrow", 72, 60, 166, 60, "acc"],
+                            ["arrow", 72, 68, 166, 96, "acc"],
+                            ["q", 186, 22, "−e", "neg", 10],
+                            ["q", 186, 60, "−e", "neg", 10],
+                            ["q", 186, 98, "−e", "neg", 10]
+                          ]
+                 },
+                 {
+                   "text": "The alphabet holds one negative single level, and no native record fixes a rest energy.",
+                   "art": [
+                            ["box", 20, 44, 52, 40, "e"],
+                            ["box", 94, 44, 52, 40, "μ"],
+                            ["box", 168, 44, 52, 40, "τ"],
+                            ["ask", 120, 26, null, 9],
+                            ["ask", 194, 26, null, 9],
+                            ["t", 120, 104, "1 : 207 : 3,477", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law the charged product reads −0.99647 through every exit. A symmetric real register gives at most two rates, which is proved.",
+      "open": "Three charged classes with distinct rest energies on one calibration are open, and no mass ratio is compared.",
+      "research": "rs:SCORECARD.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "All 419 charged homes read −e, a lower weak single with collar value 2 on every branch, and through slots 1, 2 and 0 each receiver reads −1 e. The papers select a three-fold family band by a proved conditional theorem; under the registered whole-stock route it arrives as one conserved record with one rate, and it is also the three directions of the cell."
+                   }
+                 ]
+    },
     "13": ["Do three quark-like tags hold together?", "Think of a group sitting in a hollow. How much energy would it take to lift its pieces out and leave them apart? Both prepared three-tag groups read below their breakup floors. A group whose tags were all the same colour read lower still, leaving the role of colour in the binding unresolved.", "openwave/row_13/README.md", [["Read all three tags", "The prepared tags give total charge +1 or zero in a Level 202 chamber."], ["Weigh the joined group", "The two groups read 101 and 93.5 exchange units. Their breakup floors were 120 and 128."], ["Check whether the same group stays together", "Under this material evolution, a single owner can find the three tags connected with probability at least 19/32 for the charged preparation and 23/32 for the neutral one, at every exposure. A same-occupation all-red control weighs less. Identifying the light flavours and explaining the colour-specific binding remain open."]], {"caption": "Measured group energy and breakup floor", "chart": {"max": 128, "unit": "exchange units", "bars": [["Charged group", 101], ["Charged breakup floor", 120], ["Neutral group", 93.5], ["Neutral breakup floor", 128]], "note": "The groups have mean energies of 101 and 93.5 exchange units. The energy of the separated pieces is at least 120 and 128 units respectively. All four bars use the same scale."}}],
-    "14": ["Which costs more to make, a proton or a neutron?", "Two observers can agree about where a neutral group carries its charge. They survey the same candidate before and after its transfer and find more positive charge near the centre, with a compensating negative contribution farther out. The comparison uses port ranges. Identifying the neutron and comparing its rest energy with the proton’s are still open.", "openwave/row_13/README.md", [["Compare two preparations", "The Level 202 chamber gives a charged and a neutral group of three tags."], ["Read the difference", "The neutral group had the lower mean chamber energy at the tested settings."], ["Survey the signed charge", "Choose a centre using either occupied ports or their contact energies. Each observer sums the charge on four shells. Both centre rules give a signed second moment of −⅓ in charge times squared port ranges. Half of the 28 alternative charge placements give the opposite sign."], ["Compare the stations", "Owner 48006002 makes the first reading. After 58 booked transfers, owner 48006004 recovers the same shell readings. The load-centre rule gives equal weight to its two tied centres."]], {"caption": "Signed shell charge about the load centre, in thirds of e", "flow": ["Centre  +1", "One port step  −1", "Two steps  0", "Three steps  0"]}, {"companion": ["Measurements, controls and grade", "https://github.com/FloatingPragma/observer-patch-holography/blob/4d3108988d58aba02e4c1fed57b8387283880775/model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/README.md"]}],
-    "15": ["Can the model predict proton and neutron masses in the same units?", "A scale that reads 101 marks can be very repeatable. To call the result a mass in physical units, you must know what a mark is worth. The chamber gives reproducible energies for two three-tag groups. A conversion fixed independently of both masses is still missing.", "openwave/row_13/README.md", [["Set the energy reference", "Use an independently calibrated vacuum reference and rest condition."], ["Weigh the same identified objects", "The tested three-tag preparations have reproducible exchange-energy readings."], ["Compare the predicted masses", "An independently justified conversion to physical rest energy remains open for both."]], {"caption": "What makes a mass prediction independent", "flow": ["Fix the physical unit", "Weigh the charged group", "Weigh the neutral group"]}],
-    "16": ["Does a proton and neutron pair bind in a lopsided shape?", "A rugby ball presents different profiles nose-on and side-on. A nuclear probe asks a related question about the charge inside a deuteron, a bound proton and neutron. Can it detect the small directional imbalance, and can an energy measurement show that the identified partners bind?", "", [["Identify a released pair", "Prepare the two bound partners and check that the same object persists."], ["Check what it costs to separate", "Compare the bound energy with the separated partners on the same scale."], ["Compare two directions", "A calibrated probe tests the directional shape. The current evidence leaves this row open."], ["Join one measured contact", "The mixed pair saves 931/144 exchange units relative to the separate contacts. An all-red control saves 943/144 on the same meter. A breakup threshold and a quadrupole reading of an identified compound are still required."]], {"caption": "The proposed deuteron comparison", "flow": ["Identify the two partners", "Measure breakup energy", "Probe charge along two axes"]}, {"companion": ["Measurements, controls and grade", "https://github.com/FloatingPragma/observer-patch-holography/blob/4d3108988d58aba02e4c1fed57b8387283880775/model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/README.md"]}],
-    "17": ["Can an atomic nucleus ring at particular energies?", "Strike a bell and you hear particular notes. Excite a nucleus and an energy detector should likewise find particular spacings. OpenWave also asks how binding varies across nuclei and how long a halo nucleus survives. In a halo, a constituent reaches much farther out than the compact core.", "", [["Measure binding across nuclei", "Identify each nucleus, then compare its energy with that of its separated constituents. Repeating this across nuclei gives a binding curve."], ["Read the steps", "Check a predicted energy line with an independent spectrum."], ["Time a halo nucleus", "Use a distance probe to locate an outer constituent. Time how long that identified nucleus survives. Its lifetime, the binding curve and a resolved level spectrum remain open."]], {"caption": "Three readings an identified nucleus must support", "flow": ["Compare binding energies", "Resolve energy levels", "Time a halo nucleus"]}],
-    "18": ["How would observers recognize a pion in a strange decay?", "Think of a relay handoff. To say who passed the baton, an observer must connect the incoming runner to the outgoing one at the same exchange. OpenWave asks for identifiable pions and kaons and for a strange decay. Its example starts with a neutral lambda baryon and ends with a proton and a negative pion.", "", [["Recognize the meson species", "Calibrate detectors that distinguish a pion and a kaon, particles built from a quark and an antiquark."], ["Tag the parent and the handoff", "In the example decay, first identify the neutral lambda baryon. Then use the same event record to connect it to the two outgoing particles."], ["Identify both outgoing particles", "Use independent readouts to recognize a proton and a negative pion. The pion and kaon identifications and this strange decay remain open on Reciprocal Seam."]], {"caption": "One example of the required strange decay", "flow": ["Tag the neutral lambda", "Identify an outgoing proton", "Identify the negative pion"]}],
-    "20": ["Does voltage fade as one over distance?", "Take voltage readings at one, two and four ruler lengths from an isolated charge. With the same distant reference the ideal readings scale as one, one half and one quarter. The model’s two-shell fit used counts of network links and missed all nine shells kept back for testing.", "openwave/row_20/CAMERA_VOLTAGE.md", [["Read a charge-sourced voltage", "Independent paths recovered the same voltage on six prepared sources."], ["Compare near and far", "Two shells supplied a fit in seam hops. The fitted curve missed the nine held shells."], ["Supply a physical ruler", "A calibrated radius and a derived strength are needed for the physical far-field test."]], {"caption": "What the inverse-distance forecast predicts", "chart": {"max": 1, "unit": "× reference", "bars": [["At 1 ruler length", 1], ["At 2 lengths", 0.5], ["At 4 lengths", 0.25]], "note": "Illustration of the ideal law. The reference is the voltage at one ruler length relative to a distant zero. The Collider’s shell distances were counted in network links."}}],
-    "21": ["Can moving observers agree on the electric laws?","Two people filming a passing train may label the same flash with different positions and times. A good translation between their films predicts what a third camera sees. Here two traveling patterns in the electric field act as the two sets of rulers and clocks.","openwave/row_21/README.md",[["Compare clocks made from waves","Two freely evolving wave trains on a repeating plane give a clock and a ruler. The measured translation approaches a Lorentz boost as the waves get longer. A separate 19-event Level 202 comparison keeps all 81 causal pairs in both frame descriptions. Two updates without a recorded dependency exchange time order. Four larger histories have smooth joint descriptions in both two and three spatial dimensions."],["Check seven held receivers","Use the translation to predict wave readings kept out of the fit. Seven receivers distinguish the forecast."],["Test a sharper pulse and a material clock","A sharp front beats the long-wave speed on the finite array. A transported clock follows the exposures it was given. Field and matter still need a common speed and a freely moving material contraction test."]],{"caption":"What the moving-clock comparison can tell apart","flow":["Set a clock with two waves","Predict seven held readings","Check a sharp front and a material clock"]}],
-    "22": ["Does separating two colour charges cost a fixed amount per unit distance?", "A linear potential means that equal extra distances cost equal amounts of work on the same pair. The detector distinguishes two colour sectors in contact. Once they separate, that contrast disappears in the tested apparatus.", "openwave/row_22/README.md", [["Compare at contact", "A controlled material meter distinguished two colour arrangements at contact."], ["Separate at the same charge", "The contact contrast disappears when the colours are separated. At the same one-contact separation, letting the field evolve lowers the electric work on 20 of 28 bookings. A straight electric work curve alone cannot identify colour confinement."], ["Test the energy rise", "Measure reversible work for the identified pair against a calibrated distance. A common relabeling of the colours preserves the prediction even for a confining interaction. Test the slope at a held distance. The row has partial evidence."]], {"caption": "A control at fixed separation", "chart": {"max": 28, "unit": "bookings", "bars": [["Work decreased", 20], ["Minimum unchanged", 8]], "note": "All 28 bookings started at the same one-contact separation. Allowing field updates and additional closed bookings lowered the minimum work on 20. On the other eight it stayed at one half in field-budget units."}}],
-    "23": ["Can the strength of a force change with the scale of the probe?", "A wide brush and a fine pen can make the same line look different. To test whether a force really changes strength with scale, first calibrate the probes, then use the same source at different measured scales. A prediction at a fresh scale remains open.", "", [["Use a wide probe", "Choose a source and a reference strength independently of the result."], ["Repeat closer or with higher energy", "Keep the probe identity and source fixed, and measure the new scale."], ["Locate the onset", "Measure the source’s core radius independently. Predict how the coupling starts to change near that radius, then check a withheld scale. This row remains open."], ["Test the colour-sector relation", "On Level 2, collars containing three colours give singlet, octet and decuplet readings. A single strength has to explain all three probabilities on each collar. The measured sharp-word ensembles fail that check at all three sizes. A comparison with a known sector strength passes."]], {"caption": "Separating probe response from force strength", "flow": ["Calibrate each probe", "Measure at different scales", "Predict a withheld strength"]}, {"companion": ["Measurements, controls and grade", "https://github.com/FloatingPragma/observer-patch-holography/blob/4d3108988d58aba02e4c1fed57b8387283880775/model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/README.md"]}],
-    "24": ["Can observers follow a muon decay?", "Imagine following a single splitting trail in snow. You need to know who made the incoming track and which outgoing tracks belong to that event. A muon decay requires one identified parent, an electron and the neutral products. A charged-family candidate alone leaves this test open.", "", [["Tag the parent", "Establish a distinct muon-like preparation with a calibrated mass or reaction measurement."], ["Identify the charged daughter", "Follow the emerging charged signal and compare it with the independent electron detector."], ["Account for the neutral products", "Recognize the neutral ejecta from that decay, including outcomes where the detector stays quiet. This row is open."]], {"caption": "What belongs to one muon decay", "flow": ["Identify the parent", "Follow the charged daughter", "Count the neutral products"]}],
-    "25": ["Can observers see a neutron turn into a proton?", "A before-and-after photograph of the same event can tell which object changed into which. Here observers need to identify a neutron before decay, then a proton, an electron and an antineutrino from that decay. Recording which way the products leave also tests handedness.", "openwave/row_25/README.md", [["Identify a neutron", "Use a tag that separates the neutron from other neutral chamber preparations."], ["Follow the charged products", "Read the proton and electron on the same decay. A separate neutral-daughter experiment supplies one detector control."], ["Read the whole decay", "The same event must account for the neutral product and parity test. The row remains open."]], {"caption": "What belongs to one beta decay", "flow": ["Identify a neutron", "Identify the three products", "Record their directions"]}],
-    "29": ["Does an electric disturbance travel as a transverse wave?", "Flick a rope sideways. The ripple travels along the rope while the rope moves across it. The field receivers found a travelling signal and predicted its readings at a distant seam. They still need to distinguish two sideways polarizations at the same momentum and establish a common speed for fields and matter.", "openwave/row_29/README.md", [["Launch the disturbance", "The Level 202 replay distinguishes 206 signed launches from a parked control."], ["Predict what the field receivers will read", "In a three-face test, one middle reading is identical for a left or right launch. A receiver subtracting two oriented seam readings distinguishes the faces. In a separate test, independent neutral stock bookings predict all 3,504 withheld magnetic readings on two camera openings."], ["Read the same line at two cadences", "On three Level 202 faces the near reader’s first seven samples predict 16 held-back readings of the line on a far seam. Keep every other receiver sample and its phase cosine changes from 2/3 to −1/9. The field has not changed. These are update counts, not proper clocks."], ["Compare polarization and signal speeds", "At each primitive momentum the regular screen carries one gapless transverse channel. Two directed material tags outrun its wavepacket on the one-exchange schedule. Full Maxwell recovery needs a second polarization at the same physical momentum and a common limiting speed."]], {"companion": ["Read the two-seam comparison", "reciprocal-seam-history.html#native-line-receiver"]}, {"companion": ["See the line transfer and cadence control", "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_29/two_clock_line/README.md"]}, {"companion": ["Why a galaxy test needs two independent clocks", "reciprocal-seam-history.html#layer2-duration"]}, {"caption": "One travelling line reached two field receivers", "flow": ["Launch on the near face", "Read seven near samples", "Predict sixteen far samples"]}],
-    "31": ["Why can a hydrogen atom emit only certain colours?", "Stairs allow only certain changes in height. In hydrogen, a change between two allowed energies gives off light of a particular colour. To predict a line, observers need a bound atom they can identify, two energy readings and the light from that transition. That spectrum remains open.", "", [["Identify a bound atom", "Hold a proton and electron pair and distinguish it from two nearby free charges."], ["Measure its ground and excited levels", "Test which wave patterns can repeat between the atom’s boundaries. Use one energy reference to read those standing-wave levels and prepare a known transition."], ["Predict a spectrum line", "Read the emitted light on a held-out transition. A calibrated hydrogen spectrum remains open."]], {"caption": "How observers would identify a hydrogen line", "flow": ["Find the bound atom", "Prepare two levels", "Measure the emitted colour"]}]
+    "14": {
+      "title": "Which costs more to make, a proton or a neutron?",
+      "picture": "A neutron is slightly heavier than a proton, and inside it a positive core sits within a negative shell. Observers can ask which of the two costs more to make and where the neutral one keeps its charge.",
+      "caption": "A charged and a neutral group and a shell survey.",
+      "steps": [
+                 {
+                   "text": "Three colour tags read +e, and adding a −e single beside them makes a neutral group of four stocks.",
+                   "art": [
+                            ["tag", 51.0, 44, "R"],
+                            ["tag", 69.0, 44, "G"],
+                            ["tag", 60, 60, "B"],
+                            ["t", 60, 96, "+e · 3 stocks", "ts"],
+                            ["tag", 159.0, 44, "R"],
+                            ["tag", 177.0, 44, "G"],
+                            ["tag", 168, 60, "B"],
+                            ["q", 196, 66, "−e", "neg", 9],
+                            ["t", 176, 96, "0 · 4 stocks", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Observers sum the charge on nested shells around the centre and read +1, −1, 0 and 0 thirds of e.",
+                   "art": [
+                            ["ring", 70, 60, 12],
+                            ["ring", 70, 60, 24],
+                            ["ring", 70, 60, 36],
+                            ["ring", 70, 60, 48, "dim"],
+                            ["dot", 70, 60, 3.4],
+                            ["t", 136, 35, "centre", "ts", "start"],
+                            ["t", 222, 35, "+1", "tb", "end"],
+                            ["t", 136, 55, "1 step out", "ts", "start"],
+                            ["t", 222, 55, "−1", "tb", "end"],
+                            ["t", 136, 75, "2 steps out", "ts", "start"],
+                            ["t", 222, 75, "0", "tb", "end"],
+                            ["t", 136, 95, "3 steps out", "ts", "start"],
+                            ["t", 222, 95, "0", "tb", "end"]
+                          ]
+                 },
+                 {
+                   "text": "After 58 booked transfers a second owner recovers the same shell readings.",
+                   "art": [
+                            ["eye", 46, 58, "48006002"],
+                            ["arrow", 70, 58, 170, 58, "dim"],
+                            ["t", 120, 48, "58 transfers", "ts"],
+                            ["eye", 194, 58, "48006004"],
+                            ["check", 194, 30, 6, {"a": "in", "d": 0.5}]
+                          ]
+                 }
+               ],
+      "shows": "The tagged neutral group of the Reciprocal Seam law has a reproducible profile, a positive core in a negative shell. The core’s sign follows where the preparation puts the stocks, and half of 28 placements flip it.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Charge on nested shells about the load centre",
+                 "unit": "thirds of e",
+                 "bars": [
+                           ["Centre", 1, "+1"],
+                           ["One port step out", -1, "−1"],
+                           ["Two steps out", 0, "0"],
+                           ["Three steps out", 0, "0"]
+                         ],
+                 "note": "Owner 48006004 recovers these shells after 58 booked transfers."
+               },
+      "open": "Identified physical nucleons, which of the two costs more against a common reference, and a physical length calibration are open.",
+      "research": "rs:openwave/row_13/README.md",
+      "links": [
+                 [
+                   "Measurements, controls and grade",
+                   "https://github.com/FloatingPragma/observer-patch-holography/blob/4d3108988d58aba02e4c1fed57b8387283880775/model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/README.md"
+                 ]
+               ],
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "The charged group’s field budget reads 0.4219 and the neutral group’s 0.3190, with one more stock in the neutral group, so no rest energies are ordered. Both centre rules give a signed second moment of −1/3, and load-preserving placements give 14 negative and 14 positive moments."
+                   }
+                 ]
+    },
+    "15": {
+      "title": "Can the model predict proton and neutron masses in the same units?",
+      "picture": "A kitchen scale that always reads 101 is repeatable, and it tells you nothing until you know what one mark weighs. OpenWave asks for 938.3 and 939.6 MeV with no fit for each particle.",
+      "caption": "Two groups on one meter and an offset per stock.",
+      "steps": [
+                 {
+                   "text": "The charged and the neutral group of row 14 are weighed on the same electric meter, 0.4219 and 0.3190.",
+                   "art": [
+                            ["meter", 70, 58, "0.4219", "charged group", 58],
+                            ["meter", 170, 58, "0.3190", "neutral group", 58],
+                            ["t", 120, 100, "one electric meter", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "An unmeasured energy ε per stock adds 3ε to the charged group and 4ε to the neutral one.",
+                   "art": [
+                            ["t", 62, 30, "charged", "ts"],
+                            ["dot", 46, 52, 5],
+                            ["dot", 62, 52, 5],
+                            ["dot", 78, 52, 5],
+                            ["t", 62, 84, "+3ε", "tb"],
+                            ["t", 178, 30, "neutral", "ts"],
+                            ["dot", 154, 52, 5],
+                            ["dot", 170, 52, 5],
+                            ["dot", 186, 52, 5],
+                            ["dot", 202, 52, 5],
+                            ["t", 178, 84, "+4ε", "tb"]
+                          ]
+                 },
+                 {
+                   "text": "Their difference of +0.1029 at ε = 0 vanishes at ε = 0.1029 and flips sign beyond it.",
+                   "art": [
+                            ["arrow", 24, 60, 222, 60, "dim"],
+                            ["dot", 50, 60, 5],
+                            ["t", 50, 44, "+0.10", "ts"],
+                            ["dot", 120, 60, 5, "warm"],
+                            ["t", 120, 44, "0", "ts"],
+                            ["dot", 196, 60, 5],
+                            ["t", 196, 44, "−0.90", "ts"],
+                            ["t", 50, 84, "ε = 0", "ts"],
+                            ["t", 120, 84, "ε = 0.10", "ts"],
+                            ["t", 196, 84, "ε = 1", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "Native records of the Reciprocal Seam law fix no energy per unit of load, so this meter cannot say which group is heavier. A recoil or a vacuum-referenced cost is needed, which is proved.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Charged minus neutral group for three offsets",
+                 "unit": "field units",
+                 "bars": [
+                           ["Offset ε = 0", 0.1029, "+0.1029"],
+                           ["Offset ε = 0.1029", 0, "0"],
+                           ["Offset ε = 1", -0.8971, "−0.8971"]
+                         ],
+                 "note": "The same two budgets with ε added per stock. At ε = 0.1029 the difference vanishes."
+               },
+      "open": "The literal test, both masses from the field, is open, with identified nucleons and an anchor fixed without them. The OPH alternative, weighing each composite on a calibrated clock or by recoil, is tracked apart and passes no literal test.",
+      "research": "rs:openwave/row_13/README.md",
+      "details": [
+                   {
+                     "title": "What a mass prediction needs",
+                     "text": "A rest energy is what a weighing observer reads for each identified composite on its calibrated clock or from recoil, converted with one anchor fixed without either nucleon. The proofs show that native records fix no energy per unit of load, and they give the mass-shell relation."
+                   }
+                 ]
+    },
+    "16": {
+      "title": "Does a proton and neutron pair bind in a lopsided shape?",
+      "picture": "A rugby ball looks different nose-on and side-on. The deuteron, a proton bound to a neutron, is slightly lopsided like that and weighs less than its two parts apart.",
+      "caption": "Two tagged groups weighed together and apart.",
+      "steps": [
+                 {
+                   "text": "The charged three-tag group and the neutral four-stock group are settled side by side on one patch.",
+                   "art": [
+                            ["tag", 75.0, 48, "R"],
+                            ["tag", 93.0, 48, "G"],
+                            ["tag", 84, 64, "B"],
+                            ["tag", 141.0, 48, "R"],
+                            ["tag", 159.0, 48, "G"],
+                            ["tag", 150, 64, "B"],
+                            ["q", 176, 70, "−e", "neg", 8],
+                            ["loop", 118, 58, 82, 36],
+                            ["t", 118, 110, "together", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Each group is also settled alone in the same place, so the same seven stocks cancel any common energy per stock.",
+                   "art": [
+                            ["tag", 51.0, 48, "R"],
+                            ["tag", 69.0, 48, "G"],
+                            ["tag", 60, 64, "B"],
+                            ["tag", 161.0, 48, "R"],
+                            ["tag", 179.0, 48, "G"],
+                            ["tag", 170, 64, "B"],
+                            ["q", 196, 70, "−e", "neg", 8],
+                            ["loop", 60, 58, 36, 32, "dim"],
+                            ["loop", 174, 58, 42, 32, "dim"],
+                            ["t", 117, 62, "+", "tb"],
+                            ["t", 118, 110, "each alone", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "The joined pair reads 0.0969 field units below its parts, and an all-red control also binds on the material meter.",
+                   "art": [
+                            ["meter", 70, 56, "0.7144", "together", 58],
+                            ["meter", 170, 56, "0.8113", "parts apart", 58],
+                            ["t", 120, 100, "difference −0.0969", "tb"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law joining the groups lowers the electric budget by an amount that no common offset changes. On the material meter an all-red control saves slightly more than the mixed pair, so colour does not select this binding.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Material meter, saving of one joined contact",
+                 "unit": "exchange units",
+                 "bars": [
+                           ["Mixed pair, red green blue", 6.465, "931/144 ≈ 6.47"],
+                           ["All-red control", 6.549, "943/144 ≈ 6.55", "gray"]
+                         ],
+                 "note": "The control swaps the colour tags for three red ones with the same charges."
+               },
+      "open": "An identified proton and neutron, a breakup threshold on a calibrated meter and a quadrupole read with oriented probes are open; beyond one cell the field has two directions.",
+      "research": "rs:SCORECARD.md",
+      "links": [
+                 [
+                   "Measurements, controls and grade",
+                   "https://github.com/FloatingPragma/observer-patch-holography/blob/4d3108988d58aba02e4c1fed57b8387283880775/model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/README.md"
+                 ]
+               ],
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "Field budget together 0.7144, each group alone 0.4621 and 0.3492; pair minus parts −0.0969 at every offset per stock. On the material meter the charged pair, mixed pair and neutral pair read 815/144, 931/144 and 133/18; twice the mixed pair minus both like pairs is −17/144, and the all-red mixed control reads 943/144."
+                   }
+                 ]
+    },
+    "17": {
+      "title": "Can an atomic nucleus ring at particular energies?",
+      "picture": "Strike a bell and you hear particular notes. A nucleus has particular energy steps too, a binding that varies across species and, in a halo nucleus, a partner far from the core.",
+      "caption": "Groups of like tags and the lines of a patch.",
+      "steps": [
+                 {
+                   "text": "Groups of one to four like colour tags are settled in a row and compared with the same tags settled apart.",
+                   "art": [
+                            ["tag", 40, 22, "R"],
+                            ["tag", 40, 46, "R"],
+                            ["tag", 60, 46, "R"],
+                            ["tag", 40, 70, "R"],
+                            ["tag", 60, 70, "R"],
+                            ["tag", 80, 70, "R"],
+                            ["tag", 40, 94, "R"],
+                            ["tag", 60, 94, "R"],
+                            ["tag", 80, 94, "R"],
+                            ["tag", 100, 94, "R"],
+                            ["t", 160, 58, "1 to 4 tags", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "The electric budget rises with every tag added, so like tags push each other apart.",
+                   "art": [
+                            ["tag", 104, 56, "R"],
+                            ["tag", 136, 56, "R"],
+                            ["arrow", 92, 56, 52, 56, "warm"],
+                            ["arrow", 148, 56, 188, 56, "warm"],
+                            ["t", 120, 98, "like tags repel", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "The lines of the patch come from the face step alone and stay the same when a group is placed.",
+                   "art": [
+                            ["lines", 30, 30, 180, 30, [0.38, 0.61]],
+                            ["t", 120, 22, "three modes, two lines", "ts"],
+                            ["tag", 100, 92, "R"],
+                            ["tag", 118, 92, "R"],
+                            ["check", 150, 92, 6]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law the electric field alone pushes like tags apart, and the lines it carries belong to the field chart. Binding energies and lines are offset-free when inventories match, which is proved.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Field budget of a group above its separate tags",
+                 "unit": "field units",
+                 "bars": [
+                           ["One tag", 0, "0"],
+                           ["Two tags", 0.0865, "0.0865"],
+                           ["Three tags", 0.2345, "0.2345"],
+                           ["Four tags", 0.4264, "0.4264"]
+                         ],
+                 "note": "Each group against the same tags settled one at a time. A positive excess favours breakup."
+               },
+      "open": "Identified nuclei, binding across species, a resolved level spectrum and halo lifetimes on a calibrated clock are open.",
+      "research": "rs:SCORECARD.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "Single tag field budget 0.0634. The 3-gateway patch has 3 modes with cos θ between 0.6111 and 0.7778, and the face step reads seam and face registers only. A cell clock on three levels is measured, rated per unit of booked exposure."
+                   }
+                 ]
+    },
+    "18": {
+      "title": "How would observers recognize a pion in a strange decay?",
+      "picture": "In a relay race an official watches the baton leave one runner and reach the next. A strange decay such as Λ⁰ → p + π⁻ needs that kind of record, with the parent and both products on one event.",
+      "caption": "Every level a receiver reads and every comparison.",
+      "steps": [
+                 {
+                   "text": "A receiver reads seven levels, a vacancy, three colour levels of +e/3, a neutral single, a −e single and a −e double.",
+                   "art": [
+                            ["q", 22, 56, "0", "zero", 10],
+                            ["q", 54, 56, "⅓", "pos", 10],
+                            ["q", 86, 56, "⅓", "pos", 10],
+                            ["q", 118, 56, "⅓", "pos", 10],
+                            ["q", 150, 56, "0", "zero", 10],
+                            ["q", 182, 56, "−1", "neg", 10],
+                            ["q", 214, 56, "−1", "neg", 10],
+                            ["t", 120, 96, "charges in units of e", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "All three operations run on all 49 ordered pairs of levels, 147 comparisons in all.",
+                   "art": [
+                            ["dot", 50, 22, 2.2, "dim"],
+                            ["dot", 50, 34, 2.2, "dim"],
+                            ["dot", 50, 46, 2.2, "dim"],
+                            ["dot", 50, 58, 2.2, "dim"],
+                            ["dot", 50, 70, 2.2, "dim"],
+                            ["dot", 50, 82, 2.2, "dim"],
+                            ["dot", 50, 94, 2.2, "dim"],
+                            ["dot", 64, 22, 2.2, "dim"],
+                            ["dot", 64, 34, 2.2, "dim"],
+                            ["dot", 64, 46, 2.2, "dim"],
+                            ["dot", 64, 58, 2.2, "dim"],
+                            ["dot", 64, 70, 2.2, "dim"],
+                            ["dot", 64, 82, 2.2, "dim"],
+                            ["dot", 64, 94, 2.2, "dim"],
+                            ["dot", 78, 22, 2.2, "dim"],
+                            ["dot", 78, 34, 2.2, "dim"],
+                            ["dot", 78, 46, 2.2, "dim"],
+                            ["dot", 78, 58, 2.2, "dim"],
+                            ["dot", 78, 70, 2.2, "dim"],
+                            ["dot", 78, 82, 2.2, "dim"],
+                            ["dot", 78, 94, 2.2, "dim"],
+                            ["dot", 92, 22, 2.2, "dim"],
+                            ["dot", 92, 34, 2.2, "dim"],
+                            ["dot", 92, 46, 2.2, "dim"],
+                            ["dot", 92, 58, 2.2, "dim"],
+                            ["dot", 92, 70, 2.2, "dim"],
+                            ["dot", 92, 82, 2.2, "dim"],
+                            ["dot", 92, 94, 2.2, "dim"],
+                            ["dot", 106, 22, 2.2, "dim"],
+                            ["dot", 106, 34, 2.2, "dim"],
+                            ["dot", 106, 46, 2.2, "dim"],
+                            ["dot", 106, 58, 2.2, "dim"],
+                            ["dot", 106, 70, 2.2, "dim"],
+                            ["dot", 106, 82, 2.2, "dim"],
+                            ["dot", 106, 94, 2.2, "dim"],
+                            ["dot", 120, 22, 2.2, "dim"],
+                            ["dot", 120, 34, 2.2, "dim"],
+                            ["dot", 120, 46, 2.2, "dim"],
+                            ["dot", 120, 58, 2.2, "dim"],
+                            ["dot", 120, 70, 2.2, "dim"],
+                            ["dot", 120, 82, 2.2, "dim"],
+                            ["dot", 120, 94, 2.2, "dim"],
+                            ["dot", 134, 22, 2.2, "dim"],
+                            ["dot", 134, 34, 2.2, "dim"],
+                            ["dot", 134, 46, 2.2, "dim"],
+                            ["dot", 134, 58, 2.2, "dim"],
+                            ["dot", 134, 70, 2.2, "dim"],
+                            ["dot", 134, 82, 2.2, "dim"],
+                            ["dot", 134, 94, 2.2, "dim"],
+                            ["t", 196, 62, "× 3", "tb"]
+                          ]
+                 },
+                 {
+                   "text": "Only the strict repair changes which levels are present, and no comparison turns one colour into another or separates strange from down.",
+                   "art": [
+                            ["cell", 34, 46, 2, null, false, 13],
+                            ["cell", 66, 46, 0, null, false, 13],
+                            ["arrow", 86, 46, 110, 46, "acc"],
+                            ["q", 130, 46, "0", "zero", 9],
+                            ["q", 156, 46, "−1", "neg", 9],
+                            ["tag", 60, 92, "R"],
+                            ["arrow", 72, 92, 96, 92, "dim"],
+                            ["tag", 108, 92, "G"],
+                            ["cross", 84, 80, 5],
+                            ["ask", 180, 92, "s or d", 9]
+                          ]
+                 }
+               ],
+      "shows": "Native writes of the Reciprocal Seam law conserve the colour and weak counts, which is proved, and the alphabet holds no record of strangeness.",
+      "open": "A strangeness record, a grouping record for a quark and an antiquark, identified pions and kaons and a decay record joining parent and products are open.",
+      "research": "rs:SCORECARD.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "A receiver reads 7 levels with charges 0, 1/3, 1/3, 1/3, 0, −1 and −1 in units of e. Of 147 comparisons, 2 change the levels present, the conversion double + vacancy → upper weak single + lower weak single, and none changes a colour level."
+                   }
+                 ]
+    },
+    "20": {
+      "title": "Does voltage fade as one over distance?",
+      "picture": "Walk away from a charged ball and the voltage drops, in our three-dimensional world as one over the distance. Testing that needs the voltage at two places and a ruler between them.",
+      "caption": "Voltage sums along two routes from one charge.",
+      "steps": [
+                 {
+                   "text": "A −e charge settles on a patch of 14 gateways whose rim is held at zero voltage.",
+                   "art": [
+                            ["ring", 120, 60, 18, "dim"],
+                            ["ring", 120, 60, 32, "dim"],
+                            ["ring", 120, 60, 46, "dim"],
+                            ["ring", 120, 60, 56, "rim"],
+                            ["q", 120, 60, "−e", "neg", 11],
+                            ["t", 230, 18, "rim at 0", "ts", "end"]
+                          ]
+                 },
+                 {
+                   "text": "Observers along a 6-gateway route and an 18-gateway route add their seam readings and get the same voltage.",
+                   "art": [
+                            ["q", 50, 62, "−e", "neg", 11],
+                            ["curve", 62, 56, 196, 40, -8, "acc"],
+                            ["curve", 58, 72, 196, 44, 60, "warm"],
+                            ["dot", 200, 42, 4],
+                            ["t", 132, 26, "6 gateways", "ts"],
+                            ["t", 150, 112, "18 gateways", "ts"],
+                            ["check", 214, 58, 6, {"a": "in", "d": 0.6}]
+                          ]
+                 },
+                 {
+                   "text": "A magnetic kick makes the field circulate, and then the two routes disagree.",
+                   "art": [
+                            ["q", 50, 62, "−e", "neg", 11],
+                            ["curve", 62, 56, 196, 40, -8, "acc"],
+                            ["curve", 58, 72, 196, 44, 60, "warm"],
+                            ["dot", 200, 42, 4],
+                            ["spin", 120, 66, 10, {"a": "spin", "o": [120, 66]}],
+                            ["cross", 214, 58, 6]
+                          ]
+                 }
+               ],
+      "shows": "Where the field does not circulate, voltage belongs to the place, so each shell around the charge has one voltage. On the declared quantized field of the Reciprocal Seam law one pair’s record changes another’s phase at their static electric rate, exactly zero until the field’s cone joins them ([E09](E09)).",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Voltage summed along two routes",
+                 "unit": "thirds of e",
+                 "series": [["main", "Route 1, 6 gateways"], ["warm", "Route 2, 18 gateways"]],
+                 "bars": [
+                           ["Route 1", -2.5645, "−2.5645", "main", "Settled field"],
+                           ["Route 2", -2.5645, "−2.5645", "warm", "Settled field"],
+                           ["Route 1", -2.8979, "−2.8979", "main", "After a magnetic kick"],
+                           ["Route 2", 0.1021, "+0.1021", "warm", "After a magnetic kick"]
+                         ],
+                 "note": "The kick is the control. After it the field circulates and the two sums differ."
+               },
+      "open": "The native field lives on a surface with two directions, where the flat law is a logarithm. A 1/r law needs ranges in three directions, and α from the model’s own mechanism is open.",
+      "research": "rs:openwave/row_20/CAMERA_VOLTAGE.md",
+      "details": [
+                   {
+                     "title": "Shell voltages",
+                     "text": "Mean voltages on shells 1 to 13 gateways from the charge read −2.756, −2.256, −1.977, −1.736, −1.570, −1.292, −1.059, −0.769, −0.650, −0.427, −0.313, −0.196 and −0.104 thirds of e. Fitting shells 2 and 5, a logarithm misses shells 1, 3 and 4 by at most 1.2% and 1/r by 23.4%; near the grounded rim both miss."
+                   },
+                   {
+                     "title": "Pairs and pulses",
+                     "text": "The cross term of two pairs’ word phases is exactly zero for n < r + 2 at ring distance r and then grows at the static rate ([E09](E09)). The field travels at c·tick = h√(3/2)Δ to leading order ([E10](E10)), and observers read its signed pulses as predicted ([E20](E20))."
+                   }
+                 ]
+    },
+    "21": {
+      "title": "Can moving observers agree on the electric laws?",
+      "picture": "Two people filming a passing train give the same flash different times and places, and both films obey the same laws. OpenWave asks for such translations with no preferred frame and one top speed for signals.",
+      "caption": "A pulse, its front and one interval in two frames.",
+      "steps": [
+                 {
+                   "text": "A magnetic kick on one face of a 20-gateway patch launches a pulse with no charge placed.",
+                   "art": [
+                            ["ring", 120, 58, 26, "dim"],
+                            ["ring", 120, 58, 40, "dim"],
+                            ["cell", 120, 58, 0, null, true, 15],
+                            ["spin", 120, 58, 8, {"a": "spin", "o": [120, 58]}],
+                            ["t", 120, 113, "kick · no charge", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Shells 2 to 12 gateways out first read the pulse at face steps 1 to 3, never before the cone of the step.",
+                   "art": [
+                            ["ring", 120, 52, 12],
+                            ["tag", 120, 64, "1", 6.5],
+                            ["ring", 120, 52, 26, "ring", {"a": "in", "d": 0.4}],
+                            ["tag", 120, 78, "2", 6.5, {"a": "in", "d": 0.4}],
+                            ["ring", 120, 52, 40, "ring", {"a": "in", "d": 0.8}],
+                            ["tag", 120, 92, "3", 6.5, {"a": "in", "d": 0.8}],
+                            ["cell", 120, 52, 0, null, true, 6],
+                            ["t", 120, 113, "face step of the first reading", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "A 19-event interval described in frames moving at ±32/257 of light speed keeps all 81 ordered pairs in order.",
+                   "art": [
+                            ["dot", 120, 102, 4],
+                            ["dot", 84, 62, 4],
+                            ["dot", 156, 62, 4],
+                            ["dot", 120, 22, 4],
+                            ["arrow", 116, 98, 88, 67, "dim"],
+                            ["arrow", 124, 98, 152, 67, "dim"],
+                            ["arrow", 88, 57, 116, 27, "dim"],
+                            ["arrow", 152, 57, 124, 27, "dim"],
+                            ["flat", 36, 62, 168, "mean"],
+                            ["check", 200, 30, 6],
+                            ["t", 200, 104, "81 of 81", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "No reading reaches a shell before the cone of the step, and the declared field of the Reciprocal Seam law travels at c·tick = h√(3/2)Δ to leading order in every direction ([E10](E10)). Any finite agreed order has smooth 3+1 descriptions whose curvature the construction chooses ([E11](E11), [E13](E13)).",
+      "open": "Moving observers with calibrated clocks, one limiting speed for matter and field, the contraction of moving matter and a third direction of space are open.",
+      "research": "rs:openwave/row_21/README.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "On a patch of 576 owners shells 2, 4, 6, 8, 10 and 12 first read the pulse at face steps 1, 2, 2, 3, 3 and 3, and the rim at 5; a shell groups owners by enrolled route, so a round front needs a separate ruler. The 19-event interval has 81 ordered and 90 incomparable pairs, and flipping the future direction would reverse all 81. Journal intervals give Myrheim–Meyer values of 2.12 to 2.85 and estimate no dimension ([E19](E19))."
+                   }
+                 ]
+    },
+    "22": {
+      "title": "Does separating two colour charges cost a fixed amount per unit distance?",
+      "picture": "Stretching a rubber band gets harder the farther you pull. Quarks behave so that the work to separate them grows in step with distance, about 1 GeV per femtometre.",
+      "caption": "Three colour tags and a pulled red tag.",
+      "steps": [
+                 {
+                   "text": "Red, green and blue tags settle together on a patch of 14 gateways with a grounded rim.",
+                   "art": [
+                            ["ring", 120, 58, 50, "rim"],
+                            ["tag", 111.0, 50, "R"],
+                            ["tag", 129.0, 50, "G"],
+                            ["tag", 120, 66, "B"]
+                          ]
+                 },
+                 {
+                   "text": "Booked exchanges pull the red tag six gateways away, and the electric excess of its trail grows from 0.018 to 0.254 field units.",
+                   "art": [
+                            ["tag", 40, 50, "G"],
+                            ["tag", 40, 72, "B"],
+                            ["link", 52, 61, 200, 61, true, {"a": "draw"}],
+                            ["tag", 206, 61, "R", 8.5, {"a": "move", "dx": -150, "dy": 0}],
+                            ["t", 126, 96, "six gateways", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Twenty-four face steps later the budget on the crossed seams falls from 0.2383 to 0.0384.",
+                   "art": [
+                            ["tag", 40, 50, "G"],
+                            ["tag", 40, 72, "B"],
+                            ["wave", 52, 61, 148, 8, 3, "dim", 1.2],
+                            ["tag", 206, 61, "R"],
+                            ["t", 126, 96, "0.2383 → 0.0384", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law the electric work of the pull is colour-blind, since a green or blue tag writes the same flux as a red one, and it spreads away from the route. A commissioned material meter tells colour sectors apart only at contact, by at most 3/2 meter units.",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Electric budget on the six crossed seams",
+                 "unit": "field units",
+                 "bars": [["Just after the pull", 0.2383, "0.2383"], ["24 face steps later", 0.0384, "0.0384"]],
+                 "note": "The same trail read twice. Red, green and blue write the same flux, −1 third of e per hop."
+               },
+      "open": "Colour links acting on the code, reversible work on an identified pair against a ruler and a calibrated slope are open.",
+      "research": "rs:openwave/row_22/README.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "After 1 to 6 gateways the trail exceeds the settled budget by 0.0181, 0.0524, 0.1027, 0.1649, 0.2051 and 0.2541 field units. Of 28 bookings started at one contact, further updates lowered the minimum work on 20, so a straight work curve alone cannot identify confinement."
+                   },
+                   {
+                     "title": "Finite control menus",
+                     "text": "Signed π/6 pulses with paired frame rotations close to a group with 12 components, and fifth-turns give 60, both with identity component SU(3) × SU(2); neither is a dynamical gauge field ([E22](E22))."
+                   }
+                 ]
+    },
+    "23": {
+      "title": "Can the strength of a force change with the scale of the probe?",
+      "picture": "A coarse brush and a fine pen draw the same line differently. In particle physics the strength of a force depends on the scale of the probe, and the strong force weakens at short distances.",
+      "caption": "Closed cuts of every size around one charge.",
+      "steps": [
+                 {
+                   "text": "Closed cuts of every size from 0 to 12 gateways around a −e single each read −e.",
+                   "art": [
+                            ["q", 120, 56, "−e", "neg", 10],
+                            ["loop", 120, 56, 26, 18],
+                            ["loop", 120, 56, 54, 30],
+                            ["loop", 120, 56, 84, 42],
+                            ["t", 120, 113, "every cut reads −e", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "A magnetic kick changes 251 of 344 seam readings, and every cut reads −e afterwards.",
+                   "art": [
+                            ["q", 120, 56, "−e", "neg", 10],
+                            ["loop", 120, 56, 26, 18],
+                            ["loop", 120, 56, 54, 30],
+                            ["loop", 120, 56, 84, 42],
+                            ["spin", 172, 56, 9, {"a": "spin", "o": [172, 56]}],
+                            ["spin", 68, 56, 9, {"a": "spin", "o": [68, 56]}],
+                            ["t", 120, 113, "251 seams change · cuts read −e", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "With a +e charge 7 gateways out, cuts that enclose it read 0 and smaller cuts read −e.",
+                   "art": [
+                            ["q", 84, 62, "−e", "neg", 10],
+                            ["loop", 84, 62, 32, 24],
+                            ["t", 84, 32, "−e", "tb"],
+                            ["q", 166, 62, "+e", "pos", 10],
+                            ["loop", 122, 62, 100, 44, "dim"],
+                            ["t", 122, 13, "0", "tb"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law a cut reads the enclosed charge at every size, so a charge reading is no probe of a running strength. On the complete Level 2 sphere, collars of 7, 12 and 19 owners with three colours fail the single-coupling relation, while a planted control passes.",
+      "open": "A coupling read with calibrated probes at two scales is open. The paper’s declared coupling chain gives α_s(m_Z) = 0.11834 against the measured 0.1180(9).",
+      "research": "rs:SCORECARD.md",
+      "links": [
+                 [
+                   "Measurements, controls and grade",
+                   "https://github.com/FloatingPragma/observer-patch-holography/blob/4d3108988d58aba02e4c1fed57b8387283880775/model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/README.md"
+                 ]
+               ],
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "Cuts of radius 0 to 12 read −1.000000 e before and after the kick; with +e at 7 gateways, radii 4 and 6 read −1 and radii 8 and 10 read 0. Accepted collars of 7, 12 and 19 owners number 82, 55 and 12, and the measured colour ensembles fail one single strength at all three sizes, while a planted ratio of 0.5 is recovered."
+                   }
+                 ]
+    },
+    "24": {
+      "title": "Can observers follow a muon decay?",
+      "picture": "Following tracks in snow, you need to know who made the incoming trail and which trails leave from the same spot. A muon decay needs one identified muon, an electron and two neutral products.",
+      "caption": "The products of a birth on every branch.",
+      "steps": [
+                 {
+                   "text": "Every strict birth turns a double beside a vacancy into one −e single and one neutral single, on 419 of 419 births.",
+                   "art": [
+                            ["cell", 40, 56, 2],
+                            ["cell", 84, 56, 0],
+                            ["arrow", 108, 56, 132, 56, "acc"],
+                            ["q", 158, 56, "−e", "neg", 12],
+                            ["q", 204, 56, "0", "zero", 12],
+                            ["t", 62, 90, "double · vacancy", "ts"],
+                            ["t", 181, 90, "charged · neutral", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "All four branches of the birth give exactly one charged and one neutral product.",
+                   "art": [
+                            ["box", 10, 30, 52, 52],
+                            ["box", 66, 30, 52, 52],
+                            ["box", 122, 30, 52, 52],
+                            ["box", 178, 30, 52, 52],
+                            ["q", 26, 56, "−e", "neg", 8],
+                            ["q", 82, 56, "−e", "neg", 8],
+                            ["q", 138, 56, "−e", "neg", 8],
+                            ["q", 194, 56, "−e", "neg", 8],
+                            ["q", 50, 56, "0", "zero", 8],
+                            ["q", 106, 56, "0", "zero", 8],
+                            ["q", 162, 56, "0", "zero", 8],
+                            ["q", 218, 56, "0", "zero", 8],
+                            ["t", 120, 104, "4 of 4 branches", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "A muon decay needs two neutral products and a heavy charged parent, and this birth has a double as parent and one neutral.",
+                   "art": [
+                            ["q", 40, 60, "μ", "neg", 12],
+                            ["ask", 40, 30, null, 8],
+                            ["arrow", 56, 56, 150, 28, "dim"],
+                            ["arrow", 56, 60, 150, 60, "dim"],
+                            ["arrow", 56, 64, 150, 92, "dim"],
+                            ["q", 166, 28, "e", "neg", 10],
+                            ["q", 166, 60, "ν", "zero", 10],
+                            ["q", 166, 92, "ν", "zero", 10],
+                            ["ask", 192, 92, null, 8]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law ordinary operations make exactly one neutral per charged product, which is proved, and the herald clock is measured on three levels.",
+      "open": "An identified muon, its free decay and the two neutral flavours are open. The family-rate test shared with rows [10](reciprocal-seam-row-10.html) and [11](reciprocal-seam-row-11.html) comes first.",
+      "research": "rs:SCORECARD.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "Complete births 419; settled charges of the two homes −e and 0 on 419 of 419. Branches with one −e and one neutral 4 of 4, with one occupied neutral product per branch."
+                   }
+                 ]
+    },
+    "25": {
+      "title": "Can observers see a neutron turn into a proton?",
+      "picture": "A clock in a mirror turns the other way. Beta decay prefers one handedness, so a mirror copy of the experiment gives different counts.",
+      "caption": "A birth, its mirror copy and the archive.",
+      "steps": [
+                 {
+                   "text": "One copy puts the double left of the seam, and its mirror copy puts it right.",
+                   "art": [
+                            ["cell", 46, 58, 2],
+                            ["cell", 88, 58, 0],
+                            ["mirror", 120, 14, 104],
+                            ["cell", 152, 58, 0],
+                            ["cell", 194, 58, 2],
+                            ["t", 67, 100, "copy", "ts"],
+                            ["t", 173, 100, "mirror copy", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "In both copies the −e product stays on the double’s side with probability ½, while collar and flux flip sign with the mirror.",
+                   "art": [
+                            ["q", 46, 58, "−e", "neg", 11],
+                            ["q", 88, 58, "0", "zero", 11],
+                            ["mirror", 120, 14, 104],
+                            ["q", 152, 58, "0", "zero", 11],
+                            ["q", 194, 58, "−e", "neg", 11],
+                            ["t", 67, 100, "p = ½", "tb"],
+                            ["t", 173, 100, "p = ½", "tb"]
+                          ]
+                 },
+                 {
+                   "text": "In the archive the −e product stays on the former double’s side in 223 of 419 births.",
+                   "art": [
+                            ["meter", 70, 60, "223", "double’s side", 52],
+                            ["meter", 170, 60, "196", "vacancy side", 52],
+                            ["t", 120, 102, "419 archived births", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law mirror-copy apparatus give the same readings at every setting, and the declared quantized field is even under reflection. The internal representation is all-left, which is proved and measured, and the charged current acts on doublets only.",
+      "chart": {
+                 "kind": "recorded",
+                 "title": "Side of the −e product in archived births",
+                 "unit": "births",
+                 "bars": [["Former double’s side", 223, "223"], ["Former vacancy’s side", 196, "196"]],
+                 "note": "The 419 complete births of the archived face cut, about half on each side."
+               },
+      "open": "A record of the law that changes under reflection, an identified neutron, its free decay and handedness attached to spin are open.",
+      "research": "rs:openwave/row_25/README.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "The −e product sits on the double’s side with probability ½ in both copies, and reflected joint probabilities agree. Collar values read 2 and −2, flux changes 0, 3 and −3, 0. A mirror copy reverses port labels, analyzer axes, collar orientation, flux sign and every turn, and gives the same readings at every setting."
+                   }
+                 ]
+    },
+    "28": {
+      "title": "What fixes the cosmological constant?",
+      "picture": "Distant supernovae look fainter than a slowing expansion allows, so astronomers fit a constant vacuum term, Λ. OpenWave asks for Λ from the model’s own mechanism, with its gaps and a test that could fail.",
+      "caption": "Observer 0’s catalogue and the Level 202 screen.",
+      "steps": [
+                 {
+                   "text": "Observer 0 counts one tick per committed record of its own journal, starting from its first home record.",
+                   "art": [
+                            ["eye", 72, 56, "observer 0"],
+                            ["clock", 168, 56, 16, 30],
+                            ["t", 168, 90, "1 tick per record", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "After its tick r it holds every home record within r enrolled gateways, so its catalogue grows outward until it seals.",
+                   "art": [
+                            ["ring", 120, 60, 16],
+                            ["ring", 120, 60, 31, "ring", {"a": "in", "d": 0.4}],
+                            ["ring", 120, 60, 46, "ring", {"a": "in", "d": 0.8}],
+                            ["dot", 136, 60, 3],
+                            ["dot", 108, 49, 3],
+                            ["dot", 151, 60, 3, "load", {"a": "in", "d": 0.4}],
+                            ["dot", 98, 82, 3, "load", {"a": "in", "d": 0.4}],
+                            ["dot", 166, 60, 3, "load", {"a": "in", "d": 0.8}],
+                            ["dot", 87, 27, 3, "load", {"a": "in", "d": 0.8}],
+                            ["eye", 120, 60]
+                          ]
+                 },
+                 {
+                   "text": "A theorem checked in Lean turns the Level 202 screen’s area into Λ = 12π/A, if that screen is the observers’ horizon.",
+                   "art": [
+                            ["ring", 62, 58, 42],
+                            ["t", 62, 55, "screen", "ts"],
+                            ["t", 62, 69, "20·4²⁰² cells", "ts"],
+                            ["arrow", 108, 58, 146, 58, "acc"],
+                            ["box", 150, 42, 82, 32, "Λ = 12π/A"],
+                            ["ask", 127, 34, null, 8],
+                            ["t", 127, 108, "if horizon", "tw"]
+                          ]
+                 }
+               ],
+      "shows": "Observer 0’s view grows outward from its own home as reports arrive, with no container and no global clock. That order cannot fix Λ by itself, since any finite order has smooth 3+1 realizations of curvature −6, 0 or 6 ([E11](E11), [E13](E13)).\n\nIf the Reciprocal Seam screen of 20·4²⁰² cells is the de Sitter horizon, Λ = 1.0708 × 10⁻⁵² m⁻² at every epoch, so w = −1 and two freely falling observers record D″/D = c²Λ/3 on their own clocks.",
+      "chart": {
+                 "kind": "recorded",
+                 "form": "columns",
+                 "title": "Home records held by observer 0 on the complete Level 2 sphere",
+                 "unit": "records",
+                 "x": "Observer 0’s tick",
+                 "max": 320,
+                 "ticks": [0, 160, 320],
+                 "bars": [
+                           ["0", 1, "1"],
+                           ["2", 8, "8"],
+                           ["4", 19, "19"],
+                           ["6", 36, "36"],
+                           ["8", 59, "59"],
+                           ["10", 89, "89"],
+                           ["12", 134, "134"],
+                           ["14", 182, "182"],
+                           ["16", 216, "216"],
+                           ["18", 256, "256"],
+                           ["20", 291, "291"],
+                           ["22", 310, "310"],
+                           ["24", 317, "317"]
+                         ],
+                 "note": "317 of 320 cells reach observer 0, the last at its tick 24. The counts measure how far reports reached, and no distance."
+               },
+      "open": "Whether the screen is the horizon observers measure is open. The de Sitter reading fixes the round trip, on the observer’s own clock, of a signal reflected at a known areal radius, and an evolving w or Ω_{Λ}h² away from 0.305449 would refute it.",
+      "research": "rs:openwave/row_28/README.md",
+      "details": [
+                   {
+                     "id": "ow28-static-shortcut",
+                     "title": "The static route",
+                     "text": "OpenWave asks for Λ from the model’s own mechanism, with gaps and a falsifier ([official wording](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L132)). Proving that the calibrated Level 202 screen is the observers’ horizon fixes Λ with no growing volume to measure. The level is supplied, selected with BAO distances and stellar ages. [Proof route and smaller checks](https://github.com/FloatingPragma/observer-patch-holography/blob/587558a5108a20ba00b77b5dc1199ef138dceca0/model/candidate_laws/reciprocal_seam/openwave/row_28/simpler_route/README.md)"
+                   },
+                   {
+                     "id": "level202-isolated-sharp-record",
+                     "title": "An owner observer 0 never hears",
+                     "text": "Both Level 202 cuts hold an owner near the centre with no enrolled neighbours, whose report never reaches observer 0, so counting every screen cell as a readable report measures no horizon. [The three declined links](https://github.com/FloatingPragma/observer-patch-holography/blob/9e6947d23495646bb11fa3db5525ef2f5bec14fe/model/candidate_laws/reciprocal_seam/openwave/row_28/simpler_route/isolated_owner/README.md)"
+                   },
+                   {
+                     "id": "observer-future",
+                     "title": "Same past, different futures",
+                     "text": "Two cuts that share the same 171 early comparisons fit three smooth futures for one observer, one with no horizon and two with horizons of different sizes, so more past data of that kind cannot choose. [Prefix check and horizon proof](rs:openwave/row_28/OBSERVER_FUTURE.md) · [Collider journal](https://ldc.floatingpragma.ai/journal.html#observer-future-horizon)"
+                   },
+                   {
+                     "id": "missed-origin",
+                     "title": "A missing report is no horizon",
+                     "text": "One extra booking lets an isolated station’s report reach observer 0 exactly when predicted, after 36 appointments on Level 8 and 10 on Level 10, with no distance or clock changed. [Both sealed histories](rs:openwave/row_28/GATED_TAG.md) · [Collider journal](https://ldc.floatingpragma.ai/journal.html#one-gate-horizon-control)"
+                   },
+                   {
+                     "id": "carrier-ruler",
+                     "title": "Counting the level of a sphere",
+                     "text": "The twelve fivefold corners of a triangular sphere lie 2, 4 and 8 edges apart on Levels 1, 2 and 3, so a reader with scrambled addresses identifies the level without a clock. [Why the count doubles](https://github.com/FloatingPragma/observer-patch-holography/blob/fd45f4dcc9a8bb27c7eaaf1aa472db0d27869fbb/model/candidate_laws/reciprocal_seam/openwave/row_28/carrier_ruler/README.md) · [Blind counts](https://github.com/FloatingPragma/observer-patch-holography/blob/fd45f4dcc9a8bb27c7eaaf1aa472db0d27869fbb/model/candidate_laws/reciprocal_seam/openwave/row_28/carrier_ruler/readings.json)"
+                   },
+                   {
+                     "id": "capacity-check",
+                     "title": "A capacity bound",
+                     "text": "On five stations a copy channel that preserves addressed reports carries at least 0.5991 nats per station, above the proposed horizon capacity of 0.4077, so counting copied messages cannot give that capacity. [Bound, theorem and test](https://github.com/FloatingPragma/observer-patch-holography/blob/0812811e9c00aa0bbdcc9904ffc62866b1a3697a/model/candidate_laws/reciprocal_seam/openwave/row_28/fixed_capacity/README.md) · [Collider journal](https://ldc.floatingpragma.ai/journal.html#level202-copy-capacity)"
+                   },
+                   {
+                     "id": "direct-horizon-code",
+                     "title": "What observers write and recover",
+                     "text": "Primary repairs give at most one bit per disjoint strict pair, 0.3466 nats per station, below 0.4077, and two observers on three Level 202 faces each recovered all nine combinations of two signed writes. [Code, limits and replay](https://github.com/FloatingPragma/observer-patch-holography/blob/48ae21429f57434aac34438d688e42f2ebc600e2/model/candidate_laws/reciprocal_seam/openwave/row_28/direct_horizon_code/README.md) · [Collider journal](https://ldc.floatingpragma.ai/journal.html#joint-writable-field-code)"
+                   },
+                   {
+                     "id": "unannounced-words",
+                     "title": "Messages without a launch mark",
+                     "text": "Two receivers recover the same 16 repair bits across eight writes, each dating them from its own readings, and with 54 circulation-energy units per cell every free reading carries fewer than 706 bits at error 10⁻⁸. [Growing record](https://github.com/FloatingPragma/observer-patch-holography/blob/fd45f4dcc9a8bb27c7eaaf1aa472db0d27869fbb/model/candidate_laws/reciprocal_seam/openwave/row_28/local_spectrum/README.md) · [Capacity proof](https://github.com/FloatingPragma/observer-patch-holography/blob/9499452fd04bd8c1dd6455dd95dc87944487b23b/model/candidate_laws/reciprocal_seam/openwave/row_28/central_capacity/README.md)"
+                   },
+                   {
+                     "id": "reciprocal-frequency",
+                     "title": "Two-way frequencies",
+                     "text": "Switching the mouths of two observers gives round trips of two and six field updates, and the long-to-short frequency quotient reads 0.98822 to 1.01125, while doubling one beacon’s readout period gives about four. [Conditions for the inference](https://github.com/FloatingPragma/observer-patch-holography/blob/fd45f4dcc9a8bb27c7eaaf1aa472db0d27869fbb/model/candidate_laws/reciprocal_seam/openwave/row_28/reciprocal_frequency/README.md) · [Returns and controls](https://github.com/FloatingPragma/observer-patch-holography/blob/fd45f4dcc9a8bb27c7eaaf1aa472db0d27869fbb/model/candidate_laws/reciprocal_seam/openwave/row_28/reciprocal_frequency/readings.json)"
+                   },
+                   {
+                     "id": "timed-flight",
+                     "title": "Two clocks on the same marks",
+                     "text": "In a booked Level 202 field flight the far station identifies two opposite pulses, and with the source clock at half duty the elapsed-time ratio over the frequency ratio lies between 0.99851 and 1.00141. [Experiment and predictions](rs:openwave/row_28/layer2_predictions/same_flight/README.md)"
+                   },
+                   {
+                     "id": "consensus-range",
+                     "title": "Shared records and separation",
+                     "text": "Seven challenges from observer 0 to one Level 202 beacon took its agreed origin reports from 89 to 5,119, while the seven clocked echoes allow at most 1.20% growth at 99% confidence if the signals are prompt radial light. A spatial decoder that predicts a later return is the open step. [Three-return control](rs:openwave/row_28/comoving_echo/consensus_range.md) · [Echo and clock records](data/universe-history/comoving-echo.json)"
+                   },
+                   {
+                     "id": "shared-vacuum",
+                     "title": "A quiet echo is no vacuum",
+                     "text": "On Level 13 reversing a three-station route brought the replies back at different central events, so the tags track how reports pass along; a vacuum reference needs a checked reference for matter and field stress. [Level 13 replay](https://github.com/FloatingPragma/observer-patch-holography/blob/0ef936c23fe2d6642949e216e5dc761d5529808f/model/candidate_laws/reciprocal_seam/openwave/row_28/volume_readout/LEVEL13_TRIAL.md) · [Collider journal](https://ldc.floatingpragma.ai/journal.html#level13-echo-vacuum)"
+                   },
+                   {
+                     "id": "level13-signed-pulse",
+                     "title": "A signed field pulse",
+                     "text": "On Level 13 a signed pulse at the shared seam reverses with the source, and holding its report back changes its publication and leaves its first detection unchanged. [Pulse and controls](https://github.com/FloatingPragma/observer-patch-holography/blob/295fd75ce4e0719a92c2c07309ddaeb9a1f0893b/model/candidate_laws/reciprocal_seam/openwave/row_28/volume_readout/level13_field_signal/README.md) · [Collider journal](https://ldc.floatingpragma.ai/journal.html#level13-signed-field)"
+                   },
+                   {
+                     "id": "level1-shared-geometry",
+                     "title": "Two geometries for one Level 1 order",
+                     "text": "Four Level 1 observers agree on which of 326 shared events can influence which, and two fits give a freely travelling clock 2.56 or 1.87 ticks between the same two events. [Shared orders](https://github.com/FloatingPragma/observer-patch-holography/blob/0b60471cd07e90c037f37c84bb1e231f21cef7eb/model/candidate_laws/reciprocal_seam/openwave/row_28/emitting_beacon/geometry/README.md) · [Collider journal](https://ldc.floatingpragma.ai/journal.html#shared-level1-clock-arm)"
+                   },
+                   {
+                     "id": "level1-two-tick-result",
+                     "title": "What the carried hand read",
+                     "text": "Carried through four relays the hand read 1.260 booked ticks, while a timing control gave 1.260 or 0.756 for the same booking, so it counts the booking and cannot separate the two geometries. [Two-tick experiment](https://github.com/FloatingPragma/observer-patch-holography/blob/e010a4ae51176927a7ae33c13aa2997ba7f27675/model/candidate_laws/reciprocal_seam/openwave/row_28/emitting_beacon/geometry/clock_simplex/two_tick/README.md) · [Collider journal](https://ldc.floatingpragma.ai/journal.html#level1-relay-clock-result)"
+                   },
+                   {
+                     "title": "Order, growth and the sky",
+                     "text": "Journal intervals on Levels 3 and 4 give Myrheim–Meyer values of 2.12 to 2.85 and estimate no dimension ([E19](E19)). Galaxy distances and stellar ages test consistency with the supplied level. [Two growth curves](reciprocal-seam-history.html#small-observer-growth) · [Sky comparisons](reciprocal-seam-history.html#sky-acoustic-clock) · [Distance scores](reciprocal-seam-history.html#lcdm-data) · [Supernova distances](https://arxiv.org/abs/astro-ph/9805201)"
+                   }
+                 ]
+    },
+    "29": {
+      "title": "Does an electric disturbance travel as a transverse wave?",
+      "picture": "Flick a rope sideways and a ripple runs along it while the rope itself moves across. Light is such a wave of electric and magnetic fields, with two sideways directions in which it can wiggle.",
+      "caption": "A charge-free pulse, three receivers and three cuts.",
+      "steps": [
+                 {
+                   "text": "A magnetic kick on one face of a 20-gateway patch launches a pulse that carries no charge.",
+                   "art": [
+                            ["ring", 120, 58, 26, "dim"],
+                            ["ring", 120, 58, 40, "dim"],
+                            ["cell", 120, 58, 0, null, true, 15],
+                            ["spin", 120, 58, 8, {"a": "spin", "o": [120, 58]}],
+                            ["t", 120, 113, "kick · no charge", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Receivers 3, 6 and 9 gateways away first read the pulse at face steps 2, 2 and 3.",
+                   "art": [
+                            ["cell", 22, 60, 0, null, true, 10],
+                            ["wave", 34, 60, 190, 12, 3, "wave", 0.7, 0, {"a": "draw"}],
+                            ["eye", 82, 30],
+                            ["eye", 146, 30],
+                            ["eye", 210, 30],
+                            ["t", 82, 96, "step 2", "ts"],
+                            ["t", 146, 96, "step 2", "ts"],
+                            ["t", 210, 96, "step 3", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "Closed cuts at radii 2, 5 and 8 read zero charge at all 18 steps, and over a −e source they read −e throughout.",
+                   "art": [
+                            ["cell", 120, 60, 0, null, true, 8],
+                            ["loop", 120, 60, 24, 18],
+                            ["loop", 120, 60, 54, 34],
+                            ["loop", 120, 60, 92, 50],
+                            ["t", 147, 64, "0", "tb", "start"],
+                            ["t", 177, 64, "0", "tb", "start"],
+                            ["t", 215, 64, "0", "tb", "start"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law the pulse moves while every closed cut keeps its charge, so the wave is transverse and Gauss’s comparison holds at every step. In 48 paired tests a unit kick on observer 0’s seam changes the receiving owners’ readings by the predicted signed amount ([E20](E20)).",
+      "chart": {
+                 "kind": "exact",
+                 "title": "Signed pulse at the receiving seam, registered Level 4",
+                 "unit": "e/3",
+                 "bars": [
+                           ["Owner 1, read toward owner 3", -0.1111, "−1/9"],
+                           ["Owner 3, read toward owner 1", 0.1111, "+1/9"],
+                           ["Kick withheld", 0, "0"]
+                         ],
+                 "note": "Observer 0 kicks its first nonbridge seam. The receiving owners read opposite changes, kick on minus kick off."
+               },
+      "open": "Maxwell’s light has two sideways polarizations, and this field on a surface carries one. One limiting speed for every channel, on a clock that measures the schedule, is open as well.",
+      "research": "rs:openwave/row_29/README.md",
+      "links": [
+                 ["Read the two-seam comparison", "reciprocal-seam-history.html#native-line-receiver"],
+                 [
+                   "See the line transfer and cadence control",
+                   "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_29/two_clock_line/README.md"
+                 ],
+                 ["Why a galaxy test needs two independent clocks", "reciprocal-seam-history.html#layer2-duration"]
+               ],
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "On a patch of 576 owners shells 3, 6 and 9 first read the pulse at steps 2, 2 and 3, and the largest cut reading over 18 steps is 6.9 × 10⁻¹⁷ thirds of e; with a −e source the cuts read −1.000000 e. The registered Level 4 kick is at owners (0, 1024) ([E20](E20)), the field travels at c·tick = h√(3/2)Δ ([E10](E10)), and the area-weighted step stays below its stability bound on 54 charts ([E18](E18))."
+                   }
+                 ]
+    },
+    "30": {
+      "title": "Can a matter wave be timed and measured?",
+      "picture": "An electron beam makes interference fringes, so a ruler reads its wavelength and a clock its frequency. For free matter the two obey ω² = c²k² + ω₀², with one rest frequency ω₀ for each particle.",
+      "caption": "Archived births, then a declared array of cells.",
+      "steps": [
+                 {
+                   "text": "At each archived birth ordinary repair leaves two single loads, and a seam record, the collar, keeps which side held the double.",
+                   "art": [
+                            ["cell", 34, 56, 2, null, false, 13],
+                            ["cell", 66, 56, 0, null, false, 13],
+                            ["arrow", 88, 56, 112, 56, "acc"],
+                            ["cell", 136, 56, 1, null, false, 13],
+                            ["cell", 168, 56, 1, null, false, 13],
+                            ["link", 149, 56, 155, 56, true],
+                            ["box", 188, 44, 40, 24, "2"],
+                            ["t", 208, 84, "collar", "ts"],
+                            ["t", 50, 84, "2 · 0", "ts"],
+                            ["t", 152, 84, "1 · 1", "ts"]
+                          ]
+                 },
+                 {
+                   "text": "On a declared repeating array of twelve-port cells one neutral stock evolves freely while a dimer clock dates the waits.",
+                   "art": [
+                            ["cell", 28, 30, 0, null, false, 10],
+                            ["cell", 54, 30, 0, null, false, 10],
+                            ["cell", 80, 30, 0, null, false, 10],
+                            ["cell", 106, 30, 0, null, false, 10],
+                            ["cell", 132, 30, 0, null, false, 10],
+                            ["cell", 158, 30, 0, null, false, 10],
+                            ["cell", 41, 52, 0, null, false, 10],
+                            ["cell", 67, 52, 0, null, false, 10],
+                            ["cell", 93, 52, 0, null, false, 10],
+                            ["cell", 119, 52, 0, null, false, 10],
+                            ["cell", 145, 52, 0, null, false, 10],
+                            ["cell", 171, 52, 0, null, false, 10],
+                            ["cell", 28, 74, 0, null, false, 10],
+                            ["cell", 54, 74, 0, null, false, 10],
+                            ["cell", 80, 74, 0, null, false, 10],
+                            ["cell", 106, 74, 0, null, false, 10],
+                            ["cell", 132, 74, 0, null, false, 10],
+                            ["cell", 158, 74, 0, null, false, 10],
+                            ["cell", 41, 96, 0, null, false, 10],
+                            ["cell", 67, 96, 0, null, false, 10],
+                            ["cell", 93, 96, 0, null, false, 10],
+                            ["cell", 119, 96, 0, null, false, 10],
+                            ["cell", 145, 96, 0, null, false, 10],
+                            ["cell", 171, 96, 0, null, false, 10],
+                            ["clock", 214, 24, 11, 60]
+                          ]
+                 },
+                 {
+                   "text": "After 1,024 dimer ticks two current templates have moved about nine columns in opposite directions, and ordinary service 0.001.",
+                   "art": [
+                            ["arrow", 116, 34, 50, 34, "acc"],
+                            ["q", 38, 34, "−9", "neg", 11],
+                            ["arrow", 124, 70, 190, 70, "acc"],
+                            ["q", 202, 70, "+9", "neg", 11],
+                            ["dot", 120, 104, 4, "dim"],
+                            ["t", 132, 108, "control 0.001", "ts", "start"],
+                            ["t", 120, 18, "1,024 ticks", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "On the declared array the Reciprocal Seam bonds carry neutral matter as a wave whose clock frequency and wavelength obey ω² = c²k² + ω₀² to leading order, with ω₀ set by the chosen sideways winding. The same frequencies also fit a massless wave in two directions.",
+      "chart": {
+                 "kind": "recorded",
+                 "title": "Mean column of the stock after 1,024 dimer ticks",
+                 "unit": "columns",
+                 "bars": [
+                           ["Lower current template", -8.97816, "−8.978"],
+                           ["Upper current template", 8.98428, "+8.984"],
+                           ["Ordinary quiet service", 0.00131, "+0.001", "gray"]
+                         ],
+                 "note": "Simulated counts on the declared array, mean uncertainty at most 0.156 column. Ordinary service keeps the stock at its start."
+               },
+      "open": "Open are an excitation that the law itself moves, timed and ranged by one observer, and a record fixing which direction is space; a strict pair stays where it is born.",
+      "research": "rs:openwave/row_30/README.md",
+      "details": [
+                   {
+                     "title": "The archived births",
+                     "text": "In the registered Level 202 camera 419 strict births end with one load at each endpoint, and all 789 later endpoint readings give one. The collar reads 2 or −2, and the archive holds no series of double readings, so these births give no frequency. [Clock, wavelength and controls](rs:openwave/row_30/CYCLE_PHASE_CONTROL.md)"
+                   },
+                   {
+                     "title": "The array and its bound",
+                     "text": "On a 384-by-384 periodic array of two twelve-port owners per unit the lowest pair obeys ω² = s²k² + 3s²η²/4 in the limit with a uniform error bound, and every allowed winding η misses held-out frequencies by at most 1.91 × 10⁻⁴. [Spectrum and bound](rs:openwave/row_30/CELL_SPECTRUM.md) · [Dimer clock and replay checks](rs:openwave/row_30/SHARD_DIMER_GUARD.md) · [Interval Echo benchmark](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/interval_echo/openwave/submission_preparation/row_30/README.md)"
+                   },
+                   {
+                     "title": "On the complete spheres",
+                     "text": "Actual sphere mouths and missed bookings change the readings, and one held receiver on the complete Level 1 sphere detected the stock in 358,054 of 524,288 trials against a predicted 0.681742. [Sphere controls](rs:openwave/row_30/PORT_GRAPH.md)"
+                   }
+                 ]
+    },
+    "31": {
+      "title": "Why can a hydrogen atom emit only certain colours?",
+      "picture": "A staircase allows only certain heights. Hydrogen’s electron has only certain energies, and each jump between two of them sends out light of one colour.",
+      "caption": "The lines of a small patch, with and without a charge.",
+      "steps": [
+                 {
+                   "text": "On the owners within 3 gateways of the donor the field has three modes with two distinct frequencies.",
+                   "art": [
+                            ["t", 120, 26, "3 modes · 2 lines", "ts"],
+                            ["lines", 30, 40, 180, 34, [0.35, 0.65]],
+                            ["t", 93, 94, "×2", "tb"],
+                            ["t", 147, 94, "×1", "tb"]
+                          ]
+                 },
+                 {
+                   "text": "Observers place a charge with its four balancing stocks and launch the same magnetic pulse with and without them.",
+                   "art": [
+                            ["q", 140, 58, "−e", "neg", 11],
+                            ["dot", 140, 32, 4, "warm"],
+                            ["dot", 166, 58, 4, "warm"],
+                            ["dot", 140, 84, 4, "warm"],
+                            ["dot", 114, 58, 4, "warm"],
+                            ["wave", 18, 58, 76, 10, 1.5, "wave", 0, 0, {"a": "draw"}]
+                          ]
+                 },
+                 {
+                   "text": "Every seam reads the same pulse in both arms through 24 steps, so the lines of the field do not depend on the charge.",
+                   "art": [
+                            ["wave", 24, 40, 170, 12, 2.2],
+                            ["wave", 24, 84, 170, 12, 2.2],
+                            ["t", 214, 66, "=", "tb"],
+                            ["t", 109, 16, "with the charge", "ts"],
+                            ["t", 109, 112, "without it", "ts"]
+                          ]
+                 }
+               ],
+      "shows": "On the Reciprocal Seam law the field’s lines belong to the field chart and the registered matter records do not depend on the field, so no bound charge produces lines here. On the declared quantized field one pair’s word changes another pair’s phase at the Coulomb rate ([E09](E09)).",
+      "open": "A light charge that the law moves and a range in three directions on which the potential falls as 1/r are open. With them, the first three levels of a hydrogen-like ladder give the ratio 27/32, a test that needs neither a unit nor light.",
+      "research": "rs:SCORECARD.md",
+      "details": [
+                   {
+                     "title": "Readings",
+                     "text": "Field modes 3, with cos θ of 0.7778, 0.6111 and 0.6111; stocks unchanged after 24 steps; the largest difference between paired readings is 3.3 × 10⁻¹⁶ thirds of e. Closed cuts read whole charges, the cell clock carries one frequency calibration from Level 10 to Level 202 within two parts in ten thousand, and a seam value written by one charge leaves another’s phase the same at every separation."
+                   }
+                 ]
+    }
   },
   "sources": {
     "1": ["executable_observer_construction", 24, "Gauss’s law and closed cuts", "Enclosing stations", "openwave/row_01/enclosing-stations.json"],
