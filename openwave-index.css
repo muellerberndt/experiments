@@ -1,0 +1,241 @@
+.benchmark-overview {
+  margin-block: 1.6rem 3rem;
+}
+.benchmark-overview .atlas-intro {
+  max-width: none;
+}
+.benchmark-lead {
+  max-width: 72ch;
+  margin: .55rem 0 1.1rem;
+  font-size: 1.08rem;
+}
+.openwave-notice {
+  margin: 0 0 1.35rem;
+  padding: .7rem 1rem;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--warning);
+  border-radius: .25rem;
+  background: var(--surface);
+}
+.openwave-notice p {
+  margin: .2rem 0;
+  max-width: 104ch;
+}
+.openwave-notice .notice-title {
+  color: var(--warning);
+  font-weight: 650;
+}
+.openwave-notice .notice-links,
+.openwave-sections,
+.benchmark-links,
+.observation-notes,
+.collider-replay,
+.row-package,
+.openwave-intro {
+  font-size: .88rem;
+}
+.atlas-page nav.openwave-sections {
+  gap: .4rem 1.15rem;
+  margin: 1rem 0 .8rem;
+}
+.benchmark-overview .visual-controls {
+  margin: 0 0 .6rem;
+  justify-content: flex-start;
+  align-items: center;
+}
+.filter-label {
+  color: var(--muted);
+  font-size: .9rem;
+}
+.benchmark-overview .openwave-intro {
+  max-width: 95ch;
+  color: var(--muted);
+}
+.benchmark-overview .openwave-intro summary {
+  width: fit-content;
+}
+.benchmark-overview > section {
+  margin: 1.9rem 0;
+}
+.benchmark-overview > section > h2 {
+  margin: 0 0 .7rem;
+}
+.openwave-tests {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: .95rem;
+}
+.openwave-tests thead th {
+  color: var(--muted);
+  background: var(--tint);
+  font: 500 .78rem/1.4 var(--mono);
+  letter-spacing: .025em;
+}
+.openwave-tests th,
+.openwave-tests td {
+  text-align: start;
+  vertical-align: top;
+  padding: .8rem .85rem;
+  border-bottom: 1px solid var(--line);
+}
+.openwave-tests thead th:first-child {
+  width: 8.6rem;
+}
+.openwave-tests thead th:nth-child(2) {
+  width: 32%;
+}
+.openwave-tests thead th {
+  padding-block: .42rem;
+}
+.openwave-tests tr:target {
+  background: var(--tint);
+  outline: 1px solid var(--accent);
+  outline-offset: -1px;
+}
+.openwave-tests [hidden],
+.benchmark-overview [hidden] {
+  display: none !important;
+}
+.number-label,
+.subject {
+  display: block;
+  margin-bottom: .23rem;
+}
+.number-label {
+  color: var(--muted);
+  font: .78rem/1.4 var(--mono);
+}
+.subject {
+  font-size: .81rem;
+  font-weight: 550;
+  color: var(--muted);
+}
+.openwave-tests .criterion > a {
+  font-weight: 650;
+  text-decoration-thickness: 1px;
+}
+.benchmark-overview .test-grade {
+  max-width: 100%;
+  font: 500 .73rem/1.45 var(--mono);
+  padding: .08rem .38rem;
+}
+.benchmark-overview .test-grade[data-grade="Partial"] {
+  border-color: #735826;
+}
+.benchmark-overview .test-grade[data-grade="Demonstrated"] {
+  border-color: #318283;
+}
+.law-comparison {
+  margin: .35rem 0;
+  font-size: .82rem;
+}
+.law-comparison span {
+  margin-inline: .2rem;
+  color: var(--muted);
+}
+.row-summary {
+  margin: 0;
+}
+.benchmark-detail {
+  margin-top: .24rem;
+}
+.benchmark-detail summary {
+  width: fit-content;
+  font-size: .83rem;
+  color: var(--muted);
+  padding: .12rem .25rem .12rem 0;
+}
+.benchmark-detail summary:hover,
+.benchmark-detail[open] summary {
+  color: var(--ink);
+}
+.detail-inner {
+  margin: .35rem 0 .3rem;
+  padding: .1rem .85rem;
+  border-inline-start: 2px solid var(--line);
+}
+.detail-inner p {
+  margin: .55rem 0;
+}
+.original-rule {
+  font-size: .88rem;
+}
+.original-rule strong,
+.original-rule span {
+  display: block;
+}
+.original-rule span {
+  color: var(--muted);
+}
+.comparison-records {
+  margin: .65rem 0;
+  font-size: .9rem;
+}
+.comparison-records dt {
+  margin-top: .4rem;
+  font-weight: 650;
+}
+.comparison-records dd {
+  margin: 0;
+}
+.for-reader {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+@media (max-width: 47rem) {
+  .openwave-tests,
+  .openwave-tests tbody {
+    display: block;
+    width: 100%;
+  }
+  .openwave-tests thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .openwave-tests tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: .5rem;
+    padding: .75rem .1rem;
+    border-top: 1px solid var(--line);
+  }
+  .openwave-tests tbody tr:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+  .openwave-tests tbody :is(th, td) {
+    padding: 0;
+    border: none;
+  }
+  .openwave-tests .row-number {
+    grid-column: 2;
+    grid-row: 1;
+    text-align: end;
+  }
+  .openwave-tests .criterion {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .openwave-tests .evidence {
+    grid-column: 1 / -1;
+    padding-top: .42rem;
+  }
+  .openwave-tests .test-grade {
+    font-size: .68rem;
+  }
+}
+@media print {
+  .visual-controls, nav, .atlas-masthead {
+    display: none;
+  }
+  .openwave-tests tr {
+    break-inside: avoid;
+  }
+}

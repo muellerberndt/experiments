@@ -1,0 +1,45 @@
+body.reading-guide {background:#071013;color:#dce8e9}
+.reading-guide main {width:min(72rem,calc(100% - 2.5rem))}
+.guide {max-width:62rem;margin:auto}
+.guide-intro {padding:clamp(2rem,6vw,4.8rem) 0 1.7rem;max-width:54rem}
+.guide-intro .eyeline {font:600 .85rem/1.4 var(--mono);color:#71e4d5;letter-spacing:.04em}
+.reading-guide h1 {font:650 clamp(2.25rem,5.8vw,4.55rem)/1.04 system-ui,sans-serif;letter-spacing:-.055em;max-width:16ch;color:#f1f5f3;margin:.55rem 0 1rem}
+.guide-intro .lead {font:400 clamp(1.1rem,2vw,1.35rem)/1.55 system-ui,sans-serif;max-width:54ch;color:#c0cccc}
+.reading-guide h2 {font:650 clamp(1.4rem,3vw,2rem)/1.15 system-ui,sans-serif;letter-spacing:-.035em;margin:0 0 .65rem;color:#f1f5f3}
+.reading-guide .lab {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(14rem,.8fr);border-block:1px solid #365055;align-items:center;padding:1.6rem 0;gap:clamp(1.2rem,4vw,3rem)}
+.lab figure,.guide figure {margin:0}
+.lab figure {background:#101e21;border:1px solid #345055;border-radius:.8rem;padding:clamp(.65rem,2vw,1rem)}
+.lab svg,.mini-figure svg {width:100%;height:auto;display:block}
+.lab figcaption {font-size:.89rem;color:#b0c0c2;line-height:1.42;margin:.3rem .3rem .2rem}
+.lab p,.finding p,.file-links p {max-width:65ch;margin:.5rem 0 1rem}
+.lab .stage {color:#80dfd2;font:600 .81rem/1.4 var(--mono);margin:0 0 .7rem}
+.guide .controls {display:flex;flex-wrap:wrap;gap:.42rem;margin:.65rem 0 .8rem}
+.guide [hidden] {display:none!important}
+.controls button {color:#dce8e9;background:#112125;border:1px solid #456065;border-radius:.42rem;min-height:2.65rem;font:600 .91rem/1.25 system-ui,sans-serif;padding:.5rem .75rem;cursor:pointer}
+.controls button:hover {border-color:#9beadd}
+.controls button[aria-pressed=true] {background:#a4eddb;border-color:#a4eddb;color:#102525}
+.controls .play {background:transparent;border-style:dashed}
+.reading-guide output {display:block;font:600 1rem/1.55 var(--mono);color:#ffca83}
+.reading-guide svg text {font:14px system-ui,sans-serif;fill:#dfeaea}
+.reading-guide svg .svg-note {font:12px var(--mono);fill:#afc2c2}
+.reading-guide svg .guide-line {stroke:#5e797b;stroke-width:1.4;fill:none}
+.reading-guide svg .trace {stroke:#80d9c9;stroke-width:2;fill:none}
+.finding {padding:2rem 0;border-bottom:1px solid #365055;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(14rem,.8fr);gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.mini-figure {padding:.6rem 0;color:#a9bfc0}
+.mini-figure dl {margin:1rem 0 0;display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;font-size:.94rem}
+.mini-figure dd {margin:0;font-family:var(--mono);color:#ffc783}
+.file-links {margin:1.8rem 0 1rem}
+.guide .deep {border-top:1px solid #365055;padding:1rem 0;margin-top:1.5rem}
+.guide .deep summary {cursor:pointer;color:#a4eddb;font-weight:600}
+.guide .deep a,.file-links a {line-height:1.8}
+.guide .test-links {line-height:1.6;font-size:.9rem;display:flex;flex-wrap:wrap;gap:.25rem 1rem}
+.guide .test-grade {font-weight:650;color:#ffca83}
+.legacy-anchor {display:block;height:0}
+@media(max-width:720px) {
+ .reading-guide main {width:calc(100% - 1.7rem)}
+ .reading-guide .lab,.reading-guide .finding {grid-template-columns:1fr;gap:1.2rem}
+ .guide-intro {padding-top:1.65rem}
+ .lab .instructions {grid-row:1}
+ .finding {padding:1.6rem 0}
+ .lab figure {padding:.56rem}
+}
