@@ -68,3 +68,16 @@ body.atlas-page:has(.gp-guide) {background:#071013;color:#dce8e9}
  .gp-dot {transition:left .66s ease-in-out}
  .gp-hand:before {transition:transform .35s}
 }
+
+.gp-wave {max-width:34rem;margin:1rem 0 1.2rem;padding:1rem;background:#101e21;border:1px solid var(--line);border-radius:.65rem}
+.gp-wave figcaption {font-weight:650;color:#eef5f3}
+.gp-wave-tools {display:flex;gap:.35rem;flex-wrap:wrap;margin:.65rem 0}
+.gp-wave-tools[hidden] {display:none}
+.gp-wave-tools button {padding:.35rem .65rem;color:inherit;border:1px solid #50736f;border-radius:.35rem;background:transparent;cursor:pointer;font:inherit}
+.gp-wave-tools button[aria-pressed="true"] {border-color:#8ed8c5;color:#c9ffed;background:#163c36}
+.gp-wave-tools button:focus-visible {outline:2px solid #efc37a;outline-offset:2px}
+.gp-wave table {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:.65rem 0}
+.gp-wave th,.gp-wave td {padding:.36rem .13rem;text-align:center;border-bottom:1px solid var(--line);font-size:clamp(.78rem,2.7vw,.98rem)}
+.gp-wave th:first-child {text-align:left}
+.gp-wave td:last-child {color:#a4ebd7;font-weight:700}
+.gp-wave-verdict {margin:.35rem 0 0;line-height:1.45}

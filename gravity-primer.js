@@ -97,3 +97,23 @@
   figure.querySelector(".gp-controls").hidden=false;
   draw(-1);
 })();
+
+const waveComparison = document.querySelector('[data-wave-comparison]');
+if (waveComparison) {
+  const controls = waveComparison.querySelector('.gp-wave-tools');
+  controls.hidden = false;
+  controls.addEventListener('click', event => {
+    const button = event.target.closest('[data-power]');
+    if (!button) return;
+    const power = Number(button.dataset.power);
+    for (const choice of controls.querySelectorAll('button')) choice.setAttribute('aria-pressed', String(choice === button));
+    for (const row of waveComparison.querySelectorAll('tbody tr')) {
+      const values = row.dataset.input.split(',').map(n => Number(n) ** power);
+      const mean = values.reduce((sum, n) => sum + n, 0) / values.length;
+      [...values, mean].forEach((value, i) => { row.cells[i + 1].textContent = value; });
+    }
+    waveComparison.querySelector('.gp-wave-verdict').textContent = power === 1
+      ? 'Both sources average 1 energy unit.'
+      : 'Mean squared energy is 1 for steady light and 4 for intermittent light, in squared energy units.';
+  });
+}
