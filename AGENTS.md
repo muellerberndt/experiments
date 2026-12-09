@@ -43,11 +43,14 @@ on hold, at
 `https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/<n>`,
 where `<n>` is the bare row number. The evidence column is headed
 “Experimental evidence” and links the RER repository. Above the tables the
-OpenWave tab carries only one short paragraph: an internal evaluation of the
-OpenWave criteria under the linked Reciprocal Seam law, a link to
-https://github.com/openwave-labs/openwave, and the statement that the grades
-do not represent what the OpenWave team has verified. No counts, tallies or
-highlights go there. On that tab each status badge is the bare grade
+OpenWave tab carries only one highlighted notice, headed “Internal evaluation,
+not the official OpenWave assessment”. It says that we graded the OpenWave
+criteria ourselves under the linked Reciprocal Seam law, that the OpenWave team
+has not reviewed or verified these grades, and that OpenWave’s official
+assessment of OPH is its M10 column on Interval Echo. It links
+https://github.com/openwave-labs/openwave, the official M10 column
+(`MODELS.md#oph-m10`), the model comparison table and the M10 briefing. Keep
+the notice visually prominent. No counts, tallies or highlights go there. On that tab each status badge is the bare grade
 (Demonstrated, Partial or Open), since the intro names the law. State the row’s status for the named law, tell
 what a particular observer measured, and connect those readings to the proof
 and its consequence in ordinary language. Link the measurements and replay.
