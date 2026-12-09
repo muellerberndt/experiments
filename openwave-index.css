@@ -106,6 +106,19 @@
   color: var(--muted);
   font: .78rem/1.4 var(--mono);
 }
+.grades-by-construction {
+  display: grid;
+  gap: .55rem;
+  margin: .35rem 0 0;
+}
+.grades-by-construction dt {
+  margin-bottom: .12rem;
+  font-size: .8rem;
+  color: var(--ink);
+}
+.grades-by-construction dd {
+  margin: 0;
+}
 .subject {
   font-size: .81rem;
   font-weight: 550;
@@ -229,6 +242,18 @@
   }
   .openwave-tests .test-grade {
     font-size: .68rem;
+  }
+  .openwave-tests .gravity-grades .row-number,
+  .openwave-tests .gravity-grades .criterion {
+    grid-column: 1 / -1;
+    text-align: start;
+  }
+  .openwave-tests .gravity-grades .criterion {
+    grid-row: 2;
+  }
+  .grades-by-construction {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: .65rem;
   }
 }
 @media print {

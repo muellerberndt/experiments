@@ -11,7 +11,7 @@
   function select(grade, announce = true) {
     let visible = 0;
     for (const row of rows) {
-      row.hidden = grade !== 'all' && row.dataset.grade !== grade;
+      row.hidden = grade !== 'all' && !row.querySelector('.row-number .test-grade[data-grade="' + grade + '"]');
       if (!row.hidden) visible++;
     }
     for (const group of groups) {
