@@ -73,7 +73,7 @@
                          ],
                  "note": "Exact Collider readings. The control writes half a unit of current on the birth seam."
                },
-      "open": "The literal test asks for a topological charge, which the declared field lacks, so it is open. The OPH gauge-group account is tracked apart and passes no literal test.",
+      "open": "OpenWave scores the reading and requires no topological charge. Its word “impossible” stays binding: the law’s own process has to rule out half units wherever a fraction could be written, beyond this one preparation. That exclusion is open. Open as well is the zero of the charge scale, which a declared table sets here. An absolute current across unequal loads would read it from the records.",
       "research": "rs:openwave/row_01/README.md",
       "links": [
                  [
@@ -243,7 +243,7 @@
                  }
                ],
       "shows": "On the Reciprocal Seam law a resting charge makes a passing magnetic swing from the current of its birth and no steady magnet, which a Lean proof confirms for source-free waits.",
-      "open": "The literal dipole, g near 2 and Larmor turn are not read. The OPH alternative, g = 2 from a two-valued record that turns with the observer’s directions, is proved in Lean, has no deciding measurement and passes no literal test.",
+      "open": "The steady dipole, g near 2 and the Larmor turn are not read. OpenWave scores those readings and requires no internal circulation. The OPH route, g = 2 from a two-valued record that turns with the observer’s directions, is proved in Lean and has no deciding measurement.",
       "research": "rs:openwave/row_05/README.md",
       "details": [
                    {
@@ -311,7 +311,7 @@
                          ],
                  "note": "Exact probabilities at a fresh birth. Without the link reading, X and Y drop to chance."
                },
-      "open": "The literal ħ/2 carried by the field is open. The OPH alternative, ½ as a two-valued record turned by the observer’s own sky, needs a record at fixed charge that those turns move; none is on record, and it passes no literal test.",
+      "open": "A reading of ħ/2 along directions in space is open. OpenWave scores that reading and does not require the field as its carrier. The OPH route, ½ as a two-valued record turned by the observer’s own sky, needs a record at fixed charge that those turns move, and none is on record.",
       "research": "rs:SCORECARD.md",
       "details": [
                    {
@@ -752,7 +752,7 @@
                          ],
                  "note": "The same two budgets with ε added per stock. At ε = 0.1029 the difference vanishes."
                },
-      "open": "The literal test, both masses from the field, is open, with identified nucleons and an anchor fixed without them. The OPH alternative, weighing each composite on a calibrated clock or by recoil, is tracked apart and passes no literal test.",
+      "open": "Both rest energies on one calibration are open, with identified nucleons and an anchor fixed without them. OpenWave scores the two numbers and requires no field-energy account. The OPH route weighs each composite on a calibrated clock or by recoil.",
       "research": "rs:openwave/row_13/README.md",
       "details": [
         {"id": "candidate-weighing", "title": "What can the receiver actually collect?", "text": "Four exchanges move one calibrated contact contribution to a receiving pair. Counting the original and received energy as two separate contributions would double-count the transfer. To weigh a complete nucleon the observers also need its binding and field energy against a common rest reference. [Matched receiver](rs:particles/defect_weighing/groups/COLLISION.md)"},
