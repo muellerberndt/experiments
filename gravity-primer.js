@@ -113,7 +113,7 @@ if (waveComparison) {
       [...values, mean].forEach((value, i) => { row.cells[i + 1].textContent = value; });
     }
     waveComparison.querySelector('.gp-wave-verdict').textContent = power === 1
-      ? 'Both sources average 1 energy unit.'
+      ? 'Both sources average 1 energy unit. Squaring each trial before averaging gives 1 for steady light and 4 for intermittent light.'
       : 'Mean squared energy is 1 for steady light and 4 for intermittent light, in squared energy units.';
   });
 }
