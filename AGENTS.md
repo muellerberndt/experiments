@@ -53,7 +53,10 @@ https://github.com/openwave-labs/openwave, the official M10 column
 the notice visually prominent. No counts, tallies or highlights go there. On that tab each status badge is the bare grade
 (Demonstrated, Partial or Open), since the intro names the law. State the row’s status for the named law, tell
 what a particular observer measured, and connect those readings to the proof
-and its consequence in ordinary language. Link the measurements and replay.
+and its consequence in ordinary language. Write the overview and row explainers
+in terms of the current evidence, grade and open question. Link supporting
+assessments by subject and keep day-by-day review history in the research
+records. Link the measurements and replay.
 Each row and its explainer link to the matching Collider experiment. Name the observable or prerequisite that its replay demonstrates. Begin an explainer with the physical effect, give the OPH mechanism in plain language, and illustrate the measured steps with a diagram, chart and accessible playback.
 An explainer may also accompany an open row. Label it open and identify the
 measurement still needed. Keep the local research status and any official

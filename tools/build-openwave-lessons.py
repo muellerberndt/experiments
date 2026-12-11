@@ -71,14 +71,13 @@ def audit_link(number, revision):
 
 
 def status_line(number, grade, audit_revision):
-    evidence_label = "Evidence at the December audit" if number == 4 else "Audited evidence and open steps"
     official = "Partial" if number == 4 else "Not yet tested"
     return (
         f'<p class="test-links" data-row-standing="{number}">'
         f'<a href="reciprocal-seam-openwave.html#row-{number}">OpenWave row {number}</a>'
         f'<span class="test-grade" data-grade="{grade}">{grade} on Reciprocal Seam</span>'
         f'<a href="{M10}">Official M10 · {official} on Interval Echo</a>'
-        f'<a href="{audit_link(number, audit_revision)}">{evidence_label}</a>'
+        f'<a href="{audit_link(number, audit_revision)}">Audited evidence and open steps</a>'
         + (f'<a href="{PACKAGES}{number}">Submission package · on hold</a>' if number in PACKAGE_ROWS else "")
         + "</p>"
     )
