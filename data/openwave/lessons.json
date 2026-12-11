@@ -146,6 +146,10 @@
       "open": "The separated 1,022 keV electric gap passes. Its bridge energy disappears when the same charged stock moves to the neighbour. A second weighing must identify the rest energy of the localized charge.",
       "research": "rs:openwave/row_02/README.md",
       "details": [
+        {
+          "title": "Do three stationary lines travel with a charge?",
+          "text": "Observers moved the same energy-filtered negative charge and its neutral partner. The receiving bond selected its own line in more than 95% of each comparison. Three other preparations disagreed between work and recoil. [Formation, recoil and clock readings](https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements)"
+        },
         {"title": "How does the same charge move on six receivers?", "text": "On the Level 202 radius-7,904 track, the two birth observers identify the negative stock and native swaps establish its electric cost at each crossing. The calculated probability at receiver 1557806192 after 2.3 neutral-clock units is 29.46% on the balanced track and 36.18% after winding. The held probabilities can be tested without choosing an absolute rest energy. [Track, units and reproducible controls](rs:openwave/row_02/electron_weighing/free_scale/README.md). The one- and two-birth records measure net formation work. They allow both single-stock energy assignments. [Separated copies and reference gaps](https://github.com/FloatingPragma/observer-patch-holography/blob/c65fb0ff21dd70a97335710f7decb65a76c5b723/model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/README.md) At Level 4, transferring two distinct charges behind a common cut gives four times the one-charge energy there. The archive supplies the birth sites. Two globally balanced preparations reproduce the electric gap on every one of 120 branches. [Complete-field check](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/absolute-bridge.json) [Transfer and independent two-copy phase](https://github.com/FloatingPragma/observer-patch-holography/blob/7ed3bc0fce0b446abf7b5ec6081ddc9a02a3296d/model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/LOCAL_READERS.md)"},
         {"title": "Which energy belongs to the transition?", "text": "Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. The comparisons use a neutral and a charged preparation with the same total inventory including the companion. Changing the target coupling site made a weak transition resolvable. The reference field can change which candidate has the higher energy. Interpreting the ordering as a proton–neutron mass difference requires additional species and measurements of freely moving matter. [Experiment and controls](rs:openwave/row_14/companion_spectroscopy/README.md)"},
         {"title": "What does the first load report date?", "text": "In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. Two origins reported an initial double and vacancy even though their common material repair produced two singles. On a separately evolved chart with matching source records, two signed electric receivers distinguished four of six birth branches. Two source seams bordered no active face and gave the same receiver output under either branch. The archive gives no correspondence from these journal versions to a cosmological epoch. [Experiment and controls](rs:openwave/experiments/native_record_provenance/README.md)"},
@@ -396,6 +400,10 @@
                  ]
                ],
       "details": [
+        {
+          "title": "How does a whole six-stock copy exchange?",
+          "text": "On a balanced reference, 30 exchanges swapped two complete copies. Both independently prepared internal doublets gave +1. A deliberately antisymmetric control gave −1 on the same detector. [Two-copy records](https://ldc.floatingpragma.ai/journal.html#charged-lepton-identification)"
+        },
         {"title": "What carries the minus sign when two charges exchange?", "text": "Two separately identified negative stocks reached a nominated pair of receivers in 994,829 of 4,194,304 simulated trials. Two alternative exchange laws with a minus sign predicted zero at every exposure on this filled junction. On a separately prepared colour reference, changing the spectators from a symmetric to an antisymmetric pair switched a two-route exchange signal from plus to minus. The spectator meter identified its origin. Establishing the exchange statistics of an electron requires a sign carried by the identified charge itself. [Experiment and controls](rs:openwave/row_07/filled_junction/README.md)"},
                    {
                      "title": "Readings",
@@ -592,7 +600,7 @@
     },
     "11": {
       "title": "What separates an electron from its heavier relatives?",
-      "picture": "Three parcels can carry the same stamp and weigh very different amounts. The electron, muon and tau share one charge, with masses in the ratio 1 to 207 to 3,477.",
+      "picture": "An electron, a muon and a tau all bend as negative charges. A detector can follow the same charge to a receiver, weigh it at rest, or record the charged daughter of its weak decay.",
       "caption": "The charged product delivered through three exits.",
       "steps": [
                  {
@@ -629,10 +637,14 @@
                           ]
                  }
                ],
-      "shows": "On the Reciprocal Seam law the charged product reads −0.99647 through every exit. A symmetric real register gives at most two rates, which is proved.",
-      "open": "Three charged classes with distinct rest energies on one calibration are open, and no mass ratio is compared.",
-      "research": "rs:SCORECARD.md",
+      "shows": "Two six-stock preparations gave different neutral arrival patterns after transport. Eight overlapping catalogue matches occupy one weak centre. These readings admit all three family names.",
+      "open": "A physical spin and exchange reading must identify a charged lepton. Three stable rest-energy minima on one reference must predict both mass ratios. A two-step weak decay can independently label the families.",
+      "research": "rs:openwave/row_11/README.md",
       "details": [
+        {
+          "title": "Which entries in the catalogue qualify?",
+          "text": "Among all 307 connected six-site sets in a 32-owner aperture, eight have the required charge counts. They all share centre 1557806144 and its three weak neighbours. Two internal arrangements survive delivery, and each gives +1 when two independent copies exchange. [Catalogue, controls and identification theorem](https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets)"
+        },
         {"title": "Do three particle lines travel with the particle?", "text": "Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. The receiving filter selects the spatial mode after delivery. The charged control changed the predicted return probabilities by less than 0.000000137 at the four appointments, below the detector resolution. Distinct particle families require a tag that survives a change of receiver. [Experiment and controls](rs:openwave/row_10/family_clock/README.md)"},
         {"title": "Can three possible positions identify three quark flavours?", "text": "Four observers prepared two electrically neutral colour singlets with opposite phases between three possible positions of a weak constituent. The same two-site detector predicted probabilities of 0.378 and 0.955. On 256 simulated copies of each preparation it clicked 102 and 236 times. Reversing the field dial reversed the readings. A single stock exchange also interchanged the two signatures. The three placements are measurable degrees of freedom of the prepared source. Assigning them three conserved quark generations would predict a different result. A flavour-selective production or decay has yet to distinguish down, strange and bottom on this preparation. [Experiment and controls](rs:openwave/row_18/placement_flavour/README.md)"},
         {"id": "candidate-weighing", "title": "Can a charge tag tell three generations apart?", "text": "Three shortlisted issuers each carry −e. Their formation links store zero, zero and half a field unit. Each deposits half a unit on a fresh transport link. For these three transfers the largest static electric cost is only 1.031 to 1.033 times the smallest, even allowing the unknown wiring outside the surveyed patch. [Static field bounds](rs:openwave/row_02/recoil_aperture/STATIC_FIELD.md) These measurements track the charge. Independent flavour tags and rest measurements are needed to tell which mass belongs to which particle. [Candidate checks](rs:particles/defect_weighing/catalogue/README.md)"},
@@ -1319,9 +1331,13 @@
                  }
                ],
       "shows": "On the Reciprocal Seam law ordinary operations make exactly one neutral per charged product, which is proved, and the herald clock is measured on three levels.",
-      "open": "An identified muon, its free decay and the two neutral flavours are open. The family-rate test shared with rows [10](reciprocal-seam-row-10.html) and [11](reciprocal-seam-row-11.html) comes first.",
+      "open": "Identify a freely decaying charged parent and its charged daughter with their corresponding neutral balance. The rank of the native booked exchange cannot supply a decay time.",
       "research": "rs:SCORECARD.md",
       "details": [
+        {
+          "title": "Can a decay identify a family without weighing it?",
+          "text": "In a two-step decay a receiver recognizes the daughter of an independently tagged, freely decaying parent. If the daughter also decays weakly to another charged carrier, and each step lowers an independent rank, there must be at least three classes. An independently established ceiling of three fixes their ordering. The Level 202 records contain one charged and one neutral product at an isolated birth. [Finite identification theorem](https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets)"
+        },
         {"title": "Do three particle lines travel with the particle?", "text": "Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. The receiving filter selects the spatial mode after delivery. The charged control changed the predicted return probabilities by less than 0.000000137 at the four appointments, below the detector resolution. Distinct particle families require a tag that survives a change of receiver. [Experiment and controls](rs:openwave/row_10/family_clock/README.md)"},
                    {
                      "title": "Readings",
@@ -1454,6 +1470,10 @@
       "open": "Whether the screen is the horizon observers measure is open. The de Sitter reading fixes the round trip, on the observer’s own clock, of a signal reflected at a known areal radius, and an evolving w or Ω_{Λ}h² away from 0.305449 would refute it.",
       "research": "rs:openwave/row_28/README.md",
       "details": [
+        {
+          "title": "What does the galaxy survey say about a constant vacuum?",
+          "text": "DESI DR2 galaxy distances alone fit flat ΛCDM. Adding microwave-background and supernova data favours evolving dark energy by 2.8 to 4.2 standard deviations, depending on the supernova sample. The conditional Level 202 prediction for ΩΛh² is 0.305449. It lies 4.28 posterior standard deviations below the DR2 BAO plus CMB flat-model fit. Deciding between these accounts requires the proper horizon area and a separately predicted acoustic ruler. [DESI measurements](https://arxiv.org/abs/2503.14738) · [OPH distance comparison](rs:openwave/solutions/row_28.md)"
+        },
         {"title": "Can four electric loops measure an area and predict a distance?", "text": "Four loop launches and 27 electric readings determined the relative optical weights of all 27 faces on the Level 1 sphere. Those weights predicted 2,415 readings on different launches. Observer 0 then timed a six-tick round trip to observer 33. Two proposed depth rules used the same area survey and the same inner echo to set their scale. At the outer port they gave 3.97 ticks for a flat radial path and 8.32 for a static de Sitter path. Both miss the six-tick return on this screen. Its proper horizon area and a separate radial direction are open. [Experiment and controls](rs:openwave/row_28/optical_area/README.md)"},
         {"title": "What must two neighbours compare to predict their next reading?", "text": "On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. One additional signed circulation suffices for the next seam reading. Eleven boundary reports supply it. They reached observer 0 by comparison 6. For two preparations whose initial cap readings were identical, the reports predicted disjoint intervals for comparison 10. Both held measurements agreed. These observers have yet to time a round trip along a third spatial direction. [Experiment and controls](rs:openwave/row_28/cap_modular_clock/README.md)"},
         {"title": "Can a return from the rim locate the horizon?", "text": "Observer 0 sent a pulse to each of 82 boundary seams on one Level 3 cap. The same seams answer if the cap is labelled from its other side. The proposed depth assignment gives 11.758 ticks from one side and 37.626 from the other. The measured replies cannot tell those two depths apart. A radial test needs a reflector observers can identify independently of this rim. [Round trips and complement control](rs:openwave/row_28/cap_rim_echo/README.md)"},
@@ -1778,11 +1798,11 @@
     "4": ["executable_observer_construction", 27, "Persistence and location", "Charge profiles for the 74 preparations", "openwave/row_04/charged-profile.json"],
     "5": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Exact five-wait field records", "openwave/row_05/README.md#exact-records"],
     "6": ["executable_observer_construction", 28, "Spin on the weak half", "Paired weak-sign measurements", "openwave/row_04/release-certificate.json"],
-    "7": ["deriving_the_particle_zoo_from_observer_consistency", 8, "Fermion operators and gauge links", "Exchange-route counts", "openwave/row_07/exchange-routes.json"],
+    "7": ["deriving_the_particle_zoo_from_observer_consistency", 23, "Whole-copy exchange", "Exchange-route counts", "openwave/row_07/exchange-routes.json", "08e36ba1031195fc031992690c36325a58c9b5c6"],
     "8": ["deriving_the_particle_zoo_from_observer_consistency", 21, "What a particle reading requires", "Opposite-charge release control", "particles/standard_model/conjugate-release.json"],
     "9": ["executable_observer_construction", 27, "Bound pairs", "Neutral-daughter detector outputs", "openwave/row_09/flux-daughter.json"],
     "10": ["deriving_the_particle_zoo_from_observer_consistency", 9, "Flavour frames and conserved labels", "Transported weak-label control", "particles/flavour-transport.json"],
-    "11": ["deriving_the_particle_zoo_from_observer_consistency", 7, "Matter module and family factor", "Charged lepton candidate records", "particles/standard_model/lepton-candidates.json"],
+    "11": ["deriving_the_particle_zoo_from_observer_consistency", 22, "Identifying charged families at a receiver", "Charged lepton candidate records", "particles/standard_model/lepton-candidates.json", "08e36ba1031195fc031992690c36325a58c9b5c6"],
     "12": ["executable_observer_construction", 23, "Thirds on the code", "Fractional winding and colour returns", "openwave/row_12/interior-reference.json"],
     "13": ["deriving_the_particle_zoo_from_observer_consistency", 21, "What a particle reading requires", "Three-tag chamber energies", "openwave/row_13/tagged-composites.json"],
     "14": ["executable_observer_construction", 30, "Mass and weighing", "Charged and neutral chamber readings", "openwave/row_13/tagged-composites.json"],
@@ -1795,7 +1815,7 @@
     "21": ["recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency", 17, "Ranges, echoes and the shape of space", "Opposite-field charge comparison", "openwave/row_21/README.md#compare-the-same-charge-across-opposite-field-preparations"],
     "22": ["deriving_standard_model_gauge_structure_from_observer_overlap_consistency", 20, "The coupling chain and colour links", "Work on the 28 bookings", "openwave/row_22/booking-infima.json"],
     "23": ["deriving_standard_model_gauge_structure_from_observer_overlap_consistency", 25, "Edge-sector weights and coupling extraction", "Related fixed-separation field-work control", "openwave/row_22/booking-infima.json"],
-    "24": ["deriving_the_particle_zoo_from_observer_consistency", 22, "Discriminating measurements", "Charged-family candidate control", "particles/standard_model/lepton-candidates.json"],
+    "24": ["deriving_the_particle_zoo_from_observer_consistency", 23, "Identifying families through weak decay", "Charged-family candidate control", "particles/standard_model/lepton-candidates.json", "08e36ba1031195fc031992690c36325a58c9b5c6"],
     "25": ["deriving_the_particle_zoo_from_observer_consistency", 9, "Flavour frames and conserved labels", "Neutral-daughter enclosure control", "openwave/row_25/enclosure.json"],
     "26": ["recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency", 11, "Mass, attraction and exterior clock records", "Exterior source–probe readings", "openwave/row_26/exterior-source-probe.json", "66e9dc4f9dfc1600c9c2df1e94eb5d13807851f1"],
     "27": ["recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency", 17, "Ranges, echoes and the shape of space", "Same-seam field-return records", "openwave/row_26/field_budget/receipt.json", "66e9dc4f9dfc1600c9c2df1e94eb5d13807851f1"],
