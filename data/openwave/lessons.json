@@ -1538,6 +1538,10 @@
                    {
                      "title": "Order, growth and the sky",
                      "text": "Journal intervals on Levels 3 and 4 give Myrheim–Meyer values of 2.12 to 2.85 and estimate no dimension ([E19](E19)). Galaxy distances and stellar ages test consistency with the supplied level. [Two growth curves](reciprocal-seam-history.html#small-observer-growth) · [Sky comparisons](reciprocal-seam-history.html#sky-acoustic-clock) · [Distance scores](reciprocal-seam-history.html#lcdm-data) · [Supernova distances](https://arxiv.org/abs/astro-ph/9805201)"
+                   },
+                   {
+                     "title": "Does a different vacuum scale explain the BAO discrepancy?",
+                     "text": "At redshift 0.934, the across-to-along ratio is 1.223 ± 0.019. Both fixed expansion shapes give 1.252. Changing the absolute vacuum scale cancels in this comparison. Predicting this ratio from the seven observers’ shared charge requires its density, pressure and evolution through the survey observers’ past. [Directional records and the two benchmarks](https://github.com/FloatingPragma/observer-patch-holography/blob/c19f8e4742ec11a0b83b362c531c8c97e4d973ea/model/candidate_laws/reciprocal_seam/openwave/row_28/BAO_OBSERVER_CHECK.md)"
                    }
                  ]
     },
