@@ -117,3 +117,23 @@ if (waveComparison) {
       : 'Mean squared energy is 1 for steady light and 4 for intermittent light, in squared energy units.';
   });
 }
+
+(() => {
+  const panel = document.querySelector("[data-orbits]");
+  if (!panel) return;
+  const menu = panel.querySelector(".gp-wave-tools");
+  const buttons = [...menu.querySelectorAll("button")];
+  const messages = [
+    "Use the visible inventory alone, treated as a point mass at each outer ring.",
+    "Give every bit to the signs. All three predictions fall below the readings.",
+    "Pay for the location of each sign as well. Fewer signs fit and the effect shrinks."
+  ];
+  buttons.forEach((button, i) => button.addEventListener("click", () => {
+    buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+    panel.querySelectorAll("[data-speeds]").forEach(cell => {
+      cell.textContent = cell.dataset.speeds.split(" ")[i];
+    });
+    panel.querySelector("[role=status]").textContent = messages[i];
+  }));
+  menu.hidden = false;
+})();
