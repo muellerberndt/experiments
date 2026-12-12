@@ -131,7 +131,7 @@
                           ]
                  }
                ],
-      "shows": "Both birth observers agree which stock carries the negative charge. On a separate six-receiver track the same stock crosses five enrolled links. Halving the charged exchange rate doubles its predicted kinetic inertia. An energy added uniformly to the occupied track leaves every arrival probability unchanged.",
+      "shows": "Both birth observers agree which product carries the negative charge. On a six-receiver track halving its exchange rate doubles its predicted inertia. A separate apparatus carries three labelled preparations around seven positions. The meter gives three energies at rest but the same energy cost to start each moving. The mass test needs different costs at the same momentum.",
       "chart": {
                  "kind": "exact",
                  "title": "Material meter readings at two charged homes",
@@ -144,9 +144,18 @@
                          ],
                  "note": "Two archive-tagged charges read against an all-vacant copy. Side by side, fewer contacts contribute."
                },
-      "open": "The separated 1,022 keV electric gap passes. Its bridge energy disappears when the same charged stock moves to the neighbour. A second weighing must identify the rest energy of the localized charge.",
+      "open": "A single calibration predicts the separated electric gap of 1,022 keV. Moving the charge to its neighbour removes the energy on that link. To weigh the charge itself, observers need a common energy reference and an independent recoil prediction on the same released preparation.",
       "research": "rs:openwave/row_02/README.md",
+      "links": [["Collider journal · three recoil readings", "https://ldc.floatingpragma.ai/journal.html#charged-recoil-and-clock"]],
       "details": [
+        {
+          "title": "Does the third push agree with the first two?",
+          "text": "Seven groups of receivers can read the same eleven components and charge −e. In the controlled moving comparison, using the first two recoils to infer a mass predicts a detector click with probability 81.10% on the third. The calculation for that apparatus gives 66.21%. When only local exchanges act, the rigid pattern changes shape. These tests use a specific momentum calibration. [Measured transfers and recoil bound](rs:particles/standard_model/charged_lepton_comparison/recoil_balance/README.md)"
+        },
+        {
+          "title": "Can field energy supply the missing split?",
+          "text": "At five sites the same three labels give equal electric work on one balanced reference. Computing the field clock and the lowest static work separately also misses the laboratory spacing in these preparations. A six-setting interference test with a transported pair reads the work of a single link. The energies assigned to the individual products cancel. [Energy comparisons](rs:particles/standard_model/charged_lepton_comparison/release_energy/README.md) · [Six clock readings](rs:particles/standard_model/charged_lepton_comparison/bridge_clock/README.md)"
+        },
         {
           "title": "Do three stationary lines travel with a charge?",
           "text": "Observers moved the same energy-filtered negative charge and its neutral partner. The receiving bond selected its own line in more than 95% of each comparison. Three other preparations disagreed between work and recoil. [Formation, recoil and clock readings](https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements)"
@@ -217,10 +226,18 @@
                           ]
                  }
                ],
-      "shows": "The receiver reads the beat from its own records, and its rate follows the declared face step, so it is a rhythm of the field chart. On the declared quantized field of the Reciprocal Seam law each strict pair gives its owner a beat at the pair’s field energy over one action unit ([E09](E09)). No registered process leaves a reference that reads the gaps of a cell as energies: of 259 populations, 121 hold no reference and 138 fit no single constant.",
-      "open": "Open is an energy reading of the same released excitation, independent of the beat, that identifies the beat with the rest energy that [row 2](reciprocal-seam-row-2.html) weighs.",
+      "shows": "The receiver reads the beat from its own records, and its rate follows the declared face step, so it is a rhythm of the field chart. On the declared quantized field of the Reciprocal Seam law each strict pair gives its owner a beat at the pair’s field energy over one action unit ([E09](E09)). No registered process leaves a reference that reads the gaps of a cell as energies: of 259 populations, 121 hold no reference and 138 fit no single constant.\n\nA transferred pair also gives six different rates when two neighbours change their charges. Their electric readings predict every rate. This comparison can time the field even if the two products have unknown rest energies.",
+      "open": "A particle clock would keep the rate set by its own rest energy. The decisive comparison is to [weigh the same released excitation](reciprocal-seam-row-2.html) independently and predict its beat under changes to its surroundings.",
       "research": "rs:openwave/row_03/README.md",
       "details": [
+        {
+          "title": "Can a timed exchange restore a missing label?",
+          "text": "Six stations on another line show how a signal can return. With the side contact vacant, five updates give less than 32% return on each charged label. Permuting the first five positions between readings brings each label back with certainty at record five. The three labels all acquire the same phase within each probe setting. The timed exchanges supply the return. [Five-record control](rs:particles/standard_model/charged_lepton_comparison/bridge_dressing/echo.json) · [Timing proof](rs:particles/standard_model/charged_lepton_comparison/bridge_dressing/README.md)"
+        },
+        {
+          "title": "What if the neighbours change while the pair stays the same?",
+          "text": "At junction 1569210591 two neighbours changed the charge they held. The same transferred pair gave six distinct signed rates from −1/36 to 5/12 radians per observer record. The change in electric work on one link predicts each value. With 262,144 simulated copies per arm the two detectors separate all six by record five at 99% simultaneous confidence. Any constant energy assigned to the two products cancels. [All controls and the clock identity](rs:particles/standard_model/charged_lepton_comparison/bridge_clock/README.md)"
+        },
                    {
                      "title": "Receiver readings",
                      "text": "After the charged birth the receiver changes by 0.000, 0.333, 0.778, 1.037, 0.938, 0.547, 0.125 and −0.048 thirds of e at face steps 0 to 7, and after the neutral birth by 0 at every step. One exact recurrence gives cos θ = 2/3 and a period of 7.47 steps, and with step 1/6 cos θ = 11/12 and 15.28 steps."
@@ -268,6 +285,10 @@
       "open": "The steady dipole, g near 2 and the Larmor turn are not read. OpenWave scores those readings and requires no internal circulation. The OPH route, g = 2 from a two-valued record that turns with the observer’s directions, is proved in Lean and has no deciding measurement.",
       "research": "rs:openwave/row_05/README.md",
       "details": [
+        {
+          "title": "Would a controlled turn identify a magnet?",
+          "text": "At fixed charge, three prepared lines each admit two distinguishable directions. Pulses timed from the receiver’s geometry reproduce the half-angle probabilities. An independent magnetic field must supply the turn and predict its rate for this to measure a magnetic moment. [Turn comparison and controls](rs:particles/standard_model/charged_lepton_comparison/spatial_spin/README.md)"
+        },
                    {
                      "title": "Readings",
                      "text": "The magnetic readings at face steps 1 to 6 are 1.000, 1.333, 0.778, −0.296, −1.173 and −1.267. Over 10,000 steps the largest running sum is 3.143 and the mean 0.0002, since the recurrence has no constant mode. With the circulating part removed, which leaves every cut unchanged, the register reads 0 for 48 steps. Beyond one cell the declared field has two spatial directions ([E16](E16))."
@@ -317,7 +338,7 @@
                           ]
                  }
                ],
-      "shows": "On the Reciprocal Seam law every strict pair carries an internal two-valued record that its observers read without fail, on 4,683 pairs in 51 preparations ([E17](E17)). Its axes are internal, so it measures no angular momentum in space.",
+      "shows": "Two partners of a birth gave opposite answers on three internal axes on 4,683 pairs in 51 preparations ([E17](E17)). In a separate Level 202 experiment, three charged energy lines each carry two measurable directions. The same pulse program turns each pair of directions. A fifth turn flips the detector with probability 34.55%, and two fifths give 90.45%.",
       "chart": {
                  "kind": "exact",
                  "title": "Partners read opposite along three axes",
@@ -333,9 +354,17 @@
                          ],
                  "note": "Exact probabilities at a fresh birth. Without the link reading, X and Y drop to chance."
                },
-      "open": "A reading of ħ/2 along directions in space is open. OpenWave scores that reading and does not require the field as its carrier. The OPH route, ½ as a two-valued record turned by the observer’s own sky, needs a record at fixed charge that those turns move, and none is on record.",
+      "open": "The experimenter chose which pulses represent a turn of the sky. A physical spin measurement needs the same response when the receiver turns against an independently measured direction. It must account for the unit of angular momentum passed to the surroundings in a flip. The carrier can be identified separately.",
       "research": "rs:SCORECARD.md",
       "details": [
+        {
+          "title": "Which angle does the detector read?",
+          "text": "Observer 1569391557 uses differences between measured bearings to calibrate the pulses. The three lines reproduce all 60 proper turns of the twelve bearings, with two possible interference signs for each turn. Five successive fifth turns reverse the fringe and ten restore it. Reversing the order of two perpendicular half turns makes the bright detector dark. [Detector, calibration and proof](rs:particles/standard_model/charged_lepton_comparison/spatial_spin/README.md)"
+        },
+        {
+          "title": "Could the result come from the pulse settings?",
+          "text": "Adding the same extra work to both directions keeps the angular speed and reverses the full-turn sign against an idle arm. The direct three exchange detectors give 25% agreement between axes. The actual three bearings require about 27.64%. Using the third physical contact loses at least 11/36 from the selected line. [Measured axes and controls](rs:particles/standard_model/charged_lepton_comparison/spatial_spin/angles.json)"
+        },
         {"title": "What carries the minus sign when two charges exchange?", "text": "Two separately identified negative stocks reached a nominated pair of receivers in 994,829 of 4,194,304 simulated trials. Two alternative exchange laws with a minus sign predicted zero at every exposure on this filled junction. On a separately prepared colour reference, changing the spectators from a symmetric to an antisymmetric pair switched a two-route exchange signal from plus to minus. The spectator meter identified its origin. Establishing the exchange statistics of an electron requires a sign carried by the identified charge itself. [Experiment and controls](rs:openwave/row_07/filled_junction/README.md)"},
                    {
                      "title": "Readings",
@@ -380,7 +409,7 @@
                           ]
                  }
                ],
-      "shows": "On the Reciprocal Seam law swapping two identical charges gives +1, where the detector would read −1 as dark. The quantized field of the declared construction is bosonic. Under the registered turns of a cell the charged single reads +1 after a full turn at all twelve ports.",
+      "shows": "On the booked route, two identical negative singles give +1. The same sign appears on exchanging independent copies of the prepared five-site and seven-site patterns. A second route moves a pair of neutral companions as well. It can give −1, and exchanging those companions alone gives the same −1.",
       "chart": {
                  "kind": "exact",
                  "title": "Probability of a bright detector",
@@ -392,7 +421,7 @@
                          ],
                  "note": "The planted sign shows the detector can read −1. A swap around the face leaves circulation behind and fades the fringe."
                },
-      "open": "A −1 needs a two-valued record at fixed charge with antisymmetric occupations. Six receivers find no half-turn return at any of seven updates, where a prepared two-ended pattern returns at all seven.",
+      "open": "The comparison needs a sign tied to exchanging the two independent charged preparations or to a physical full turn. The neutral companions and the programmed turn can each supply a minus sign in the tested instruments.",
       "research": "rs:openwave/row_07/README.md",
       "links": [
                  [
@@ -401,6 +430,14 @@
                  ]
                ],
       "details": [
+        {
+          "title": "Can two charges pass each other at a junction?",
+          "text": "At a three-way junction the two negatives can exchange by displacing two neutral companions. The sign reverses when the companions exchange in their prepared order-sensitive pair. Exchange just the negative stocks and the sign is +1. Record the neutral order separately and the interference disappears. The detector distinguishes all three cases. [Paths and charge monitor](rs:particles/standard_model/charged_lepton_comparison/spatial_spin/readings.json)"
+        },
+        {
+          "title": "What if the entire preparation moves?",
+          "text": "An exchange of the two five-site blocks takes 25 swaps. Exchanging two seven-site groups with their positive references takes 2,650. Both return +1 on independent identical copies. A deliberately antisymmetric input made from distinct directions returns −1. The [calibrated turn](reciprocal-seam-row-6.html) supplies an independent phase control. [Exchange evidence](rs:particles/standard_model/charged_lepton_comparison/spatial_spin/README.md)"
+        },
         {
           "title": "How does a whole six-stock copy exchange?",
           "text": "On a balanced reference, 30 exchanges swapped two complete copies. Both independently prepared internal doublets gave +1. A deliberately antisymmetric control gave −1 on the same detector. [Two-copy records](https://ldc.floatingpragma.ai/journal.html#charged-lepton-identification)"
@@ -528,7 +565,7 @@
                           ]
                  }
                ],
-      "shows": "On the copies, a second probe distinguishes a neutral arrival from an empty receiver. The archive also contains two neutral deliveries to receivers holding a negative double. Each receiver gains three raw units because the negative double leaves.",
+      "shows": "On the copies, a second probe distinguishes a neutral arrival from an empty receiver. The archive also contains two neutral deliveries to receivers holding a negative double. Each receiver gains three raw units because the negative double leaves.\n\nOn a separate route, a source and a destination detect the same pattern before and after a scheduled neutral delivery. A single negative distributed over three positions and a six-component preparation can both give the same selected return.",
       "chart": {
                  "kind": "exact",
                  "title": "Strict response of the probe at the receiver",
@@ -543,6 +580,10 @@
       "research": "rs:openwave/row_09/README.md",
       "details": [
         {"title": "Does arriving more often mean weighing less?", "text": "In a guide built on copies of the recorded neighbourhood, the neutral product can arrive over 53 times as often as its charged partner. The electric field impedes the charged product. Two extra readings separate this effect from the rate of exchange. Both products have equal rates at all five field settings. A deliberately slower charged product is easy to detect. [Matched flight test](rs:openwave/row_09/sibling_flight/README.md) · [Two archived deliveries](rs:openwave/experiments/occupied_receivers/README.md)"},
+        {
+          "title": "Can a second detector recognize the neutral delivery?",
+          "text": "A source gives its charge to a probe, sends the neutral pattern through 86 scheduled exchanges and lets a second probe return the charge. Both changes with both bright detector results occur on 1/81 of all starts for two different preparations. Counting the first probe change at every exit distinguishes them with probabilities 1/3 and 2/3. Withhold delivery and the far probe gives no conversion. [The two-detector comparison](rs:particles/standard_model/charged_lepton_comparison/paired_currents/README.md)"
+        },
         {"title": "What does the first load report date?", "text": "In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. Two origins reported an initial double and vacancy even though their common material repair produced two singles. On a separately evolved chart with matching source records, two signed electric receivers distinguished four of six birth branches. Two source seams bordered no active face and gave the same receiver output under either branch. The archive gives no correspondence from these journal versions to a cosmological epoch. [Experiment and controls](rs:openwave/experiments/native_record_provenance/README.md)"},
                    {
                      "title": "Readings",
@@ -578,7 +619,7 @@
                           ]
                  },
                  {
-                   "text": "The native alphabet has one occupied neutral level, so nothing can oscillate here.",
+                   "text": "Every receiver on this route reads one occupied neutral label, with no change of family.",
                    "art": [
                             ["levels", 30, 34, 90, [0]],
                             ["dot", 75, 34, 4.5],
@@ -589,10 +630,18 @@
                           ]
                  }
                ],
-      "shows": "On the Reciprocal Seam law a neutral partner appears at every birth and travels unchanged. The papers place the family label on a three-fold port band of the cell, which arrives as one conserved record with one rate.",
-      "open": "Three labels whose rates change with distance, and their mixing angles, are open. The family-rate test shared with rows [11](reciprocal-seam-row-11.html) and [24](reciprocal-seam-row-24.html) decides first whether the band carries three rates.",
+      "shows": "On this route a single neutral label arrives unchanged. In a different comparison two detectors can recover the same rotating three-position pattern after a neutral delivery. Interchanging two contacts at the destination reverses the direction of the pattern on every accepted delivery. This checks what the detector itself can change.",
+      "open": "Production and detection must be linked to three independently identified [charged families](reciprocal-seam-row-11.html). The test then needs changes with travel distance on a fixed pair of detectors and the corresponding mixing angles.",
       "research": "rs:SCORECARD.md",
       "details": [
+        {
+          "title": "Could the neutral partner return as another family?",
+          "text": "Start on one charged energy line, convert to its neutral partner, wait and undo the conversion. If both energy comparisons preserve the same exact weak family and differ only by a fixed offset and costs at individual positions, every line shifts by the same amount. The chance of returning on a different energy line is then zero at every wait. [Proof and probe controls](rs:particles/standard_model/charged_lepton_comparison/partner_gaps/README.md)"
+        },
+        {
+          "title": "How many preparations can give the same return?",
+          "text": "Both a single distributed charge and either handed six-component pattern return the selected label with probability 1/81 per start. The symmetric six-component pattern gives 16/81. Recording which contact carried the charge changes the result. The rates depend on preparation and detector, so they cannot assign three neutrino names. [Source, delivery and detector tests](rs:particles/standard_model/charged_lepton_comparison/paired_currents/README.md)"
+        },
         {"title": "Do three particle lines travel with the particle?", "text": "Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. The receiving filter selects the spatial mode after delivery. The charged control changed the predicted return probabilities by less than 0.000000137 at the four appointments, below the detector resolution. Distinct particle families require a tag that survives a change of receiver. [Experiment and controls](rs:openwave/row_10/family_clock/README.md)"},
                    {
                      "title": "Readings",
@@ -602,47 +651,98 @@
     },
     "11": {
       "title": "What separates an electron from its heavier relatives?",
-      "picture": "An electron, a muon and a tau all bend as negative charges. A detector can follow the same charge to a receiver, weigh it at rest, or record the charged daughter of its weak decay.",
-      "caption": "The charged product delivered through three exits.",
+      "picture": "The electron, muon and tau carry the same electric charge. Imagine marking their energies on a ruler with the electron at one end and the tau at the other. Where should the muon fall?",
+      "caption": "The same span is used for both rulers. The two dots beside each line stand for two distinguishable internal responses.",
       "steps": [
-                 {
-                   "text": "Every strict birth leaves its −e at one home, with the same charged stock on every branch.",
-                   "art": [
-                            ["q", 42, 56, "−e", "neg", 11],
-                            ["q", 94, 56, "−e", "neg", 11],
-                            ["q", 146, 56, "−e", "neg", 11],
-                            ["q", 198, 56, "−e", "neg", 11],
-                            ["t", 120, 96, "four branches · one charged stock", "ts"]
-                          ]
-                 },
-                 {
-                   "text": "A −e single leaves through each of three gateway slots, and each receiver reads the same whole charge.",
-                   "art": [
-                            ["cell", 52, 60, 1],
-                            ["arrow", 72, 52, 166, 24, "acc"],
-                            ["arrow", 72, 60, 166, 60, "acc"],
-                            ["arrow", 72, 68, 166, 96, "acc"],
-                            ["q", 186, 22, "−e", "neg", 10],
-                            ["q", 186, 60, "−e", "neg", 10],
-                            ["q", 186, 98, "−e", "neg", 10]
-                          ]
-                 },
-                 {
-                   "text": "The alphabet holds one negative single level, and no native record fixes a rest energy.",
-                   "art": [
-                            ["box", 20, 44, 52, 40, "e"],
-                            ["box", 94, 44, 52, 40, "μ"],
-                            ["box", 168, 44, 52, 40, "τ"],
-                            ["ask", 120, 26, null, 9],
-                            ["ask", 194, 26, null, 9],
-                            ["t", 120, 104, "1 : 207 : 3,477", "ts"]
-                          ]
-                 }
-               ],
-      "shows": "Two six-stock preparations gave different neutral arrival patterns after transport. Eight overlapping catalogue matches occupy one weak centre. These readings admit all three family names.",
-      "open": "A physical spin and exchange reading must identify a charged lepton. Three stable rest-energy minima on one reference must predict both mass ratios. A two-step weak decay can independently label the families.",
+        {
+          "text": "At seven stations, observers compare each selected pair with a copy that exchanges its two ends.",
+          "art": [
+            ["t", 120, 15, "Seven stations", "tb"],
+            ["link", 50, 60, 96, 60, true],
+            ["link", 96, 60, 142, 60, true],
+            ["link", 50, 60, 22, 31, true],
+            ["link", 142, 60, 170, 31, true],
+            ["link", 142, 60, 170, 89, true],
+            ["link", 50, 60, 22, 89, true],
+            ["cell", 50, 60, 1, null, true, 10],
+            ["cell", 96, 60, 1, null, true, 10],
+            ["cell", 142, 60, 1, null, true, 10],
+            ["cell", 22, 31, 1, null, true, 10],
+            ["cell", 170, 31, 1, null, true, 10],
+            ["cell", 170, 89, 1, null, true, 10],
+            ["cell", 22, 89, 1, null, true, 10],
+            ["q", 211, 60, "−e", "neg", 13],
+            ["t", 120, 113, "Same total charge", "ts"]
+          ]
+        },
+        {
+          "text": "In 108 settings the observers find exactly three steady energy readings with two independent responses apiece.",
+          "art": [
+            ["t", 120, 14, "Exchange energy", "tb"],
+            ["levels", 29, 31, 106, [0, 27, 54], ["6", "5", "4"]],
+            ["dot", 181, 31, 4],
+            ["dot", 181, 58, 4],
+            ["dot", 181, 85, 4],
+            ["dot", 200, 31, 4],
+            ["dot", 200, 58, 4],
+            ["dot", 200, 85, 4],
+            ["t", 120, 110, "Equal gaps · two responses", "ts"]
+          ]
+        },
+        {
+          "text": "Putting the lowest and highest readings at the ends places the middle one at 50% of the span, while the muon sits near 5.92%.",
+          "art": [
+            ["t", 120, 14, "Seven stations · 50%", "tb"],
+            ["lines", 17, 24, 206, 22, [0, 0.5, 1]],
+            ["t", 120, 76, "Laboratory · 5.92%", "tb"],
+            ["lines", 17, 85, 206, 22, [0, 0.05919, 1]]
+          ]
+        }
+      ],
+      "shows": "The observer at 1569391614 can separate three lines on a prepared Level 202 network. In one setting the exchange meter reads 4, 5 and 6 units. Adding the same electric work to each leaves two equal gaps.\n\nThe laboratory puts the muon much closer to the electron. Changing the energy unit or moving the zero leaves the middle mark in the same place on either ruler. This rules out those three measured lines as the lepton rest energies on this apparatus.",
+      "open": "Can one follow each label with the charged part, measure its spin against an independent direction and weigh it at rest and in motion? To identify the three families, the same comparison must predict both mass ratios without adjusting the gaps to match.",
+      "chart": {
+        "kind": "exact",
+        "title": "Position of the middle line",
+        "unit": "% of the full energy span",
+        "bars": [
+          [
+            "Seven stations",
+            50,
+            "50%"
+          ],
+          [
+            "Laboratory",
+            5.919,
+            "5.92%",
+            "gray"
+          ]
+        ],
+        "note": "The first bar is the exact result for all 108 settings. The second uses the measured charged-lepton energies. The laboratory interval spans 5.9188% to 5.9194%."
+      },
       "research": "rs:openwave/row_11/README.md",
+      "links": [["Try the spacing and interference controls", "https://ldc.floatingpragma.ai/particles-leptons.html#charged-relay"], ["Collider journal · three stationary lines", "https://ldc.floatingpragma.ai/journal.html#charged-relay-lines"]],
       "details": [
+        {
+          "title": "How many choices did the meter test?",
+          "text": "The seven positions allow 21 pair comparisons. Switching each off or on at one common strength gives 2,097,152 choices. With the electric work included and the magnetic update held, exactly 108 choices give three lines with two directions each. Exact arithmetic checks both gaps. Adjustable strengths can set the two gaps by hand. [All settings and independent check](rs:particles/standard_model/charged_lepton_comparison/independent_energy/SEVEN.md) · [Laboratory table](https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf)"
+        },
+        {
+          "title": "Which observers can tell the lines apart?",
+          "text": "Observers tested all 127 nonempty groups of seven positions, keeping just the weak readings in a common electric reference. A group needs four positions in 60 settings and six in the other 48 to tell the lines apart for either internal direction. A common exact charge also requires all seven. In 24 settings, three timed pulses on the neutral surroundings alone switch the lowest line to the highest with certainty. [Receiver comparisons](rs:particles/standard_model/charged_lepton_comparison/family_cuts/README.md)"
+        },
+        {
+          "title": "What survives when the field moves?",
+          "text": "On six paths, two stars and this relay, keep the material fixed and run one complete field update. With the same tree reference and ordinary normalizable field preparations, no input passes the pure weak test with certainty at both ends. A different arrangement pairs six tips with their neighbours. Both loading flags pass on 1/100 of prepared copies. Once selected, each label survives any number of field updates on that joint reader. The electric work is equal for all three. [Field release and assumptions](rs:particles/standard_model/charged_lepton_comparison/release_energy/README.md) · [Protected comparisons](rs:particles/standard_model/charged_lepton_comparison/bridge_dressing/README.md)"
+        },
+        {
+          "title": "Are these three particles with different masses?",
+          "text": "The turn test gives the expected spin probabilities when observers apply calibrated pulses. A separate comparison on seven receiving groups gives three energies but identical recoil costs. The two apparent decays also admit a reading in which the final negative was present from the first conversion. [Spin](reciprocal-seam-row-6.html) · [Recoil](reciprocal-seam-row-2.html) · [Decay](reciprocal-seam-row-24.html)"
+        },
+        {
+          "title": "Why can an interference pattern match the laboratory ratios?",
+          "text": "A different apparatus uses both measured ratios to choose how long two pulses last. An independent energy meter gives the same energy for the two heavier assignments. The interference test verifies the calibration. [Independent energy comparison](rs:particles/standard_model/charged_lepton_comparison/material_return/README.md)"
+        },
         {
           "title": "Which entries in the catalogue qualify?",
           "text": "Among all 307 connected six-site sets in a 32-owner aperture, eight have the required charge counts. They all share centre 1557806144 and its three weak neighbours. Two internal arrangements survive delivery, and each gives +1 when two independent copies exchange. [Catalogue, controls and identification theorem](https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets)"
@@ -1343,10 +1443,19 @@
                           ]
                  }
                ],
-      "shows": "On the Reciprocal Seam law ordinary operations make exactly one neutral per charged product, which is proved, and the herald clock is measured on three levels.",
-      "open": "Identify a freely decaying charged parent and its charged daughter with their corresponding neutral balance. The rank of the native booked exchange cannot supply a decay time.",
+      "shows": "A single birth gives one negative and one neutral. Two ordered conversions on three Level 202 paths admit eleven groupings that appear to have the required product charges. In every grouping one neutral group predates both conversions. The final negative was present from the first conversion.",
+      "open": "A decay needs a heavier charged parent, a distinct charged daughter and two outgoing neutral products tied to the same conversion. A lifetime requires a wait measured on an observer’s clock. The ordering of appointments alone gives no such duration.",
       "research": "rs:SCORECARD.md",
+      "links": [["Collider journal · follow the charged tag", "https://ldc.floatingpragma.ai/journal.html#charged-history-and-decay"]],
       "details": [
+        {
+          "title": "Who supplied the last negative?",
+          "text": "Observers compared the original weak label before and after two conversions. The label stayed at its original station. A controlled exchange shows that the detector could follow it away. Reassigning which neighbours to include can reproduce the product charges while leaving a spectator in place. [All eleven groupings and controls](rs:particles/standard_model/charged_lepton_comparison/weak_reactions/README.md)"
+        },
+        {
+          "title": "Is there a preferred direction of change?",
+          "text": "On a separate five-site preparation the same field comparison gives equal forward and reverse probabilities. After ten updates one pair of labels gives 25.10% in both directions. Discarding missed events would distort the comparison. With a deliberately scheduled cycle, another pair gives 9/16 and 1/16. The apparatus can resolve a direction when one is supplied. [Conversion rates and proof](rs:particles/standard_model/charged_lepton_comparison/weak_reactions/RATES.md)"
+        },
         {
           "title": "Can a decay identify a family without weighing it?",
           "text": "In a two-step decay a receiver recognizes the daughter of an independently tagged, freely decaying parent. If the daughter also decays weakly to another charged carrier, and each step lowers an independent rank, there must be at least three classes. An independently established ceiling of three fixes their ordering. The Level 202 records contain one charged and one neutral product at an isolated birth. [Finite identification theorem](https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets)"
@@ -1737,6 +1846,10 @@
       "open": "Open are an excitation that the law itself moves, timed and ranged by one observer, and a record fixing which direction is space; a strict pair stays where it is born.",
       "research": "rs:openwave/row_30/README.md",
       "details": [
+        {
+          "title": "Can a moving change identify the transported charge?",
+          "text": "Changing one input affects four successive comparisons on a Level 202 path. At the last station an extra load arrives, but the chance of a negative reading is 1/2 for either a negative or a neutral input. In a separate seven-position apparatus the same charged packet moves under a controlled translation. Its third recoil disagrees with the mass inferred from the first two. [Path comparison](rs:particles/standard_model/charged_lepton_comparison/defect_histories/README.md) · [Moving packet](rs:particles/standard_model/charged_lepton_comparison/recoil_balance/README.md)"
+        },
         {"title": "Can an electric work reading predict where the charge goes?", "text": "On an enrolled Level 202 ring observers sent the same negative charge around a loop to set an electric bias. With the tag released, local work and neighbouring phase readings predicted its later current and displacement. Reversing the phase while keeping the starting position and flux readings fixed reversed its acceleration. For a three-site packet with a node at the boundary of the signed translation-angle readout, its measured launch rate lay between −1.101 and −0.904 per exchange action at unit bias. Reversing the neighbouring phase gave +1.569 to +1.767. A free invariant mass requires an independent physical momentum scale and a total-energy reference. [Experiment and controls](rs:openwave/row_02/field_impulse/README.md)"},
         {"title": "Which two momentum readings would weigh the same stock?", "text": "For a stock independently found at rest, two moving observers with equal and opposite calibrated rapidities can infer its rest energy from the difference of their mechanical momentum readings, conditional on the material boost law. A shared zero cancels. Swapping the two detectors between matched runs also cancels unequal fixed zeros. Doubling the rapidity gives a separate prediction for the momentum difference. The two existing cap receivers resolve a magnetic pulse while both are insensitive to the static electric displacement. The free charged stock needs a signed mechanical momentum reading in each moving frame. [Experiment and controls](rs:openwave/row_02/opposite_boosts/README.md)"},
         {"title": "What energy does a bound, stationary colour pattern have?", "text": "Above the same polarized material ground, the lowest three-colour-change line at the alternating translation phase carried 0.65559–0.67760 exchange units and had zero current within resolution. Both neighbouring phase bins had lower energies, 0.5893–0.6115, and opposite currents. The same apparatus thus resolves a stationary bound pattern with a positive excitation energy. Identifying that value with the minimum of a free relativistic energy curve would give the wrong ordering at the neighbouring bins. [Experiment and controls](rs:openwave/row_13/colour_trimer/README.md)"},
