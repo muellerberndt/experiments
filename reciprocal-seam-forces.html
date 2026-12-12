@@ -47,6 +47,12 @@
 <figcaption>The count result has simultaneous 95% confidence under the stated simulated detector model. A control on one chart, with the frame turn undone before the return, also certifies five. These are directions in the set of detector responses.</figcaption></figure>
 <p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/coupled/ELECTRIC_READERS.md">Exact detector model and blind spots</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/coupled/joint-detector.json">Count certificate and controls (JSON)</a></p>
 </section>
+<section class="visual-section" id="spatial-screening"><h2>Which patterns can a charge screen?</h2>
+<p>Send a change along a loop with ten links. A second charge measures the work of crossing one link. The moving charge can partially cancel the signal. The quicker the pattern reverses along the loop, the less cancellation we see on average.</p>
+<figure class="visual-card"><dl class="visual-metrics"><div><dt>Uniform</dt><dd>84.6%</dd></div><div><dt>Two cycles</dt><dd>91.3%</dd></div><div><dt>Three cycles</dt><dd>94.8%</dd></div></dl>
+<figcaption>Share of the direct signal that survives. The parked charge gives 100%. These measurements average both starting phases at the same rise time.</figcaption></figure>
+<p>At three cycles, less than half the original screening survives. Store an extra turn before starting and the charge spreads out. The crossing moves to two cycles. A single starting phase can cross halfway and then cross back. Halving the time given to the electric response relative to motion puts both crossings at two cycles.</p>
+<p class="sources"><a href="reciprocal-seam-row-23.html#spatial-screening">What sets the scale?</a> · <a href="https://ldc.floatingpragma.ai/journal.html#spatial-screening">Collider journal</a></p></section>
 <section class="visual-section" id="mobile-response"><h2>Why can a slow signal feel weaker?</h2>
 <p class="visual-copy">Put a mobile negative charge on a ten-link loop. A second charge sends an electric change around the loop. A slow change gives the first charge more time to move and reduce the effect. A fast change leaves more of the original signal.</p>
 <figure class="visual-card"><table style="width:100%;font-variant-numeric:tabular-nums"><caption>Work as a percentage of the direct response</caption>
