@@ -137,3 +137,24 @@ if (waveComparison) {
   }));
   menu.hidden = false;
 })();
+
+(() => {
+  const panel = document.querySelector("[data-record-cost]");
+  if (!panel) return;
+  const menu = panel.querySelector(".gp-wave-tools");
+  const buttons = [...menu.querySelectorAll("button")];
+  const messages = [
+    "The full record gives 0.1500 dex rotation error. Both light signals come out low.",
+    "Paired pulse rates give 0.1504 dex rotation error. Light bends more strongly than with the full record.",
+    "The door alone without pressure gives 0.279 dex rotation error. The three rings all move too fast.",
+    "Visible matter alone gives 0.693 dex rotation error. All five predictions are low."
+  ];
+  buttons.forEach((button, i) => button.addEventListener("click", () => {
+    buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+    panel.querySelectorAll("[data-result]").forEach(cell => {
+      cell.textContent = cell.dataset.result.split(" ")[i];
+    });
+    panel.querySelector("[role=status]").textContent = messages[i];
+  }));
+  menu.hidden = false;
+})();
