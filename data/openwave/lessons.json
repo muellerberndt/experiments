@@ -57,7 +57,7 @@
                           ]
                  }
                ],
-      "shows": "No outcome of this Reciprocal Seam preparation splits the unit, while the same readers resolve a half written on purpose. Each boundary sum is Gauss’s comparison from the observers’ own records.",
+      "shows": "On the tested conversion one product carries the whole unit and the other carries zero. Two distant observers can recover both values without being told the list of possible charges. A deliberate half split gives different readings.",
       "chart": {
                  "kind": "exact",
                  "title": "Charge read on the two boundaries",
@@ -73,7 +73,7 @@
                          ],
                  "note": "Exact Collider readings. The control writes half a unit of current on the birth seam."
                },
-      "open": "OpenWave scores the reading and requires no topological charge. Its word “impossible” stays binding: the law’s own process has to rule out half units wherever a fraction could be written, beyond this one preparation. That exclusion is open. Open as well is the zero of the charge scale, which a declared table sets here. An absolute current across unequal loads would read it from the records.",
+      "open": "OpenWave accepts the measured charge without a particular topological mechanism. The word “impossible” matters. The proof excludes two halves for these products under ordinary repair and full exchanges with other contributions accounted for. What fixes this electric rule, and which other preparations count as the same isolated unit?",
       "research": "rs:openwave/row_01/README.md",
       "links": [
                  [
@@ -82,6 +82,7 @@
                  ]
                ],
       "details": [
+        {"title": "How much can two distant observers tell?", "text": "Each observer hears a signal from a different birth. After two field updates one reads −3/81 and the other reads zero. The path to each listener reduces the signal by a factor of 81, giving −3 and zero at the two sources. Two halves would each give −1.5 at the source. A longer record resolves four of six births. Two lie beyond these listeners’ reach. [Two listeners](rs:openwave/row_01/remote_charge/README.md) · [Error bounds](rs:openwave/experiments/occupied_receivers/RESOLUTION.md)"},
         {"title": "Can two separated colour stocks interact through a neighbour?", "text": "On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. An independent electric seam phase, weak-stock calibration and an electric-energy threshold put the colour charge above the upper weak stock by 0.326–0.339 of the upper-minus-lower weak charge unit. This tests the declared charge coupling. Measuring colour binding requires its energy at several separations. [Experiment and controls](rs:openwave/row_22/endpoint_exchange/README.md)"},
                    {
                      "id": "closed-cuts",
@@ -490,7 +491,7 @@
     "9": {
       "title": "Where does the neutral daughter go?",
       "picture": "A motion sensor stays dark for an empty room and for someone standing motionless. A charge meter has the same problem with a neutrino, and a second calibrated test tells the cases apart.",
-      "caption": "One archived birth, a booked delivery and a probe.",
+      "caption": "A recorded birth and a delivery test on fresh copies.",
       "steps": [
                  {
                    "text": "A birth turns a double beside a vacancy into a −e product and a neutral one, on all 426 archived births.",
@@ -505,7 +506,7 @@
                           ]
                  },
                  {
-                   "text": "A booked exchange carries the neutral to a receiver recorded as empty, while ordinary repair leaves it empty.",
+                   "text": "On copies of the source, a booked exchange carries the neutral to an empty receiver while ordinary repair leaves it empty.",
                    "art": [
                             ["ring", 40, 62, 10, "dim"],
                             ["curve", 54, 58, 176, 58, -26, "acc"],
@@ -527,7 +528,7 @@
                           ]
                  }
                ],
-      "shows": "For these observers the neutral daughter is a recorded fact, here and on all 20 births of the complete Level 2 sphere. Calling the Reciprocal Seam birth a decay is a declared identification.",
+      "shows": "On the copies, a second probe distinguishes a neutral arrival from an empty receiver. The archive also contains two neutral deliveries to receivers holding a negative double. Each receiver gains three raw units because the negative double leaves.",
       "chart": {
                  "kind": "exact",
                  "title": "Strict response of the probe at the receiver",
@@ -538,9 +539,10 @@
                          ],
                  "note": "The electric transfer is zero in both arms."
                },
-      "open": "The records fix the sum of the products’ energies and leave the split open. An energy difference on the same pair or a recoil on one mass shell decides the neutral’s lightness. An independent adjudication grades the row Partial on one clause: the law’s own conversion leaves a product that reads zero charge through the declared charge table. Whether that product is light cannot be read from the records, and no operation of the law carries it away from the seam of its birth.",
+      "open": "An exchange reservation supplies a way out. To identify a light product of a decay, observers need a release tied to the decay and a measurement such as recoil that fixes the energy of that product. The birth record fixes only the sum of the two energies.",
       "research": "rs:openwave/row_09/README.md",
       "details": [
+        {"title": "Does arriving more often mean weighing less?", "text": "In a guide built on copies of the recorded neighbourhood, the neutral product can arrive over 53 times as often as its charged partner. The electric field impedes the charged product. Two extra readings separate this effect from the rate of exchange. Both products have equal rates at all five field settings. A deliberately slower charged product is easy to detect. [Matched flight test](rs:openwave/row_09/sibling_flight/README.md) · [Two archived deliveries](rs:openwave/experiments/occupied_receivers/README.md)"},
         {"title": "What does the first load report date?", "text": "In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. Two origins reported an initial double and vacancy even though their common material repair produced two singles. On a separately evolved chart with matching source records, two signed electric receivers distinguished four of six birth branches. Two source seams bordered no active face and gave the same receiver output under either branch. The archive gives no correspondence from these journal versions to a cosmological epoch. [Experiment and controls](rs:openwave/experiments/native_record_provenance/README.md)"},
                    {
                      "title": "Readings",
@@ -1800,7 +1802,7 @@
     "6": ["executable_observer_construction", 28, "Spin on the weak half", "Paired weak-sign measurements", "openwave/row_04/release-certificate.json"],
     "7": ["deriving_the_particle_zoo_from_observer_consistency", 23, "Whole-copy exchange", "Exchange-route counts", "openwave/row_07/exchange-routes.json", "08e36ba1031195fc031992690c36325a58c9b5c6"],
     "8": ["deriving_the_particle_zoo_from_observer_consistency", 21, "What a particle reading requires", "Opposite-charge release control", "particles/standard_model/conjugate-release.json"],
-    "9": ["executable_observer_construction", 27, "Bound pairs", "Neutral-daughter detector outputs", "openwave/row_09/flux-daughter.json"],
+    "9": ["executable_observer_construction", 27, "Bound pairs", "Neutral-daughter detector outputs", "openwave/row_09/shard-receiver.json"],
     "10": ["deriving_the_particle_zoo_from_observer_consistency", 9, "Flavour frames and conserved labels", "Transported weak-label control", "particles/flavour-transport.json"],
     "11": ["deriving_the_particle_zoo_from_observer_consistency", 22, "Identifying charged families at a receiver", "Charged lepton candidate records", "particles/standard_model/lepton-candidates.json", "08e36ba1031195fc031992690c36325a58c9b5c6"],
     "12": ["executable_observer_construction", 23, "Thirds on the code", "Fractional winding and colour returns", "openwave/row_12/interior-reference.json"],
