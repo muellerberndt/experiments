@@ -1,0 +1,24 @@
+/* The radius and volume survey on the illustrated gravity page. */
+.reading-guide .shell-intro {max-width:72ch; margin:0 0 2.1rem}
+.shell-intro p,.shell-text p {line-height:1.65; margin:.55rem 0 1rem}
+.shell-intro h2 {margin-top:1.65rem}
+.shell-demo {border:1px solid #365055; background:#0c191d; border-radius:.95rem; padding:clamp(.9rem,2.2vw,1.5rem); margin:1.6rem 0 2rem}
+.shell-demo .shell-layout {display:grid; grid-template-columns:minmax(0,1.45fr) minmax(16rem,1fr);align-items:center;gap:1.5rem}
+.shell-demo svg {width:100%;display:block;height:auto}
+.shell-demo .controls button {min-height:44px}
+.shell-demo button:focus-visible,.shell-demo input:focus-visible {outline:3px solid #ffe297;outline-offset:3px}
+.shell-demo label {display:flex;align-items:center;justify-content:space-between;gap:1rem;font-weight:600}
+.shell-demo input[type=range] {display:block;width:100%;height:34px;accent-color:#89ded2;margin:0 0 .4rem;cursor:pointer}
+.shell-demo dl {font-size:.92rem;display:grid;gap:.5rem;grid-template-columns:1fr auto;margin:1rem 0}
+.shell-demo dd {font:600 .96rem/1.35 var(--mono);margin:0;color:#a4eddb}
+.shell-demo [data-result] {margin:0;color:#f3f8f6;line-height:1.55;min-height:4.7em}
+.shell-demo figcaption,.shell-demo .shell-note {font-size:.92rem;line-height:1.5;color:#b6c9ca}
+.shell-demo .shell-note {margin:1rem 0 0;border-top:1px solid #365055;padding-top:.8rem}
+.shell-text {max-width:73ch;margin-bottom:1.85rem}
+.shell-text summary {color:#a4eddb;cursor:pointer;padding:.65rem 0;font-weight:600}
+@media(max-width:740px) {
+  .shell-demo .shell-layout {grid-template-columns:minmax(0,1fr);gap:.75rem}
+  .shell-demo .controls {margin:.6rem 0}
+  .shell-demo .controls button {flex:1;padding:.5rem .28rem}
+  .shell-demo [data-result] {min-height:0}
+}
