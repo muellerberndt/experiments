@@ -98,6 +98,13 @@
 <p>One pair reports which side carries charge. A second pair waits and compares two possible paths. Give shorter waits more weight and the difference between the readings changes sign. This happens in all six directions between three pairs.</p>
 <p>Check how much electric signal reached the receiver before the comparison. Each unit gives the same phase change, 1/18, in 12,264 resolved comparisons. Moving one record out of step can make that number look variable.</p>
 <p class="sources"><a href="reciprocal-seam-row-23.html#released-onset">The timing control</a> · <a href="https://ldc.floatingpragma.ai/journal.html#released-onset">Six comparisons</a></p></section>
+<section class="visual-section" id="noise-control"><h2>Was the signal weaker, or just harder to see?</h2>
+<p>When two paths interfere, observers can ask how clear the pattern is and how far it has shifted. On the small sphere the contrast after one and two ticks predicts all six changes of direction above, assuming the prepared quiet background. Extra noise can fool this test. One independent measurement of the shift checks the calibration.</p>
+<figure class="visual-card"><table><caption>Observer 25 compares the paths after 64 local records in the simulation</caption>
+<thead><tr><th scope="col">Cycles sent by observer 10</th><th scope="col">Shift in radians</th></tr></thead>
+<tbody><tr><td>4</td><td>−0.08302</td></tr><tr><td>16</td><td>−0.00305</td></tr></tbody></table>
+<figcaption>A faster pulse changes the shift. At either rate, extra high-frequency noise reduces contrast from 96.55% to 93.01% while leaving the shift unchanged. A single strength predicts both shifts. An extra 5% turn inserted at the higher rate breaks that prediction.</figcaption></figure>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/e5dd6f58b0765ab5b9a730ba9cb998104422a5c5/model/candidate_laws/reciprocal_seam/openwave/experiments/visibility_calibration/README.md">The two waits</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/e5dd6f58b0765ab5b9a730ba9cb998104422a5c5/model/candidate_laws/reciprocal_seam/openwave/row_23/noise_control/README.md">Observer 25 and the noise controls</a> · <a href="reciprocal-seam-row-23.html">What would show a change in strength?</a></p></section>
 <section class="visual-section" id="exchange-resolution">
 <h2>Does a closer look change the force?</h2>
 <p class="visual-copy">Ten neighbours in a ring pass red and green tags along the same list of instructions. A single tag sets the unit. With a coarse view, a tag can leave and come back before the reader can distinguish the two encounters. The reader then assigns a larger strength to one encounter.</p>

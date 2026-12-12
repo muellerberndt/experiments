@@ -70,18 +70,29 @@ def audit_link(number, revision):
             f"/model/candidate_laws/reciprocal_seam/openwave/solutions/row_{number:02d}.md")
 
 
-def review_paragraph(number, review, catalogue, demonstrated=False):
+def study_example(test, default_revision):
+    """Pin a shared experiment to a reviewed directory in this candidate's OpenWave tree."""
+    revision = test.get("revision", default_revision)
+    if not re.fullmatch(r"[0-9a-f]{40}", revision):
+        raise ValueError(f"Invalid study revision {revision!r}")
+    study = test["study"]
+    if not re.fullmatch(r"(?:experiments|row_(?:0[1-9]|[12][0-9]|3[01]))(?:/[a-z0-9][a-z0-9_-]*)+", study):
+        raise ValueError(f"Invalid study path {study!r}")
+    url = RESEARCH.replace("/main/", f"/{revision}/") + f"openwave/{study}/README.md"
+    example = f'<a href="{url}">{escape(test["title"])}</a> {escape(test["text"])} '
+    if "catalogue" in test:
+        anchor = test["catalogue"]
+        if not re.fullmatch(r"[a-z][a-z0-9-]*", anchor):
+            raise ValueError(f"Invalid catalogue anchor {anchor!r}")
+        example += f'<a href="https://ldc.floatingpragma.ai/catalogue.html#{anchor}"{EXTERNAL}>Try the catalogue comparison</a> '
+    return example
+
+
+def review_paragraph(number, review, examples, demonstrated=False):
     """Keep the local forecast and deciding observation together on both pages."""
-    examples = []
-    if demonstrated:
-        examples.append(f'<strong>What the test shows</strong> {escape(review["reading"])} ')
-    for test in catalogue["shared_tests"]:
-        if number in test["rows"]:
-            base = RESEARCH.replace("/main/", f'/{catalogue["audit_revision"]}/')
-            url = f'{base}openwave/experiments/{test["study"]}/README.md'
-            examples.append(f'<a href="{url}">{escape(test["title"])}</a> {escape(test["text"])} ')
+    reading = f'<strong>What the test shows</strong> {escape(review["reading"])} ' if demonstrated else ""
     return (
-        f'<p class="row-review" data-review="{number}">' + "".join(examples)
+        f'<p class="row-review" data-review="{number}">' + reading + "<br>".join(examples)
         + ('<strong>Scope and limits</strong> ' if demonstrated else '<strong>What would settle it?</strong> ')
         + f'{escape(review["limit"])} '
         f'<a href="{RESEARCH}openwave/ROW_REVIEW.md">Our forecast · {review["expected_mark"]}</a></p>'
@@ -91,6 +102,12 @@ def review_paragraph(number, review, catalogue, demonstrated=False):
 def sync_reviews(index, evidence, catalogue):
     """Use the RER review when available. Standalone Atlas builds use the published index."""
     paragraphs = {}
+    examples = {number: [] for number in range(1, 32)}
+    for study in catalogue["shared_tests"]:
+        example = study_example(study, catalogue["audit_revision"])
+        for number in study["rows"]:
+            examples[number].append(example)
+
     def update_row(match):
         number = int(match[1])
         row = match[0]
@@ -99,7 +116,7 @@ def sync_reviews(index, evidence, catalogue):
         if len(saved) > 1 or (not saved and not evidence):
             raise ValueError(f"Expected one review for row {number}")
         demonstrated = 'data-grade="Demonstrated"' in row.split('>', 1)[0]
-        paragraph = review_paragraph(number, evidence[number], catalogue, demonstrated) if evidence else saved[0]
+        paragraph = review_paragraph(number, evidence[number], examples[number], demonstrated) if evidence else saved[0]
         paragraphs[number] = paragraph
         if saved:
             return row.replace(saved[0], paragraph)
