@@ -120,10 +120,10 @@ def sync_reviews(index, evidence, catalogue):
         paragraphs[number] = paragraph
         if saved:
             return row.replace(saved[0], paragraph)
-        rule = re.search(r'<p class="original-rule">.*?</p>', row, re.S)
-        if not rule:
-            raise ValueError(f"Missing original rule for row {number}")
-        return row[:rule.end()] + paragraph + row[rule.end():]
+        inner = re.search(r'<div class="detail-inner">', row)
+        if not inner:
+            raise ValueError(f"Missing evidence details for row {number}")
+        return row[:inner.end()] + paragraph + row[inner.end():]
 
     updated = re.sub(r'<tr id="row-(\d+)"[^>]*>.*?</tr>', update_row, index, flags=re.S)
     return updated, paragraphs
