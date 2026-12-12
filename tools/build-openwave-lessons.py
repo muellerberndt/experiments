@@ -70,9 +70,11 @@ def audit_link(number, revision):
             f"/model/candidate_laws/reciprocal_seam/openwave/solutions/row_{number:02d}.md")
 
 
-def review_paragraph(number, review, catalogue):
+def review_paragraph(number, review, catalogue, demonstrated=False):
     """Keep the local forecast and deciding observation together on both pages."""
     examples = []
+    if demonstrated:
+        examples.append(f'<strong>What the test shows</strong> {escape(review["reading"])} ')
     for test in catalogue["shared_tests"]:
         if number in test["rows"]:
             base = RESEARCH.replace("/main/", f'/{catalogue["audit_revision"]}/')
@@ -80,8 +82,8 @@ def review_paragraph(number, review, catalogue):
             examples.append(f'<a href="{url}">{escape(test["title"])}</a> {escape(test["text"])} ')
     return (
         f'<p class="row-review" data-review="{number}">' + "".join(examples)
-        + '<strong>What would settle it?</strong> '
-        f'{escape(review["limit"])} '
+        + ('<strong>Scope and limits</strong> ' if demonstrated else '<strong>What would settle it?</strong> ')
+        + f'{escape(review["limit"])} '
         f'<a href="{RESEARCH}openwave/ROW_REVIEW.md">Our forecast · {review["expected_mark"]}</a></p>'
     )
 
@@ -96,7 +98,8 @@ def sync_reviews(index, evidence, catalogue):
         saved = re.findall(marker, row, re.S)
         if len(saved) > 1 or (not saved and not evidence):
             raise ValueError(f"Expected one review for row {number}")
-        paragraph = review_paragraph(number, evidence[number], catalogue) if evidence else saved[0]
+        demonstrated = 'data-grade="Demonstrated"' in row.split('>', 1)[0]
+        paragraph = review_paragraph(number, evidence[number], catalogue, demonstrated) if evidence else saved[0]
         paragraphs[number] = paragraph
         if saved:
             return row.replace(saved[0], paragraph)
