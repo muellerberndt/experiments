@@ -23,3 +23,28 @@ slider.addEventListener('input', update);
 larger.addEventListener('change', update);
 update();
 panel.hidden = false;
+
+// Level 202. Each counter below is in units of 1/54 of the launch charge.
+// The inverse takes only the exterior readings, never the slider values.
+const circuits = document.querySelector('[data-circuit-model]');
+if (circuits) {
+  const inputs = Array.from(circuits.querySelectorAll('input'));
+  function receive(first, second, third) {
+    const c = -first / 3;
+    const a = second / 3 - 2 * c;
+    const b = 4 * a - 3 * c - third;
+    return [a, b, c];
+  }
+  function updateTurns() {
+    const [a, b, c] = inputs.map(input => {
+      input.labels[0].querySelector('output').textContent = input.value;
+      return Number(input.value);
+    });
+    const readings = [-3 * c, 3 * a + 6 * c, 4 * a - b - 3 * c];
+    circuits.querySelector('[data-outside]').textContent = readings.join(', ');
+    circuits.querySelector('[data-decoded]').textContent = receive(...readings).join(', ');
+  }
+  inputs.forEach(input => input.addEventListener('input', updateTurns));
+  updateTurns();
+  circuits.hidden = false;
+}
