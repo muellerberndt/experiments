@@ -701,8 +701,8 @@
           ]
         }
       ],
-      "shows": "The observer at 1569391614 can separate three lines on a prepared Level 202 network. In one setting the exchange meter reads 4, 5 and 6 units. Adding the same electric work to each leaves two equal gaps.\n\nThe laboratory puts the muon much closer to the electron. Changing the energy unit or moving the zero leaves the middle mark in the same place on either ruler. This rules out those three measured lines as the lepton rest energies on this apparatus.\n\nFive other observers get the same halfway mark. Their three readings are 1.75, 2.75 and 3.75 units above a shared reference. When they try to lower the cost by changing a neighbouring pair, a second detector tells them whether they kept the same label.\n\nNine positions let the observers see unequal gaps. With only the electric part active on one tree, the middle reading falls one third of the way across. On sixteen paths with compensating records and the full field running, it falls two thirds of the way across. Both miss the muon mark.",
-      "open": "A pulse can change which label arrives. Can a second observer follow each family independently, then weigh it at rest and in motion? A solution has to explain why there are exactly three charged leptons and predict the two mass ratios on one scale.",
+      "shows": "One detector gets the rounded numbers right. Three preparations give relative click rates of 1, 206.77 and 3477.47. Keeping each label fixed and measuring work separately gives only two different minima. Changing the detector reference changes the rates without changing the particle’s charge.\n\nThe observer at 1569391614 can separate three lines on a prepared Level 202 network. In one setting the exchange meter reads 4, 5 and 6 units. Adding the same electric work to each leaves two equal gaps.\n\nThe laboratory puts the muon much closer to the electron. Changing the energy unit or moving the zero leaves the middle mark in the same place on either ruler. This rules out those three measured lines as the lepton rest energies on this apparatus.\n\nFive other observers get the same halfway mark. Their three readings are 1.75, 2.75 and 3.75 units above a shared reference. When they try to lower the cost by changing a neighbouring pair, a second detector tells them whether they kept the same label.\n\nNine positions let the observers see unequal gaps. With only the electric part active on one tree, the middle reading falls one third of the way across. On sixteen paths with compensating records and the full field running, it falls two thirds of the way across. Both miss the muon mark.",
+      "open": "What would show that the same three charged families have these energies at rest? An independent observer must be able to identify each family and recover its mass ratios without pricing a particular detector click. The account must also exclude a fourth family.",
       "chart": {
         "kind": "exact",
         "title": "Position of the middle line",
@@ -733,8 +733,21 @@
         "note": "The seven stations give the same fraction in all 108 settings. The two nine-position tests use different preparations. The laboratory interval spans 5.9188% to 5.9194%."
       },
       "research": "rs:openwave/row_11/README.md",
-      "links": [["Try a small exchange", "https://ldc.floatingpragma.ai/particles-leptons.html#charged-energy-minima"], ["Why the label changes", "https://ldc.floatingpragma.ai/journal.html#charged-energy-minima"], ["Try the spacing and interference controls", "https://ldc.floatingpragma.ai/particles-leptons.html#charged-relay"], ["Collider journal · three stationary lines", "https://ldc.floatingpragma.ai/journal.html#charged-relay-lines"]],
+      "links": [["Change the charge reference", "https://ldc.floatingpragma.ai/particles-leptons.html#lepton-echo"], ["How the nine positions give three sharp readings", "https://ldc.floatingpragma.ai/journal.html#lepton-arm-count"], ["Try a small exchange", "https://ldc.floatingpragma.ai/particles-leptons.html#charged-energy-minima"], ["Why the label changes", "https://ldc.floatingpragma.ai/journal.html#charged-energy-minima"], ["Try the spacing and interference controls", "https://ldc.floatingpragma.ai/particles-leptons.html#charged-relay"], ["Collider journal · three stationary lines", "https://ldc.floatingpragma.ai/journal.html#charged-relay-lines"]],
       "details": [
+        {
+          "id": "two-circuits",
+          "title": "How did the two circuits give the right numbers?",
+          "text": "Two neighbouring circuits return every stock to its place. Their shared link records changes of three and four electric thirds in opposite directions. With the model’s chosen field step and action unit, switching their order gives a phase of −2/9 radians. An instrument compares staying put with going each way round three positions. One output gives the familiar ratios. The historical angle was known when the circuits were chosen."
+        },
+        {
+          "title": "Why does a second meter matter?",
+          "text": "Each tag reaches another receiver. The independent electric and exchange meter gives minimum costs near 1.09549, 2.59549 and 2.59549. Pricing just the chosen click restores the three ratios. Changing the circuit reference from a colour to a neutral stock moves the relative rates to 1, 25.84 and 579.07. That tells the observers what the detector contributes."
+        },
+        {
+          "title": "Can observers count three sharp readings without choosing three labels first?",
+          "text": "Yes, in one family of balanced trees. On a fresh nine-position preparation only three independent weak patterns have a definite electric cost. At fixed labels the minima are 49/36, 67/36 and 103/36. The fourth label has a spread of costs. The middle gap is one third of the span, well above the required 5.93%. A different charge reference can spoil the three sharp readings."
+        },
         {
           "id": "five-observers",
           "title": "How do the five observers check a minimum?",
@@ -1969,7 +1982,7 @@
     "8": ["deriving_the_particle_zoo_from_observer_consistency", 21, "What a particle reading requires", "Opposite-charge release control", "particles/standard_model/conjugate-release.json"],
     "9": ["executable_observer_construction", 27, "Bound pairs", "Neutral-daughter detector outputs", "openwave/row_09/shard-receiver.json"],
     "10": ["deriving_the_particle_zoo_from_observer_consistency", 9, "Flavour frames and conserved labels", "Transported weak-label control", "particles/flavour-transport.json"],
-    "11": ["deriving_the_particle_zoo_from_observer_consistency", 23, "Three stationary readings and the conditions for a minimum", "Charged lepton candidate records", "particles/standard_model/lepton-candidates.json", "2545ef366cf1f9fa63a7395d2ffa0f7ffb10d233"],
+    "11": ["deriving_the_particle_zoo_from_observer_consistency", 24, "What a charged interference port can reproduce", "Two circuits and the independent work test", "openwave/row_11/echo/README.md", "3a2858082a05d00e6f3572b8b7689b006f356b36", "3a2858082a05d00e6f3572b8b7689b006f356b36"],
     "12": ["executable_observer_construction", 23, "Thirds on the code", "Fractional winding and colour returns", "openwave/row_12/interior-reference.json"],
     "13": ["deriving_the_particle_zoo_from_observer_consistency", 21, "What a particle reading requires", "Three-tag chamber energies", "openwave/row_13/tagged-composites.json"],
     "14": ["executable_observer_construction", 30, "Mass and weighing", "Charged and neutral chamber readings", "openwave/row_13/tagged-composites.json"],

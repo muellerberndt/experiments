@@ -87,7 +87,10 @@ def source_links(number, revision, sources):
     paper, page, section, label, record, *paper_pin = sources[str(number)]
     paper_revision = paper_pin[0] if paper_pin else revision
     paper_url = f"https://cdn.jsdelivr.net/gh/FloatingPragma/observer-patch-holography@{paper_revision}/paper/{paper}.pdf#page={page}"
-    record_url = f"https://github.com/FloatingPragma/observer-patch-holography/blob/{revision}/model/candidate_laws/reciprocal_seam/{record}"
+    record_revision = paper_pin[1] if len(paper_pin) > 1 else revision
+    if not re.fullmatch(r"[a-f0-9]{40}", record_revision):
+        raise ValueError(f"Row {number} needs an immutable record revision")
+    record_url = f"https://github.com/FloatingPragma/observer-patch-holography/blob/{record_revision}/model/candidate_laws/reciprocal_seam/{record}"
     return (f'<nav class="test-links ow-sources" aria-label="Paper and experiment records">'
             f'<a href="{escape(paper_url)}">Paper · {escape(section)} (PDF, p. {page})</a>'
             f'<a href="{escape(record_url)}">Records · {escape(label)}</a></nav>')
