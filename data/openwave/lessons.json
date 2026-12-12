@@ -1,7 +1,7 @@
 {
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "919f7e96f60b82f6b1e7234e7c5b163ba36a94a3",
-  "row_audit_revisions": {"2": "b3be9c5f116b45b71e589d1cbd0dd0c2f8be9b84", "1": "ba216f1440094ea47e3c0436c73500fb22d88754", "26": "032c6bb10b67655e7f65ad87a3f4fa0abc4e7de2", "27": "032c6bb10b67655e7f65ad87a3f4fa0abc4e7de2", "14": "71b99d662665a62b71ea60a0d09bef2b29bb3072", "23": "71b99d662665a62b71ea60a0d09bef2b29bb3072", "28": "50bff65ef1e0b4b7be33980cad62ba74a3da43d5", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "71b99d662665a62b71ea60a0d09bef2b29bb3072"},
+  "row_audit_revisions": {"2": "b08efe52adede22fde256494150c2bf952f9eeec", "1": "ba216f1440094ea47e3c0436c73500fb22d88754", "26": "032c6bb10b67655e7f65ad87a3f4fa0abc4e7de2", "27": "032c6bb10b67655e7f65ad87a3f4fa0abc4e7de2", "14": "71b99d662665a62b71ea60a0d09bef2b29bb3072", "23": "71b99d662665a62b71ea60a0d09bef2b29bb3072", "28": "50bff65ef1e0b4b7be33980cad62ba74a3da43d5", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "71b99d662665a62b71ea60a0d09bef2b29bb3072"},
   "shared_tests": [
     {"rows": [2, 9, 30], "study": "row_04/private_signal", "revision": "882f190786c6bab45469e634f88e776af4d51f0f", "title": "Can a relay replace a pulse when the appointment is public?", "text": "Keep the starting side of a transfer private until 52 and 56 commit their readings. A relay that measures the released radiation and makes a replacement can match every average. Even with the arrival time it adds detectable noise. The relay must leave at least 0.007371 excess occupation, against an allowance of 0.00000008. A copy of the initial gradient can reveal the choice. The calibrated receiver and a private source remain essential.", "catalogue": "memory"},
     {"rows": [13, 14], "study": "row_13/isolated_groups", "revision": "882f190786c6bab45469e634f88e776af4d51f0f", "title": "Can three intact groups separate at the same energy?", "text": "After two ordinary openings, exact field energy and ten loads keep the six colour holders connected on two preparations. No collective move can separate three intact groups there. A third preparation allows a split at exactly the same energy. A neutral member can leave at zero field cost and destroy a group. A split can also cost less. The nearest difference on the first preparation is about 0.000000000529. Protection under exact isolation alone cannot establish full binding.", "catalogue": "groups"},
@@ -315,6 +315,11 @@
           "id": "charged-supplier",
           "title": "Can we cancel the cost of delivery?",
           "text": "Yes for the electric field. A sends the single to B and gets it back. On a second copy A sends the whole double, takes it back and only then splits it. When the partner ends up neutral, every measured field change agrees. A local check at B tells the deliveries apart. To weigh the single we need the total work compared with B empty and the same neutral partner present. The Collider’s separate scale takes the source energy as an input. Raising both of its settings by one leaves the weight on exactly the same rungs."
+        },
+        {
+          "id": "charged-copies",
+          "title": "Can two copies pass the doubling test for the wrong reason?",
+          "text": "Yes. On each of two simulated rings, a negative charge can stay or move to a neighbour when a pair opens. One move releases 1/24 of a field unit on average. Two independent moves release 1/12. Calling the first release 511 keV would give exactly 1,022 keV for the second. That would price moving two charges. Every outcome contains one negative charge on each ring. [Compare the readings](https://ldc.floatingpragma.ai/LSS/data/observer-readings/charged-copies.json)\n\nHow do we know this test can fail? Open two extra paths between the rings. The other receiver detects the first move after two waits. Five readings predict how much the two moves together release. The answer is 7/52, less than twice the single release by 11/1092. A separate calculation agrees. [How the second receiver predicts the difference](rs:openwave/row_02/ring_reference/copies/README.md)\n\n[Charging the rings](rs:openwave/row_02/ring_reference/README.md) gives equal extra costs inside them only while both entrances stay neutral. A [recoil test](rs:openwave/row_02/charge_echo/README.md) sees a deliberate exchange but no movement during ordinary waits. A [comparison with the original pair](rs:openwave/row_02/coherent_reference/split/README.md) can detect a timing difference caused by the recorder itself. The price of a resting single above an empty receiver is unknown."
         },
         {
           "id": "charged-spread",
@@ -2497,7 +2502,7 @@
   },
   "sources": {
     "1": ["executable_observer_construction", 24, "Gauss’s law and closed cuts", "Enclosing stations", "openwave/row_01/enclosing-stations.json"],
-    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "b3be9c5f116b45b71e589d1cbd0dd0c2f8be9b84"],
+    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "b08efe52adede22fde256494150c2bf952f9eeec"],
     "3": ["executable_observer_construction", 7, "The cell clock", "Released-pair clock readings", "openwave/row_03/release-clock.json"],
     "4": ["executable_observer_construction", 27, "Persistence and location", "Two independent particle counters", "openwave/row_04/quantum_flight/readings.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "610208373a89abb7a8dcf758ae0a5dce16d01fe1"],
     "5": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Exact five-wait field records", "openwave/row_05/README.md#exact-records"],
