@@ -1,7 +1,7 @@
 {
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "919f7e96f60b82f6b1e7234e7c5b163ba36a94a3",
-  "row_audit_revisions": {"2": "ea72604c694a3ad6d3d23db859b0fd6c6db372ec", "1": "9d20f3662c70cc22c6847b67816a3c71377f076d", "26": "cb3896cb2e91aae335402a143ab103b7f55b3f2a", "27": "cb3896cb2e91aae335402a143ab103b7f55b3f2a", "14": "7dc1d9873115f953f31716e7569fb37e26836b3b", "23": "7dc1d9873115f953f31716e7569fb37e26836b3b", "28": "9c31cebc3c68a12ccf3488aaac5eb1f8fdcf42ba", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "610208373a89abb7a8dcf758ae0a5dce16d01fe1"},
+  "row_audit_revisions": {"2": "e979633e8e45693142c69d03e8e028678a0c3ac4", "1": "9d20f3662c70cc22c6847b67816a3c71377f076d", "26": "cb3896cb2e91aae335402a143ab103b7f55b3f2a", "27": "cb3896cb2e91aae335402a143ab103b7f55b3f2a", "14": "7dc1d9873115f953f31716e7569fb37e26836b3b", "23": "7dc1d9873115f953f31716e7569fb37e26836b3b", "28": "9c31cebc3c68a12ccf3488aaac5eb1f8fdcf42ba", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "610208373a89abb7a8dcf758ae0a5dce16d01fe1"},
   "shared_tests": [
     {"rows": [13, 14], "study": "row_14/camera_release", "revision": "c8a9860329ebd84cbd48fbabab9e3ec6afc41f3b", "title": "Can the group split and still pass?", "text": "Yes. On fresh copies of two recorded layouts, an imperfect charge reading lets a controller separate the nine owners. Both possible replies retain a score above seven, the ceiling for independent fragments. Mean field work falls, though some trials cost work. Making a precise measurement first and then scrambling the report destroys the advantage.", "catalogue": "groups"},
     {"rows": [13, 14], "study": "row_13/coherent_exit/overlap", "revision": "1cadf9171abe4867aff49a49da8948c5ebf034cc", "title": "What if every route has a strict spending limit?", "text": "On a separate small sphere, allow two rounds of exchanges and at most a millionth of a field unit above launch on each input and route. Counting all attempts after the start signal, splits contribute at most 6.621 for the neutral group and 6.908 for the positive one. Selecting only successful splits changes the question."},
@@ -191,6 +191,7 @@
       "research": "rs:openwave/row_02/README.md",
       "links": [
         ["Collider · compare the four listener pairs", "https://ldc.floatingpragma.ai/catalogue.html#species/charged-leptons"],
+        ["Collider journal · split early or late", "https://ldc.floatingpragma.ai/journal.html#charged-supplier"],
         ["Collider journal · recoil on the same route", "https://ldc.floatingpragma.ai/journal.html#charged-three-pushes"],
         ["Collider journal · one charge or two?", "https://ldc.floatingpragma.ai/journal.html#charged-route"],
         ["Collider journal · three recoil readings", "https://ldc.floatingpragma.ai/journal.html#charged-recoil-and-clock"]
@@ -208,6 +209,11 @@
         {
           "title": "Can neighbours predict a separate archived reading?",
           "text": "Among 481 other repairs, eleven have a booked exchange with a third observer who started empty. On matched copies the neighbours’ field readings predict the archived transfer in all eleven. Four receivers record a negative unit and seven record zero. A neutral arrival and an empty receiver both give zero. [Signed records and controls](rs:openwave/row_02/catalogue_balance/CROSSCHECK.md)"
+        },
+        {
+          "id": "charged-supplier",
+          "title": "Can we cancel the cost of delivery?",
+          "text": "Yes for the electric field. A sends the single to B and gets it back. On a second copy A sends the whole double, takes it back and only then splits it. When the partner ends up neutral, every measured field change agrees. A local check at B tells the deliveries apart. To weigh the single we need the total work compared with B empty and the same neutral partner present. The Collider’s separate scale takes the source energy as an input. Raising both of its settings by one leaves the weight on exactly the same rungs."
         },
         {
           "id": "charged-three-pushes",
@@ -2207,7 +2213,7 @@
   },
   "sources": {
     "1": ["executable_observer_construction", 24, "Gauss’s law and closed cuts", "Enclosing stations", "openwave/row_01/enclosing-stations.json"],
-    "2": ["executable_observer_construction", 30, "Mass and weighing", "Charge transfers and receiver tests", "openwave/row_02/catalogue_balance/route.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "c2c00e27e0b6510ae115c3a05a6d3a16c4925c7e"],
+    "2": ["executable_observer_construction", 30, "Mass and weighing", "Split early or late", "openwave/row_02/catalogue_balance/SUPPLIER.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "e979633e8e45693142c69d03e8e028678a0c3ac4"],
     "3": ["executable_observer_construction", 7, "The cell clock", "Released-pair clock readings", "openwave/row_03/release-clock.json"],
     "4": ["executable_observer_construction", 27, "Persistence and location", "Two independent particle counters", "openwave/row_04/quantum_flight/readings.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "610208373a89abb7a8dcf758ae0a5dce16d01fe1"],
     "5": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Exact five-wait field records", "openwave/row_05/README.md#exact-records"],
