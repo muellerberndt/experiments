@@ -1,7 +1,7 @@
 {
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "919f7e96f60b82f6b1e7234e7c5b163ba36a94a3",
-  "row_audit_revisions": {"2": "3ab200f117e6f18abf20370ea5e6d772eb1842de", "1": "198d8de5ee45a9529f964a157dc59a746934b63e", "26": "dd2ef703f5391eab8a14b10f5fcb1c2597cfeddf", "27": "dd2ef703f5391eab8a14b10f5fcb1c2597cfeddf", "14": "86182bf2a86b0125d80966583696e7720eb19575", "23": "86182bf2a86b0125d80966583696e7720eb19575", "28": "90008e284fae355bdd35aeb99c690dd7c4c6cfcd", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "86182bf2a86b0125d80966583696e7720eb19575"},
+  "row_audit_revisions": {"2": "192b7ad4776dcad9c7234df8de80ef349eb63555", "1": "198d8de5ee45a9529f964a157dc59a746934b63e", "26": "dd2ef703f5391eab8a14b10f5fcb1c2597cfeddf", "27": "dd2ef703f5391eab8a14b10f5fcb1c2597cfeddf", "14": "86182bf2a86b0125d80966583696e7720eb19575", "23": "86182bf2a86b0125d80966583696e7720eb19575", "28": "90008e284fae355bdd35aeb99c690dd7c4c6cfcd", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "86182bf2a86b0125d80966583696e7720eb19575"},
   "shared_tests": [
     {"rows": [2, 9, 30], "study": "row_04/two_returns", "revision": "14ad495f3701d0160795ce04ead4aa626a26e61f", "title": "Can two ordinary openings produce a joint signal on their own?", "text": "At count 20,857 ask one pair where its charge is and the other to try to undo its opening. Swap the questions on fresh copies. On vacuum the two signed products sum to 1.9524. Mixtures of independent contact readings reach at most 1 with the calibrated instruments. Over both orientations and 27 incident preparations, simulated counts give a 99% lower confidence bound of 95.4% for overlap with a maximally entangled pair. The separate radiation check needs a precise pointer and a pause at the source during detection. This leaves the question of free material motion open.", "catalogue": "memory"},
     {"rows": [13, 14], "study": "row_13/relocation_work", "revision": "14ad495f3701d0160795ce04ead4aa626a26e61f", "title": "Does losing the neutral member cost more than moving it?", "text": "After staging, use the same booked contacts in two orders. One ending restores the three groups. The other loses a member. Both cost zero extra field work. In six neutral cases a spare can replace a departing member and every identification passes. The positive preparation has no spare at fixed charge locations. A detector can pay 38 work units on learning the outcome. Reversing that payment preserves the group readings, so it cannot establish a breakup price.", "catalogue": "groups"},
@@ -327,6 +327,11 @@
           "id": "charged-supplier",
           "title": "Can we cancel the cost of delivery?",
           "text": "Yes for the electric field. A sends the single to B and gets it back. On a second copy A sends the whole double, takes it back and only then splits it. When the partner ends up neutral, every measured field change agrees. A local check at B tells the deliveries apart. To weigh the single we need the total work compared with B empty and the same neutral partner present. The Collider’s separate scale takes the source energy as an input. Raising both of its settings by one leaves the weight on exactly the same rungs."
+        },
+        {
+          "id": "charged-reference",
+          "title": "What would set the missing energy?",
+          "text": "Imagine that each piece of material adds its own price. One detector compares the weak and colour readings. A second compares a double with the two singles it can become. Even with perfect calibration, adding the same amount per unit of material leaves both answers unchanged. A double carries two units.\n\nAn independent price for a neutral group of three colours and a double would settle the remaining number. The group and the empty receiver both have zero total charge. They differ by five units of material. The ordinary operations preserve that count.\n\nAn extra detector in the calculation recovered two planted values that the first two comparisons could not separate. That tells us what the detector would need to measure. The Level 202 records provide no such price. [See the calculation and the finite proof](rs:openwave/row_02/coherent_reference/split/REFERENCE.md)"
         },
         {
           "id": "charged-walls",
@@ -2530,7 +2535,7 @@
   },
   "sources": {
     "1": ["executable_observer_construction", 24, "Gauss’s law and closed cuts", "Enclosing stations", "openwave/row_01/enclosing-stations.json"],
-    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "3ab200f117e6f18abf20370ea5e6d772eb1842de"],
+    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "192b7ad4776dcad9c7234df8de80ef349eb63555"],
     "3": ["executable_observer_construction", 7, "The cell clock", "Released-pair clock readings", "openwave/row_03/release-clock.json"],
     "4": ["executable_observer_construction", 27, "Persistence and location", "Two independent particle counters", "openwave/row_04/quantum_flight/readings.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "610208373a89abb7a8dcf758ae0a5dce16d01fe1"],
     "5": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Exact five-wait field records", "openwave/row_05/README.md#exact-records"],
