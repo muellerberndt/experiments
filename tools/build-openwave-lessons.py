@@ -706,11 +706,10 @@ def main():
     catalogue = json.loads((ROOT / "data/openwave/lessons.json").read_text())
     updated_index, reviews = sync_reviews(index, evidence, catalogue)
     for number, row in re.findall(r'<tr id="row-(\d+)"[^>]*>(.*?)</tr>', index, re.S):
-        # Rows 26 and 27 also display a grade for a separate dust construction.
-        seam = row.split('</td>', 1)[0].split('<dt>Reciprocal Seam</dt>')[-1]
         grade = tests.rows[int(number)]["grade"]
-        if f'<span class="test-grade" data-grade="{grade}">{grade}</span>' not in seam:
-            raise SystemExit(f"Visible Reciprocal Seam badge differs on row {number}")
+        badge = f'<span class="test-grade" data-grade="{grade}">{grade}</span>'
+        if row.count('class="test-grade"') != 1 or badge not in row.split("</td>", 1)[0]:
+            raise SystemExit(f"Expected one visible Reciprocal Seam grade on row {number}, matching {grade}")
     # A row graded Partial or Demonstrated links its package. An Open row has none.
     unlinked = sorted(n for n, r in tests.rows.items() if r["package"] != (r["grade"] != "Open"))
     if unlinked:
