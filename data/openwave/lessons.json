@@ -1,7 +1,7 @@
 {
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "919f7e96f60b82f6b1e7234e7c5b163ba36a94a3",
-  "row_audit_revisions": {"2": "7a45ced5822e075daca26b00970a6040d963611a", "1": "851a19ef14df70c1f477dc85f4c3514a4fe28e69", "26": "452e40372ad2cd1527e7977bc31c7d23f72cd398", "27": "452e40372ad2cd1527e7977bc31c7d23f72cd398", "14": "7dc1d9873115f953f31716e7569fb37e26836b3b", "23": "7dc1d9873115f953f31716e7569fb37e26836b3b", "28": "dde9eface4930b554ac98aa24ff00a00871917cb", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "610208373a89abb7a8dcf758ae0a5dce16d01fe1"},
+  "row_audit_revisions": {"2": "452e40372ad2cd1527e7977bc31c7d23f72cd398", "1": "851a19ef14df70c1f477dc85f4c3514a4fe28e69", "26": "452e40372ad2cd1527e7977bc31c7d23f72cd398", "27": "452e40372ad2cd1527e7977bc31c7d23f72cd398", "14": "7dc1d9873115f953f31716e7569fb37e26836b3b", "23": "7dc1d9873115f953f31716e7569fb37e26836b3b", "28": "dde9eface4930b554ac98aa24ff00a00871917cb", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "610208373a89abb7a8dcf758ae0a5dce16d01fe1"},
   "shared_tests": [
     {"rows": [2, 3, 9, 30], "study": "row_04/released_memory", "revision": "7d0bf6f1b1562019254ddaa181177b793e602a1a", "title": "Can a pair remember how it started?", "text": "On simulated copies, observers 10 and 11 read a phase tag after 1,144 local records. Two other pairs each report which end carries charge. Using both answers, the recovered pattern scores 0.9755 out of one. Measuring the tag and preparing a replacement can score at most 0.75 in this test. One ordinary return also bounds the recoverable overlap above 0.94474 at every wait if the same calibration sets the phase and its loss. The signal survives at the original addresses. Free motion is still open.", "catalogue": "memory"},
     {"rows": [12, 13, 14], "study": "row_13/local_response", "revision": "7d0bf6f1b1562019254ddaa181177b793e602a1a", "title": "Can one group still affect another?", "text": "On a small sphere, one group chooses where to put its weak member. Observer 11 sees the difference one field update later. With three intact groups and sensitivity to one part in 200 of the charge change, losing all detectable links across a split costs extra field work. Disperse one group and the local signal can vanish at lower work. Allowing observers along a longer path brings it back. A split from the original preparation still needs a route.", "catalogue": "groups"},
@@ -201,6 +201,7 @@
       "research": "rs:openwave/row_02/README.md",
       "links": [
         ["Collider · compare the four listener pairs", "https://ldc.floatingpragma.ai/catalogue.html#species/charged-leptons"],
+        ["Collider journal · changing the colour of light", "https://ldc.floatingpragma.ai/journal.html#charged-light"],
         ["Collider journal · pulse the receiver and its partner", "https://ldc.floatingpragma.ai/journal.html#charged-phase"],
         ["Collider journal · the same charge in a different field", "https://ldc.floatingpragma.ai/journal.html#charged-circulation"],
         ["Collider journal · split early or late", "https://ldc.floatingpragma.ai/journal.html#charged-supplier"],
@@ -226,6 +227,11 @@
           "id": "charged-supplier",
           "title": "Can we cancel the cost of delivery?",
           "text": "Yes for the electric field. A sends the single to B and gets it back. On a second copy A sends the whole double, takes it back and only then splits it. When the partner ends up neutral, every measured field change agrees. A local check at B tells the deliveries apart. To weigh the single we need the total work compared with B empty and the same neutral partner present. The Collider’s separate scale takes the source energy as an input. Raising both of its settings by one leaves the weight on exactly the same rungs."
+        },
+        {
+          "id": "charged-light",
+          "title": "Can light weigh the charge?",
+          "text": "On simulated copies of three loops, A and B take turns sending the negative charge to C. Send in light at one frequency and count arrivals with light at the other. Reverse the frequencies and count again. The two comparisons give electric costs of 25/112 and 3/16 of a field energy unit. Subtracting predicts 1/28 for a trip from A to B. A separate calculation on that route agrees.\n\nTry sending the original double. Every light reading stays the same. Sometimes light even gains energy while the charge moves to a place of higher electric energy. The pulses that move the charge can supply work. We can tell how much extra electric energy the trip costs, but the energy of the charge at rest cancels in the subtraction. [Readings and checks](rs:openwave/row_02/light_balance/README.md)"
         },
         {
           "id": "charged-phase",
@@ -2252,7 +2258,7 @@
   },
   "sources": {
     "1": ["executable_observer_construction", 24, "Gauss’s law and closed cuts", "Enclosing stations", "openwave/row_01/enclosing-stations.json"],
-    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "7a45ced5822e075daca26b00970a6040d963611a"],
+    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "452e40372ad2cd1527e7977bc31c7d23f72cd398"],
     "3": ["executable_observer_construction", 7, "The cell clock", "Released-pair clock readings", "openwave/row_03/release-clock.json"],
     "4": ["executable_observer_construction", 27, "Persistence and location", "Two independent particle counters", "openwave/row_04/quantum_flight/readings.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "610208373a89abb7a8dcf758ae0a5dce16d01fe1"],
     "5": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Exact five-wait field records", "openwave/row_05/README.md#exact-records"],
