@@ -18,7 +18,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 LOCAL_EVALUATION = ROOT.parent / "reverse-engineering-reality/model/candidate_laws/reciprocal_seam/EVALUATION.json"
 RESEARCH = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/"
-M10 = "https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/MODELS.md#oph-m10"
+M10 = "https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10"
 PACKAGES = "https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/"
 PACKAGE_ROWS = set()
 COLLIDER = "https://ldc.floatingpragma.ai/?experiment=row-{}"
@@ -68,6 +68,45 @@ class Tests(HTMLParser):
 def audit_link(number, revision):
     return (f"https://github.com/FloatingPragma/observer-patch-holography/blob/{revision}"
             f"/model/candidate_laws/reciprocal_seam/openwave/solutions/row_{number:02d}.md")
+
+
+def review_paragraph(number, review, catalogue):
+    """Keep the local forecast and deciding observation together on both pages."""
+    examples = []
+    for test in catalogue["shared_tests"]:
+        if number in test["rows"]:
+            base = RESEARCH.replace("/main/", f'/{catalogue["audit_revision"]}/')
+            url = f'{base}openwave/experiments/{test["study"]}/README.md'
+            examples.append(f'<a href="{url}">{escape(test["title"])}</a> {escape(test["text"])} ')
+    return (
+        f'<p class="row-review" data-review="{number}">' + "".join(examples)
+        + '<strong>What would settle it?</strong> '
+        f'{escape(review["limit"])} '
+        f'<a href="{RESEARCH}openwave/ROW_REVIEW.md">Our forecast · {review["expected_mark"]}</a></p>'
+    )
+
+
+def sync_reviews(index, evidence, catalogue):
+    """Use the RER review when available. Standalone Atlas builds use the published index."""
+    paragraphs = {}
+    def update_row(match):
+        number = int(match[1])
+        row = match[0]
+        marker = rf'<p class="row-review" data-review="{number}">.*?</p>'
+        saved = re.findall(marker, row, re.S)
+        if len(saved) > 1 or (not saved and not evidence):
+            raise ValueError(f"Expected one review for row {number}")
+        paragraph = review_paragraph(number, evidence[number], catalogue) if evidence else saved[0]
+        paragraphs[number] = paragraph
+        if saved:
+            return row.replace(saved[0], paragraph)
+        rule = re.search(r'<p class="original-rule">.*?</p>', row, re.S)
+        if not rule:
+            raise ValueError(f"Missing original rule for row {number}")
+        return row[:rule.end()] + paragraph + row[rule.end():]
+
+    updated = re.sub(r'<tr id="row-(\d+)"[^>]*>.*?</tr>', update_row, index, flags=re.S)
+    return updated, paragraphs
 
 
 def status_line(number, grade, audit_revision):
@@ -642,13 +681,15 @@ def main():
                         default=LOCAL_EVALUATION if LOCAL_EVALUATION.is_file() else None,
                         help="Compare grades with this law evaluation. By default use the adjacent research checkout when available.")
     args = parser.parse_args()
-    index = (ROOT / "reciprocal-seam-openwave.html").read_text()
+    index_path = ROOT / "reciprocal-seam-openwave.html"
+    index = index_path.read_text()
     tests = Tests()
     tests.feed(index)
     if set(tests.rows) != set(range(1, 32)):
         raise SystemExit("The OpenWave index must contain all 31 tests")
     if re.search(r"\b\d+ demonstrated, \d+ partial(?:,| and) \d+ open\b", index, re.I):
         raise SystemExit("Keep grade tallies off the OpenWave index")
+    evidence = {}
     if args.evaluation:
         evaluation = json.loads(args.evaluation.read_text())
         if evaluation["candidate"] != "reciprocal_seam":
@@ -658,6 +699,15 @@ def main():
         actual = {n: r["grade"] for n, r in tests.rows.items()}
         if actual != expected:
             raise SystemExit(f"OpenWave grade mismatch on rows {sorted(n for n in actual.keys() | expected.keys() if actual.get(n) != expected.get(n))}")
+        evidence = {int(c["id"][3:]): c["row_review"] for c in group["criteria"]}
+    catalogue = json.loads((ROOT / "data/openwave/lessons.json").read_text())
+    updated_index, reviews = sync_reviews(index, evidence, catalogue)
+    for number, row in re.findall(r'<tr id="row-(\d+)"[^>]*>(.*?)</tr>', index, re.S):
+        # Rows 26 and 27 also display a grade for a separate dust construction.
+        seam = row.split('</td>', 1)[0].split('<dt>Reciprocal Seam</dt>')[-1]
+        grade = tests.rows[int(number)]["grade"]
+        if f'<span class="test-grade" data-grade="{grade}">{grade}</span>' not in seam:
+            raise SystemExit(f"Visible Reciprocal Seam badge differs on row {number}")
     # A row graded Partial or Demonstrated links its package. An Open row has none.
     unlinked = sorted(n for n, r in tests.rows.items() if r["package"] != (r["grade"] != "Open"))
     if unlinked:
@@ -666,7 +716,6 @@ def main():
     header = re.search(r'<header class="atlas-masthead">.*?</header>', index, re.S).group()
     tabs = re.search(r'<nav class="rs3-tabs".*?</nav>', index, re.S).group()
     tabs = tabs.replace('aria-current="page"', 'aria-current="location"')
-    catalogue = json.loads((ROOT / "data/openwave/lessons.json").read_text())
     audit_revision = catalogue["audit_revision"]
     if not re.fullmatch(r"[0-9a-f]{40}", audit_revision):
         raise SystemExit("The OpenWave audit must cite an immutable source revision")
@@ -675,6 +724,11 @@ def main():
         if row.count(f'href="https://ldc.floatingpragma.ai/?experiment=row-{number}"') != 1:
             raise SystemExit(f"OpenWave index row {number} must link to its Collider replay")
     mismatches = []
+    if updated_index != index:
+        if args.check:
+            mismatches.append(index_path.name)
+        else:
+            index_path.write_text(updated_index)
     for number, test in tests.rows.items():
         audit_revision = catalogue.get("row_audit_revisions", {}).get(str(number), catalogue["audit_revision"])
         if not re.fullmatch(r"[0-9a-f]{40}", audit_revision):
@@ -696,12 +750,17 @@ def main():
             page, count = re.subn(r'<nav class="test-links ow-sources".*?</nav>', sources, page, flags=re.S)
             if count != 1:
                 raise SystemExit(f"Expected one paper and record navigation in {path.name}")
+        page = re.sub(rf'<p class="row-review" data-review="{number}">.*?</p>', '', page, flags=re.S)
+        page, count = re.subn(rf'<p class="test-links" data-row-standing="{number}">.*?</p>',
+                              lambda m: m[0] + reviews[number], page, flags=re.S)
+        if count != 1:
+            raise SystemExit(f"Expected one row standing in {path.name}")
         if f'href="https://ldc.floatingpragma.ai/?experiment=row-{number}"' not in page:
             raise SystemExit(f"{path.name} must link to its Collider replay")
         if args.check:
             if not path.is_file() or path.read_text() != page:
                 mismatches.append(path.name)
-        else:
+        elif not path.is_file() or path.read_text() != page:
             path.write_text(page)
     if mismatches:
         raise SystemExit("Rebuild changed lessons: " + ", ".join(mismatches))
