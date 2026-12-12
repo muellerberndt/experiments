@@ -1,7 +1,7 @@
 {
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "919f7e96f60b82f6b1e7234e7c5b163ba36a94a3",
-  "row_audit_revisions": {"2": "192b7ad4776dcad9c7234df8de80ef349eb63555", "1": "19412c5bb031d4a0a0895113deed031edb964665", "26": "54c96e0b0997c4835a83410ff7b6e8efebbbf134", "27": "54c96e0b0997c4835a83410ff7b6e8efebbbf134", "14": "5215aba44631261742faece1f4fa84aa3da0c66a", "23": "5215aba44631261742faece1f4fa84aa3da0c66a", "28": "cda899b7c773b0c253076d617d3e94f36b6d77ce", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "5215aba44631261742faece1f4fa84aa3da0c66a"},
+  "row_audit_revisions": {"2": "c4609ba54f9ace684cfe6c6461a61f7d2a2ac483", "1": "19412c5bb031d4a0a0895113deed031edb964665", "26": "54c96e0b0997c4835a83410ff7b6e8efebbbf134", "27": "54c96e0b0997c4835a83410ff7b6e8efebbbf134", "14": "5215aba44631261742faece1f4fa84aa3da0c66a", "23": "5215aba44631261742faece1f4fa84aa3da0c66a", "28": "cda899b7c773b0c253076d617d3e94f36b6d77ce", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "5215aba44631261742faece1f4fa84aa3da0c66a"},
   "shared_tests": [
     {"rows": [2, 9, 30], "study": "row_04/receiver_first", "revision": "a5355ebe882a66aa4fe7d139942cb708d736a4e2", "title": "Can the receiver finish before either opening resets?", "text": "Owners 52 and 56 finish their comparison first. The source can then restart without a pause. At count 20,857 the first pair’s two products of signs are 0.931306 and −0.068694 on vacuum. Their difference is one. With an added oscillator a wrong answer can register in a single trial. If 100,000 trials on each of 756 settings all pass, the simultaneous 99% lower bound on retention for the four addressed words exceeds 94.96% with exact instruments. These are predicted requirements. Material motion remains open.", "catalogue": "memory"},
     {"rows": [13, 14], "study": "row_13/carried_groups", "revision": "a5355ebe882a66aa4fe7d139942cb708d736a4e2", "title": "Can a whole constituent move below the price of detaching it?", "text": "Keep six holders and their companion fixed. On two outcomes of layout A a second copy can take up the work of moving the other three together. Each of 411 detached placements changes the stationary bill by more than this account allows. This requires exact work conservation and a limited store. With booked exchanges a group can split in five rounds while mean field work stays below its starting value at each reading. General binding remains open.", "catalogue": "groups"},
@@ -339,6 +339,16 @@
           "id": "charged-supplier",
           "title": "Can we cancel the cost of delivery?",
           "text": "Yes for the electric field. A sends the single to B and gets it back. On a second copy A sends the whole double, takes it back and only then splits it. When the partner ends up neutral, every measured field change agrees. A local check at B tells the deliveries apart. To weigh the single we need the total work compared with B empty and the same neutral partner present. The Collider’s separate scale takes the source energy as an input. Raising both of its settings by one leaves the weight on exactly the same rungs."
+        },
+        {
+          "id": "screened-pair",
+          "title": "What exactly doubled?",
+          "text": "One negative centre has three neighbours that each balance one third of its charge. Together they leave 1/12 of a field energy unit at rest. A second group with its own neighbours brings the reading to 1/6. Of 1,260 ways to place two negative centres and six positive neighbours on these ten contacts, exactly one gives that minimum.\n\nIf the centres share a neighbour the tested pair costs 5/24. Separate them and the extra 1/24 shows up in circulation. A loop observer sees the first magnetic reading change from zero to −1. The first exchange follows a recorded appointment. The next three are booked on a replica.\n\nThis is a meaningful doubling test for the electrical contribution. Put the original double in place of a negative single and the electrical readings repeat. Calling 1/12 the energy of an electron would assign the same price to both. [Follow the pair through all four exchanges](rs:openwave/row_02/enclosure/pair/README.md)"
+        },
+        {
+          "id": "screened-supplier",
+          "title": "Can we subtract what the supplier paid?",
+          "text": "Give the receiver the work on its own links and share the work on the crossing links. With one supplier a particular division gives the same price in twenty trials. Change the supplier and even the largest price in one trial falls below the smallest price in the other. [Compare the two ranges](rs:openwave/row_02/thermal_reference/current/boundary/README.md)\n\nA second check adds a known 1/9 of a field unit near a resting charge. Two outside clocks can read each other’s signals. Neither changes when the energy is added. Leaving out one crossing gives a visible response. The complete change stays on the boundary. [Check the clocks](rs:openwave/row_02/enclosure/clocks/README.md)"
         },
         {
           "id": "charged-reference",
@@ -2568,7 +2578,7 @@
   },
   "sources": {
     "1": ["executable_observer_construction", 24, "Gauss’s law and closed cuts", "Enclosing stations", "openwave/row_01/enclosing-stations.json"],
-    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "192b7ad4776dcad9c7234df8de80ef349eb63555"],
+    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "c4609ba54f9ace684cfe6c6461a61f7d2a2ac483"],
     "3": ["executable_observer_construction", 7, "The cell clock", "Released-pair clock readings", "openwave/row_03/release-clock.json"],
     "4": ["executable_observer_construction", 27, "Persistence and location", "Two independent particle counters", "openwave/row_04/quantum_flight/readings.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "610208373a89abb7a8dcf758ae0a5dce16d01fe1"],
     "5": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Exact five-wait field records", "openwave/row_05/README.md#exact-records"],
