@@ -710,10 +710,16 @@ def main():
         badge = f'<span class="test-grade" data-grade="{grade}">{grade}</span>'
         if row.count('class="test-grade"') != 1 or badge not in row.split("</td>", 1)[0]:
             raise SystemExit(f"Expected one visible Reciprocal Seam grade on row {number}, matching {grade}")
-    # A row graded Partial or Demonstrated links its package. An Open row has none.
-    unlinked = sorted(n for n, r in tests.rows.items() if r["package"] != (r["grade"] != "Open"))
-    if unlinked:
-        raise SystemExit(f"OpenWave index rows {unlinked}: a package link goes with a Partial or Demonstrated grade")
+    # A local reading alone does not forecast OpenWave credit. Standalone
+    # builds can check the grade but do not have a current research review.
+    for n, row in tests.rows.items():
+        graded = row["grade"] in {"Partial", "Demonstrated"}
+        if evidence:
+            eligible = graded and evidence[n]["expected_mark"] in {"⚠️", "✅"}
+            if row["package"] != eligible:
+                raise SystemExit(f"Row {n} package link disagrees with the local grade and OpenWave forecast")
+        elif row["package"] and not graded:
+            raise SystemExit(f"An open row cannot link a submission package (row {n})")
     PACKAGE_ROWS.update(n for n, r in tests.rows.items() if r["package"])
     header = re.search(r'<header class="atlas-masthead">.*?</header>', index, re.S).group()
     tabs = re.search(r'<nav class="rs3-tabs".*?</nav>', index, re.S).group()
