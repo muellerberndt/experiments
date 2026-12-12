@@ -699,8 +699,8 @@
           ]
         }
       ],
-      "shows": "The observer at 1569391614 can separate three lines on a prepared Level 202 network. In one setting the exchange meter reads 4, 5 and 6 units. Adding the same electric work to each leaves two equal gaps.\n\nThe laboratory puts the muon much closer to the electron. Changing the energy unit or moving the zero leaves the middle mark in the same place on either ruler. This rules out those three measured lines as the lepton rest energies on this apparatus.",
-      "open": "Can one follow each label with the charged part, measure its spin against an independent direction and weigh it at rest and in motion? To identify the three families, the same comparison must predict both mass ratios without adjusting the gaps to match.",
+      "shows": "The observer at 1569391614 can separate three lines on a prepared Level 202 network. In one setting the exchange meter reads 4, 5 and 6 units. Adding the same electric work to each leaves two equal gaps.\n\nThe laboratory puts the muon much closer to the electron. Changing the energy unit or moving the zero leaves the middle mark in the same place on either ruler. This rules out those three measured lines as the lepton rest energies on this apparatus.\n\nFive other observers get the same halfway mark. Their three readings are 1.75, 2.75 and 3.75 units above a shared reference. When they try to lower the cost by changing a neighbouring pair, a second detector tells them whether they kept the same label.",
+      "open": "A pulse can change which label arrives. Can a second observer follow each family independently, then weigh it at rest and in motion? A solution has to explain why there are exactly three charged leptons and predict the two mass ratios on one scale.",
       "chart": {
         "kind": "exact",
         "title": "Position of the middle line",
@@ -721,8 +721,21 @@
         "note": "The first bar is the exact result for all 108 settings. The second uses the measured charged-lepton energies. The laboratory interval spans 5.9188% to 5.9194%."
       },
       "research": "rs:openwave/row_11/README.md",
-      "links": [["Try the spacing and interference controls", "https://ldc.floatingpragma.ai/particles-leptons.html#charged-relay"], ["Collider journal · three stationary lines", "https://ldc.floatingpragma.ai/journal.html#charged-relay-lines"]],
+      "links": [["Try a small exchange", "https://ldc.floatingpragma.ai/particles-leptons.html#charged-energy-minima"], ["Why the label changes", "https://ldc.floatingpragma.ai/journal.html#charged-energy-minima"], ["Try the spacing and interference controls", "https://ldc.floatingpragma.ai/particles-leptons.html#charged-relay"], ["Collider journal · three stationary lines", "https://ldc.floatingpragma.ai/journal.html#charged-relay-lines"]],
       "details": [
+        {
+          "id": "five-observers",
+          "title": "How do the five observers check a minimum?",
+          "text": "The two ends of a path through observer 1569393544 each give a yes or no answer when they compare an exchange with leaving a pair alone. Together these answers label three preparations, each with one negative charge overall. Of 1,024 ways to combine the ten possible pair readings on a balanced opening, four give three distinct steady lines. In all four, the gaps are equal. [All four settings](rs:openwave/row_11/readings.json)"
+        },
+        {
+          "title": "What did the second detector catch?",
+          "text": "A quarter turn of the exchange control on one inner pair lowers the middle reading by 3/8 on average. The other inner pair does the same for the highest reading. Each time the second detector gives the next lower label with probability 3/8 and the original label with probability 5/8. So the change tells us what happens when labels can mix. It cannot show that a particle loses energy while keeping its identity. [Try the pulse](https://ldc.floatingpragma.ai/particles-leptons.html#charged-energy-minima) · [Independent check](rs:openwave/row_11/CHECK.md)"
+        },
+        {
+          "title": "Could a different unit rescue these readings?",
+          "text": "No. With the labels held fixed, the middle line sits at 50% on both instruments. The rounded OpenWave numbers put it at 206/3476, about 5.93%. The laboratory masses give about 5.92%. Choosing another unit or zero moves neither fraction. [Proof with rounding](rs:openwave/row_11/LineSpacing.lean)"
+        },
         {
           "title": "How many choices did the meter test?",
           "text": "The seven positions allow 21 pair comparisons. Switching each off or on at one common strength gives 2,097,152 choices. With the electric work included and the magnetic update held, exactly 108 choices give three lines with two directions each. Exact arithmetic checks both gaps. Adjustable strengths can set the two gaps by hand. [All settings and independent check](rs:particles/standard_model/charged_lepton_comparison/independent_energy/SEVEN.md) · [Laboratory table](https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf)"
@@ -1931,7 +1944,7 @@
     "8": ["deriving_the_particle_zoo_from_observer_consistency", 21, "What a particle reading requires", "Opposite-charge release control", "particles/standard_model/conjugate-release.json"],
     "9": ["executable_observer_construction", 27, "Bound pairs", "Neutral-daughter detector outputs", "openwave/row_09/shard-receiver.json"],
     "10": ["deriving_the_particle_zoo_from_observer_consistency", 9, "Flavour frames and conserved labels", "Transported weak-label control", "particles/flavour-transport.json"],
-    "11": ["deriving_the_particle_zoo_from_observer_consistency", 22, "Identifying charged families at a receiver", "Charged lepton candidate records", "particles/standard_model/lepton-candidates.json", "08e36ba1031195fc031992690c36325a58c9b5c6"],
+    "11": ["deriving_the_particle_zoo_from_observer_consistency", 23, "Three stationary readings and the conditions for a minimum", "Charged lepton candidate records", "particles/standard_model/lepton-candidates.json", "2545ef366cf1f9fa63a7395d2ffa0f7ffb10d233"],
     "12": ["executable_observer_construction", 23, "Thirds on the code", "Fractional winding and colour returns", "openwave/row_12/interior-reference.json"],
     "13": ["deriving_the_particle_zoo_from_observer_consistency", 21, "What a particle reading requires", "Three-tag chamber energies", "openwave/row_13/tagged-composites.json"],
     "14": ["executable_observer_construction", 30, "Mass and weighing", "Charged and neutral chamber readings", "openwave/row_13/tagged-composites.json"],
