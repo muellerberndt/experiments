@@ -1,7 +1,7 @@
 {
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "919f7e96f60b82f6b1e7234e7c5b163ba36a94a3",
-  "row_audit_revisions": {"1": "028fedd197e4db1a2900cb27495c66bc399c5784", "26": "c4a9f804cc946c8fb18f01ccf0d87c0e4d698111", "27": "c4a9f804cc946c8fb18f01ccf0d87c0e4d698111", "14": "7dc1d9873115f953f31716e7569fb37e26836b3b", "23": "7dc1d9873115f953f31716e7569fb37e26836b3b", "28": "7dc1d9873115f953f31716e7569fb37e26836b3b", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "610208373a89abb7a8dcf758ae0a5dce16d01fe1"},
+  "row_audit_revisions": {"2": "ea72604c694a3ad6d3d23db859b0fd6c6db372ec", "1": "028fedd197e4db1a2900cb27495c66bc399c5784", "26": "c4a9f804cc946c8fb18f01ccf0d87c0e4d698111", "27": "c4a9f804cc946c8fb18f01ccf0d87c0e4d698111", "14": "7dc1d9873115f953f31716e7569fb37e26836b3b", "23": "7dc1d9873115f953f31716e7569fb37e26836b3b", "28": "7dc1d9873115f953f31716e7569fb37e26836b3b", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "610208373a89abb7a8dcf758ae0a5dce16d01fe1"},
   "shared_tests": [
     {"rows": [1, 9], "study": "row_01/quiet_currents", "revision": "028fedd197e4db1a2900cb27495c66bc399c5784", "title": "What if every transfer could be any amount?", "text": "One field comparison identifies 450 of the 481 transfers. Fifteen local readings settle the rest. The empty ends received a whole charge 251 times and zero 230 times."},
     {"rows": [9, 14, 29], "study": "row_09/quiet_witness", "revision": "e5dd6f58b0765ab5b9a730ba9cb998104422a5c5", "title": "Where did the neutral partner form?", "text": "Given two possible charges, zero and −e, neighbours identified the neutral end in 463 of 481 Level 202 repairs. Nine local yes-or-no answers resolved the other 18. This locates formation. Tracking a later arrival takes another test.", "catalogue": "witness"},
@@ -129,61 +129,93 @@
     },
     "2": {
       "title": "What does it cost to make an electron at rest?",
-      "picture": "A cloakroom ticket says which coat is yours, and only a scale says what it weighs. OpenWave asks for the weight, the electron’s rest energy of 511 keV.",
-      "caption": "One charged single from birth to a material meter.",
+      "picture": "A toll booth counts crossings. One car passing two booths pays as much as two cars passing one booth each. Can observers tell whether their electric meter is counting crossings or weighing a particle?",
+      "caption": "Three replays of the Level 202 route. The circles show where a negative single finishes.",
       "steps": [
-                 {
-                   "text": "The two endpoints of every birth agree which end keeps the −e single, on all 419 births of the face cut.",
-                   "art": [
-                            ["q", 70, 60, "−e", "neg", 13],
-                            ["q", 170, 60, "0", "zero", 13],
-                            ["link", 83, 60, 157, 60],
-                            ["eye", 70, 26],
-                            ["eye", 170, 26],
-                            ["check", 120, 44, 6, {"a": "in", "d": 0.4}],
-                            ["t", 120, 102, "419 of 419 births agree", "ts"]
-                          ]
-                 },
-                 {
-                   "text": "Every later contact at a charged home reads one load and moves no charge, 408 of 408.",
-                   "art": [
-                            ["q", 66, 58, "−e", "neg", 13],
-                            ["arrow", 84, 52, 140, 52, "dim"],
-                            ["arrow", 140, 64, 84, 64, "dim"],
-                            ["cell", 164, 58, 0],
-                            ["t", 112, 42, "contact", "ts"],
-                            ["t", 120, 102, "charge stays · 408 of 408", "ts"]
-                          ]
-                 },
-                 {
-                   "text": "A material meter reads 25.5 exchange units for either single, 51 for both and 34 side by side.",
-                   "art": [
-                            ["meter", 42, 62, "25.5", "first"],
-                            ["t", 81, 66, "+", "tb"],
-                            ["meter", 120, 62, "25.5", "second"],
-                            ["t", 159, 66, "=", "tb"],
-                            ["meter", 198, 62, "51", "both", 44, {"a": "in", "d": 0.4}],
-                            ["t", 120, 102, "side by side · 34", "ts"]
-                          ]
-                 }
-               ],
-      "shows": "Both birth observers agree which product carries the negative charge. On a six-receiver track halving its exchange rate doubles its predicted inertia. A separate apparatus carries three labelled preparations around seven positions. The meter gives three energies at rest but the same energy cost to start each moving. The mass test needs different costs at the same momentum.",
+        {
+          "text": "A repair leaves one negative charge at A and a neutral partner nearby, then a scheduled exchange sends the charge to B.",
+          "art": [
+            ["cell", 40, 57, 0], ["q", 120, 57, "−e", "neg", 14], ["cell", 200, 57, 0],
+            ["arrow", 60, 57, 100, 57, "ink", {"a": "draw"}],
+            ["t", 40, 30, "A"], ["t", 120, 30, "B"], ["t", 200, 30, "C"],
+            ["t", 120, 101, "1 crossing · 1 arrival", "ts"]
+          ]
+        },
+        {
+          "text": "On a fresh copy the charge goes through B to C, where the receiver identifies one negative single.",
+          "art": [
+            ["cell", 40, 57, 0], ["cell", 120, 57, 0], ["q", 200, 57, "−e", "neg", 14],
+            ["arrow", 60, 57, 100, 57, "ink", {"a": "draw"}],
+            ["arrow", 140, 57, 180, 57, "ink", {"a": "draw", "d": 0.45}],
+            ["t", 40, 30, "A"], ["t", 120, 30, "B"], ["t", 200, 30, "C"],
+            ["t", 120, 101, "2 crossings · 1 arrival", "ts"]
+          ]
+        },
+        {
+          "text": "Put a second charge at B and send it to C first, then send the charge from A to B so both receivers finish with one.",
+          "art": [
+            ["cell", 40, 57, 0], ["q", 120, 57, "−e", "neg", 14], ["q", 200, 57, "−e", "neg", 14],
+            ["arrow", 140, 57, 180, 57, "ink", {"a": "draw"}],
+            ["arrow", 60, 57, 100, 57, "ink", {"a": "draw", "d": 0.45}],
+            ["t", 40, 30, "A"], ["t", 120, 30, "B"], ["t", 200, 30, "C"],
+            ["t", 120, 101, "2 crossings · 2 arrivals", "ts"]
+          ]
+        }
+      ],
+      "shows": "The last two trips leave exactly the same electric changes on both links. To count the arrivals, B and C each compare what they received with an empty neighbour. A double would split. A single stays intact. Swapping it with the neighbour and back checks its charge.\n\nIn the second trip only C finds a negative single. In the third, both B and C do. The electric cost doubles even when just one charge travels twice as far.",
       "chart": {
-                 "kind": "exact",
-                 "title": "Material meter readings at two charged homes",
-                 "unit": "exchange units",
-                 "bars": [
-                           ["First single alone", 25.5, "25.5"],
-                           ["Second single alone", 25.5, "25.5"],
-                           ["Both, ten gateways apart", 51, "51"],
-                           ["Two tags side by side", 34, "34", "gray"]
-                         ],
-                 "note": "Two archive-tagged charges read against an all-vacant copy. Side by side, fewer contacts contribute."
-               },
-      "open": "A single calibration predicts the separated electric gap of 1,022 keV. Moving the charge to its neighbour removes the energy on that link. To weigh the charge itself, observers need a common energy reference and an independent recoil prediction on the same released preparation.",
+        "kind": "exact",
+        "title": "The same electric cost can give different arrival counts",
+        "series": [["main", "Electric cost in units of one crossing"], ["warm", "Receivers with a negative single"]],
+        "bars": [
+          ["Electric cost", 1, "1", "main", "A to B"],
+          ["Receivers", 1, "1", "warm", "A to B"],
+          ["Electric cost", 2, "2", "main", "A through B to C"],
+          ["Receivers", 1, "1", "warm", "A through B to C"],
+          ["Electric cost", 2, "2", "main", "B to C, then A to B"],
+          ["Receivers", 2, "2", "warm", "B to C, then A to B"]
+        ],
+        "note": "Both links start at zero on this reference. Each crossing adds ¼ of a model energy unit. Giving one crossing the value 511 keV would give both two-crossing trials 1,022 keV."
+      },
+      "open": "Observers need the energy of the same localized charge at rest, with the source and the surrounding field accounted for. Set that reading to 511 keV once, then check a second prediction with the scale fixed. To identify the electron among the candidates, observers also need a measurement that separates it from a muon, a tau and a particle with the same charge and zero spin.",
       "research": "rs:openwave/row_02/README.md",
-      "links": [["Collider journal · three recoil readings", "https://ldc.floatingpragma.ai/journal.html#charged-recoil-and-clock"]],
+      "links": [
+        ["Collider · compare the four listener pairs", "https://ldc.floatingpragma.ai/catalogue.html#species/charged-leptons"],
+        ["Collider journal · recoil on the same route", "https://ldc.floatingpragma.ai/journal.html#charged-three-pushes"],
+        ["Collider journal · one charge or two?", "https://ldc.floatingpragma.ai/journal.html#charged-route"],
+        ["Collider journal · three recoil readings", "https://ldc.floatingpragma.ai/journal.html#charged-recoil-and-clock"]
+      ],
       "details": [
+        {
+          "id": "charged-route",
+          "title": "How does the receiver recognize a negative single?",
+          "text": "At footprint 79044661257994, A is observer 1553752664, B is 1553752667 and C is 1553752665. The radius-7,904 archive includes formation and the exchange with B and back. The second exchange and the empty neighbours are supplied on copies. Blocking either exchange removes the arrival at C. If the comparison leaves the pair intact, a signed change of +3 thirds of e at the receiver and −3 next door identifies the negative single among seven possible inputs. Charge alone also accepts a double. [All 672 trials](rs:openwave/row_02/catalogue_balance/README.md) · [Proof of the two tests](rs:openwave/row_02/catalogue_balance/Reading.lean)"
+        },
+        {
+          "title": "What do eight other observers predict?",
+          "text": "The first three pairs of neighbours compare the field after one update with a matched opening. Their readings of 0, ⅓ and ⅙ in units of e/3 reconstruct the transfers. Subtract the first two readings and twice the third from zero to predict −⅔ at the fourth pair. The replay agrees for one single, two singles and a double. This checks the field response. The prediction uses no mass or 511 keV calibration. [Four comparisons](rs:openwave/row_02/catalogue_balance/LISTENERS.md) · [Proof and resolution](rs:openwave/row_02/catalogue_balance/Listeners.lean)"
+        },
+        {
+          "title": "Can neighbours predict a separate archived reading?",
+          "text": "Among 481 other repairs, eleven have a booked exchange with a third observer who started empty. On matched copies the neighbours’ field readings predict the archived transfer in all eleven. Four receivers record a negative unit and seven record zero. A neutral arrival and an empty receiver both give zero. [Signed records and controls](rs:openwave/row_02/catalogue_balance/CROSSCHECK.md)"
+        },
+        {
+          "id": "charged-three-pushes",
+          "title": "Can these three observers weigh the charge by pushing it?",
+          "text": "On a copy, the observers give a negative single a series of pulses. If every pulse adds the same momentum to a free particle, the middle energy can be at most the average of the energies on either side. This holds even for a spread of starting momenta. The measured work in the calculation goes from 0.323 to 0.484 to 0.602 exchange units. The middle reading exceeds the average of 0.462. The pulses control a phase on this short guide. Its work fails the free recoil test. [All three readings and proof](rs:openwave/row_02/catalogue_balance/IMPULSE.md) · [What does a current on a single line measure?](rs:openwave/row_02/catalogue_balance/LINES.md)"
+        },
+        {
+          "title": "Does the field itself give a rest energy?",
+          "text": "The two loops beside B and C compare how the electric signal changes with how much it differs across neighbours. This predicts both later readings exactly. The extra term in the free field equation is zero. The charge that made the signal has a separate, unmeasured rest energy. [Two local comparisons](rs:openwave/row_02/catalogue_balance/README.md#does-the-catalogues-field-test-weigh-this-charge)"
+        },
+        {
+          "title": "Can speed settle the mass on a guide?",
+          "text": "For one freely moving massive particle in a fixed frame, more kinetic energy means greater speed. On a separate Level 4 guide, simulated counts at observers 5017 and 5019 give the opposite order. The measured energy gain rises from 0.440 to 0.801 exchange units while the speed falls from 0.874 to 0.540 guide spacings per exchange exposure. Both changes exceed the counting uncertainty at 99% simultaneous coverage. This rules out using this pair of guide readings as free motion. It places no bound on the Level 202 charge’s mass. [Speed and recoil](rs:openwave/row_02/dressed_charge/VELOCITY.md) · [Proof of the speed test](rs:openwave/row_02/dressed_charge/Velocity.lean)"
+        },
+        {
+          "title": "What did a separate material meter measure?",
+          "text": "Two tagged charges ten gateways apart give 25.5 exchange units each and 51 together. Side by side they give 34 because fewer contacts contribute. Adding a constant energy per unit of material can change the assigned energy of one charge without changing the work of any exchange. [Two meters compared](rs:openwave/experiments/charge_turn_collision/README.md#row-2--can-the-charge-selected-by-repair-be-weighed-twice) · [Which costs cancel?](rs:openwave/row_02/native_mass_identifiability/README.md) · [Quiet-record weighing](rs:openwave/row_02/quiet-record-weighing.json)"
+        },
         {
           "title": "Does the third push agree with the first two?",
           "text": "Seven groups of receivers can read the same eleven components and charge −e. In the controlled moving comparison, using the first two recoils to infer a mass predicts a detector click with probability 81.10% on the third. The calculation for that apparatus gives 66.21%. When only local exchanges act, the rigid pattern changes shape. These tests use a specific momentum calibration. [Measured transfers and recoil bound](rs:particles/standard_model/charged_lepton_comparison/recoil_balance/README.md)"
@@ -2165,7 +2197,7 @@
   },
   "sources": {
     "1": ["executable_observer_construction", 24, "Gauss’s law and closed cuts", "Enclosing stations", "openwave/row_01/enclosing-stations.json"],
-    "2": ["executable_observer_construction", 30, "Mass and weighing", "Quiet-record weighing", "openwave/row_02/quiet-record-weighing.json"],
+    "2": ["executable_observer_construction", 30, "Mass and weighing", "Charge transfers and receiver tests", "openwave/row_02/catalogue_balance/route.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "c2c00e27e0b6510ae115c3a05a6d3a16c4925c7e"],
     "3": ["executable_observer_construction", 7, "The cell clock", "Released-pair clock readings", "openwave/row_03/release-clock.json"],
     "4": ["executable_observer_construction", 27, "Persistence and location", "Two independent particle counters", "openwave/row_04/quantum_flight/readings.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "610208373a89abb7a8dcf758ae0a5dce16d01fe1"],
     "5": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Exact five-wait field records", "openwave/row_05/README.md#exact-records"],
