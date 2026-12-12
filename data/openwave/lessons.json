@@ -1,7 +1,7 @@
 {
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "919f7e96f60b82f6b1e7234e7c5b163ba36a94a3",
-  "row_audit_revisions": {"2": "452e40372ad2cd1527e7977bc31c7d23f72cd398", "1": "470b1f7b30daf16d3b1f31c1b8b2773afa4362a0", "26": "aaa030d0901e3b6d8ea0f0be07ef935189c7f186", "27": "aaa030d0901e3b6d8ea0f0be07ef935189c7f186", "14": "e6f6a7675a23ab869fc6e62b899dbf6d1b59be4c", "23": "e6f6a7675a23ab869fc6e62b899dbf6d1b59be4c", "28": "7c75b86abb7de269efa35e800bd12a9abdd716d1", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "e6f6a7675a23ab869fc6e62b899dbf6d1b59be4c"},
+  "row_audit_revisions": {"2": "a53e9eaff9f4f53b97d104159cd4f5137d52d6a8", "1": "470b1f7b30daf16d3b1f31c1b8b2773afa4362a0", "26": "aaa030d0901e3b6d8ea0f0be07ef935189c7f186", "27": "aaa030d0901e3b6d8ea0f0be07ef935189c7f186", "14": "e6f6a7675a23ab869fc6e62b899dbf6d1b59be4c", "23": "e6f6a7675a23ab869fc6e62b899dbf6d1b59be4c", "28": "7c75b86abb7de269efa35e800bd12a9abdd716d1", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "e6f6a7675a23ab869fc6e62b899dbf6d1b59be4c"},
   "shared_tests": [
     {"rows": [2, 9, 30], "study": "row_04/local_input", "revision": "e004dda775fec73f9cfad707bd1174d06dda8ce2", "title": "Can one local kick test how a charge signal travels?", "text": "At 52–56 one electric kick per illuminated trial tests whether radiation travels differently for two charge locations. A change invisible on empty input is detected even when all frequencies stay fixed. A delayed check reveals when a change disappears after thirteen records. The test needs calibrated contacts and a trusted reversal. The ordinary response shows no relative rotation.", "catalogue": "memory"},
     {"rows": [13, 14], "study": "row_13/field_tags", "revision": "e004dda775fec73f9cfad707bd1174d06dda8ce2", "title": "Can ordinary repairs form both charge patterns on the same nine holders?", "text": "Two ordinary repairs on six prepared colours give the same three identifiable groups without delivery bookings. Half the copies are neutral and half positive. A distant pulse tells which transfer occurred at 32 but cannot reveal the total charge. All four outcomes keep the nine together under isolated exchanges on disjoint contacts. A controller can extract work and split the positive example in two moves. Wider isolated operations can also separate the nine.", "catalogue": "groups"},
@@ -272,6 +272,7 @@
       "research": "rs:openwave/row_02/README.md",
       "links": [
         ["Collider · compare the four listener pairs", "https://ldc.floatingpragma.ai/catalogue.html#species/charged-leptons"],
+        ["Collider journal · five contacts around a resting charge", "https://ldc.floatingpragma.ai/journal.html#charged-support"],
         ["Collider journal · changing the colour of light", "https://ldc.floatingpragma.ai/journal.html#charged-light"],
         ["Collider journal · pulse the receiver and its partner", "https://ldc.floatingpragma.ai/journal.html#charged-phase"],
         ["Collider journal · the same charge in a different field", "https://ldc.floatingpragma.ai/journal.html#charged-circulation"],
@@ -298,6 +299,11 @@
           "id": "charged-supplier",
           "title": "Can we cancel the cost of delivery?",
           "text": "Yes for the electric field. A sends the single to B and gets it back. On a second copy A sends the whole double, takes it back and only then splits it. When the partner ends up neutral, every measured field change agrees. A local check at B tells the deliveries apart. To weigh the single we need the total work compared with B empty and the same neutral partner present. The Collider’s separate scale takes the source energy as an input. Raising both of its settings by one leaves the weight on exactly the same rungs."
+        },
+        {
+          "id": "charged-support",
+          "title": "What can we weigh while the charge stays put?",
+          "text": "On simulated copies, A holds the negative single. Compare its surroundings with a second preparation missing that charge and three positive charges that balance it. At five contacts, observers count how often a delivery succeeds when it can happen early or late. They also check how much of the field circulates around each loop.\n\nThe extra energy in the stationary field is 5/36 of a field unit on three loops. Add one particular loop and the delivery counts give 97/702. The magnetic readings add 7/1404. The total, 67/468, agrees with a separate check of the stationary field. The original double gives exactly the same answers. [Five contacts and the check](rs:openwave/row_02/light_balance/support/PHASE.md)\n\nCould that whole difference come out as light? Keep all the charges inside. Suppose A reports zero and observer 1553752999 again reports one negative unit. On every one of the five layouts, the field left behind needs at least 1/63 of a unit more than would be available. Someone else would have to supply energy. Observers need a separate reading for the cost of supplying the resting single. [Two observers and the energy budget](rs:openwave/row_02/light_balance/support/DISCHARGE.md) · [Testing a clock made of light](rs:openwave/row_02/light_balance/clock/README.md) · [Testing motion as a scale](rs:openwave/row_02/dressed_charge/RATE.md)"
         },
         {
           "id": "charged-light",
@@ -2446,7 +2452,7 @@
   },
   "sources": {
     "1": ["executable_observer_construction", 24, "Gauss’s law and closed cuts", "Enclosing stations", "openwave/row_01/enclosing-stations.json"],
-    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "452e40372ad2cd1527e7977bc31c7d23f72cd398"],
+    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "a53e9eaff9f4f53b97d104159cd4f5137d52d6a8"],
     "3": ["executable_observer_construction", 7, "The cell clock", "Released-pair clock readings", "openwave/row_03/release-clock.json"],
     "4": ["executable_observer_construction", 27, "Persistence and location", "Two independent particle counters", "openwave/row_04/quantum_flight/readings.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "610208373a89abb7a8dcf758ae0a5dce16d01fe1"],
     "5": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Exact five-wait field records", "openwave/row_05/README.md#exact-records"],
