@@ -26,6 +26,21 @@ EVIDENCE = "https://ldc.floatingpragma.ai/evidence.html#{}"
 EXTERNAL = ' class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab"'
 
 
+class LessonAnchors(HTMLParser):
+    def __init__(self, name):
+        super().__init__()
+        self.name = name
+        self.ids = set()
+
+    def handle_starttag(self, tag, attributes):
+        key = dict(attributes).get("id")
+        if key is None:
+            return
+        if key in self.ids:
+            raise SystemExit(f"Duplicate anchor #{key} in {self.name}")
+        self.ids.add(key)
+
+
 class Tests(HTMLParser):
     """Read each row of the OpenWave index: grade, original test, its short name and the Collider replay label."""
 
@@ -797,6 +812,7 @@ def main():
             raise SystemExit(f"Expected one row standing in {path.name}")
         if f'href="https://ldc.floatingpragma.ai/?experiment=row-{number}"' not in page:
             raise SystemExit(f"{path.name} must link to its Collider replay")
+        LessonAnchors(path.name).feed(page)
         if args.check:
             if not path.is_file() or path.read_text() != page:
                 mismatches.append(path.name)
