@@ -1,7 +1,7 @@
 {
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "919f7e96f60b82f6b1e7234e7c5b163ba36a94a3",
-  "row_audit_revisions": {"2": "b08efe52adede22fde256494150c2bf952f9eeec", "1": "198d8de5ee45a9529f964a157dc59a746934b63e", "26": "dd2ef703f5391eab8a14b10f5fcb1c2597cfeddf", "27": "dd2ef703f5391eab8a14b10f5fcb1c2597cfeddf", "14": "e5369720e0b61ebe6f351e5e3a9f4a96547c8d93", "23": "e5369720e0b61ebe6f351e5e3a9f4a96547c8d93", "28": "90008e284fae355bdd35aeb99c690dd7c4c6cfcd", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "e5369720e0b61ebe6f351e5e3a9f4a96547c8d93"},
+  "row_audit_revisions": {"2": "3ab200f117e6f18abf20370ea5e6d772eb1842de", "1": "198d8de5ee45a9529f964a157dc59a746934b63e", "26": "dd2ef703f5391eab8a14b10f5fcb1c2597cfeddf", "27": "dd2ef703f5391eab8a14b10f5fcb1c2597cfeddf", "14": "e5369720e0b61ebe6f351e5e3a9f4a96547c8d93", "23": "e5369720e0b61ebe6f351e5e3a9f4a96547c8d93", "28": "90008e284fae355bdd35aeb99c690dd7c4c6cfcd", "4": "610208373a89abb7a8dcf758ae0a5dce16d01fe1", "13": "e5369720e0b61ebe6f351e5e3a9f4a96547c8d93"},
   "shared_tests": [
     {"rows": [2, 9, 30], "study": "row_04/public_signal", "revision": "cf66cfb4aef31c1426c8b0ac711a501bed0e3950", "title": "Can the launch be public?", "text": "Yes, if the source can test the two alternatives together at the end. On separate copies, ask 32 and 70 to undo the opening or ask 52 and 56 to compare eleven consecutive readings. A timed replacement keyed to the charge can match every distant reading but erases the return at home. A longer comparison limits the share of independent charge and pulse preparations mixed by classical records to less than 0.0187% at eight tested ages. This needs precise calibrated meters and a common process up to the detector choice. A coherent reconstruction acting on both records could pass.", "catalogue": "memory"},
     {"rows": [13, 14], "study": "row_13/material_loss", "revision": "cf66cfb4aef31c1426c8b0ac711a501bed0e3950", "title": "Can a neutral member leave without changing the field?", "text": "One booked swap destroys the three groups on half the selected attempts while leaving the electric readings and colour signal unchanged. In six further comparisons every material region spanning at most two contacts gives the same statistics for loss and intact relocation. Two reports three contacts apart distinguish the outcomes perfectly. This shows how to detect a lost member. It leaves open whether losing that member costs more work or happens freely.", "catalogue": "groups"},
@@ -323,6 +323,11 @@
           "id": "charged-supplier",
           "title": "Can we cancel the cost of delivery?",
           "text": "Yes for the electric field. A sends the single to B and gets it back. On a second copy A sends the whole double, takes it back and only then splits it. When the partner ends up neutral, every measured field change agrees. A local check at B tells the deliveries apart. To weigh the single we need the total work compared with B empty and the same neutral partner present. The Collider’s separate scale takes the source energy as an input. Raising both of its settings by one leaves the weight on exactly the same rungs."
+        },
+        {
+          "id": "charged-walls",
+          "title": "Can a pattern carry a whole charge?",
+          "text": "Four pairs open on a simulated circuit of twenty observers. Mark a move with 1 and a stay with 0. Each observer adds up the charges at five consecutive places. Where the answer switches, one group reads a positive or negative unit. The observers can find the boundary without choosing where to start counting. [Compare all sixteen records](https://ldc.floatingpragma.ai/LSS/data/observer-readings/charged-walls.json)\n\nWe picked this layout after looking for a field energy that stayed fixed when the two charges moved apart. The patterns 0010, 0011 and 1011 all cost 27/704 of a field unit above a uniform pattern. The test that decides the question is 1010. It has four boundaries and costs exactly the same. The price depends on which pairs disagree. The group also has a different weak current from the electron assignments in the model. [Check the six pair costs](rs:openwave/row_02/ring_reference/walls/README.md)"
         },
         {
           "id": "charged-copies",
@@ -2521,7 +2526,7 @@
   },
   "sources": {
     "1": ["executable_observer_construction", 24, "Gauss’s law and closed cuts", "Enclosing stations", "openwave/row_01/enclosing-stations.json"],
-    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "b08efe52adede22fde256494150c2bf952f9eeec"],
+    "2": ["executable_observer_construction", 30, "Mass and weighing", "Weighing the negative single", "openwave/row_02/catalogue_balance/CHECKS.md", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "3ab200f117e6f18abf20370ea5e6d772eb1842de"],
     "3": ["executable_observer_construction", 7, "The cell clock", "Released-pair clock readings", "openwave/row_03/release-clock.json"],
     "4": ["executable_observer_construction", 27, "Persistence and location", "Two independent particle counters", "openwave/row_04/quantum_flight/readings.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "610208373a89abb7a8dcf758ae0a5dce16d01fe1"],
     "5": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Exact five-wait field records", "openwave/row_05/README.md#exact-records"],
