@@ -1,6 +1,7 @@
 {
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "d0372c341690ffd842f8542bb806b5dc66668737",
+  "row_audit_revisions": {"14": "db97f72af58d20d867e49d5855239622909f4177", "23": "db97f72af58d20d867e49d5855239622909f4177", "28": "db97f72af58d20d867e49d5855239622909f4177"},
   "lessons": {
     "1": {
       "title": "Can charge arrive as a whole unit?",
@@ -870,7 +871,7 @@
                           ]
                  }
                ],
-      "shows": "The simpler preparation shown above gives a positive centre and negative shell. Moving the tags reverses the sign in half of 28 placements. In a separate experiment, two repairs leave the two closest groups with +e/3 together and the third with −e/3 whenever the target is neutral. Looking at all nine sites can reverse the apparent profile.",
+      "shows": "On a moving Level 202 example the negative mean charge stays where the disturbance began. The nearest neighbour signal follows the tip in both charge settings.\n\nThe simpler preparation shown above gives a positive centre and negative shell. Moving the tags reverses the sign in half of 28 placements. In a separate experiment, two repairs leave the two closest groups with +e/3 together and the third with −e/3 whenever the target is neutral. Looking at all nine sites can reverse the apparent profile.",
       "chart": {
                  "kind": "exact",
                  "title": "Charge on nested shells about the load centre",
@@ -892,6 +893,8 @@
                  ]
                ],
       "details": [
+        {"id": "moving-tip", "title": "Does the negative charge travel with the positive centre?", "text": "Follow a moving difference through six contacts on Level 202. The front carries an average of half a positive charge. Its negative partner stays at launch, first one link behind, then two, three, four, three and two. A correlation with the nearest neighbour travels with the front in both the neutral and positive trials. That correlation cannot identify the neutron."},
+        {"id": "packet-recoil", "title": "What happens when both groups get the same push?", "text": "Give nine occupied places and one gap the same push in each trial. On one route the neutral group moves a little less and its centre is positive. Of 1,208 equally short routes, 33 put the two responses in the opposite order and 517 give a negative inner charge. The moving gap can account for the measured position."},
         {"id": "separated-transfer", "title": "Can the neutral group pay for separating the charges?", "text": "Start with nine occupied places and a neutral helper. Move a negative charge to the helper. Separate the two products far enough that their boundaries share no link. If the nine keep nearly the strongest possible exchange signal, the field needs extra work wherever the products land on this little sphere. At contact one arrangement releases work. We would need to weigh the moving group and account for what the helper and the controls supply. [Check the energy balance](rs:openwave/row_14/sealed_transfer/README.md)"},
         {"id": "field-centre", "title": "Does the electric field point to the same centre?", "text": "Find the centre from the work in the electric field. The charge within one step of it is negative on both layouts, about −0.45 and −0.36 of a unit. The neutral marker gives positive sums. Following the recoil of the whole group could decide which centre a scattering experiment would see. [Compare the charge sums](rs:openwave/row_14/sealed_transfer/README.md)"},
         {"id": "neutral-marker", "title": "Which point counts as the centre?", "text": "One of the nine stocks matches a neutral reference. Take a step from it and add the nearby charges. The two layouts give +28/81 and +32/81 of a charge unit, with the opposite total outside. Let all three weak stocks locate the centre together and both inner totals turn negative. A recoil measurement could tell us where the group moves as a whole. [Locate the charge](rs:openwave/row_14/neutral_landmark/README.md)"},
@@ -1437,15 +1440,82 @@
                           ]
                  }
                ],
-      "shows": "Counting enclosed charge gives the same answer as the detector grows. To measure strength, ten neighbours also followed two colours around a ring. Seeing just two spatial patterns gives an apparent exchange strength of 1.532. Resolving all nine gives 1. A coarse measurement combines encounters that the finer instrument can separate.",
-      "open": "Does the interaction come from the tags themselves or the controls that move them? A measurement that separates the two and fixes the physical scale is open. The paper’s declared coupling chain gives α_s(m_Z) = 0.11834 against the measured 0.1180(9).",
+      "shows": "A pair spans one link. Measuring which end holds the charge gives each end half the chances. Finer voltage patterns can make the two contributions cancel. The graph compares two placements of the balancing charges on three pairs. Their responses fall to half in different bands. The measured size accounts for the loss.\n\nCounting enclosed charge gives the same answer as the detector grows. To measure strength, ten neighbours also followed two colours around a ring. Seeing just two spatial patterns gives an apparent exchange strength of 1.532. Resolving all nine gives 1. A coarse measurement combines encounters that the finer instrument can separate.",
+      "open": "Which measured change belongs to the force itself? The measured charge profile explains the fall in power. At Level 202 a separate wave comparison finds the same gain at each frequency. A physical onset independent of the balancing arrangement is open.",
       "research": "rs:openwave/solutions/row_23.md",
       "chart": {
-        "title": "Apparent strength at one stopping setting",
+        "title": "Power returned by three pairs as the probe gets finer",
         "kind": "exact",
-        "unit": "exchange units",
-        "bars": [["Two patterns", 1.532151, "1.532"], ["Four", 1.256004, "1.256"], ["Six", 1.075836, "1.076"], ["Eight", 1.007853, "1.008"], ["Nine", 1, "1.000"]],
-        "note": "Every point uses the same position data. The reference stops independent walkers when they meet."
+        "unit": "fraction of sharp reference",
+        "series": [
+          [
+            "main",
+            "First placement"
+          ],
+          [
+            "warm",
+            "Second placement"
+          ]
+        ],
+        "bars": [
+          [
+            "First placement",
+            0.932616,
+            "0.933",
+            "main",
+            "Coarsest"
+          ],
+          [
+            "Second placement",
+            0.939268,
+            "0.939",
+            "warm",
+            "Coarsest"
+          ],
+          [
+            "First placement",
+            0.760817,
+            "0.761",
+            "main",
+            "Second"
+          ],
+          [
+            "Second placement",
+            0.752578,
+            "0.753",
+            "warm",
+            "Second"
+          ],
+          [
+            "First placement",
+            0.529453,
+            "0.529",
+            "main",
+            "Third"
+          ],
+          [
+            "Second placement",
+            0.446665,
+            "0.447",
+            "warm",
+            "Third"
+          ],
+          [
+            "First placement",
+            0.309888,
+            "0.310",
+            "main",
+            "Finest"
+          ],
+          [
+            "Second placement",
+            0.28773,
+            "0.288",
+            "warm",
+            "Finest"
+          ]
+        ],
+        "note": "The sharp reference equals one. The placements change the location of the balancing charges. The pair at 25 and 66 rises in the last step when examined alone."
       },
       "links": [
                  [
@@ -1454,6 +1524,8 @@
                  ]
                ],
       "details": [
+        {"id": "balanced-power", "title": "What changes when a probe sees both ends separately?", "text": "A coarse voltage pattern acts in much the same way on the two ends. A fine pattern can act with opposite signs, so their contributions cancel. In a separate trial a pointer remembers which end carried the charge. That removes the interference. Counting all outcomes together gives the full signal."},
+        {"id": "incident-modes", "title": "Does a faster wave push harder?", "text": "On the Level 202 patch, four contacts each respond at 25 frequencies. A single quantum at the highest frequency changes the detector more than twice as much as one at the lowest. A separate reading shows the electric fluctuations increased in the same proportion. The gain per unit of local power stays at 1/18."},
         {"id": "driven-pair", "title": "What if the sender changes the rhythm?", "text": "Station 10 sends at most one short charge pulse per trial. The difference between two sets of launch times gives a regular rhythm at station 25. Station 1 measures the effect. Double the frequency twice. The response per unit of input goes from 0.013 to 0.063 to 0.020. A separate charge measurement at 25 predicts the strongest rhythm. [Follow the charged signal](rs:openwave/row_23/delayed_contact/README.md)"},
         {"id": "one-contact-age", "title": "Which part of the setup makes the peak?", "text": "The middle pair can hold a memory of an electric pulse. Let it start listening at many different times across trials, then bring the two charge paths together at a fixed time. The strongest rhythm stands out. Use the same start time on every trial and the weak response per unit of accumulated input is constant. We need to learn which timing the material itself would supply. [Hold the first contact fixed](rs:openwave/row_23/delayed_contact/README.md)"},
         {"id": "incoming-waves", "title": "What if we vary the waves going in?", "text": "Send waves at 26 frequencies. The response even changes sign. During eleven clock readings a wave can push in one direction, then the other. Add the pushes with their signs. One calibration at the lowest frequency predicts the other 100 charge readings. [Incoming waves](rs:openwave/row_23/pair_response/INCIDENT.md)"},
@@ -1637,7 +1709,7 @@
                           ]
                  }
                ],
-      "shows": "Observer 0’s view grows outward from its own home as reports arrive, with no container and no global clock. That order cannot fix Λ by itself, since any finite order has smooth 3+1 realizations of curvature −6, 0 or 6 ([E11](E11), [E13](E13)).\n\nIf the Reciprocal Seam screen of 20·4²⁰² cells is the de Sitter horizon, Λ = 1.0708 × 10⁻⁵² m⁻² at every epoch, so w = −1 and two freely falling observers record D″/D = c²Λ/3 on their own clocks.\n\nObserver 0 reads the radius of its closed screen from its own light record on the complete spheres of Levels 1 to 4: 3.448, 6.239, 12.697 and 25.907 ticks, with the squared radius following the owner count. The reading is the size of the declared carrier and is the same for every smaller Λ.\n\nOn six routes the recorded messages stay equally spaced. A comparison of three direct light arrivals between freely falling clocks would stretch the second gap. A separate clock hand cannot resolve the predicted change. [What the two clocks show](reciprocal-seam-history.html#three-messages)\n\nWhat do telescopes see? The fixed Level 202 prediction for vacuum density is close to the estimate from the microwave sky. Including the spacing of galaxies shifts that estimate higher and makes it more precise. [Compare the two sky measurements](reciprocal-seam-history.html#shared-area)",
+      "shows": "One update can deliver several reports. Their time and receiving inlet do not identify the loads. For a late reader with a proposed memory limit, the chance of a wrong answer can be tested with one randomly chosen address.\n\nObserver 0’s view grows outward from its own home as reports arrive, with no container and no global clock. That order cannot fix Λ by itself, since any finite order has smooth 3+1 realizations of curvature −6, 0 or 6 ([E11](E11), [E13](E13)).\n\nIf the Reciprocal Seam screen of 20·4²⁰² cells is the de Sitter horizon, Λ = 1.0708 × 10⁻⁵² m⁻² at every epoch, so w = −1 and two freely falling observers record D″/D = c²Λ/3 on their own clocks.\n\nObserver 0 reads the radius of its closed screen from its own light record on the complete spheres of Levels 1 to 4: 3.448, 6.239, 12.697 and 25.907 ticks, with the squared radius following the owner count. The reading is the size of the declared carrier and is the same for every smaller Λ.\n\nOn six routes the recorded messages stay equally spaced. A comparison of three direct light arrivals between freely falling clocks would stretch the second gap. A separate clock hand cannot resolve the predicted change. [What the two clocks show](reciprocal-seam-history.html#three-messages)\n\nWhat do telescopes see? The fixed Level 202 prediction for vacuum density is close to the estimate from the microwave sky. Including the spacing of galaxies shifts that estimate higher and makes it more precise. [Compare the two sky measurements](reciprocal-seam-history.html#shared-area)",
       "chart": {
                  "kind": "recorded",
                  "form": "columns",
@@ -1666,6 +1738,10 @@
       "open": "The physical area, horizon identity and conversion from a record to elapsed proper time are open. The proposed constant vacuum would fail if a calibrated observer found an evolving w on this branch or measured Ω_{Λ}h² incompatible with 0.305449.",
       "research": "rs:openwave/solutions/row_28.md",
       "details": [
+        {"id": "late-query", "title": "Can the receiver answer a surprise question?", "text": "Two reports reach observer 0 through inlet 0 at update 2. One reports a double and the other a single. To answer which came from which address, the reader needs more than the time, inlet and totals. Using only the most common answer at each inlet through update 3,000 gives 55,743,325 correct guesses out of 78,035,394 later reports."},
+        {"id": "memory-test", "title": "How could a limit on memory be tested?", "text": "Imagine a reader allowed to keep the timing and counts for free. Give it the proposed horizon allowance for everything else, then choose one address at random. Under independent preparations on the large connected region, this reader must miss more than 8.76% of such questions on average. More accurate answers would rule out those assumptions together. Nobody has observed that loss in the archive."},
+        {"id": "sealed-loads", "title": "Can a short journal hold many answers?", "text": "Yes. Two receivers on the smallest complete sphere learn all 80 initial loads in 12 and 13 updates. Asking about charges one at a time takes more appointments. With continued access, observer 0 and a neighbour each recover 271 charges on a separate 378-owner patch. Which reports a late reader can retain is the missing measurement."},
+        {"id": "five-clocks", "title": "Can a supported clock imitate expansion?", "text": "A clock held in place can give the same readings as one in an expanding vacuum. In a five-station comparison, the first signals would require a single straight ray to have two different continuations. These signals cannot all be direct light paths in either tested stationary geometry."},
         {"id": "clock-order", "title": "Can four neighbours tell whether space is accelerating?", "text": "Observer 0 and three neighbours each keep 65 marks. Their 33,670 pair comparisons tell them which records could precede which others. Even if all four are freely falling and each mark takes the same proper time, flat space works. So do many positive expansion rates. Counting records as equal pieces of volume fails a separate check on these histories. [Fit the four clocks](rs:openwave/row_28/causal_midpoints/README.md)"},
         {"id": "launch-time", "title": "Can one extra possible start time erase a message?", "text": "Yes. Two writers each send a charge around a loop or leave it parked. Together they have nine choices. Give the listener a single copy of the outgoing field and the best joint measurement. With two consecutive possible ages it can distinguish a pair of messages with at least 99% success. With three, every pair misses that target. Timing information counts. [Try the nine choices](rs:openwave/row_28/quantum_words/README.md)"},
         {"id": "horizon-ruler", "title": "Can we check a message count against the sky?", "text": "Suppose the horizon holds only the tested messages that observers can recover with certainty, without seeing the exposure counts. Then the vacuum rate would be at least 59.95 km/s/Mpc after rounding. At an assumed acoustic ruler of 147.05 Mpc, one analysis of galaxy distances admits that edge and a second excludes it. At 145 Mpc both admit it. They use overlapping data. The sky comparison tests the assumptions together. [Compare both distance analyses](rs:openwave/row_28/quantum_words/SUPPORT.md)"},
@@ -2019,7 +2095,7 @@
     "11": ["deriving_the_particle_zoo_from_observer_consistency", 25, "Comparing the same tag across two instruments", "Cable calibration, controls and clock test", "openwave/row_11/echo/registration/README.md", "7ee969853fb98ac0047a1a84d31ff99a8bd942fb", "7ee969853fb98ac0047a1a84d31ff99a8bd942fb"],
     "12": ["executable_observer_construction", 23, "Thirds on the code", "Fractional winding and colour returns", "openwave/row_12/interior-reference.json"],
     "13": ["deriving_the_particle_zoo_from_observer_consistency", 21, "What a particle reading requires", "Three-tag chamber energies", "openwave/row_13/tagged-composites.json"],
-    "14": ["executable_observer_construction", 30, "Mass and weighing", "Charged and neutral chamber readings", "openwave/row_13/tagged-composites.json"],
+    "14": ["executable_observer_construction", 30, "Mass and weighing", "Moving tip and launch", "openwave/row_14/moving_tip/receipts.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "db97f72af58d20d867e49d5855239622909f4177"],
     "15": ["executable_observer_construction", 30, "Mass and weighing", "Exchange energies before unit conversion", "openwave/row_13/tagged-composites.json"],
     "16": ["deriving_the_particle_zoo_from_observer_consistency", 21, "What a particle reading requires", "Related three-tag breakup control", "openwave/row_13/tagged-composites.json"],
     "17": ["deriving_the_particle_zoo_from_observer_consistency", 22, "Discriminating measurements", "Related bound-group energy control", "openwave/row_13/tagged-composites.json"],
@@ -2028,12 +2104,12 @@
     "20": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Camera voltages on held shells", "openwave/row_20/camera-shells.json"],
     "21": ["recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency", 17, "Ranges, echoes and the shape of space", "Opposite-field charge comparison", "openwave/row_21/README.md#compare-the-same-charge-across-opposite-field-preparations"],
     "22": ["deriving_standard_model_gauge_structure_from_observer_overlap_consistency", 20, "The coupling chain and colour links", "Work on the 28 bookings", "openwave/row_22/booking-infima.json"],
-    "23": ["deriving_standard_model_gauge_structure_from_observer_overlap_consistency", 25, "Edge-sector weights and coupling extraction", "Related fixed-separation field-work control", "openwave/row_22/booking-infima.json"],
+    "23": ["deriving_standard_model_gauge_structure_from_observer_overlap_consistency", 25, "Edge-sector weights and coupling extraction", "Balanced power by band", "openwave/row_23/balanced_power/check.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "db97f72af58d20d867e49d5855239622909f4177"],
     "24": ["deriving_the_particle_zoo_from_observer_consistency", 23, "Identifying families through weak decay", "Charged-family candidate control", "particles/standard_model/lepton-candidates.json", "08e36ba1031195fc031992690c36325a58c9b5c6"],
     "25": ["deriving_the_particle_zoo_from_observer_consistency", 9, "Flavour frames and conserved labels", "Neutral-daughter enclosure control", "openwave/row_25/enclosure.json"],
     "26": ["recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency", 11, "Mass, attraction and exterior clock records", "Exterior source–probe readings", "openwave/row_26/exterior-source-probe.json", "66e9dc4f9dfc1600c9c2df1e94eb5d13807851f1"],
     "27": ["recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency", 17, "Ranges, echoes and the shape of space", "Same-seam field-return records", "openwave/row_26/field_budget/receipt.json", "66e9dc4f9dfc1600c9c2df1e94eb5d13807851f1"],
-    "28": ["executable_observer_construction", 33, "Cosmology of the fixed screen", "Clock and curvature comparisons", "openwave/row_28/clock-curvature-test.json"],
+    "28": ["executable_observer_construction", 33, "Cosmology of the fixed screen", "First arrivals and late recall", "openwave/row_28/late_query/recall.json", "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d", "db97f72af58d20d867e49d5855239622909f4177"],
     "29": ["screen_microphysics_and_observer_synchronization", 23, "Exact seam electromagnetism", "Near and held-out far line readings", "openwave/row_29/two_clock_line/line-transfer.json"],
     "30": ["deriving_the_particle_zoo_from_observer_consistency", 21, "What a particle reading requires", "Material-wave release readings", "openwave/row_30/flux-release.json"],
     "31": ["executable_observer_construction", 27, "Bound pairs", "Related bound three-tag energy control", "openwave/row_13/tagged-composites.json"]

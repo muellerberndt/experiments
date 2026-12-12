@@ -676,6 +676,9 @@ def main():
             raise SystemExit(f"OpenWave index row {number} must link to its Collider replay")
     mismatches = []
     for number, test in tests.rows.items():
+        audit_revision = catalogue.get("row_audit_revisions", {}).get(str(number), catalogue["audit_revision"])
+        if not re.fullmatch(r"[0-9a-f]{40}", audit_revision):
+            raise SystemExit(f"Invalid row {number} audit revision")
         path = ROOT / f"reciprocal-seam-row-{number}.html"
         sources = source_links(number, catalogue["revision"], catalogue["sources"])
         lesson = catalogue["lessons"].get(str(number))
