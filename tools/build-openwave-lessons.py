@@ -759,6 +759,21 @@ def main():
         if not re.fullmatch(r"[0-9a-f]{40}", audit_revision):
             raise SystemExit(f"Invalid row {number} audit revision")
         path = ROOT / f"reciprocal-seam-row-{number}.html"
+        # Companion notes carry the same grade and immutable audit link.
+        notes = ROOT / f"reciprocal-seam-row-{number}-notes.html"
+        if notes.is_file():
+            saved = notes.read_text()
+            updated, count = re.subn(
+                rf'<p class="test-links" data-row-standing="{number}">.*?</p>',
+                status_line(number, test["grade"], audit_revision), saved, flags=re.S,
+            )
+            if count != 1:
+                raise SystemExit(f"Expected one row standing in {notes.name}")
+            if saved != updated:
+                if args.check:
+                    mismatches.append(notes.name)
+                else:
+                    notes.write_text(updated)
         sources = source_links(number, catalogue["revision"], catalogue["sources"])
         lesson = catalogue["lessons"].get(str(number))
         if isinstance(lesson, dict):
