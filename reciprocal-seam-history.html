@@ -377,6 +377,35 @@
 </div>
 </details>
 
+<details class="history-detail" id="two-spectra">
+<summary>Can a telescope tell the two vacuum rates apart?</summary>
+<div class="detail-body">
+<p>Point a telescope at two distant sources. Record one familiar line in each spectrum and check how fast its wavelength changes on the telescope’s clock. Light from the more distant source set out when matter had a stronger effect on expansion. Comparing the shifts with the right weight makes the answer much less sensitive to how much matter we assumed.</p>
+<p>The galaxy survey alone measures a product. A slower vacuum expansion and a longer acoustic ruler can look identical. At the Level 202 rate, the thirteen DESI distances put the ruler between 146.80 and 160.90 Mpc. Replacing the most distant pair with the revised hydrogen analysis gives 147.21 to 158.53 Mpc. Only the first interval contains the 147.05 Mpc reference ruler. The two analyses share galaxies.</p>
+<figure class="visual-card">
+<h4>Two fixed vacuum rates on the same clock</h4>
+<div data-calculator hidden>
+<label for="dust-slider">Matter share <output for="dust-slider">31.53%</output></label>
+<input type="range" id="dust-slider" min="0.2691" max="0.3292" step="0.0001" value="0.3153" style="display:block;width:100%;margin:.7rem 0;accent-color:var(--accent)">
+<label><input type="checkbox" checked> Reduce sensitivity to matter</label>
+<table style="width:100%;font-variant-numeric:tabular-nums;table-layout:fixed">
+<caption>Forecast in cm/s per decade</caption>
+<thead><tr><th scope="col">Line</th><th scope="col">Level 202</th><th scope="col">Planck reference</th></tr></thead>
+<tbody>
+<tr><th scope="row">A at z = 0.934</th><td></td><td></td></tr>
+<tr><th scope="row">B at z = 4</th><td></td><td></td></tr>
+<tr><th scope="row" data-comparison>Weighted difference</th><td></td><td></td></tr>
+</tbody></table>
+<p data-effect></p>
+</div>
+<figcaption>The slider spans the original survey’s 95% distance region projected onto the matter share. The closer line shifts towards red and the more distant one towards blue. These are calculated rates. The survey measured distances.</figcaption>
+</figure>
+<p>Multiply the distant shift by 0.39755352 and subtract it from the nearer one. Across the allowed matter fractions the answer is <strong>4.4098 to 4.4134</strong> cm/s per decade for the screen and <strong>4.4500 to 4.4536</strong> for the fixed Planck reference. Errors up to 0.013 cm/s per decade on each line would keep the ranges apart. A drifting instrument or local acceleration of a source could obscure the difference.</p>
+<p>Both forecasts assume a flat universe with matter and constant vacuum energy, ordinary light propagation and stable spectral lines. The Level 202 value also requires the screen to be the observer’s horizon. ΛCDM with a free vacuum rate can give either result.</p>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/ebd5d41857ae3408e926646e0717c175719ff63b/model/candidate_laws/reciprocal_seam/openwave/row_28/acoustic_scale/README.md">Calculation and checked error bound</a> · <a href="https://arxiv.org/abs/2503.14738">DESI distances</a> · <a href="https://arxiv.org/abs/2607.27410">Hydrogen comparison</a> · <a href="reciprocal-seam-row-28.html">What fixes the cosmological constant?</a></p>
+</div></details>
+<script type="module" src="data/universe-history/two-lines.js"></script>
+
 <details class="history-detail" id="structure-growth">
 <summary>Acceleration and how matter clumps</summary>
 <div class="detail-body">

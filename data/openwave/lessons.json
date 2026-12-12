@@ -705,7 +705,7 @@
                           ]
                  }
                ],
-      "shows": "The tagged neutral group of the Reciprocal Seam law has a reproducible profile, a positive core in a negative shell. The core’s sign follows where the preparation puts the stocks, and half of 28 placements flip it.",
+      "shows": "The simpler preparation shown above gives a positive centre and negative shell. Moving the tags reverses the sign in half of 28 placements. In a separate experiment, two repairs leave the two closest groups with +e/3 together and the third with −e/3 whenever the target is neutral. Looking at all nine sites can reverse the apparent profile.",
       "chart": {
                  "kind": "exact",
                  "title": "Charge on nested shells about the load centre",
@@ -718,8 +718,8 @@
                          ],
                  "note": "Owner 48006004 recovers these shells after 58 booked transfers."
                },
-      "open": "Identified physical nucleons, which of the two costs more against a common reference, and a physical length calibration are open. A test with its criterion fixed beforehand asked whether the material meter selects the arrangement of the tags by its energy. The lowest energy is shared by 13 of the 28 arrangements, of both signs, so the meter selects no profile.",
-      "research": "rs:openwave/row_13/README.md",
+      "open": "Which distance scale corresponds to a physical charge measurement? Identifying the neutron and proton also requires a weighing that keeps their own fields and accounts for the outside probe. The material meter gives the lowest energy to 13 of the 28 arrangements, with both signs represented.",
+      "research": "rs:openwave/solutions/row_14.md",
       "links": [
                  [
                    "Measurements, controls and grade",
@@ -727,6 +727,8 @@
                  ]
                ],
       "details": [
+        {"id": "paired-work", "title": "Why compare two copies?", "text": "Subtract the readings from two preparations of the same kind before squaring them. Any field common to both cancels. The neutral group has 0.21984 or 0.22205 more units of work in fluctuations on the two layouts. Holding each weak charge in a fixed place removes the difference. Including the steady field reverses the order on one layout. [Work measured on copies](rs:openwave/row_14/paired_work/README.md)"},
+        {"id": "nine-sites", "title": "What changes when we see the individual charges?", "text": "The observers multiply each charge by the square of its distance from each of nine markers. The sum is negative if the negative charge lies farther out on average. With each group counted at its centre the sum is negative everywhere tested. With the sites counted separately it is negative on 18 of 537 small-sphere layouts and none of 14 Level 202 layouts. The distances count links. [Charges and controls](rs:openwave/row_14/partner_profile/README.md)"},
         {"title": "Which energy belongs to the transition?", "text": "Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. The comparisons use a neutral and a charged preparation with the same total inventory including the companion. Changing the target coupling site made a weak transition resolvable. The reference field can change which candidate has the higher energy. Interpreting the ordering as a proton–neutron mass difference requires additional species and measurements of freely moving matter. [Experiment and controls](rs:openwave/row_14/companion_spectroscopy/README.md)"},
         {"title": "Can three charge readings identify a neutron?", "text": "Three neighbouring regions of a neutral Level 202 preparation read −⅓, +⅔ and −⅓ of the reference charge on about 81% of trials. About 19% gave patterns outside every placement of three point charges with those values. A grouped reference passed on every trial. On the same eight-owner preparation, roughly 43.5% of alternating-site readings exceeded the total absolute charge of the three proposed carriers. An independent material counter confirmed that rate. The restriction applies to a detector with bounded response to just those three charges. A neutron with additional charged degrees of freedom would call for its own test. [Experiment and controls](rs:openwave/row_12/resolved_charge_apertures/README.md)"},
         {"title": "Where does the charge sit in a neutral colour singlet?", "text": "On an eight-owner Level 202 path, the two central owners of a prepared neutral singlet registered about +0.392 elementary charges, and the outermost pair about +0.523. Negative charge lay between them. Even after choosing partners from the weak-stock reading, the best probability of three antisymmetric pairs lay between 0.497760 and 0.497781. The source has six colour stocks and two negative weak stocks. A control with three known pairs passed every pair test. At the same total inventory, separating an exterior companion by one more link changed the energy ordering by half a work unit, as predicted. A neutron identification requires reproducible quark tags and an intrinsic neutron–proton energy ordering. [Experiment and controls](rs:openwave/row_14/neutral_singlet_profile/README.md)"},
@@ -1266,16 +1268,25 @@
                           ]
                  }
                ],
-      "shows": "On the Reciprocal Seam law a cut reads the enclosed charge at every size, so a charge reading is no probe of a running strength. On the complete Level 2 sphere, collars of 7, 12 and 19 owners with three colours fail the single-coupling relation, while a planted control passes. A colour coupling read with one fixed reader on collars of 2, 7 and 19 owners is zero at every scale.",
-      "open": "A coupling read with calibrated probes at two scales is open. The paper’s declared coupling chain gives α_s(m_Z) = 0.11834 against the measured 0.1180(9).",
-      "research": "rs:SCORECARD.md",
+      "shows": "Counting enclosed charge gives the same answer as the detector grows. To measure strength, ten neighbours also followed two colours around a ring. Seeing just two spatial patterns gives an apparent exchange strength of 1.532. Resolving all nine gives 1. A coarse measurement combines encounters that the finer instrument can separate.",
+      "open": "Does the interaction come from the tags themselves or the controls that move them? A measurement that separates the two and fixes the physical scale is open. The paper’s declared coupling chain gives α_s(m_Z) = 0.11834 against the measured 0.1180(9).",
+      "research": "rs:openwave/solutions/row_23.md",
+      "chart": {
+        "title": "Apparent strength at one stopping setting",
+        "kind": "exact",
+        "unit": "exchange units",
+        "bars": [["Two patterns", 1.532151, "1.532"], ["Four", 1.256004, "1.256"], ["Six", 1.075836, "1.076"], ["Eight", 1.007853, "1.008"], ["Nine", 1, "1.000"]],
+        "note": "Every point uses the same position data. The reference stops independent walkers when they meet."
+      },
       "links": [
                  [
-                   "Measurements, controls and grade",
-                   "https://github.com/FloatingPragma/observer-patch-holography/blob/4d3108988d58aba02e4c1fed57b8387283880775/model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/README.md"
+                   "Seven settings and the shared drive",
+                   "rs:openwave/row_23/colour_scattering/README.md"
                  ]
                ],
       "details": [
+        {"id": "shared-commands", "title": "Could two separate rings do the same thing?", "text": "Yes. Send the same list of exchanges to a red tag on one ring and a green tag on another. Their positions match after every step. A phase comparison rules out an ordinary random list. A shared quantum controller with a matched launch and detector reproduces that comparison too. [How the copies work](rs:openwave/row_23/colour_scattering/SHARED.md)"},
+        {"id": "return-test", "title": "Can the coarse result predict the next reading?", "text": "At one stopping setting, accounting for repeat encounters predicts a 5.283% chance of finding the tags three steps apart. Freezing the strength from a different setting predicts 5.545%. The scale comparison above uses a reference that stops two independent walkers when they meet. Other references give different strengths. [Compare the four controls](rs:openwave/row_23/scattering_check/README.md)"},
                    {
                      "title": "Readings",
                      "text": "Cuts of radius 0 to 12 read −1.000000 e before and after the kick; with +e at 7 gateways, radii 4 and 6 read −1 and radii 8 and 10 read 0. Accepted collars of 7, 12 and 19 owners number 82, 55 and 12, and the measured colour ensembles fail one single strength at all three sizes, while a planted ratio of 0.5 is recovered."
@@ -1469,9 +1480,12 @@
                          ],
                  "note": "317 of 320 cells reach observer 0, the last at its tick 24. The counts measure how far reports reached, and no distance."
                },
-      "open": "Whether the screen is the horizon observers measure is open. The de Sitter reading fixes the round trip, on the observer’s own clock, of a signal reflected at a known areal radius, and an evolving w or Ω_{Λ}h² away from 0.305449 would refute it.",
-      "research": "rs:openwave/row_28/README.md",
+      "open": "The physical area, horizon identity and conversion from a record to elapsed proper time are open. The proposed constant vacuum would fail if a calibrated observer found an evolving w on this branch or measured Ω_{Λ}h² incompatible with 0.305449.",
+      "research": "rs:openwave/solutions/row_28.md",
       "details": [
+        {"id": "two-lines", "title": "How could a telescope separate two predictions?", "text": "Measure how two spectral lines drift on the same clock. The weighted difference changes very little when we vary the matter fraction. At redshifts 0.934 and 4 the Level 202 forecast is 4.4098 to 4.4134 cm/s per decade. A fixed Planck reference gives 4.4500 to 4.4536. ΛCDM with a free vacuum rate can give either. [Try the comparison](reciprocal-seam-history.html#two-spectra)"},
+        {"id": "acoustic-ruler", "title": "Why does the length of the ruler matter?", "text": "A slower expansion and a longer acoustic ruler can give identical galaxy distances. At the proposed rate the 95% distance region admits 146.80 to 160.90 Mpc. Updating the last two distances with hydrogen data gives 147.21 to 158.53 Mpc. The reference ruler of 147.05 Mpc fits only the first reduction. The two analyses share observations. [Acoustic comparison](rs:openwave/row_28/acoustic_scale/README.md)"},
+        {"id": "one-tick", "title": "Can a pair use a clock as a thermometer?", "text": "Four pulses calibrate the expected loss of interference. After one local tick all three pairs on the 80-observer sphere retain too much interference for the proposed thermal model at inverse temperatures up to 21 records. The experiment uses calculated probabilities and a supplied ground reference. It tests one clock and detector combination. [One-tick test](rs:openwave/row_28/vacuum_balance/README.md)"},
         {
           "title": "What does the galaxy survey say about a constant vacuum?",
           "text": "DESI DR2 galaxy distances alone fit flat ΛCDM. Adding microwave-background and supernova data favours evolving dark energy by 2.8 to 4.2 standard deviations, depending on the supernova sample. The conditional Level 202 prediction for ΩΛh² is 0.305449. It lies 4.28 posterior standard deviations below the DR2 BAO plus CMB flat-model fit. Deciding between these accounts requires the proper horizon area and a separately predicted acoustic ruler. [DESI measurements](https://arxiv.org/abs/2503.14738) · [OPH distance comparison](rs:openwave/solutions/row_28.md)"
