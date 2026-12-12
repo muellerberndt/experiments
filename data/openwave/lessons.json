@@ -701,7 +701,7 @@
           ]
         }
       ],
-      "shows": "The observer at 1569391614 can separate three lines on a prepared Level 202 network. In one setting the exchange meter reads 4, 5 and 6 units. Adding the same electric work to each leaves two equal gaps.\n\nThe laboratory puts the muon much closer to the electron. Changing the energy unit or moving the zero leaves the middle mark in the same place on either ruler. This rules out those three measured lines as the lepton rest energies on this apparatus.\n\nFive other observers get the same halfway mark. Their three readings are 1.75, 2.75 and 3.75 units above a shared reference. When they try to lower the cost by changing a neighbouring pair, a second detector tells them whether they kept the same label.",
+      "shows": "The observer at 1569391614 can separate three lines on a prepared Level 202 network. In one setting the exchange meter reads 4, 5 and 6 units. Adding the same electric work to each leaves two equal gaps.\n\nThe laboratory puts the muon much closer to the electron. Changing the energy unit or moving the zero leaves the middle mark in the same place on either ruler. This rules out those three measured lines as the lepton rest energies on this apparatus.\n\nFive other observers get the same halfway mark. Their three readings are 1.75, 2.75 and 3.75 units above a shared reference. When they try to lower the cost by changing a neighbouring pair, a second detector tells them whether they kept the same label.\n\nNine positions let the observers see unequal gaps. With only the electric part active on one tree, the middle reading falls one third of the way across. On sixteen paths with compensating records and the full field running, it falls two thirds of the way across. Both miss the muon mark.",
       "open": "A pulse can change which label arrives. Can a second observer follow each family independently, then weigh it at rest and in motion? A solution has to explain why there are exactly three charged leptons and predict the two mass ratios on one scale.",
       "chart": {
         "kind": "exact",
@@ -714,13 +714,23 @@
             "50%"
           ],
           [
+            "Nine · electric",
+            33.333333333,
+            "33.33%"
+          ],
+          [
+            "Nine · full field",
+            66.666666667,
+            "66.67%"
+          ],
+          [
             "Laboratory",
             5.919,
             "5.92%",
             "gray"
           ]
         ],
-        "note": "The first bar is the exact result for all 108 settings. The second uses the measured charged-lepton energies. The laboratory interval spans 5.9188% to 5.9194%."
+        "note": "The seven stations give the same fraction in all 108 settings. The two nine-position tests use different preparations. The laboratory interval spans 5.9188% to 5.9194%."
       },
       "research": "rs:openwave/row_11/README.md",
       "links": [["Try a small exchange", "https://ldc.floatingpragma.ai/particles-leptons.html#charged-energy-minima"], ["Why the label changes", "https://ldc.floatingpragma.ai/journal.html#charged-energy-minima"], ["Try the spacing and interference controls", "https://ldc.floatingpragma.ai/particles-leptons.html#charged-relay"], ["Collider journal · three stationary lines", "https://ldc.floatingpragma.ai/journal.html#charged-relay-lines"]],
@@ -736,7 +746,7 @@
         },
         {
           "title": "Could a different unit rescue these readings?",
-          "text": "No. With the labels held fixed, the middle line sits at 50% on both instruments. The rounded OpenWave numbers put it at 206/3476, about 5.93%. The laboratory masses give about 5.92%. Choosing another unit or zero moves neither fraction. [Proof with rounding](rs:openwave/row_11/LineSpacing.lean)"
+          "text": "No. With the labels held fixed, the middle line sits at 50% on both the five-station and seven-station instruments. The rounded OpenWave numbers put it at 206/3476, about 5.93%. The laboratory masses give about 5.92%. Choosing another unit or zero moves neither fraction. [Proof with rounding](rs:openwave/row_11/LineSpacing.lean)"
         },
         {
           "title": "How many choices did the meter test?",
@@ -749,6 +759,15 @@
         {
           "title": "What survives when the field moves?",
           "text": "On six paths, two stars and this relay, keep the material fixed and run one complete field update. With the same tree reference and ordinary normalizable field preparations, no input passes the pure weak test with certainty at both ends. A different arrangement pairs six tips with their neighbours. Both loading flags pass on 1/100 of prepared copies. Once selected, each label survives any number of field updates on that joint reader. The electric work is equal for all three. [Field release and assumptions](rs:particles/standard_model/charged_lepton_comparison/release_energy/README.md) · [Protected comparisons](rs:particles/standard_model/charged_lepton_comparison/bridge_dressing/README.md)"
+        },
+        {
+          "id": "nine-weak-positions",
+          "title": "Can three different rates survive a full field update?",
+          "text": "Yes. On sixteen bridge paths near 1569393544, observers supply balancing records at loading and undo them at detection. The field evolves without intervention in between. Exactly three independent patterns on nine positions pass the same weak test on arrival and one field record later. The bridges contribute 13, 14 and 29/2 work units. Measured against the first, the others shift by 1/3 and 1/2 radian per record. A probe can take the negative charge and leave those rates unchanged. Shortening one path changes the third pattern’s return. Each pattern uses the same inventory, so fixed rest energies of the ingredients cancel in this comparison. [Bridge records](rs:particles/standard_model/charged_lepton_comparison/nine_echo/README.md) · [Collider journal](https://ldc.floatingpragma.ai/journal.html#nine-weak-positions)"
+        },
+        {
+          "title": "Could changing the path lengths reach the muon mark?",
+          "text": "On a separate tree near 1569394661, only the electric part runs. The readings are 49/36, 67/36 and 103/36 work units. For these three tags, the lengths of the shared paths fix the gaps. The fraction with the smallest denominator in the widened laboratory interval [0.0591876, 0.0591937] is 19/321. Even that would require at least 642 links on one path. The longest path on the measured breadth-first tree has 186. This bound applies to those tags on a common tree. [Electric measurements](rs:particles/standard_model/charged_lepton_comparison/nine_electric/README.md) · [Proof and limits](rs:particles/standard_model/charged_lepton_comparison/nine_tags/README.md) · [Path counts](rs:particles/standard_model/charged_lepton_comparison/nine_tags/readings.json)"
         },
         {
           "title": "Are these three particles with different masses?",
