@@ -1,7 +1,7 @@
 {
   "revision": "84b7115a49ca1c18dcaf2d7d30ad3b1e1fa4c68d",
   "audit_revision": "919f7e96f60b82f6b1e7234e7c5b163ba36a94a3",
-  "row_audit_revisions": {},
+  "row_audit_revisions": {"26": "177d8f772a1042116e0f65173b779e584c56ae4c", "27": "177d8f772a1042116e0f65173b779e584c56ae4c"},
   "shared_tests": [
     {"rows": [2, 4, 9, 30], "study": "free_matter_identity", "title": "Which tag arrived?", "text": "Two receivers always detect an upstream launch. They cannot tell which of two sites sent it or whether its tag was charged. One extra report tells them where to look. The original tag stayed there."},
     {"rows": [1, 8, 9, 12], "study": "charge_identifiability", "title": "Did a helper supply the charge?", "text": "Count the helper’s stocks before and after a successful transfer on separate copies. If the helper loses one unit on every success, a finite bank cannot come back with exactly the same distribution. With three possible counts and half the attempts successful, one probability changes by at least one sixth."},
