@@ -155,6 +155,22 @@
 <p><strong>Both tests succeed with probability one at any stopping count.</strong> The <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/0cc3bd671f05b5541a84924cdd6b0ae9cad2abaf/model/candidate_laws/reciprocal_seam_v4/SPEC.md#the-local-comparison">v4 exchange</a> treats both labels exactly alike. It can change where a receiver finds the signal while preserving the answer, including the sign. A perfect handoff would pass too.</p>
 </section>
 <section class="ow-part">
+<h2 id="four-counts">Can the observers check the motion by looking only at the end?</h2>
+<p>Try sending the signal first from observer 0 and then, on fresh trials, from observer 12. Both senders ask the same question after four counts. How often is the signal back home?</p>
+<figure class="ow-steps">
+<figcaption>Home after four counts · Either starting end</figcaption>
+<div class="ow-bars">
+<label>v4 exchange <meter min="0" max="1" value=".125">12.5%</meter><b>12.5%</b></label>
+<label>Random handoff <meter min="0" max="1" value=".375">37.5%</meter><b>37.5%</b></label>
+</div>
+<p class="ow-chart-note">Calculated frequencies. In the control each meeting uses a fresh fair coin to decide whether to swap. Both rules send the signal from 0 to 12 on 25% of trials, so that trip alone misses the difference.</p>
+</figure>
+<p>Try the reverse trip. At count four, observer 0 receives the signal from 12 on <strong>81.25%</strong> of v4 launches. The two directions give different results because 16 meets 12 first. These readings, together with the colour checks below, show that the two possible routes can reinforce or cancel one another.</p>
+<details><summary>How do we know the meetings treat the two private answers alike?</summary>
+<p>Each pair tries nine preparations using two ways of reading colours. The partners check which two names they still have between them after a meeting. Swapping the names is allowed. Losing a name is a failure.</p>
+<p>Exact agreement in these tests guarantees that the private answer survives. Even waiting forever passes that part. The two launches from opposite ends check movement separately. The inference assumes the same local rule each time a pair meets, with no hidden memory of earlier trials. Reversing both phase signs leaves the location results unchanged. A separate phase comparison resolves that choice.</p>
+<p><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/dace04702050a11b9efd072c7f5eb812c0e5b63e/model/candidate_laws/reciprocal_seam_v4/openwave/onset/two_charts.md">Why nine suffice</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/dace04702050a11b9efd072c7f5eb812c0e5b63e/model/candidate_laws/reciprocal_seam_v4/openwave/onset/two_charts.json">Colour reports</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/dace04702050a11b9efd072c7f5eb812c0e5b63e/model/candidate_laws/reciprocal_seam_v4/openwave/row_04/two_colours.md">Four-count calculation</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/dace04702050a11b9efd072c7f5eb812c0e5b63e/model/candidate_laws/reciprocal_seam_v4/openwave/row_04/test_two_colours.py">Replay</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/dace04702050a11b9efd072c7f5eb812c0e5b63e/model/candidate_laws/reciprocal_seam_v4/openwave/onset/chart_margin.md">What measurement error allows</a></p>
+</details>
 <h2>Can a perfect handoff explain everything?</h2>
 <p>The observers now test the routes themselves. On separate launches they compare two neighbouring sites, shifting the phase of one path by a quarter turn in the second detector setting. When the two routes can reinforce or cancel each other, the frequencies of the detector’s two signs reveal interference.</p>
 <p>Pick any three consecutive stopping counts. For the two contacts in between, test each pair immediately before and after it meets. <strong>At least one of those four comparisons must show interference.</strong> Passing the entire answer along at each meeting gives zero every time.</p>
@@ -206,7 +222,7 @@
 <section class="ow-part">
 <h2>What does this establish for row 4?</h2>
 <p>OpenWave asks whether “the particle state persists in free evolution”. The independent local review grades this <strong>Demonstrated for the v4 launch from one known site</strong>. One moving disturbance keeps its identity and shows recurring interference. It can spread. Whether it forms a bound object or corresponds to a familiar particle remains open.</p>
-<p><strong>Expected ⚠️ Partial · Submission on hold.</strong> The test supplies the closed line, fixed surroundings, matched clocks and complete detectors. A stronger forecast needs independent evidence for why the rule should exchange signals partway while preserving interference. The <a href="https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10">official M10 award</a> remains Partial on Interval Echo. OpenWave has yet to review this v4 result.</p>
+<p><strong>Expected ⚠️ Partial · Submission on hold.</strong> The test supplies the closed line, fixed surroundings, matched clocks and complete detectors. The four-count test tells us which motion fits the simulated reports. A stronger forecast needs an independent reason for the free exchange rule and its repeated use. The <a href="https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10">official M10 award</a> remains Partial on Interval Echo. OpenWave has yet to review this v4 result.</p>
 <p><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/4/v4">v4 replay and held package</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/4">Row 4 package index</a></p>
 <details>
 <summary>Can the Collider also weigh a moving pulse?</summary>
