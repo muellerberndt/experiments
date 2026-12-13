@@ -75,6 +75,7 @@
     step=clamp(n,series.length-1);
     setControl('step',step,series.length-1);
     const data=series[step];
+    el('share-release').href='?law=v4&home='+triple.value+'&field='+field.value+'&step='+step+'#exchange';
     el('release-label').textContent='Comparison '+format(step)+' · probabilities on separate copies';
     el('contrast').replaceChildren();
     ['Negative at B','Odd sign on A–B'].forEach((name,i)=>{
@@ -126,5 +127,39 @@
   }
   receiver.onchange=select;
   select();
-  load('release').then(r=>{series=r;release(step);}).catch(()=>{el('release-label').textContent='Could not load release predictions. Use the release download below.';});
+  const triple=el('triple'), field=el('field');
+  let request=0;
+  function fail() {
+    el('release-label').textContent='Could not load release predictions. Use the release download below.';
+  }
+  load('triples').then(examples=>{
+    for(const ex of examples) triple.add(new Option(String(ex.owners[0]),String(ex.owners[0])));
+    const requested=Number(params.get('home'));
+    triple.value=String(examples.some(x=>x.owners[0]===requested)?requested:1358981654);
+    field.value=params.get('field')==='-1'?'-1':'0';
+    triple.disabled=field.disabled=false;
+    async function choose() {
+      const ticket=++request;
+      series=null;
+      el('contrast').replaceChildren();
+      el('share-release').removeAttribute('href');
+      el('release-label').textContent='Loading this group…';
+      const ex=examples[triple.selectedIndex];
+      const [a,h,b]=ex.owners;
+      const order=ex.priority[0]<ex.priority[1]?'A–H then A–B':'A–B then A–H';
+      const panel=ex.panels[field.selectedIndex];
+      el('triple-info').textContent='A '+a+', H '+h+', B '+b+'. Observer 0 received their reports at ticks '+ex.arrival.map(x=>format(x[0])).join(' / ')+', respectively. Release order · '+order+'.';
+      try {
+        const r=await load(panel==='panel_00'?'release':panel);
+        if(ticket!==request) return;
+        if(r.length!==13953 || r[0].length!==4) throw Error();
+        series=r;
+        release(step);
+      } catch {
+        if(ticket===request) fail();
+      }
+    }
+    triple.onchange=field.onchange=choose;
+    return choose();
+  }).catch(fail);
 })();
