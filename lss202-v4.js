@@ -1,12 +1,36 @@
 (() => {
   const el = id => document.getElementById(id);
   const params = new URLSearchParams(location.search);
-  const v4 = params.get('law') === 'v4';
-  el('data-v4').hidden = !v4;
-  el('data-v3').hidden = v4;
-  if (!v4) return;
-  el('show-v3').removeAttribute('aria-current');
-  el('show-v4').setAttribute('aria-current','page');
+  const laws = ['v3', 'v4', 'v5'];
+  const target = () => el(location.hash.slice(1));
+  const linked = () => target()?.closest('#data-v3, #data-v4, #data-v5')?.id.slice(5) || 'v3';
+  const choice = params.get('law') || linked();
+  const law = laws.includes(choice) ? choice : 'v3';
+  if (!params.has('law')) {
+    window.addEventListener('hashchange', () => {
+      if (linked() !== law) location.reload();
+    });
+  }
+  for (const version of laws) {
+    el('data-' + version).hidden = version !== law;
+    const tab = el('show-' + version);
+    if (version === law) tab.setAttribute('aria-current', 'page');
+    else tab.removeAttribute('aria-current');
+  }
+  el('large-rows').hidden = law === 'v5';
+  if (law === 'v5') {
+    document.title = 'Reciprocal Seam v5 · Recorded ties and simulation data';
+    function openRun() {
+      const anchor = target();
+      const row = anchor ? anchor.closest('#v5-files tbody') : el('v5-' + params.get('run'));
+      if (!row?.matches('#v5-files tbody')) return;
+      row.querySelector('details').open = true;
+      if (!anchor) row.scrollIntoView();
+    }
+    openRun();
+    window.addEventListener('hashchange', openRun);
+  }
+  if (law !== 'v4') return;
   document.title = 'Reciprocal Seam v4 · Observer histories and simulation data';
   const format = n => n.toLocaleString('en-US');
   const receiver = el('receiver');
@@ -107,7 +131,7 @@
     const id=receiver.value;
     hist=null;
     el('history-label').textContent='Loading receiver '+id+'…';
-    el('bins').replaceChildren();el('totals').textContent='';el('limit').textContent='';
+    el('bins').replaceChildren();el('totals').textContent='';el('v4-limit').textContent='';
     plot.width=1;
     el('counts-file').href=cdn+id+'.tsv.gz'; el('journal-file').href=cdn+id+'.npz';
     try {
@@ -119,7 +143,7 @@
       for(const p of r.ports) { const n=sum(p); r.max=Math.max(n,r.max);r.running.push(r.running.at(-1)+n); }
       hist=r;
       el('history-label').textContent='Offset '+id+' · '+format(r.running.at(-1))+' homes. Mean new reports per pixel by port. Peak tick count '+format(r.max)+'.';
-      el('limit').textContent='Last certified tick · '+format(r.arrivals.length);
+      el('v4-limit').textContent='Last certified tick · '+format(r.arrivals.length);
       show(tick);
     } catch {
       if(receiver.value===id) el('history-label').textContent='Could not verify this display. Use the journal and tick downloads below.';

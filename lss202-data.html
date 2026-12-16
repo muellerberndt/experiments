@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reciprocal Seam simulation data · Observer Patch Holography experiments</title>
-<meta name="description" content="Compare Reciprocal Seam v3 and v4 observer histories on AWS. Query a journal version or native material row, or download a run with its checksums.">
+<meta name="description" content="Compare Reciprocal Seam v3, v4 and v5 observer histories. Query a v3 journal or material row, or download a run with its checksums.">
 <link rel="stylesheet" href="atlas-theme.css">
 <style>
 .data-page section p,.data-page section > ul { max-width:78ch; }
@@ -96,6 +96,28 @@
 .instrument .commands {margin-bottom:0}
 #bins tr:last-child {font-weight:650;color:var(--accent)}
 #v4-files details {max-width:78ch}
+#data-v5 .run-table {table-layout:fixed;font-variant-numeric:tabular-nums}
+#data-v5 .run-table tr > * {width:auto}
+#data-v5 .run-table tr:first-child > :last-child {width:27%}
+#data-v5 .run-table :is(th,td) {overflow-wrap:anywhere}
+#data-v5 .run-table small {display:block;color:var(--muted);font-size:.88rem}
+#data-v5 .run-table tbody + tbody tr:first-child > * {border-top:1px solid var(--line)}
+#data-v5 .run-table tbody:target {background:var(--tint)}
+#data-v5 .run-table .download-cell {border-top:0;padding-top:0}
+#data-v5 .v5-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:.75rem 1.5rem;padding-bottom:.5rem}
+#data-v5 .download-cell h3 {margin:.9rem 0 .35rem;font-size:.95rem}
+#data-v5 .download-cell ul {margin:0;padding:0;list-style:none;font-size:.91rem}
+#data-v5 .download-cell li {display:flex;justify-content:space-between;gap:.75rem}
+#data-v5 .download-cell li span {white-space:nowrap;color:var(--muted)}
+#data-v5 .download-cell summary {font-size:.94rem}
+#data-v5 summary {color:var(--accent);font-weight:600}
+@media(max-width:51rem){
+  #data-v5 .run-table tbody {padding:.8rem .95rem}
+  #data-v5 .run-table tr {padding:0}
+  #data-v5 .run-table tbody + tbody {border-top:1px solid var(--line)}
+  #data-v5 .run-table tbody + tbody tr:first-child > *,#data-v5 .run-table tbody tr + tr {border:0}
+  #data-v5 .run-table tr:first-child > :last-child {width:100%}
+}
 @media(max-width:36rem){.law-choice a{width:100%}.instrument .table-wrap{font-size:.8rem}.data-page .instrument .table-wrap :is(td,th){padding-inline:.35rem}}
 </style>
 <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
@@ -118,8 +140,9 @@
 <nav class="law-choice" aria-label="Simulation datasets">
   <a id="show-v3" href="lss202-data.html" aria-current="page">v3 <span>Active reference</span></a>
   <a id="show-v4" href="lss202-data.html?law=v4">v4 <span>Research candidate</span></a>
+  <a id="show-v5" href="lss202-data.html?law=v5">v5 <span>Lead research candidate</span></a>
 </nav>
-<noscript><p><a href="#data-v4">Jump to the v4 downloads</a>. Both datasets appear below.</p></noscript>
+<noscript><p class="test-links"><a href="#data-v3">Browse v3</a><a href="#data-v4">Browse v4</a><a href="#data-v5">Browse v5</a></p></noscript>
 <div id="data-v3">
 <header class="atlas-intro">
 <h2>Reciprocal Seam v3</h2>
@@ -294,7 +317,7 @@ python3 lss202-query.py level202-r7904 journal 7904 --limit 1</code></pre>
 <p id="history-label" role="status">Loading the selected journal…</p>
 <canvas id="history-plot" height="175" aria-label="New reports per local tick, stacked by incoming port. The table below gives the exact selected counts."></canvas>
 <input id="tick-slider" aria-label="Select a local tick" type="range" min="0" max="13952" value="7905">
-<div class="scale"><span>Home · 0</span><span id="limit"></span></div>
+<div class="scale"><span>Home · 0</span><span id="v4-limit"></span></div>
 <div class="controls bookmarks"><button data-tick="0">Home</button><button data-tick="3728">3,728</button><button data-tick="7904">7,904</button><button data-tick="7905">7,905</button><button data-tick="9299">9,299</button><button data-tick="end">Last tick</button></div>
 <div class="table-wrap"><table><caption id="totals"></caption><thead><tr><th>Source</th><th>Load 0</th><th>Load 1</th><th>Load 2</th><th>Total</th></tr></thead><tbody id="bins"></tbody></table></div>
 <p class="commands"><a id="journal-file" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261213-v4-r13952-01/observations/journals/1597151118.npz">Full receiver journal · NPZ</a><a id="counts-file" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261213-v4-r13952-01/observations/journals/1597151118.tsv.gz">Every tick · TSV.gz</a> <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261213-v4-r13952-01/observations/journals/histories.json">Checksums</a></p>
@@ -386,13 +409,346 @@ python3 lss202-query.py level202-r7904 journal 7904 --limit 1</code></pre>
 <p><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v4/openwave/slice202/README.md">Run methods, source and independent checks</a> · <a href="reciprocal-seam-v4-openwave-04.html">What the persistence test shows</a></p>
 </section>
 </div>
+<div id="data-v5">
+<header class="atlas-intro">
+<h2>Reciprocal Seam v5 · Recorded ties</h2>
+<p class="plain-lead">When two neighbours swap loads, can both electric readings stay at zero? Compare their reports with what observer 0 heard about those same homes.</p>
+<p class="test-links"><a href="#v5-files">Download the seven runs</a><a href="#v5-level202-r13952">Level 202 · radius 13,952</a><a href="#v5-check">Check a download</a></p>
+</header>
+<section class="visual-section" aria-labelledby="v5-example">
+<h2 id="v5-example">Two exchanges on Level 1</h2>
+<figure class="visual-card">
+<ol class="visual-steps">
+<li><strong>Observer 0 · home reports</strong><p>At journal version 2, observer 0 hears that home 1 started with load 2. At version 3, it hears that home 18 started with load 1.</p></li>
+<li><strong>Homes 1 and 18 · +4 and −4</strong><p>The neighbours record loads (2,&nbsp;1) going in and (1,&nbsp;2) coming out. Their electric readings have opposite signs.</p></li>
+<li><strong>Homes 38 and 39 · 0 and 0</strong><p>The same swap takes place. Here both loads carry equal charge, so neither end registers an electric change.</p></li>
+</ol>
+<figcaption>Recorded values from <a href="#v5-level1">Level 1, shot 0</a>. Electric readings are in thirds of the model’s charge unit. Observer 0 starts its own journal at version 0 with its home reading. The neighbours record the exchange separately.</figcaption>
+</figure>
+<details><summary>Check these readings in the Level 1 archive</summary>
+<p>Download the Level 1 archive containing every journal. Run this Python example with NumPy in the same folder. The first two numbers on each line give the version and original load recorded by observer 0. The next two give one home’s loads before and after the visit, followed by its signed electric reading.</p>
+<pre><code>import numpy as np
+
+with np.load("level1-seed2026120113.npz") as run:
+    for a, b in [(1, 18), (18, 1), (38, 39), (39, 38)]:
+        port = run["neighbors"][a].tolist().index(b)
+        word = int(run["first_receipts"][0, a])
+        visits = run["visits"][a]
+        loads = [0, 1, 1, 1, 1, 1, 2]
+        print(word &gt;&gt; 4, (word &gt;&gt; 2) &amp; 3, loads[visits[2 + port]],
+              loads[visits[5 + port]], run["electric"][a, port])</code></pre>
+<p>On a contact with odd total load, v5 gives each placement equal probability. The journal contains the starting loads. The visit records tell which placement occurred. The electric readings alone miss an exchange of equally charged stocks. The model assumes enough external work to allow either outcome.</p>
+</details>
+<p class="sources"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/d12df9b21a8ae3a76217a7d9336cfb73547bc762/model/candidate_laws/reciprocal_seam_v5/SPEC.md">The v5 rule and its instruments</a> · <a class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab" href="https://ldc.floatingpragma.ai/v5/catalogue.html">Explore the v5 catalogue in the Collider</a></p>
+</section>
+<section id="v5-files" aria-labelledby="v5-runs">
+<h2 id="v5-runs"><span id="reciprocal-seam-v5">Download the v5 runs</span></h2>
+<p>Each pair that agrees to meet has one turn. With an odd total the neighbours either keep their loads or swap them. A strict pair carries loads 0 and 2 and leaves with one each. A later exchange can make another strict pair. The “at end” count shows how many enrolled pairs could still make this repair after the pass.</p>
+<p>Levels 1–4 include every observer’s journal. Levels 8 and 10 cover the whole sphere with a journal for observer 0. Level 202 covers a patch with a 96-ring buffer. Its pair counts require both ends inside the reporting region.</p>
+<p>Observer 0 counts distinct origins, including itself. Its journal can seal after hearing from only part of a sphere if some homes have no enrolled route to it. On Level 202 the table gives the last reliable journal version before a report can enter from the buffer. The seven receiver histories use key offsets. Observer 0 has offset <code>1597151118</code>.</p>
+<!-- BEGIN v5 manifests -->
+<table class="run-table" aria-labelledby="v5-runs">
+<thead><tr><th scope="col">Run</th><th scope="col">Observer 0</th><th scope="col">Odd totals</th><th scope="col">Strict pairs</th><th scope="col">Downloads</th></tr></thead>
+<tbody id="v5-level1"><tr>
+<th scope="row" id="reciprocal-seam-v5-level1"><strong><a href="?law=v5&amp;run=level1#v5-level1">Level 1</a></strong>Whole sphere<small>80 homes</small></th>
+<td data-label="Observer 0">80 homes<small>Seal · 12</small></td>
+<td data-label="Odd totals">37 pairs<small>18 swaps</small></td>
+<td data-label="Strict pairs">2 repaired<small>3 at end</small></td>
+<td data-label="Downloads"><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/level1-seed2026120113.npz" title="level1/level1-seed2026120113.npz">All journals · 10.8&nbsp;kB</a>
+<small><a aria-label="Level 1 manifest" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/manifest.json">Manifest</a> · 20 files · 26.5&nbsp;kB</small></td>
+</tr><tr><td class="download-cell" colspan="5">
+<details><summary>More Level 1 downloads · 19 files</summary>
+<div class="v5-list">
+<div><h3>Observer records</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/level1-observer0-journal.npz">level1-observer0-journal.npz</a><span title="771 bytes">771&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/level1-observer0-route.txt.gz">level1-observer0-route.txt.gz</a><span title="87 bytes">87&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/level1-observer0.json">level1-observer0.json</a><span title="1,498 bytes">1.5&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Pair comparisons and formations</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/catalogue/abstain.bin">abstain.bin</a><span title="360 bytes">360&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/catalogue/counts.json">counts.json</a><span title="1,205 bytes">1.21&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/catalogue/footprints.bin">footprints.bin</a><span title="80 bytes">80&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/catalogue/formations.bin">formations.bin</a><span title="64 bytes">64&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/catalogue/quiet.bin">quiet.bin</a><span title="1,584 bytes">1.58&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/catalogue/strict_silent.bin">strict_silent.bin</a><span title="48 bytes">48&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/catalogue/tie_exchange.bin">tie_exchange.bin</a><span title="432 bytes">432&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/catalogue/tie_stay.bin">tie_stay.bin</a><span title="456 bytes">456&nbsp;B</span></li>
+</ul></div>
+<div><h3>Home records and wiring</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/material/electric-summary.json">electric-summary.json</a><span title="626 bytes">626&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/material/electric.i8">electric.i8</a><span title="640 bytes">640&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/material/neighbors.u32">neighbors.u32</a><span title="960 bytes">960&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/material/ports.u8">ports.u8</a><span title="240 bytes">240&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/material/reverse.u8">reverse.u8</a><span title="240 bytes">240&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/material/rows.u8">rows.u8</a><span title="3,840 bytes">3.84&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/material/summary.json">summary.json</a><span title="1,654 bytes">1.65&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level1/material/visits.u8">visits.u8</a><span title="960 bytes">960&nbsp;B</span></li>
+</ul></div>
+</div></details></td></tr></tbody>
+<tbody id="v5-level2"><tr>
+<th scope="row" id="reciprocal-seam-v5-level2"><strong><a href="?law=v5&amp;run=level2#v5-level2">Level 2</a></strong>Whole sphere<small>320 homes</small></th>
+<td data-label="Observer 0">317 homes<small>Seal · 25</small></td>
+<td data-label="Odd totals">161 pairs<small>86 swaps</small></td>
+<td data-label="Strict pairs">10 repaired<small>9 at end</small></td>
+<td data-label="Downloads"><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/level2-seed2026120113.npz" title="level2/level2-seed2026120113.npz">All journals · 102&nbsp;kB</a>
+<small><a aria-label="Level 2 manifest" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/manifest.json">Manifest</a> · 21 files · 148&nbsp;kB</small></td>
+</tr><tr><td class="download-cell" colspan="5">
+<details><summary>More Level 2 downloads · 20 files</summary>
+<div class="v5-list">
+<div><h3>Observer records</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/level2-observer0-journal.npz">level2-observer0-journal.npz</a><span title="1,053 bytes">1.05&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/level2-observer0-route.txt.gz">level2-observer0-route.txt.gz</a><span title="160 bytes">160&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/level2-observer0.json">level2-observer0.json</a><span title="1,546 bytes">1.55&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Pair comparisons and formations</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/catalogue/abstain.bin">abstain.bin</a><span title="1,656 bytes">1.66&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/catalogue/counts.json">counts.json</a><span title="1,240 bytes">1.24&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/catalogue/footprints.bin">footprints.bin</a><span title="400 bytes">400&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/catalogue/formations.bin">formations.bin</a><span title="288 bytes">288&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/catalogue/quiet.bin">quiet.bin</a><span title="5,760 bytes">5.76&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/catalogue/strict_electric.bin">strict_electric.bin</a><span title="120 bytes">120&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/catalogue/strict_silent.bin">strict_silent.bin</a><span title="120 bytes">120&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/catalogue/tie_exchange.bin">tie_exchange.bin</a><span title="2,064 bytes">2.06&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/catalogue/tie_stay.bin">tie_stay.bin</a><span title="1,800 bytes">1.8&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Home records and wiring</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/material/electric-summary.json">electric-summary.json</a><span title="634 bytes">634&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/material/electric.i8">electric.i8</a><span title="2,560 bytes">2.56&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/material/neighbors.u32">neighbors.u32</a><span title="3,840 bytes">3.84&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/material/ports.u8">ports.u8</a><span title="960 bytes">960&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/material/reverse.u8">reverse.u8</a><span title="960 bytes">960&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/material/rows.u8">rows.u8</a><span title="15,360 bytes">15.4&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/material/summary.json">summary.json</a><span title="1,672 bytes">1.67&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level2/material/visits.u8">visits.u8</a><span title="3,840 bytes">3.84&nbsp;kB</span></li>
+</ul></div>
+</div></details></td></tr></tbody>
+<tbody id="v5-level3"><tr>
+<th scope="row" id="reciprocal-seam-v5-level3"><strong><a href="?law=v5&amp;run=level3#v5-level3">Level 3</a></strong>Whole sphere<small>1,280 homes</small></th>
+<td data-label="Observer 0">1,278 homes<small>Seal · 49</small></td>
+<td data-label="Odd totals">614 pairs<small>320 swaps</small></td>
+<td data-label="Strict pairs">44 repaired<small>26 at end</small></td>
+<td data-label="Downloads"><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/level3-seed2026120113.npz" title="level3/level3-seed2026120113.npz">All journals · 1.42&nbsp;MB</a>
+<small><a aria-label="Level 3 manifest" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/manifest.json">Manifest</a> · 21 files · 1.59&nbsp;MB</small></td>
+</tr><tr><td class="download-cell" colspan="5">
+<details><summary>More Level 3 downloads · 20 files</summary>
+<div class="v5-list">
+<div><h3>Observer records</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/level3-observer0-journal.npz">level3-observer0-journal.npz</a><span title="1,862 bytes">1.86&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/level3-observer0-route.txt.gz">level3-observer0-route.txt.gz</a><span title="299 bytes">299&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/level3-observer0.json">level3-observer0.json</a><span title="1,555 bytes">1.55&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Pair comparisons and formations</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/catalogue/abstain.bin">abstain.bin</a><span title="5,976 bytes">5.98&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/catalogue/counts.json">counts.json</a><span title="1,295 bytes">1.29&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/catalogue/footprints.bin">footprints.bin</a><span title="1,760 bytes">1.76&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/catalogue/formations.bin">formations.bin</a><span title="1,376 bytes">1.38&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/catalogue/quiet.bin">quiet.bin</a><span title="24,312 bytes">24.3&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/catalogue/strict_electric.bin">strict_electric.bin</a><span title="504 bytes">504&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/catalogue/strict_silent.bin">strict_silent.bin</a><span title="552 bytes">552&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/catalogue/tie_exchange.bin">tie_exchange.bin</a><span title="7,680 bytes">7.68&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/catalogue/tie_stay.bin">tie_stay.bin</a><span title="7,056 bytes">7.06&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Home records and wiring</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/material/electric-summary.json">electric-summary.json</a><span title="643 bytes">643&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/material/electric.i8">electric.i8</a><span title="10,240 bytes">10.2&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/material/neighbors.u32">neighbors.u32</a><span title="15,360 bytes">15.4&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/material/ports.u8">ports.u8</a><span title="3,840 bytes">3.84&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/material/reverse.u8">reverse.u8</a><span title="3,840 bytes">3.84&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/material/rows.u8">rows.u8</a><span title="61,440 bytes">61.4&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/material/summary.json">summary.json</a><span title="1,710 bytes">1.71&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level3/material/visits.u8">visits.u8</a><span title="15,360 bytes">15.4&nbsp;kB</span></li>
+</ul></div>
+</div></details></td></tr></tbody>
+<tbody id="v5-level4"><tr>
+<th scope="row" id="reciprocal-seam-v5-level4"><strong><a href="?law=v5&amp;run=level4#v5-level4">Level 4</a></strong>Whole sphere<small>5,120 homes</small></th>
+<td data-label="Observer 0">5,113 homes<small>Seal · 96</small></td>
+<td data-label="Odd totals">2,505 pairs<small>1,291 swaps</small></td>
+<td data-label="Strict pairs">183 repaired<small>100 at end</small></td>
+<td data-label="Downloads"><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/level4-seed2026120113.npz" title="level4/level4-seed2026120113.npz">All journals · 24.5&nbsp;MB</a>
+<small><a aria-label="Level 4 manifest" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/manifest.json">Manifest</a> · 21 files · 25.1&nbsp;MB</small></td>
+</tr><tr><td class="download-cell" colspan="5">
+<details><summary>More Level 4 downloads · 20 files</summary>
+<div class="v5-list">
+<div><h3>Observer records</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/level4-observer0-journal.npz">level4-observer0-journal.npz</a><span title="4,619 bytes">4.62&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/level4-observer0-route.txt.gz">level4-observer0-route.txt.gz</a><span title="580 bytes">580&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/level4-observer0.json">level4-observer0.json</a><span title="1,561 bytes">1.56&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Pair comparisons and formations</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/catalogue/abstain.bin">abstain.bin</a><span title="21,384 bytes">21.4&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/catalogue/counts.json">counts.json</a><span title="1,338 bytes">1.34&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/catalogue/footprints.bin">footprints.bin</a><span title="7,320 bytes">7.32&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/catalogue/formations.bin">formations.bin</a><span title="5,472 bytes">5.47&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/catalogue/quiet.bin">quiet.bin</a><span title="98,424 bytes">98.4&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/catalogue/strict_electric.bin">strict_electric.bin</a><span title="2,232 bytes">2.23&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/catalogue/strict_silent.bin">strict_silent.bin</a><span title="2,160 bytes">2.16&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/catalogue/tie_exchange.bin">tie_exchange.bin</a><span title="30,984 bytes">31&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/catalogue/tie_stay.bin">tie_stay.bin</a><span title="29,136 bytes">29.1&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Home records and wiring</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/material/electric-summary.json">electric-summary.json</a><span title="648 bytes">648&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/material/electric.i8">electric.i8</a><span title="40,960 bytes">41&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/material/neighbors.u32">neighbors.u32</a><span title="61,440 bytes">61.4&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/material/ports.u8">ports.u8</a><span title="15,360 bytes">15.4&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/material/reverse.u8">reverse.u8</a><span title="15,360 bytes">15.4&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/material/rows.u8">rows.u8</a><span title="245,760 bytes">246&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/material/summary.json">summary.json</a><span title="1,759 bytes">1.76&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level4/material/visits.u8">visits.u8</a><span title="61,440 bytes">61.4&nbsp;kB</span></li>
+</ul></div>
+</div></details></td></tr></tbody>
+<tbody id="v5-level8"><tr>
+<th scope="row" id="reciprocal-seam-v5-level8"><strong><a href="?law=v5&amp;run=level8#v5-level8">Level 8</a></strong>Whole sphere<small>1,310,720 homes</small></th>
+<td data-label="Observer 0">1,307,271 homes<small>Seal · 1,536</small></td>
+<td data-label="Odd totals">641,824 pairs<small>320,506 swaps</small></td>
+<td data-label="Strict pairs">52,827 repaired<small>22,672 at end</small></td>
+<td data-label="Downloads"><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/level8-observer0-journal.npz" title="level8/level8-observer0-journal.npz">Observer 0 journal · 792&nbsp;kB</a>
+<small><a aria-label="Level 8 manifest" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/manifest.json">Manifest</a> · 20 files · 164&nbsp;MB</small></td>
+</tr><tr><td class="download-cell" colspan="5">
+<details><summary>More Level 8 downloads · 19 files</summary>
+<div class="v5-list">
+<div><h3>Observer records</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/level8-observer0-route.txt.gz">level8-observer0-route.txt.gz</a><span title="10,862 bytes">10.9&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/level8-observer0.json">level8-observer0.json</a><span title="1,714 bytes">1.71&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Pair comparisons and formations</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/catalogue/abstain.bin">abstain.bin</a><span title="5,725,608 bytes">5.73&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/catalogue/counts.json">counts.json</a><span title="1,601 bytes">1.6&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/catalogue/footprints.bin">footprints.bin</a><span title="2,113,080 bytes">2.11&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/catalogue/formations.bin">formations.bin</a><span title="1,551,712 bytes">1.55&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/catalogue/quiet.bin">quiet.bin</a><span title="24,788,688 bytes">24.8&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/catalogue/strict_electric.bin">strict_electric.bin</a><span title="632,784 bytes">633&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/catalogue/strict_silent.bin">strict_silent.bin</a><span title="635,064 bytes">635&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/catalogue/tie_exchange.bin">tie_exchange.bin</a><span title="7,692,144 bytes">7.69&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/catalogue/tie_stay.bin">tie_stay.bin</a><span title="7,711,632 bytes">7.71&nbsp;MB</span></li>
+</ul></div>
+<div><h3>Home records and wiring</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/material/electric-summary.json">electric-summary.json</a><span title="680 bytes">680&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/material/electric.i8">electric.i8</a><span title="10,485,760 bytes">10.5&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/material/neighbors.u32">neighbors.u32</a><span title="15,728,640 bytes">15.7&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/material/ports.u8">ports.u8</a><span title="3,932,160 bytes">3.93&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/material/reverse.u8">reverse.u8</a><span title="3,932,160 bytes">3.93&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/material/rows.u8">rows.u8</a><span title="62,914,560 bytes">62.9&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/material/summary.json">summary.json</a><span title="2,408 bytes">2.41&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level8/material/visits.u8">visits.u8</a><span title="15,728,640 bytes">15.7&nbsp;MB</span></li>
+</ul></div>
+</div></details></td></tr></tbody>
+<tbody id="v5-level10"><tr>
+<th scope="row" id="reciprocal-seam-v5-level10"><strong><a href="?law=v5&amp;run=level10#v5-level10">Level 10</a></strong>Whole sphere<small>20,971,520 homes</small></th>
+<td data-label="Observer 0">20,916,303 homes<small>Seal · 6,144</small></td>
+<td data-label="Odd totals">10,273,273 pairs<small>5,137,527 swaps</small></td>
+<td data-label="Strict pairs">846,602 repaired<small>361,142 at end</small></td>
+<td data-label="Downloads"><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/level10-observer0-journal.npz" title="level10/level10-observer0-journal.npz">Observer 0 journal · 12.4&nbsp;MB</a>
+<small><a aria-label="Level 10 manifest" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/manifest.json">Manifest</a> · 20 files · 2.63&nbsp;GB</small></td>
+</tr><tr><td class="download-cell" colspan="5">
+<details><summary>More Level 10 downloads · 19 files</summary>
+<div class="v5-list">
+<div><h3>Observer records</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/level10-observer0-route.txt.gz">level10-observer0-route.txt.gz</a><span title="44,832 bytes">44.8&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/level10-observer0.json">level10-observer0.json</a><span title="1,892 bytes">1.89&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Pair comparisons and formations</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/catalogue/abstain.bin">abstain.bin</a><span title="91,404,432 bytes">91.4&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/catalogue/counts.json">counts.json</a><span title="1,711 bytes">1.71&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/catalogue/footprints.bin">footprints.bin</a><span title="33,864,080 bytes">33.9&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/catalogue/formations.bin">formations.bin</a><span title="24,934,176 bytes">24.9&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/catalogue/quiet.bin">quiet.bin</a><span title="396,693,288 bytes">397&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/catalogue/strict_electric.bin">strict_electric.bin</a><span title="10,170,624 bytes">10.2&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/catalogue/strict_silent.bin">strict_silent.bin</a><span title="10,147,824 bytes">10.1&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/catalogue/tie_exchange.bin">tie_exchange.bin</a><span title="123,300,648 bytes">123&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/catalogue/tie_stay.bin">tie_stay.bin</a><span title="123,257,904 bytes">123&nbsp;MB</span></li>
+</ul></div>
+<div><h3>Home records and wiring</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/material/electric-summary.json">electric-summary.json</a><span title="693 bytes">693&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/material/electric.i8">electric.i8</a><span title="167,772,160 bytes">168&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/material/neighbors.u32">neighbors.u32</a><span title="251,658,240 bytes">252&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/material/ports.u8">ports.u8</a><span title="62,914,560 bytes">62.9&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/material/reverse.u8">reverse.u8</a><span title="62,914,560 bytes">62.9&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/material/rows.u8">rows.u8</a><span title="1,006,632,960 bytes">1.01&nbsp;GB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/material/summary.json">summary.json</a><span title="2,703 bytes">2.7&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level10/material/visits.u8">visits.u8</a><span title="251,658,240 bytes">252&nbsp;MB</span></li>
+</ul></div>
+</div></details></td></tr></tbody>
+<tbody id="v5-level202-r13952"><tr>
+<th scope="row" id="reciprocal-seam-v5-level202-r13952"><strong><a href="?law=v5&amp;run=level202-r13952#v5-level202-r13952">Level 202</a></strong>Radius 13,952<small>292,008,385 homes</small></th>
+<td data-label="Observer 0">284,099,809 homes<small>Last reliable · 13,952</small></td>
+<td data-label="Odd totals">143,072,270 pairs<small>71,538,184 swaps</small></td>
+<td data-label="Strict pairs">11,779,822 repaired<small>5,019,099 at end</small></td>
+<td data-label="Downloads"><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/level202-central-journal.npz" title="level202-r13952/level202-central-journal.npz">Observer 0 journal · 171&nbsp;MB</a>
+<small><a aria-label="Level 202 manifest" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/manifest.json">Manifest</a> · 41 files · 40.6&nbsp;GB</small></td>
+</tr><tr><td class="download-cell" colspan="5">
+<details><summary>More Level 202 downloads · 40 files</summary>
+<div class="v5-list">
+<div><h3>Observer records</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/level202-central-route.txt.gz">level202-central-route.txt.gz</a><span title="104,574 bytes">105&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/level202-central.json">level202-central.json</a><span title="1,469 bytes">1.47&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Seven journals and counts</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1565594273.npz">1565594273.npz</a><span title="91,770,652 bytes">91.8&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1565594273.tsv.gz">1565594273.tsv.gz</a><span title="87,059 bytes">87.1&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1565594275.npz">1565594275.npz</a><span title="91,770,663 bytes">91.8&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1565594275.tsv.gz">1565594275.tsv.gz</a><span title="87,023 bytes">87&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1565594284.npz">1565594284.npz</a><span title="91,772,004 bytes">91.8&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1565594284.tsv.gz">1565594284.tsv.gz</a><span title="91,701 bytes">91.7&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1597151106.npz">1597151106.npz</a><span title="170,630,523 bytes">171&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1597151106.tsv.gz">1597151106.tsv.gz</a><span title="254,555 bytes">255&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1597151113.npz">1597151113.npz</a><span title="170,629,407 bytes">171&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1597151113.tsv.gz">1597151113.tsv.gz</a><span title="253,148 bytes">253&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1597151118.npz">1597151118.npz</a><span title="170,640,053 bytes">171&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1597151118.tsv.gz">1597151118.tsv.gz</a><span title="248,356 bytes">248&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1597151119.npz">1597151119.npz</a><span title="170,565,260 bytes">171&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/1597151119.tsv.gz">1597151119.tsv.gz</a><span title="182,723 bytes">183&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/exchanges.json">exchanges.json</a><span title="3,870 bytes">3.87&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/histories.json">histories.json</a><span title="2,835 bytes">2.83&nbsp;kB</span></li>
+</ul></div>
+<div><h3>Pair comparisons and formations</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/catalogue/abstain.bin">abstain.bin</a><span title="1,272,931,920 bytes">1.27&nbsp;GB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/catalogue/central.json">central.json</a><span title="10,306 bytes">10.3&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/catalogue/counts.json">counts.json</a><span title="1,835 bytes">1.83&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/catalogue/footprints.bin">footprints.bin</a><span title="471,258,360 bytes">471&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/catalogue/formations.bin">formations.bin</a><span title="347,232,544 bytes">347&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/catalogue/quiet.bin">quiet.bin</a><span title="5,522,166,288 bytes">5.52&nbsp;GB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/catalogue/strict_electric.bin">strict_electric.bin</a><span title="141,352,776 bytes">141&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/catalogue/strict_silent.bin">strict_silent.bin</a><span title="141,362,952 bytes">141&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/catalogue/tie_exchange.bin">tie_exchange.bin</a><span title="1,716,916,416 bytes">1.72&nbsp;GB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/catalogue/tie_stay.bin">tie_stay.bin</a><span title="1,716,818,064 bytes">1.72&nbsp;GB</span></li>
+</ul></div>
+<div><h3>Home records and wiring</h3><ul>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/boundary.json">boundary.json</a><span title="326 bytes">326&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/core-mask.u8">core-mask.u8</a><span title="296,040,529 bytes">296&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/electric-summary.json">electric-summary.json</a><span title="706 bytes">706&nbsp;B</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/electric.i8">electric.i8</a><span title="2,368,324,232 bytes">2.37&nbsp;GB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/geometry.json">geometry.json</a><span title="1,459 bytes">1.46&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/keys.u64">keys.u64</a><span title="2,368,324,232 bytes">2.37&nbsp;GB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/neighbors.u32">neighbors.u32</a><span title="3,552,486,348 bytes">3.55&nbsp;GB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/ports.u8">ports.u8</a><span title="888,121,587 bytes">888&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/reverse.u8">reverse.u8</a><span title="888,121,587 bytes">888&nbsp;MB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/rows.u8">rows.u8</a><span title="14,209,945,392 bytes">14.2&nbsp;GB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/summary.json">summary.json</a><span title="2,907 bytes">2.91&nbsp;kB</span></li>
+<li><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/material/visits.u8">visits.u8</a><span title="3,552,486,348 bytes">3.55&nbsp;GB</span></li>
+</ul></div>
+</div></details></td></tr></tbody>
+</table>
+<h2 id="v5-check">Check a download</h2>
+<p>Release <code>20261216-recorded-seam-v5</code> · campaign <code>20261216-v5-r13952-02</code>. Each manifest gives file names, exact byte counts and SHA-256 digests. The totals above exclude the manifests and use decimal units.</p>
+<p class="test-links"><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/campaign.json">Campaign manifest</a><a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/inputs.json">Inputs and source digests</a><a href="data/v5-13952/SHA256SUMS.txt" download>All 173 SHA-256 checksums</a></p>
+<!-- END v5 manifests -->
+<p>To check one file, find its path in the checksum list. For the Level 1 example, run the following command in the download folder and compare all 64 characters with that line.</p>
+<pre><code>openssl dgst -sha256 level1-seed2026120113.npz</code></pre>
+<details><summary>Verify the complete list</summary>
+<p>The <a href="tools/build-v5-data.py">Atlas verification script</a> matches the table and checksum list to the <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5/cloud/receipts">campaign receipts</a>. Run it from an Atlas checkout with the receipts folder on disk.</p>
+<pre><code>python3 tools/build-v5-data.py --check --receipts path/to/receipts --cdn</code></pre>
+<p>For each public link the script checks the byte count. It hashes files up to 1 MiB and compares the server’s SHA-256 header for larger files. To hash every downloaded file in full, replace <code>--cdn</code> with <code>--mirror path/to/observations</code> and keep the paths from the checksum list.</p>
+</details>
+<p>The run files contain recorded placements, terminal readings and detector results on matched copies. A coherent release requires a separate experiment. See the <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/README.md">v5 reading and replay guide</a>. The <a href="lss202-data.html#query">query console</a> reads v3.</p>
+</section>
+</div>
 <section id="large-rows">
 <h2>Download the Level 13 rows in parts</h2>
 <p>Both campaigns give the same 60 GiB of primary rows. The download uses the verified v4 copy. A single request for this file exceeds the server’s limit. Save <a href="level13-rows.py" download>level13-rows.py</a> and run <code>python3 level13-rows.py</code> in a folder with enough free space. Python 3.9 or newer is sufficient. Run it again after an interruption to resume.</p>
 <p>The script checks each range and verifies the complete SHA-256 before renaming the partial file to <code>rows.u8</code>. The <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261213-v4-r13952-01/observations/level13/manifest.json">Level 13 manifest</a> gives the expected digest. To read just one holder, request bytes <code>48i</code> through <code>48i + 47</code> at the URL in the script, with i the zero-based native index.</p>
 </section>
 </main>
-<script src="lss202-v4.js?v=39"></script>
+<script src="lss202-v4.js?v=40"></script>
 <script>
 (() => {
   if (document.getElementById('data-v3').hidden) return;
