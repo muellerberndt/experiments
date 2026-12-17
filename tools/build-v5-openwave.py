@@ -113,6 +113,17 @@ def render_row(row, models):
         )
     if n in (3, 14, 15):
         links.append(f'<a href="{CLOCK}">Two-neighbour clock</a>')
+    followups = {
+        4: ("row_04/APPOINTMENT", "Recognising a ready pair"),
+        13: ("baryons/REJOIN", "The companion test"),
+        14: ("baryons/REACTION", "What charge can fix"),
+        15: ("baryons/REVERSE", "An independent return test"),
+        23: ("action/return_kernel", "Reading three distances"),
+        26: ("world/rim", "The boundary detector"),
+    }
+    if n in followups:
+        path, label = followups[n]
+        links.append(f'<a href="{V5}/openwave/{path}.md">{label}</a>')
     if n in (14, 26):
         path, label = (
             ("FIELD", "Ten detector settings")
@@ -187,10 +198,11 @@ def render(rows, revision):
 <body class="atlas-page">
 <main>
 <header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
-<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html" aria-current="location">OpenWave</a></nav>
+<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-v5-openwave.html" aria-current="location">OpenWave</a></nav>
 <article class="benchmark-overview" aria-labelledby="v5-title">
 <header class="atlas-intro"><h1 id="v5-title">OpenWave · Reciprocal Seam v5</h1>
-<p class="benchmark-lead">What can observers establish from their shared records? Each row gives the v5 reading and the next test. Try the <a href="{CLOCK}">field clock</a> to see how two neighbours can identify a stop even when each link’s individual odds stay fixed.</p>
+<p class="benchmark-lead">The 3+1D field under study is the world observers reconstruct holographically from their records on the settled sphere. Explore it in {collider("LDC Holographic world", "?mode=world")}.</p>
+<p>A detector tells an observer which outcomes it can distinguish. Each observer keeps its own <a href="{CLOCK}">clock</a>. Shared spacetime describes the events they can compare. The <a href="{V5}/openwave/world/README.md">evidence</a> distinguishes archived observations from fresh experiments at reconstructed locations.</p>
 <aside class="openwave-notice" role="note" aria-labelledby="openwave-notice-title">
 <p class="notice-title" id="openwave-notice-title">Internal evaluation, not the official OpenWave assessment</p>
 <p>We graded <a href="{OW}">OpenWave’s criteria</a> on <a href="{V5}/README.md">Reciprocal Seam v5</a>. OpenWave has not reviewed or verified these grades or forecasts. Its official OPH column, M10, assesses Interval Echo.</p>
@@ -208,7 +220,7 @@ def render(rows, revision):
 {tables}
 <footer class="openwave-intro">
 <p><strong>All v5 rows.</strong> Local grades · {grades["demonstrated"]} Demonstrated, {grades["partial"]} Partial, {grades["open"]} Open. Forecasts · {forecasts["✅"]} full credit, {forecasts["⚠️"]} partial credit, {forecasts["🚧"]} no credit.</p>
-<p><a href="{V5}/EVALUATION.json">v5 evaluation data</a> · <a href="{V5}/SCORECARD.md#openwave-empirical-criteria">v5 research scorecard</a> · <a href="{V5}/SPEC.md">v5 law</a> · <a href="reciprocal-seam-openwave.html">OpenWave overview</a></p>
+<p><a href="{V5}/EVALUATION.json">v5 evaluation data</a> · <a href="{V5}/SCORECARD.md#openwave-empirical-criteria">v5 research scorecard</a> · <a href="{V5}/SPEC.md">v5 law</a> · <a href="reciprocal-seam-openwave.html">Compare the v3 assessment</a></p>
 <p><small>Criteria adapted from <a href="{models}#simplest-test-per-criterion">OpenWave</a> © 2025 The OpenWave Authors. <a href="data/openwave/LICENSE">Apache License 2.0</a> · <a href="data/openwave/NOTICE">Attribution notice</a>.</small></p>
 </footer>
 </article>
