@@ -216,9 +216,8 @@ def main():
     before, rest = page.split(BEGIN)
     _, after = rest.split(END)
     built = f"{before}{BEGIN}\n{body}\n{END}{after}"
-    region = built.split('<div id="data-v5">', 1)[1].split(
-        '<section id="large-rows">', 1
-    )[0]
+    # The v5 block ends at its own marker; the earlier laws follow it on the page.
+    region = built.split('<div id="data-v5">', 1)[1].split("<!-- END data-v5 -->", 1)[0]
     for anchor in re.findall(r'href="(?:\?[^"]*)?#([^"]+)"', region):
         require(built.count(f' id="{anchor}"') == 1, "#" + anchor)
     if args.cdn:

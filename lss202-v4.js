@@ -1,11 +1,14 @@
 (() => {
   const el = id => document.getElementById(id);
   const params = new URLSearchParams(location.search);
-  const laws = ['v3', 'v4', 'v5'];
+  // The reciprocal seam (v5) is the default. v3 and v4 are earlier laws.
+  const laws = ['v5', 'v4', 'v3'];
   const target = () => el(location.hash.slice(1));
-  const linked = () => target()?.closest('#data-v3, #data-v4, #data-v5')?.id.slice(5) || 'v3';
+  // Published v3 query links name runs that only the v3 table holds.
+  const v3Run = () => ['level13', 'level15-patch', 'level202-r2582', 'level202-r3000', 'level202-r7904'].includes(params.get('run')) ? 'v3' : '';
+  const linked = () => target()?.closest('#data-v3, #data-v4, #data-v5')?.id.slice(5) || v3Run() || 'v5';
   const choice = params.get('law') || linked();
-  const law = laws.includes(choice) ? choice : 'v3';
+  const law = laws.includes(choice) ? choice : 'v5';
   if (!params.has('law')) {
     window.addEventListener('hashchange', () => {
       if (linked() !== law) location.reload();
@@ -19,7 +22,7 @@
   }
   el('large-rows').hidden = law === 'v5';
   if (law === 'v5') {
-    document.title = 'Reciprocal Seam v5 · Recorded ties and simulation data';
+    document.title = 'Reciprocal seam · Simulation data · Observer Patch Holography experiments';
     function openRun() {
       const anchor = target();
       const row = anchor ? anchor.closest('#v5-files tbody') : el('v5-' + params.get('run'));
@@ -30,8 +33,9 @@
     openRun();
     window.addEventListener('hashchange', openRun);
   }
+  if (law === 'v3') document.title = 'Reciprocal Seam v3 · earlier law · Simulation data';
   if (law !== 'v4') return;
-  document.title = 'Reciprocal Seam v4 · Observer histories and simulation data';
+  document.title = 'Reciprocal Seam v4 · earlier law · Simulation data';
   const format = n => n.toLocaleString('en-US');
   const receiver = el('receiver');
   if (Array.from(receiver.options).some(o=>o.value===params.get('receiver'))) receiver.value = params.get('receiver');
