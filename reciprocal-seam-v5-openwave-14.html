@@ -75,6 +75,12 @@
   .measure label,.measure select { width:100% }
   .measure label { gap:.15rem }
 }
+#profile-bars {display:grid; grid-template-columns:repeat(9,1fr); margin:1rem 4% 2rem; height:10rem; background:linear-gradient(var(--line),var(--line)) center / 100% 1px no-repeat}
+#profile-bars > div {position:relative; text-align:center}
+#profile-bars span {position:absolute; left:19%; width:62%; border-radius:2px}
+#profile-bars b {display:block; position:relative; top:100%; font:500 .85rem var(--mono)}
+#flat-launch details {padding:0 1rem}
+#profile-values {font:.9rem/1.7 var(--mono)}
 </style>
 </head>
 <body class="atlas-page overview-page"><main>
@@ -190,11 +196,65 @@
 <p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/baryons/GUIDE.md">Guide and clock</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/baryons/guide.json">Ten addresses</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/baryons/ruler.json">Return rates</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md">Reconstruction and replay</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/verify_ldc.mjs">Collider check</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/shells.py">Radial check</a> · <a href="lss202-data.html?law=v5&amp;run=level202-r13952#v5-level202-r13952">Level 202 data</a></p>
 </section>
 
+<section class="ow-part" id="delayed-reading">
+<h2>Can an end detector predict the centre?</h2>
+<p>On a prepared guide with zero total charge, one observer reports how often a particular charge arrives after a random wait. The calculation shows how a sufficiently precise rate would imply a positive mean charge at the centre and negative means on both sides. The rate needs better than one part in a million in absolute precision. The calculation leaves the masses and the particle identities open.</p>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/baryons/END_WATCH.md">Check the charge prediction and required precision</a></p>
+</section>
+
+<section class="ow-part" id="flat-launch">
+<h2>Can a negative rim form from a flat start?</h2>
+<p>Try a new preparation on the same nine holders. Choose among all 252 charge arrangements with equal probability, so each holder starts with zero mean charge. Give the six positive colours two groups of three. After release, wait a random number of complete cycles and ask each holder for its charge. Repeat on fresh copies.</p>
+<figure class="experiment">
+<div class="measure"><label>Starting arrangement <select id="profile-kind"><option value="0">Random layout</option><option value="1">Coherent layouts</option><option value="2">Mixed colour control</option></select></label></div>
+<div id="profile-bars" aria-hidden="true"></div>
+<figcaption><strong id="profile-verdict" aria-live="polite">The five inner means turn positive and the four outer means turn negative.</strong> Bars show each holder’s predicted mean charge in units of <i>e</i>, in order from one end to the other. The middle holder is at distance zero. Upper bars are positive, lower bars negative. The finite waiting procedure changes each prediction by less than 0.00013.</figcaption>
+<details class="ow-measure"><summary>See the nine signed values</summary><ol id="profile-values"></ol></details>
+</figure>
+<p>The first two choices have exactly the same initial charge probabilities. Allowing the alternatives to interfere reverses the centre and rim. Mixing the colours removes the profile. The way the observers prepare their comparisons matters.</p>
+<p>For this preparation the neutral group’s extra cost above its mixed reference is higher by 0.193286 radians per cycle. The raw costs give the opposite ordering. Converting either result to rest mass needs an independent energy reference.</p>
+<script>
+(() => {
+  const homes = [1557806147, 1557806144, 1557804672, 1557804864, 1557804352, 1557806464, 1557806848, 1557806851, 1557806850], readings = [[-2014570, -252178, 600672, 1058274, 1215605, 1058274, 600672, -252178, -2014570], [2067958, -227762, -571984, -908651, -719122, -908651, -571984, -227762, 2067958], [0, 0, 0, 0, 0, 0, 0, 0, 0]];
+  const labels = ['The five inner means turn positive and the four outer means turn negative.',
+    'The centre turns negative and the rim positive.', 'Every mean stays at zero.'];
+  const choice = document.getElementById('profile-kind');
+  const draw = () => {
+    const bars = document.getElementById('profile-bars');
+    const values = document.getElementById('profile-values');
+    bars.replaceChildren();
+    values.replaceChildren();
+    readings[Number(choice.value)].forEach((raw, i) => {
+      const q = raw / 1e8;
+      const label = homes[i] + ' · ' + (q > 0 ? '+' : '') + q.toFixed(6) + ' e';
+      const item = document.createElement('li');
+      item.textContent = label;
+      values.append(item);
+      const column = document.createElement('div');
+      column.title = label;
+      const bar = document.createElement('span');
+      bar.style.height = q === 0 ? '2px' : (Math.abs(q) * 2000) + '%';
+      bar.style[q > 0 ? 'bottom' : 'top'] = '50%';
+      bar.style.background = q < 0 ? 'var(--ink)' : 'var(--accent)';
+      const distance = document.createElement('b');
+      distance.textContent = Math.abs(4-i);
+      column.append(bar, distance);
+      bars.append(column);
+    });
+    document.getElementById('profile-verdict').textContent = labels[Number(choice.value)];
+  };
+  choice.addEventListener('change', draw);
+  draw();
+})();
+</script>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/UNIFORM.md">The preparation and its controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/uniform.json">All nine predicted charges</a></p>
+</section>
+
 <section class="ow-part" id="standing">
 <div class="ow-open">
 <h2>v5 local grade · Partial</h2>
-<p><strong>Forecast ⚠️ Partial credit · Submission on hold pending review.</strong> <a href="https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L116">OpenWave asks for a heavier neutron and a positive core with a negative shell.</a> The centre and two intermediate shells answer part of the charge question on this isolated guide. The positive rim and the sign change with a wider detector limit that credit. The experiment leaves a three-dimensional radius and the identification of a free neutron or proton open.</p>
-<p>The two available N minus P readings disagree in sign. The duration measurement gives +0.189704 radians per sweep and the short phase gives −0.012761. A mass comparison still needs a common rest-energy reference that accounts separately for the held companion and its link.</p>
+<p><strong>Forecast ⚠️ Partial credit · Submission on hold pending review.</strong> <a href="https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L116">OpenWave asks for a heavier neutron and a positive core with a negative shell.</a> The first preparation has a positive rim. A separate flat launch gives a positive core and negative outer shell on this guide. The experiment leaves a three-dimensional radius and the identification of a free neutron or proton open.</p>
+<p>On the earlier preparation, two N minus P readings disagree in sign. The duration measurement gives +0.189704 radians per sweep and the short phase gives −0.012761. A mass comparison still needs a common rest-energy reference that accounts separately for the held companion and its link.</p>
 <p>OpenWave has yet to review this v5 result. Its <a href="https://github.com/openwave-labs/openwave/blob/main/MODELS.md#oph-m10">official M10 assessment</a> concerns Interval Echo and gives no credit on this row.</p>
 </div>
 <p><strong>Inside the holographic world.</strong> For each receiver, subtract the earliest count among the nine places. All 63 shell assignments agree with the later comparison from both ends. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md">Check all four charts</a> · <a href="https://ldc.floatingpragma.ai/v5/?mode=world">Open the Collider</a></p>

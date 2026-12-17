@@ -34,7 +34,7 @@ MARKS = {"⚠️": "Partial credit", "🚧": "No credit", "✅": "Full credit"}
 # The local grade and forecast always come from the input, including on these rows.
 EXPLAINERS = {4, 13, 14, 30}
 REGISTRATIONS = {
-    4: ("Archived contact", "?pass=central&contact=4791453344"),
+    4: ("Longer paths", "?mode=world&view=replays&study=third-observer"),
     13: ("World reader", "?mode=world&view=sky&origin=1597151118"),
     14: ("World reader", "?mode=world&view=sky&origin=1597151118"),
 }
@@ -116,7 +116,7 @@ def render_row(row, models):
     if n in (3, 14, 15):
         links.append(f'<a href="{CLOCK}">Two-neighbour clock</a>')
     followups = {
-        4: ("row_04/APPOINTMENT", "Recognising a ready pair"),
+        4: ("row_04/PAIR_REVIEW", "Independent review"),
         13: ("baryons/REJOIN", "The companion test"),
         14: ("baryons/REACTION", "What charge can fix"),
         15: ("baryons/REVERSE", "An independent return test"),
