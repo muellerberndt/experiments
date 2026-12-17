@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where will the tag turn up next? · Reciprocal Seam v5 · OW-04</title>
+<meta name="description" content="Two neighbours in the Level 202 holographic world identify a tag. Compare a free release with one extra record and see what the local clocks can distinguish.">
+<link rel="stylesheet" href="atlas-theme.css">
+<link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
+<link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
+<link rel="stylesheet" href="openwave-lessons.css">
+<link rel="stylesheet" href="atlas-visuals.css">
+<style>
+.atlas-page .ow-page { max-width:69rem; margin-inline:auto }
+.ow-page .ow-head h1 { max-width:none }
+.ow-page .ow-head .test-links { display:block; line-height:1.8 }
+.ow-page .ow-head .test-links span { white-space:nowrap }
+.ow-page .ow-head .ow-picture,.ow-page .ow-part > p { max-width:75ch }
+.ow-page .ow-part { margin-block-start:2.1rem }
+.ow-page .ow-part h2 { font-size:clamp(1.25rem,3vw,1.65rem); letter-spacing:-.035em }
+.ow-page a { overflow-wrap:anywhere }
+.ow-page [hidden] { display:none !important }
+.ow-page .ow-links { font-size:.86rem; line-height:1.7 }
+.ow-page .ow-measure { margin:.9rem 0; max-width:80ch }
+.ow-page .ow-measure summary { color:var(--accent); margin-bottom:.45rem }
+.ow-page .ow-measure p { margin:.5rem 0 }
+.ow-page .ow-open { margin:1.6rem 0 }
+.ow-page .ow-open p { max-width:80ch }
+.ow-page .ow-open p+p { margin-top:.7rem }
+.ow-page .ow-open h2 { font-size:1.14rem }
+.ow-page .experiment { margin:1.4rem 0; border:1px solid var(--line); background:var(--surface); border-radius:.65rem; overflow:hidden }
+.experiment figcaption { padding:.95rem clamp(.85rem,2.6vw,1.55rem); line-height:1.52; border-top:1px solid var(--line); font-size:.95rem }
+.panel-top { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.5rem 1rem; padding:.9rem clamp(.85rem,2.6vw,1.55rem); border-bottom:1px solid var(--line); font:600 .93rem/1.4 var(--mono) }
+.panel-top span:last-child { font-weight:400; color:var(--muted); font-size:.82rem }
+.plot { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(15rem,1fr); align-items:center; background:radial-gradient(ellipse at 20% 85%,#0b2027,transparent 65%); padding:clamp(.9rem,2.5vw,1.7rem); gap:1.3rem 2.25rem }
+.plot svg,.route { display:block; width:100%; height:auto; font-family:var(--mono); color:var(--ink); overflow:visible }
+.plot svg text,.route text { fill:currentColor }
+.now { border-left:1px solid var(--line); padding-left:clamp(1rem,2.6vw,1.65rem) }
+.ow-page .ow-part .now h2 { font:600 1.35rem/1.25 var(--mono); letter-spacing:-.025em; margin:0 0 .95rem }
+.series { display:flex; justify-content:space-between; gap:.85rem; align-items:baseline; font:.92rem/1.4 var(--mono); margin:.75rem 0 }
+.series strong { font-size:1.42rem; font-weight:600 }
+.series span::before { display:inline-block; content:""; width:1.45rem; margin:0 .45rem .24rem 0; border-top:3px solid }
+.run { color:var(--accent) }
+.check { color:var(--warning) }
+.check span::before { border-top-style:dashed }
+.now p { font-size:.96rem; line-height:1.52; min-height:4.56em; margin:.85rem 0 0 }
+.ow-page .ow-controls { border-top:1px solid var(--line); border-bottom:0; padding:.9rem clamp(.85rem,2.6vw,1.55rem); gap:.5rem; margin:0 }
+.ow-controls button { min-height:2.65rem; font-weight:600; font-size:.9rem }
+.ow-controls #play { color:#052124; background:var(--accent); border-color:var(--accent); min-width:5.4rem }
+.ow-controls input { accent-color:var(--accent); flex:1; min-width:5rem; height:2.5rem; margin:0 .65rem }
+.ow-controls button[aria-pressed=true] { border-color:var(--accent); color:var(--accent) }
+.diagram { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem 2rem; padding:1.2rem clamp(.85rem,2.6vw,1.55rem); align-items:center }
+.route { max-width:32rem }
+.readout { margin:0 }
+.readout > div { border-bottom:1px solid var(--line); padding:.65rem 0 }
+.readout > div:last-child { border:0 }
+.readout dt { font:600 .95rem/1.5 var(--mono); color:var(--ink) }
+.readout dd { margin:.18rem 0 0; color:var(--muted) }
+.clocks { padding:1rem clamp(.85rem,2.6vw,1.55rem); display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem 3rem }
+.clocks h3 { font:600 1rem/1.5 var(--mono) }
+.lag { display:grid; grid-template-columns:2rem 1fr 2ch; align-items:center; gap:.45rem; margin:.6rem 0; font:1rem/1.5 var(--mono) }
+.lag i { background:repeating-linear-gradient(to right,currentColor 0 calc(10% - 3px),transparent calc(10% - 3px) 10%); height:.85rem; clip-path:inset(0 var(--space) 0 0) }
+.lag strong { text-align:right }
+@media (max-width:51rem) {
+  .plot,.diagram,.clocks { grid-template-columns:minmax(0,1fr); gap:.85rem }
+  .now { border:0; padding:0 }
+  .series { margin:.2rem 0 }
+  .series strong { font-size:1.15rem }
+  .now p { margin-top:.45rem }
+  .route { margin:auto }
+  .ow-controls input { order:-1; flex:1 0 100%; margin:0 }
+}
+@media (max-width:34rem) {
+  .atlas-page main { width:calc(100% - 1.5rem) }
+  .ow-controls button { padding:.35rem .6rem; flex:1 }
+  .ow-controls #late { flex:1 0 100% }
+  .ow-page .ow-links { line-height:1.85 }
+  .series { font-size:.82rem }
+  .plot svg text { font-size:16px }
+  .plot svg #ticks text { font-size:15px }
+  .route text { font-size:16px }
+}
+</style>
+</head>
+<body class="atlas-page overview-page"><main>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html" aria-current="location">OpenWave</a></nav>
+<article class="ow-page">
+<header class="ow-head">
+<p class="test-links"><a href="reciprocal-seam-openwave.html#row-4">OpenWave row 4</a> · Reciprocal Seam v5 · <span>Local grade <a href="#standing">Partial</a></span></p>
+<h1>Where will the tag turn up next?</h1>
+<p class="ow-picture">Two neighbours can hold the same amount of charge while a signal moves between them. How could they tell the signal’s wave motion from a coin toss at each meeting?</p>
+</header>
+
+<section class="ow-part" aria-labelledby="play-title">
+<h2 id="play-title">Let the neighbours meet twice</h2>
+<p>Start with the pair found in the Level 202 archive. One neighbour, F+, has a tag called colour 1. The other, A₁, has colour 2. Both colours carry the same charge. In a simulated follow-up, let the pair interact freely and ask A₁ to look for colour 1.</p>
+<figure class="experiment" id="release">
+<div class="panel-top"><span>Chance A₁ finds the tag</span><span>v5 prediction · verified arrivals only</span></div>
+<div class="plot">
+<svg viewBox="0 0 408 187" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">Probability A₁ sees colour 1 versus the number of shared visits</title>
+<desc id="plot-desc">Without a check, the percentages repeat 0, 50, 100, 50. Recording the order once at the first visit leaves the probability at 50 percent for every later visit. The connecting lines guide the eye between discrete stops.</desc>
+<g stroke="var(--line)" fill="none">
+<path d="M53 17H389M53 79H389M53 141H389"/>
+<path stroke-dasharray="2 4" d="M53 17V141M95 17V141M137 17V141M179 17V141M221 17V141M263 17V141M305 17V141M347 17V141M389 17V141"/>
+</g>
+<g text-anchor="end" font-size="13"><text x="44" y="22">100%</text><text x="44" y="84">50%</text><text x="44" y="146">0%</text></g>
+<g font-size="13" text-anchor="middle" id="ticks">
+<text x="53" y="161">0</text><text x="137" y="161">2</text><text x="221" y="161">4</text><text x="305" y="161">6</text><text x="389" y="161">8</text>
+</g>
+<text x="221" y="184" text-anchor="middle" font-size="13">Shared visits since release</text>
+<path id="cursor" d="M137 6V146" stroke="var(--ink)" stroke-opacity=".68" stroke-width="1.5"/>
+<path d="M53 141L95 79L137 17L179 79L221 141L263 79L305 17L347 79L389 141" fill="none" stroke="var(--accent)" stroke-width="3.1" stroke-linejoin="round"/>
+<path id="marked" d="M53 141L95 79H389" fill="none" stroke="var(--warning)" stroke-width="2.6" stroke-dasharray="6 5"/>
+<g fill="var(--accent)">
+<circle cx="53" cy="141" r="4"/><circle cx="95" cy="79" r="4"/><circle cx="137" cy="17" r="4"/><circle cx="179" cy="79" r="4"/><circle cx="221" cy="141" r="4"/><circle cx="263" cy="79" r="4"/><circle cx="305" cy="17" r="4"/><circle cx="347" cy="79" r="4"/><circle cx="389" cy="141" r="4"/>
+</g>
+<g fill="var(--surface)" stroke-width="2.6"><circle id="solid" cx="137" cy="17" r="6" stroke="var(--accent)"/><rect id="square" x="133" y="75" width="8" height="8" stroke="var(--warning)"/></g>
+</svg>
+<div class="now" role="status" aria-live="polite" aria-atomic="true">
+<h2 id="stop-title">Visit 2</h2>
+<div class="series run"><span>Free visits</span><strong id="free">100%</strong></div>
+<div class="series check"><span>Record at visit 1</span><strong id="watched">50%</strong></div>
+<p id="result">A₁ is certain to find the tag. If either neighbour recorded its location after one visit, the odds stay even.</p>
+</div>
+</div>
+<div class="ow-controls" id="controls" role="group" aria-label="Compare the two predictions" hidden>
+<button type="button" id="play">Play</button>
+<button type="button" id="back" aria-label="Previous visit">Back</button>
+<button type="button" id="next" aria-label="Next visit">Next</button>
+<input type="range" id="age" min="0" max="8" step="1" value="2" aria-label="Shared visits since release">
+<button type="button" id="late" aria-pressed="false">Jump to 1,024</button>
+</div>
+<figcaption>Each stop uses fresh copies. Both neighbours count their own visits from release. The solid line repeats every four visits. The dashed line shows what happens if they once record who has the tag, even if nobody reads that record. A fair coin deciding whether to swap at each visit produces the same flat tail.</figcaption>
+</figure>
+<p>Why does looking matter? After one free visit the two possible orders can still interfere. On the next visit their contributions cancel for one order and reinforce for the other. Keeping a record of the first order prevents that interference. Counting tags alone misses the difference. Every trial in both comparisons ends with exactly one.</p>
+<p class="ow-links"><a href="#proof">Why this continues at every visit</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/custody.json">Calculated stops and arrival rates</a></p>
+</section>
+
+<section class="ow-part" id="archive">
+<h2>How do they know which tag arrived?</h2>
+<p>In this holographic world, observers piece together a shared history by comparing their local records. Observer 0, called C here, and its neighbour A₁ both received reports of the initial loads. To follow a later exchange they need the records that each participant kept at the meeting.</p>
+<p>In the archived run, holder 1115 passed colour 1 to 1114. At the next meeting, with 1161, holder 1114 still had one item. That early count matters. On other runs 1114 can arrive empty, pick up a replacement from 1161 and deliver it to F+.</p>
+<figure class="experiment">
+<div class="panel-top"><span>Two ways to supply F+</span><span>Selected contacts · shortened names</span></div>
+<div class="diagram">
+<svg class="route" viewBox="0 0 372 200" role="img" aria-labelledby="route-title route-caption">
+<title id="route-title">Where the arriving colour came from</title>
+<desc id="route-caption">The archived transfer went from 1115 through 1114 to F+. On fresh copies 1161 could supply 1114 instead. The two holders F+ and A₁ form the release pair. C and 1114 are outside the pair.</desc>
+<g stroke="var(--line)" stroke-width="2.5" fill="none">
+<rect x="177" y="39" width="126" height="105" rx="14" fill="var(--tint)" stroke-width="1.2"/>
+<path d="M210 90H340"/>
+<g stroke="var(--accent)"><path d="M60 39L115 77M105 77H115L112 67M161 90H181M173 84L181 90L173 96"/></g>
+<g stroke="var(--warning)"><path d="M60 146L115 103" stroke-dasharray="5 4"/><path d="M105 103H115L112 113"/></g>
+</g>
+<g fill="var(--surface)" stroke="var(--muted)" stroke-width="1.5">
+<circle cx="36" cy="27" r="25" stroke="var(--accent)"/><circle cx="36" cy="160" r="25" stroke="var(--warning)"/>
+<circle cx="136" cy="90" r="25"/><circle cx="210" cy="90" r="22" stroke="var(--accent)"/>
+<circle cx="270" cy="90" r="22"/><circle cx="340" cy="90" r="22"/>
+</g>
+<g text-anchor="middle" font-size="15">
+<text x="36" y="32">1115</text><text x="36" y="165">1161</text><text x="136" y="95">1114</text>
+<text x="210" y="95">F+</text><text x="270" y="95">A₁</text><text x="340" y="95">C</text>
+<text x="240" y="25">Release pair</text>
+<g font-size="14"><text x="210" y="133">1117</text><text x="270" y="133">1119</text><text x="340" y="133">1118</text></g>
+<text x="121" y="27" class="run">Archive</text><text x="121" y="166" class="check">Alternate</text>
+</g>
+</svg>
+<dl class="readout">
+<div><dt>Fresh starts · exact probabilities</dt><dd>Keep the same inputs and repeat the initial encounters using the v5 rule.</dd></div>
+<div><dt><span class="run">438 / 16,384</span> · Original arrives</dt><dd>The final pattern fits and 1114 already held one item when it met 1161.</dd></div>
+<div><dt><span class="check">21 / 16,384</span> · Replacement</dt><dd>The same charge pattern fits, but 1114 arrived empty at that meeting.</dd></div>
+<div><dt>15,925 / 16,384 · Other endings</dt><dd>The final pattern fails. No release here.</dd></div>
+</dl>
+</div>
+<figcaption>The solid route occurred in the archive. The dashed route is a control. The fractions count probabilities across all starts. The archive holds one run. Arrows show transfers, with no scale of distance or time.</figcaption>
+</figure>
+<p>Accepting the final charge pattern alone would admit a replacement in <strong>7 out of 153 accepted cases</strong>. The early count removes those cases. The chance of verifying the original arrival on a fresh start is <strong>219/8,192</strong>, about 2.67%.</p>
+<details class="ow-measure">
+<summary>What do they check before release?</summary>
+<p>At the end of the first pass C and 1114 each hold a double load. F+ and A₁ each hold one positive item. Removing the doubles from the allowed free contacts leaves just F+ and A₁ together. Their shared electric reading is zero. The experiment supplies the work needed by the initial encounters and holds the surroundings fixed.</p>
+<p>Set the original colour at 1115 to 3 instead of 1. Both routes can now leave even the same colour labels, 3 at F+ and 2 at A₁. The incoming load at 1114 still distinguishes the routes. This check excludes the specific replacement through 1161. It cannot exclude a substitute that reproduces the entire record.</p>
+<p>To find a holder in the archive, add 1,597,150,000 to the four digits. The reconstruction covers 22 holders and the 23 earlier contacts needed to check this history. The archive ends without a later free run on this pair. The repeated visits and detectors in the first chart are supplied follow-ups.</p>
+</details>
+<p class="ow-links"><a class="external-link" href="https://ldc.floatingpragma.ai/v5/?pass=central&amp;contact=4791453344" target="_blank" rel="noopener" title="External site, opens in a new tab">Replay the archived handoff to F+ in the Collider</a> · <a href="lss202-data.html?law=v5&amp;run=level202-r13952#v5-level202-r13952">Level 202 data</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/panel.json">Record extract</a></p>
+</section>
+
+<section class="ow-part" id="proof">
+<h2>What survives an arbitrarily long wait?</h2>
+<p>A pair visit can keep the labels in place or exchange them. The rule treats colours 1 and 3 identically because both have the same charge. So 1115 can choose either as its answer. With a single such tag among distinguishable partners, a final search always recovers the chosen answer, however many free visits have passed.</p>
+<p>The pair gives a stronger check. After 1,024 visits the original tag is back at F+. After 1,025 either neighbour may find it. After 1,026 A₁ is certain to find it. A record made at the odd stop destroys this certainty. The proof covers every odd stop, including ones beyond the calculated examples.</p>
+<details class="ow-measure">
+<summary>How do all starts enter the interference test?</summary>
+<p>Start with colour 1 at 1115. Pick an odd stop and allow one more free visit before comparing the labels. Write Pᵢⱼ for the probability per original start of a verified arrival followed by i at F+ and j at A₁. All other starts score zero.</p>
+<p><strong>|P₂₁ − P₁₂| − P₁₁ − P₂₂</strong> cannot exceed zero for a mixture of independent pair states at the odd stop, given the calibrated final interaction and complete readout. The v5 prediction is <strong>219/8,192</strong>. An unread location record at that odd stop gives zero. If each rate has absolute error at most ε, the score can change by at most 4ε. An observed score above 4ε clears the bound. Errors below 219/65,536 per rate guarantee this margin for the predicted signal.</p>
+<p>This tests coherence between the two label orders before the last visit. The four-visit cycle follows because the symmetric part of the pair stays unchanged while the antisymmetric part turns by a quarter-cycle per visit. For the more general identity proof, each allowed exchange simply carries a unique tag among labels 0, 2, 4 or 5. Only records insensitive to the choice between 1 and 3 can be added without disturbing that proof.</p>
+</details>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/README.md">All-visit proof and controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_custody.py">Independent checks</a></p>
+</section>
+
+<section class="ow-part" id="echo">
+<h2>Can the neighbours be told apart on a map?</h2>
+<p>One way of plotting the shared records puts A₁ and F+ at the same point. Try asking for an echo. Observer 0 sends from C along the route <strong>C → A₁ → F+ → 1114</strong>. On fresh copies, 1114 sends in reverse. These are separate releases with a charge marker and one item at each home. This test changes the starting loads from those in the archive.</p>
+<p>One middle observer checks for the marker as soon as it can arrive and keeps the answer private. On repeated trials the sender looks for the first change in its own chance of finding the marker back home, compared with a run without that check.</p>
+<figure class="experiment">
+<div class="panel-top"><span>First change at the sender</span><span>Calculated local counts from release · waits included</span></div>
+<div class="clocks">
+<div><h3>C sends · Who checked?</h3>
+<div class="lag run">A₁<i aria-hidden="true" style="--space:60%"></i><strong>4</strong></div>
+<div class="lag check">F+<i aria-hidden="true" style="--space:30%"></i><strong>7</strong></div>
+</div>
+<div><h3>1114 sends · Who checked?</h3>
+<div class="lag run">A₁<i aria-hidden="true" style="--space:10%"></i><strong>9</strong></div>
+<div class="lag check">F+<i aria-hidden="true" style="--space:40%"></i><strong>6</strong></div>
+</div>
+</div>
+<figcaption>C sees the effect of A₁ first. For 1114 the order reverses. Each bar counts one sender’s own records. A check one record earlier gives the same probabilities as skipping the check.</figcaption>
+</figure>
+<p>If both checks happened at the same effective distance and each observer added a fixed delay of its own, the order would stay the same. The reversal rules out that explanation. Delays that depend on the route could still matter. The comparison gives no shared unit in seconds.</p>
+<details class="ow-measure">
+<summary>What changes if the clock counts active visits?</summary>
+<p>On this four-home route each sender’s own contact repeats once every three records. Counting from that sender’s first completed contact gives a delay of one active visit to the nearer check and two to the farther. A separate direct A₁–F+ test gives a delay of one active visit. These are readings under a specified schedule. The map still needs an independent ruler.</p>
+<p>The four-home tests also allow a colour comparison with equal charges. Repeat all three links in a fixed order. On all 62 directed four-home paths in the central connected panel, a marker starting at the end returns there with certainty after 12 complete rounds. Recording the first split drops that chance to one half. On the 82 five-home paths the unmonitored return after 12 rounds is about 8.4%. Finding the tag somewhere and finding it back home are different tests.</p>
+</details>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/README.md">How observers build the map</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/echo/readings.json">Echo readings</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/echo/survey.json">Route survey</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/returns.json">Colour returns</a></p>
+</section>
+
+<section class="ow-part" id="standing">
+<h2>What does this establish for row 4?</h2>
+<p>OpenWave calls this test <a href="https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#L105">Particle stability (Derrick escape)</a> and asks whether “the particle state persists in free evolution”. On this released pair the observers can recover a specific internal label at every stop. One more visit can reveal interference that a simple count misses.</p>
+<div class="ow-open">
+<h2>v5 local grade · Partial</h2>
+<p><strong>Forecast ⚠️ Partial credit · Submission on hold.</strong> The release depends on a selected preparation, fixed surroundings, repeated contacts and calibrated detectors. The two neighbours form the entire available path. That restriction leaves open whether an excitation would hold itself together on a larger path.</p>
+<p>OpenWave has not reviewed this v5 result. The <a href="https://github.com/openwave-labs/openwave/blob/main/MODELS.md#oph-m10">official M10 assessment</a> remains Partial for row 4 on Interval Echo.</p>
+</div>
+<p><strong>Inside the holographic world.</strong> In the standard projection the two holders share a point. A detector that pools them reports the tag at every visit and misses the motion. Keeping the name on each report lets all seven receivers recover the change. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md">Check all four charts</a> · <a href="https://ldc.floatingpragma.ai/v5/?mode=world">Open the Collider</a></p>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/4/v5">Held v5 package and replay</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/REVIEW.md">Independent review</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/Custody.lean">Checked proof</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md#release-and-detection">v5 release rule</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf">Observer construction paper</a></p>
+<p class="ow-links"><a href="reciprocal-seam-openwave.html#row-4">Back to OpenWave</a> · <a href="reciprocal-seam-row-4.html">v3 radiation test</a> · <a href="reciprocal-seam-v4-openwave-04.html">v4 moving signal</a></p>
+</section>
+</article>
+</main>
+<script>
+(() => {
+  const el = id => document.getElementById(id);
+  const age = el('age'), play = el('play'), jump = el('late');
+  const atA = el('result').textContent;
+  let first = 0, timer;
+  function pause() {
+    clearInterval(timer);
+    timer = null;
+    play.textContent = 'Play';
+  }
+  function show(n) {
+    const free = [0,50,100,50][n % 4], watched = n === 0 ? 0 : 50;
+    const x = 53 + 42 * (n - first);
+    age.value = n;
+    const title = n ? 'Visit ' + n.toLocaleString('en-US') : 'Release';
+    age.setAttribute('aria-valuetext', title);
+    el('stop-title').textContent = title;
+    el('free').textContent = free + '%';
+    el('watched').textContent = watched + '%';
+    el('cursor').setAttribute('d', 'M' + x + ' 6V146');
+    el('solid').setAttribute('cx', x);
+    el('solid').setAttribute('cy', 141 - 1.24 * free);
+    el('square').setAttribute('x', x - 4);
+    el('square').setAttribute('y', 137 - 1.24 * watched);
+    el('result').textContent =
+      n === 0 ? 'F+ holds colour 1. A₁ holds colour 2. Neither has made an extra record.' :
+      n === 1 ? 'Both comparisons give even odds. Try one more visit to see the difference.' :
+      free === 100 ? atA :
+      free === 0 ? 'The tag returns to F+ with certainty under free visits. One earlier record leaves both places equally likely.' :
+      'The two predictions agree here. Looking only at odd visits would hide the difference.';
+    el('back').disabled = n === first;
+    el('next').disabled = n === first + 8;
+    if (n === first + 8) pause();
+  }
+  function select(n) {
+    pause();
+    show(n);
+  }
+  play.addEventListener('click', () => {
+    if (timer) return pause();
+    if (+age.value === first + 8) show(first);
+    play.textContent = 'Pause';
+    timer = setInterval(() => show(+age.value + 1), 1500);
+  });
+  el('back').onclick = () => select(+age.value - 1);
+  el('next').onclick = () => select(+age.value + 1);
+  age.oninput = () => select(+age.value);
+  jump.onclick = () => {
+    first = first === 0 ? 1024 : 0;
+    age.min = first;
+    age.max = first + 8;
+    jump.textContent = first ? 'Back to release' : 'Jump to 1,024';
+    jump.setAttribute('aria-pressed', String(Boolean(first)));
+    el('marked').setAttribute('d', first ? 'M53 79H389' : 'M53 141L95 79H389');
+    el('ticks').querySelectorAll('text').forEach((t,i) => { t.textContent = first + 2*i; });
+    select(first);
+  };
+  document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
+  show(2);
+  el('controls').hidden = false;
+})();
+</script>
+</body>
+</html>

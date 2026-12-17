@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can three pairs stay together? · Reciprocal Seam v5 · OW-13</title>
+<meta name="description" content="Try four wave patterns on a ten-seat guide in the v5 holographic world. Compare simultaneous colour swaps, neighbouring pairs and a recent split.">
+<link rel="stylesheet" href="atlas-theme.css">
+<link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
+<link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
+<link rel="stylesheet" href="openwave-lessons.css">
+<link rel="stylesheet" href="atlas-visuals.css">
+<style>
+.atlas-page .ow-page { max-width:69rem; margin-inline:auto }
+.ow-page .ow-head h1 { max-width:none }
+.ow-page .ow-head .test-links { display:block; line-height:1.8 }
+.ow-page .ow-head .test-links span { white-space:nowrap }
+.ow-page .ow-head .ow-picture,.ow-page .ow-part > p { max-width:75ch }
+.ow-page .ow-part { margin-block-start:2.1rem }
+.ow-page .ow-part h2 { font-size:clamp(1.25rem,3vw,1.65rem); letter-spacing:-.035em }
+.ow-page a { overflow-wrap:anywhere }
+.ow-page [hidden] { display:none !important }
+.ow-page .ow-links { font-size:.86rem; line-height:1.7 }
+.ow-page .ow-measure { margin:.9rem 0; max-width:80ch }
+.ow-page .ow-measure summary { color:var(--accent); margin-bottom:.45rem }
+.ow-page .ow-measure p { margin:.5rem 0 }
+.ow-page .ow-open { margin:1.6rem 0 }
+.ow-page .ow-open p { max-width:80ch }
+.ow-page .ow-open p+p { margin-top:.7rem }
+.ow-page .ow-open h2 { font-size:1.14rem }
+.ow-page .experiment { margin:1.4rem 0; border:1px solid var(--line); background:var(--surface); border-radius:.65rem; overflow:hidden }
+.experiment figcaption { padding:.95rem clamp(.85rem,2.6vw,1.55rem); line-height:1.52; border-top:1px solid var(--line); font-size:.95rem }
+.panel-top { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.5rem 1rem; padding:.9rem clamp(.85rem,2.6vw,1.55rem); border-bottom:1px solid var(--line); font:600 .93rem/1.4 var(--mono) }
+.panel-top span:last-child { font-weight:400; color:var(--muted); font-size:.82rem }
+.duo { display:grid; grid-template-columns:minmax(0,1.13fr) minmax(0,1fr); align-items:center; background:radial-gradient(ellipse at 10% 75%,#0c242a,transparent 63%); padding:clamp(.9rem,2.5vw,1.6rem); gap:1.3rem 2.2rem }
+.duo > div+div { border-left:1px solid var(--line); padding-left:clamp(1rem,2.7vw,1.8rem) }
+.duo h3 { font:600 1rem/1.45 var(--mono); color:var(--ink); margin:0 0 .8rem }
+.duo p { font-size:.95rem; line-height:1.5; margin:.5rem 0 0 }
+.duo svg { width:100%; height:auto; display:block; max-width:27rem; margin:auto; font:15px var(--mono); color:var(--ink) }
+.run { color:var(--accent) }
+.check { color:var(--warning) }
+.labels,.dotline,.ticks { display:flex; justify-content:space-between; align-items:center; gap:.5rem; font:.91rem/1.45 var(--mono); margin:.7rem 0 .32rem }
+.labels strong,.ticks strong { font-weight:600 }
+.track { background:var(--tint); height:.65rem; position:relative; border-radius:.16rem }
+.track i { position:absolute; height:100%; background:currentColor; border-radius:.16rem }
+.shell { display:grid; grid-template-columns:6ch 1fr 9ch; align-items:center; gap:.55rem; font:.93rem/1.45 var(--mono); margin:.8rem 0 }
+.shell strong { text-align:right; font-weight:600 }
+.shell .track::before { content:""; position:absolute; width:1px; height:1.85rem; left:50%; top:-.6rem; background:var(--muted) }
+.dotline { position:relative; isolation:isolate; gap:.1rem; margin:1rem 0 }
+.dotline::after { content:""; position:absolute; z-index:-1; height:2px; width:100%; background:var(--line) }
+.dotline span { flex:0 0 min(8.8%,2rem); background:var(--surface); aspect-ratio:1; display:grid; place-items:center; border:1px solid var(--muted); border-radius:50% }
+.dotline .here { color:#031618; background:var(--accent); border-color:var(--accent); font-weight:700 }
+.dotline .tied { color:var(--warning); border:2px dashed var(--warning) }
+.measure { display:flex; flex-wrap:wrap; gap:.7rem 1rem; padding:.8rem clamp(.85rem,2.6vw,1.55rem); border-bottom:1px solid var(--line); align-items:center }
+.measure label { display:flex; flex-wrap:wrap; gap:.35rem .6rem; align-items:center; font:.88rem/1.5 var(--mono); max-width:100% }
+.measure select { font:inherit; max-width:100%; background:var(--surface); color:var(--ink); border:1px solid var(--line); padding:.5rem .45rem; border-radius:.35rem; min-height:2.7rem; cursor:pointer }
+.ow-page :focus-visible { outline:2px solid var(--accent); outline-offset:3px }
+.ow-page .ow-controls { border-top:1px solid var(--line); border-bottom:0; padding:.85rem clamp(.85rem,2.6vw,1.55rem); gap:.5rem; margin:0 }
+.ow-controls button { min-height:2.75rem; font-weight:600; font-size:.9rem }
+.ow-controls #play { color:#052124; background:var(--accent); border-color:var(--accent); min-width:5.4rem }
+.ow-controls input { accent-color:var(--accent); flex:1; min-width:5rem; height:2.5rem; margin:0 .65rem; cursor:pointer }
+#address,#record,#forecast { font:.93rem/1.65 var(--mono); overflow-wrap:anywhere }
+#record { background:var(--tint); padding:.7rem .8rem; border-radius:.3rem }
+#phase { color:var(--accent) }
+@media (max-width:51rem) {
+  .duo { grid-template-columns:minmax(0,1fr); gap:1rem }
+  .duo > div+div { border:0; border-top:1px solid var(--line); padding:1rem 0 0 }
+  .ow-controls input { order:-1; flex:1 0 100%; margin:0 }
+}
+@media (max-width:34rem) {
+  .atlas-page main { width:calc(100% - 1.5rem) }
+  .ow-controls button { padding:.35rem .5rem; flex:1 }
+  .ow-page .ow-links { line-height:1.85 }
+  .labels,.ticks,.dotline,.shell { font-size:.83rem }
+  .measure label,.measure select { width:100% }
+  .measure label { gap:.15rem }
+}
+</style>
+</head>
+<body class="atlas-page overview-page"><main>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html" aria-current="location">OpenWave</a></nav>
+<article class="ow-page">
+<header class="ow-head">
+<p class="test-links"><a href="reciprocal-seam-openwave.html#row-13">OpenWave row 13</a> · Reciprocal Seam v5 · <span>Local grade <a href="#standing">Partial</a></span></p>
+<h1>Can three pairs stay together?</h1>
+<p class="ow-picture">When the six positive charges move between ten neighbours, which ones still behave as pairs? The observers can test the pairs they find at a stop. Following three particular objects through the motion is a harder question.</p>
+</header>
+
+<section class="ow-part" aria-labelledby="play-title">
+<h2 id="play-title">Ask all three pairs at the same stop</h2>
+<p>Choose a wave pattern, called a line, or combine two of them. Let the neighbours exchange freely. At the chosen count, locate the six positive charges from left to right. Pair the first two, the next two and the last two. Each pair takes a colour swap test. An <strong>even</strong> answer means the test finds the part of the wave unchanged by exchanging those colours.</p>
+<figure class="experiment">
+<div class="panel-top"><span>One sweep · four stops</span><span>Simulated follow-up · probability per release</span></div>
+<div class="measure" hidden><label>Prepared wave <select id="choice"><option value="0">Line 1</option><option value="1">Line 2</option><option value="2">Line 3</option><option value="3">Line 4</option><option value="4">1 + 2 · in phase</option><option value="5">1 + 2 · quarter turn</option><option value="6">1 + 3 · in phase</option><option value="7">1 + 3 · quarter turn</option><option value="8">1 + 4 · in phase</option><option value="9">1 + 4 · quarter turn</option><option value="10">2 + 3 · in phase</option><option value="11">2 + 3 · quarter turn</option><option value="12">2 + 4 · in phase</option><option value="13">2 + 4 · quarter turn</option><option value="14">3 + 4 · in phase</option><option value="15">3 + 4 · quarter turn</option></select></label><span id="phase">Count 0 · release</span></div>
+<div class="duo">
+<div>
+<svg viewBox="0 0 336 146" role="img" aria-labelledby="pairs-title pairs-desc">
+<title id="pairs-title">Two ways to group the six positive charges</title>
+<desc id="pairs-desc">The first detector tests pairs one and two, three and four, five and six. On separate copies the other detector tests two groups of three. Numbers refer to present positions among the positives.</desc>
+<g fill="var(--accent)"><text x="8" y="17">Three pairs</text></g>
+<g fill="none" stroke="var(--accent)" stroke-width="2">
+<rect x="5" y="27" width="102" height="46" rx="23"/><rect x="117" y="27" width="102" height="46" rx="23"/><rect x="229" y="27" width="102" height="46" rx="23"/>
+</g>
+<path stroke="var(--line)" stroke-width="2" d="M34 50H301"/>
+<g fill="var(--surface)" stroke="currentColor"><circle cx="28" cy="50" r="15"/><circle cx="84" cy="50" r="15"/><circle cx="140" cy="50" r="15"/><circle cx="196" cy="50" r="15"/><circle cx="252" cy="50" r="15"/><circle cx="308" cy="50" r="15"/></g>
+<g fill="currentColor" text-anchor="middle"><text x="28" y="55">1</text><text x="84" y="55">2</text><text x="140" y="55">3</text><text x="196" y="55">4</text><text x="252" y="55">5</text><text x="308" y="55">6</text></g>
+<g stroke="var(--warning)" stroke-width="2" fill="none" stroke-dasharray="5 3"><path d="M9 84v16H157V84M179 84v16H327V84"/></g>
+<text x="8" y="128" fill="var(--warning)">Two triples · other copies</text>
+</svg>
+<p>The numbers follow the current order of the positives. Other items may sit between them. The lower test asks for two triples whose colour wave changes sign when two members swap.</p>
+</div>
+<div aria-live="polite" aria-atomic="true"><h3 id="now">Line 1 · count 0</h3><div class="labels"><span>Three even answers</span><strong class="run" id="even">80.35%</strong></div><div class="track" aria-hidden="true"><i class="run" style="width:80.34642%"></i></div><div class="labels"><span>Even and all adjacent</span><strong class="run" id="adjacent">18.35%</strong></div><div class="track" aria-hidden="true"><i class="run" style="width:18.34931%"></i></div><div class="labels"><span>Two alternating triples</span><strong class="check" id="split">1.31%</strong></div><div class="track" aria-hidden="true"><i class="check" style="width:1.30604%"></i></div><div class="labels"><span>Same positive end colour</span><strong class="run" id="same">19.63%</strong></div><div class="track" aria-hidden="true"><i class="run" style="width:19.63315%"></i></div></div>
+</div>
+<div class="ow-controls" hidden>
+<button type="button" id="play">Play</button>
+<button type="button" id="back">Back</button>
+<button type="button" id="next">Next</button>
+<input type="range" id="step" min="0" max="3" step="1" value="0" aria-label="Local count after release">
+</div>
+<figcaption>At release on line 1, all three answer even on 80.35% of trials. On 18.35% of all trials they also occupy adjacent seats within each pair. Bars share a 0–100% scale. The tests overlap, so the bars need not sum to 100%. The end colour test uses seats 8 and 9. Stepping through the stops uses fresh copies, with no earlier readout.</figcaption>
+</figure>
+<p>Across <strong>every combination of the four lines</strong>, even when the waves interfere, three even answers occur together more than <strong>59.8%</strong> of the time at any chosen count. More than 10.7% also pass the adjacency test. The competing two-triple answer stays below 2.62%. Those bounds concern repeated trials. They leave room for the partners to change.</p>
+<p><strong>Can they use ordinary colour labels instead?</strong> Yes. On a fresh copy let all six report their colours in a common chart. For these preparations the chance of three matching pairs is exactly one third of the three-even rate. The same factor holds with adjacency required. At this stop the two predictions are <strong id="matching">26.78%</strong> and <strong id="beside">6.12%</strong>. A freshly prepared split into alternating triples gives zero for both.</p>
+<details class="ow-measure"><summary>How 16 settings cover arbitrary later stops</summary>
+<p>The four lines return after each sweep up to individual phases. At each of the four offsets, the four single-line rates give the diagonal of a four-by-four probability matrix. Each pair is also launched at equal weight, in phase and a quarter turn apart. Subtracting the mean of its two single rates gives the real and negative imaginary parts of the cross term. The extreme eigenvalues bound all combinations and mixtures. Later sweeps only change the phases within the same span.</p>
+<p>The calculation uses the exact exchange and electric terms on a closed 6,300-dimensional colour sector. It transfers an earlier numerical calibration after checking every contact in v5. The bounds allow 0.00001 in the probability operators and 0.0000001 more for rounding. They assume the stated spectral calibration and supplied coherent launches and joint detectors.</p>
+</details>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_13/AUDIT.md">Ordinary colour test</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_13/lines.json">16 settings at each stop</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_13/lines.py">Calculation</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_13/embedding.py">Transfer to v5</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_13/test_lines.py">Checks</a></p>
+</section>
+
+<section class="ow-part" aria-labelledby="ends-title">
+<h2 id="ends-title">What can just the last two neighbours rule out?</h2>
+<p>After the first round of contacts, holders 1557806850 and 1557806862 each report a colour. Count a hit only when both are positive and the colours match. Compare a low-cost launch with one prepared entirely as two separated neutral groups, each with an alternating triple.</p>
+<figure class="experiment">
+<div class="panel-top"><span>Matching colours at seats 8 and 9</span><span>Rate per release · 0–20%</span></div>
+<div class="duo">
+<div><h3>Bounds at this stop</h3>
+<div class="labels">Low cost <strong class="run">above 7.2%</strong></div><div class="track" aria-hidden="true"><i class="run" style="left:36%;width:64%"></i></div>
+<div class="labels">Split 0–11 counts ago <strong class="check">below 6.1%</strong></div><div class="track" aria-hidden="true"><i class="check" style="width:30.5%"></i></div>
+<div class="ticks" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span></div></div>
+<div><h3>Move the split one count earlier</h3>
+<p>At a lag of 12, one split example gives <strong class="check">16.4591%</strong>. It falls inside the four-line range. The comparison stops distinguishing the histories.</p></div>
+</div>
+<figcaption>The coloured intervals mark the allowed side of each bound within the displayed scale. Two errors of at most 0.5 percentage points each still leave a gap for lags 0–11, including a split at the stop itself.</figcaption>
+</figure>
+<details class="ow-measure"><summary>What sets the cost, and why the release matters</summary>
+<p>On separate copies before each round, sum squared electric readings in thirds divided by 108 and π/2 times the active odd-swap frequencies. Average the total over repeated sweeps. The four lowest costs are 3.006056, 3.068161, 3.852474 and 3.904695 radians per sweep. Every complete split input in the joined apparatus exceeds 4.42. The stationary mean is conserved, so the low waves cannot evolve entirely into that split.</p>
+<p>The end test needs a calibrated mean at most 3.039 within the same colour sector. That condition leaves less than 4% weight outside the first two lines. It does not require exact line selection. Withholding a dividing contact can change the ordering of two costs. This comparison has yet to measure the work required for breakup.</p>
+</details>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_13/README.md">Derivation, controls and replay</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md">Different launch with an empty seat</a></p>
+</section>
+<section class="ow-part" aria-labelledby="world-title">
+<h2 id="world-title">Can the seven receivers agree on a place?</h2>
+<p>In the Level 202 run, each receiver recorded when a named origin first reached its own journal. Change the receiver or the chart. One local count and three projected coordinates recover all seven opening counts. Four pairs of seats still share exactly the same reports. Try seats 1 and 7.</p>
+<figure class="experiment">
+<div class="panel-top"><span>The holographic world</span><span>Opening records · separate return experiment</span></div>
+<div class="measure" hidden>
+<label>Seat <select id="seat"><option value="0">0 · 1557806147</option><option value="1" selected>1 · 1557806144</option><option value="2">2 · 1557804672</option><option value="3">3 · 1557804864</option><option value="4">4 · 1557804352</option><option value="5">5 · 1557806464</option><option value="6">6 · 1557806848</option><option value="7">7 · 1557806851</option><option value="8">8 · 1557806850</option><option value="9">9 · 1557806862</option></select></label>
+<label>Receiver <select id="observer"><option value="0" selected>C · observer 0</option><option value="1">A₀</option><option value="2">A₁</option><option value="3">A₂</option><option value="4">B</option><option value="5">B⁻</option><option value="6">B⁺</option></select></label>
+<label>Chart <select id="chart"><option value="0" selected>Original</option><option value="1">Changed quotient</option><option value="2">Wide</option><option value="3">Wide + changed quotient</option></select></label>
+</div>
+<div class="duo">
+<div>
+<h3>Seats along the isolated guide</h3>
+<div class="dotline" id="line" aria-hidden="true"><span>0</span><span class="here">1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span class="tied">7</span><span>8</span><span>9</span></div>
+<p id="address">Seat 1 · 1557806144</p>
+<p id="twin">Seat 7 shares these opening counts.</p>
+<p id="lag">Return lags from the two ends · 1 and 8 visits</p>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<h3 id="location">C · observer 0</h3>
+<p id="origin">Opening count 4,041</p>
+<p id="record">4041, 4042, 4042, 4040, 7111, 7110, 7112</p>
+<p>Recovered counts for C, A₀, A₁, A₂, B, B⁻ and B⁺, in that order.</p>
+</div>
+</div>
+<figcaption>Seat numbers show order along the guide. A filled circle marks the chosen seat and a dashed circle marks any tied partner. The Collider’s world reader verified 41 named origins from seven receivers in four charts. All <strong>1,148 reconstructions</strong> recovered the expected 8,036 counts. These checks reuse opening reports. The later return lags come from separate simulated trials.</figcaption>
+</figure>
+<p>Seats 1 and 7 agree in all seven counts, including 4,041 at C. On the isolated guide the return first changes at one and seven additional visits from the left. A point on the chart cannot replace the name at the detector.</p>
+<details class="ow-measure"><summary>How the clocks and guide were calibrated</summary>
+<p>In the archive, seat 8 initially held two items. The later trials use fresh copies with one item per seat. The observers keep outside contacts and faces idle and withhold the 1–6 shortcut. Each electric link initially balances the total charge to its left.</p>
+<p>Observer 0 starts its clock at its first home record. Each other observer has its own origin and clock. During a new release one sweep comprises four matched local records including waits. Each terminal question uses a fresh copy at the indicated stop.</p>
+<p>The prepared path uses two of each label 1 through 5. The active contacts by left seat are A (6, 2), B (7, 1, 5), C (4, 8, 0) and D (3). Each pair of neighbours reports one item on each side at its first meeting. The fresh private records begin blank. Keeping electric links together with their colour arrangements preserves their interference. An empty seat can leave different placement records and break this argument.</p>
+<p>In the separate pilot an end launches a charge mark. At first arrival a chosen seat checks for the mark on one arm and leaves it alone on the other. Count extra sender visits after the first contact until the two return rates differ. Each visit takes four matched records. Every first change exceeds 0.000647 in magnitude. A threshold of 0.0003 works with absolute error up to 0.0001 per rate.</p>
+<p>The separate direct contact 1–6 takes one visit, compared with five along the isolated guide. Applying these visit units to the colour trials assumes the same isolation and clock calibration carry over. The tests supply neither a proper length nor a global clock.</p>
+</details>
+<p>The <a class="external-link" href="https://ldc.floatingpragma.ai/v5/?mode=world&amp;view=sky&amp;origin=1597151118" target="_blank" rel="noopener" title="External site, opens in a new tab">Collider’s holographic world</a> shows how observer 0 reads the chart. Its display sample covers nine of the 41 origins. The ten guide addresses come directly from the same shared file, outside that display sample.</p>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/baryons/GUIDE.md">Guide and clock</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/baryons/guide.json">Ten addresses</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/baryons/ruler.json">Return rates</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md">Reconstruction and replay</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/verify_ldc.mjs">Collider check</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/shells.py">Radial check</a> · <a href="lss202-data.html?law=v5&amp;run=level202-r13952#v5-level202-r13952">Level 202 data</a></p>
+</section>
+
+<section class="ow-part" id="standing">
+<div class="ow-open">
+<h2>v5 local grade · Partial</h2>
+<p><strong>Forecast ⚠️ Partial credit · Submission on hold pending review.</strong> OpenWave asks for <a href="https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L115">“a stable three-quark composite”</a>. This finite analogue retains a three-pair signature under free motion. The identities of the partners, other breakup channels and a proton or neutron interpretation remain open.</p>
+<p>The next comparison would follow independent constituent tags through a separation and measure the outgoing threshold on one work reference, including the cost of any change of contacts.</p>
+<p>OpenWave has yet to review this v5 result. Its <a href="https://github.com/openwave-labs/openwave/blob/main/MODELS.md#oph-m10">official M10 assessment</a> concerns Interval Echo and gives no credit on this row.</p>
+</div>
+<p><strong>Inside the holographic world.</strong> Four pairs on this guide have identical initial counts at all seven receivers. Later charge replies distinguish the two sides. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md">Check all four charts</a> · <a href="https://ldc.floatingpragma.ai/v5/?mode=world">Open the Collider</a></p>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/13/v5">Held v5 package and replay</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_13/REVIEW.md">Independent review</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md#release-and-detection">v5 release rule</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf">Observer construction paper</a> · <a href="reciprocal-seam-v5-openwave-14.html">Row 14 · charge profile</a></p>
+</section>
+</article>
+</main>
+<script type="application/json" id="world-data">{"anchors":[[0,0,0,0,0],[1,-1,1,1,1],[1,1,-1,1,-1],[1,1,1,-1,1],[3728,3725,3724,3724,2054],[3727,3724,3723,3725,2053],[3729,3726,3723,3723,2053]],"rows":[[1557804352,[4038,4039,4039,4037,7108,7107,7109],[-3380,4038,4038,4036,4038]],[1557804672,[4040,4041,4041,4039,7110,7109,7111],[-3382,4040,4040,4038,4040]],[1557804864,[4039,4040,4040,4038,7109,7108,7110],[-3381,4039,4039,4037,4039]],[1557806144,[4041,4042,4042,4040,7111,7110,7112],[-3383,4041,4041,4039,4041]],[1557806147,[4042,4043,4043,4041,7112,7111,7113],[-3384,4042,4042,4040,4042]],[1557806464,[4039,4040,4040,4038,7109,7108,7110],[-3381,4039,4039,4037,4039]],[1557806848,[4040,4041,4041,4039,7110,7109,7111],[-3382,4040,4040,4038,4040]],[1557806850,[4042,4043,4043,4041,7112,7111,7113],[-3384,4042,4042,4040,4042]],[1557806851,[4041,4042,4042,4040,7111,7110,7112],[-3383,4041,4041,4039,4041]],[1557806862,[4043,4044,4044,4042,7113,7112,7114],[-3385,4043,4043,4041,4043]],[1597150785,[2,1,3,3,3728,3727,3729],[0,0,2,2,2]],[1597150787,[3,2,4,4,3729,3728,3730],[-1,1,3,3,3]],[1597150790,[2,3,3,1,3728,3727,3729],[0,2,2,0,2]],[1597150791,[5,6,6,4,3729,3728,3730],[-1,5,5,3,5]],[1597150796,[3,2,4,2,3729,3728,3730],[-1,1,3,1,3]],[1597151104,[3,2,4,4,3727,3726,3728],[1,1,3,3,3]],[1597151105,[3,2,4,4,3725,3724,3726],[3,1,3,3,3]],[1597151106,[1,0,2,2,3727,3726,3728],[1,-1,1,1,1]],[1597151107,[2,1,3,3,3726,3725,3727],[2,0,2,2,2]],[1597151109,[7,8,6,6,3723,3722,3724],[5,7,5,5,5]],[1597151110,[9,10,8,8,3723,3722,3724],[5,9,7,7,7]],[1597151112,[3,4,4,2,3727,3726,3728],[1,3,3,1,3]],[1597151113,[1,2,2,0,3727,3726,3728],[1,1,1,-1,1]],[1597151114,[3,4,2,2,3725,3724,3726],[3,3,1,1,1]],[1597151115,[2,3,3,1,3726,3725,3727],[2,2,2,0,2]],[1597151116,[10,11,9,9,3724,3723,3725],[4,10,8,8,8]],[1597151117,[2,3,1,3,3726,3725,3727],[2,2,0,2,0]],[1597151118,[0,1,1,1,3728,3727,3729],[0,0,0,0,0]],[1597151119,[1,2,0,2,3727,3726,3728],[1,1,-1,1,-1]],[1597151140,[7,8,6,6,3727,3726,3728],[1,7,5,5,5]],[1597151141,[7,8,6,6,3725,3724,3726],[3,7,5,5,5]],[1597151143,[8,9,7,7,3726,3725,3727],[2,8,6,6,6]],[1597151149,[8,9,7,7,3726,3725,3727],[2,8,6,6,6]],[1597151154,[6,7,5,5,3722,3721,3723],[6,6,4,4,4]],[1597151155,[7,8,6,6,3721,3720,3722],[7,7,5,5,5]],[1597151160,[6,7,5,5,3726,3725,3727],[2,6,4,4,4]],[1597151161,[4,5,3,3,3724,3723,3725],[4,4,2,2,2]],[1597151162,[6,7,5,5,3724,3723,3725],[4,6,4,4,4]],[1597151163,[5,6,4,4,3725,3724,3726],[3,5,3,3,3]],[1597151165,[7,8,6,6,3723,3722,3724],[5,7,5,5,5]],[1597151166,[5,6,4,4,3723,3722,3724],[5,5,3,3,3]]],"seats":[1557806147,1557806144,1557804672,1557804864,1557804352,1557806464,1557806848,1557806851,1557806850,1557806862],"delay":[[0,1,2,3,4,5,6,7,8,9],[9,8,7,6,5,4,3,2,1,0]]}</script>
+<script type="application/json" id="trial-data">{"stops":[{"even":[80346420,78774913,67487392,62031977,79372088,79386062,74055682,73800052,68586935,71710736,66070425,73816172,71554419,69271598,62029832,66000748],"adjacent":[18349306,17591636,16288920,13715569,17167505,17653712,18449097,17586730,14801262,15517490,15003494,16571986,15521356,16734382,14695386,15107435],"split":[1306042,2208587,2261410,2581821,1747068,1754835,1773798,1778983,1988002,1967593,2423605,2258788,2354460,2392768,2366539,2425573],"same":[19633154,21670630,16007233,11664205,22727022,16190474,18099491,15051325,15207348,9454948,20489659,18264589,18608184,15590740,14505157,13719658]},{"even":[80346420,78774913,67487392,62031977,79305207,79588751,73920408,74098293,69697486,68994074,66377402,70960907,71386902,71683536,61943979,63728115],"adjacent":[17841641,17267962,16120817,12682998,16783994,17670707,17734563,18007191,13511822,15875690,15075481,15096286,15491178,13036319,13761361,14423030],"split":[1306042,2208587,2261410,2581821,1747605,1753208,1773617,1779380,1991957,1957918,2424352,2251844,2354514,2391984,2366397,2421824],"same":[19633154,21670630,16007233,11664205,22727022,16190474,18099491,15051325,15207348,9454948,20489659,18264589,18608184,15590740,14505157,13719658]},{"even":[80271610,78621465,67722858,61460740,79174120,79445817,74335438,74576422,69399375,68782062,67004639,68830336,70953316,70391993,61678509,64701293],"adjacent":[17465691,17127300,15842217,12838887,17558929,17565222,16537876,16486466,16465685,13904304,14577106,14240480,13428140,17279948,13887190,14155947],"split":[1306042,2208587,2261410,2581821,1764523,1758791,1784225,1784191,1936125,1935094,2419505,2296928,2356832,2358611,2366112,2414269],"same":[19633154,21670630,16007233,11664205,21639448,15831606,19719404,15786075,20302460,11537790,20329847,19751040,18440711,18002049,14512006,13900943]},{"even":[80261706,78620269,67662738,61494815,79184923,79378387,74352828,74487703,69025537,69147206,67053041,68626991,70705733,70778796,61702794,64407231],"adjacent":[18103469,17218457,16553110,13581755,18246086,17429173,17240070,16914052,15730011,15525962,13794854,17229746,15975104,14782324,15055669,15828271],"split":[1306042,2208587,2261410,2581821,1764523,1758791,1784225,1784191,1936125,1935094,2374145,2371072,2349420,2368459,2365731,2418219],"same":[19633154,21670630,16007233,11664205,21639448,15831606,19719404,15786075,20302460,11537790,20329847,19751040,18440711,18002049,14512006,13900943]}],"unit":100000000}</script>
+
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const {rows, anchors, seats, delay} = JSON.parse(byId('world-data').textContent);
+  const trial = JSON.parse(byId('trial-data').textContent);
+  const step = byId('step'), choice = byId('choice'), play = byId('play');
+  function reconstruct(row, j, chart) {
+    const lift = x => [x[0],x[1],chart >= 2 ? x[4] : x[2],x[3]];
+    const anchor = lift(anchors[j]), t = row[1][j];
+    const a = [1,1,chart % 2 ? 2 : 1,1];
+    const x = lift(row[2]).map((k,i) => k - anchor[i]);
+    const b = x.map((k,i) => k - a[i]*x[0]);
+    const start = (j < 4 ? Math.min : Math.max)(...b.map((k,i) => ((j < 4 ? t : -t)-k)/a[i]));
+    const point = b.map((k,i) => k + a[i]*start + anchor[i]);
+    const counts = anchors.map(v => Math.max(...lift(v).map((k,i) => Math.abs(k-point[i]))));
+    return {counts, position:b.slice(1), t};
+  }
+  for (const row of rows) for (let j=0;j<7;j++) for (let c=0;c<4;c++) {
+    const {counts} = reconstruct(row,j,c);
+    if (counts.some((x,i) => x !== row[1][i])) throw Error('Opening count mismatch');
+  }
+  const guide = seats.map(key => rows.find(row => row[0] === key));
+  const minima = anchors.map((_,j) => Math.min(...guide.map(row => row[1][j])));
+  if (seats.length === 9) guide.forEach((row,k) => {
+    const shell = Math.abs(delay[0][k]-delay[1][k])/2;
+    if (row[1].some((t,j) => t-minima[j] !== shell)) throw Error('Radial calibration mismatch');
+  });
+  function place() {
+    const k = Number(byId('seat').value), j = Number(byId('observer').value);
+    const {position, counts, t} = reconstruct(guide[k], j, Number(byId('chart').value));
+    const twin = guide.findIndex((r,i) => i !== k && r[1].every((n,m) => n === counts[m]));
+    [...byId('line').children].forEach((el,i) => el.className = i === k ? 'here' : i === twin ? 'tied' : '');
+    byId('location').textContent = byId('observer').selectedOptions[0].textContent + ' · seat ' + k;
+    byId('address').textContent = 'Seat ' + k + ' · ' + seats[k];
+    byId('twin').textContent = twin === -1 ? 'No other seat on this guide has those counts.' : 'Seat ' + twin + ' shares all seven counts.';
+    byId('origin').textContent = 'Opening count ' + t.toLocaleString('en-US') + ' · coordinates (' + position.join(', ') + ')';
+    byId('record').textContent = counts.join(', ');
+    byId('lag').textContent = 'Return lags from the two ends · ' + delay[0][k] + ' and ' + delay[1][k] + ' visits' +
+      (seats.length === 9 ? ' · shell ' + (t-minima[j]) : '');
+  }
+  ['seat','observer','chart'].forEach(id => byId(id).addEventListener('change', place));
+  place();
+  const last = Number(step.max);
+  let timer = null;
+  function pause() {
+    clearInterval(timer);
+    timer = null;
+    play.textContent = 'Play';
+  }
+  function show(n) {
+    step.value = n;
+    byId('back').disabled = n === 0;
+    byId('next').disabled = n === last;
+    update(n, choice.value);
+    step.setAttribute('aria-valuetext',byId('phase').textContent);
+    if (n === last) pause();
+  }
+  function move(n) {pause(); show(Math.max(0, Math.min(n,last)));}
+  play.addEventListener('click', () => {
+    if (timer !== null) return pause();
+    if (Number(step.value) === last) show(0);
+    play.textContent = 'Pause';
+    timer = setInterval(() => show(Number(step.value)+1),1800);
+  });
+  step.addEventListener('input', () => move(Number(step.value)));
+  byId('next').addEventListener('click', () => move(Number(step.value)+1));
+  byId('back').addEventListener('click', () => move(Number(step.value)-1));
+  choice.addEventListener('change', () => move(Number(step.value)));
+  document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
+  function update(n, key) {
+    const stop = trial.stops[n];
+    byId('phase').textContent = 'Count ' + n + ' · ' + ['release','after A','after B','after C'][n];
+    byId('now').textContent = choice.selectedOptions[0].textContent + ' · count ' + n;
+    byId('matching').textContent = (100*stop.even[key]/(3*trial.unit)).toFixed(2) + '%';
+    byId('beside').textContent = (100*stop.adjacent[key]/(3*trial.unit)).toFixed(2) + '%';
+    for (const name of ['even','adjacent','split','same']) {
+      const pct = 100*stop[name][Number(key)]/trial.unit;
+      const label = byId(name);
+      label.textContent = pct.toFixed(2) + '%';
+      label.parentElement.nextElementSibling.firstElementChild.style.width = pct + '%';
+    }
+  }
+  show(Number(step.value));
+  document.querySelectorAll('.measure,.ow-controls').forEach(el => el.hidden = false);
+})();
+</script>
+</body>
+</html>
