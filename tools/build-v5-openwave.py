@@ -224,7 +224,7 @@ def render(rows, revision):
 <output class="for-reader" data-filter-status aria-live="polite"></output></div>
 <details class="openwave-intro"><summary>Why can a local Partial carry a no-credit forecast?</summary>
 <p>The <strong>local grade</strong> describes the evidence. Demonstrated means the result holds on the stated preparation. Partial means the experiment establishes one part of the reading. Open means a decisive measurement or implication is missing.</p>
-<p>The <strong>forecast</strong> estimates what OpenWave would credit. A reading fixed by a declaration, or one still missing, earns no credit (🚧). A reading produced with a supplied part may earn partial credit (⚠️). Full credit (✅) requires the process to supply the reading on its own. All linked packages are on hold.</p>
+<p>The <strong>forecast</strong> estimates what OpenWave would credit. A reading fixed by a declaration, or a missing reading, earns no credit (🚧). A reading produced with a supplied part may earn partial credit (⚠️). Full credit (✅) requires the process to supply the reading on its own. All linked packages are on hold.</p>
 <p>In the <a href="{V5}/openwave/world/README.md">holographic reconstruction</a>, seven receivers compare the opening records of named homes. Later releases on prepared copies are simulated follow-ups. The receivers’ individual counts do not supply a common elapsed time. {collider("Explore the Collider world", "?mode=world")}</p>
 </details>
 {tables}

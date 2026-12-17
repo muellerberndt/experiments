@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Can a neutral object have a positive centre? · Reciprocal seam · OW-14</title>
-<meta name="description" content="Measure the charge profile on nine seats of a v5 guide. See how recording a single link sign flips the central reading, and how seven observers recover the same shells.">
+<meta name="description" content="Measure the charge profile on nine seats of a reciprocal seam guide. See how recording a single link sign flips the central reading, and how seven observers recover the same shells.">
 <link rel="stylesheet" href="atlas-theme.css">
 <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
 <link rel="stylesheet" href="data/reciprocal-seam-v3/overview.css">
@@ -95,7 +95,7 @@
 
 <section class="ow-part" aria-labelledby="play-title">
 <h2 id="play-title">Keep one sign and let the neighbours move</h2>
-<p>Use nine seats of the ten-seat guide. Pick a neutral preparation N or a positively charged comparison P. On each fresh copy either leave the links alone or record whether the electric reading just left or right of the centre is negative. Nobody needs to read that bit again. Keeping the record can change which ways of arriving at the centre still interfere.</p>
+<p>Use nine seats of the ten-seat guide. Pick a neutral preparation N or a positively charged comparison P. On each fresh copy either leave the links alone or record whether the electric reading just left or right of the centre is negative. Nobody needs to read that bit again. Keeping the record can change which ways of arriving at the centre interfere.</p>
 <figure class="experiment">
 <div class="panel-top"><span>Charge in units of e</span><span>Simulated follow-up · mean over all releases</span></div>
 <div class="measure" hidden><label>Preparation <select id="choice"><option value="N">N · neutral nine</option><option value="P">P · positive nine</option></select></label><span id="phase">Count 3 · right contact</span></div>
@@ -150,16 +150,16 @@
 <div><h3>Earlier counts → predicted mean</h3><p id="forecast">N · −0.085469 e<br>P · +0.148971 e</p></div>
 <div><h3>Separate full release</h3><p id="observed">N · −0.085469 e<br>P · +0.148971 e</p></div>
 </div>
-<figcaption>The two methods agree to six decimals. On N, the left sign control still yields +0.008564 e at this stop. This distinction would vanish if the intervening contact could never mix the two charge orders.</figcaption>
+<figcaption>The two methods agree to six decimals. On N, the left sign control yields +0.008564 e at this stop. This distinction would vanish if the intervening contact could never mix the two charge orders.</figcaption>
 </figure>
 <details class="ow-measure"><summary>Reproduce the forecast and its error budget</summary>
-<p>Let f be the left link and a, b the two charges, all in thirds. When f+a and f+b give different answers to “negative?”, mix the two orders. Replace each earlier rate r(f,a,b) by (1−p)r(f,a,b) + p r(f,b,a). The v5 exchange gives p = [g sin(w)/w]², with g = π/4 and w² = g² + [((f+a)²−(f+b)²)/216]². Keep the other rates unchanged. Weight the results by a/3.</p>
+<p>Let f be the left link and a, b the two charges, all in thirds. When f+a and f+b give different answers to “negative?”, mix the two orders. Replace each earlier rate r(f,a,b) by (1−p)r(f,a,b) + p r(f,b,a). The reciprocal seam exchange gives p = [g sin(w)/w]², with g = π/4 and w² = g² + [((f+a)²−(f+b)²)/216]². Keep the other rates unchanged. Weight the results by a/3.</p>
 <p>On these lines the ordinary bins stay the same across the contact. The <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md">derivation and replay</a> check that premise separately. An absolute error of 0.00005 per rate in the histogram and terminal comparison costs at most (26 + 4/3) × 0.00005 e. This is an allowed resolution, separate from preparation error.</p>
 </details>
 </section>
 <section class="ow-part" aria-labelledby="world-title">
 <h2 id="world-title">Can the seven receivers agree on a place?</h2>
-<p>In the Level 202 run, each receiver recorded when a named origin first reached its own journal. Change the receiver or the chart. One local count and three projected coordinates recover all seven opening counts. Four pairs of seats still share exactly the same reports. Try seats 1 and 7.</p>
+<p>In the Level 202 run, each receiver recorded when a named origin first reached its own journal. Change the receiver or the chart. One local count and three projected coordinates recover all seven opening counts. Four pairs of seats share exactly the same reports. Try seats 1 and 7.</p>
 <figure class="experiment">
 <div class="panel-top"><span>The holographic world</span><span>Opening records · separate return experiment</span></div>
 <div class="measure" hidden>
@@ -253,14 +253,14 @@
 <section class="ow-part" id="price-order">
 <h2>Can the charge pattern tell us which body is heavier?</h2>
 <p>Try the random layout above and read the nine holders at two fixed counts. The neutral centre stays positive and the rim stays negative. Yet the cost of one cycle, measured against the same reference in each arm, switches order. The neutral excess minus the positive excess is <strong>+0.011019 at count 28 and −0.005935 at count 56</strong>, in radians per cycle.</p>
-<p>There is another cost that stays constant during free motion. On fresh trials, flip the phase whenever the centre carries a positive charge. The conserved cost falls in both preparations. Every increasing conversion of that cost still gives a drop. To compare masses we need a preparation at rest and a separate measure of the work done by the flip.</p>
+<p>There is another cost that stays constant during free motion. On fresh trials, flip the phase whenever the centre carries a positive charge. The conserved cost falls in both preparations. Every increasing conversion of that cost gives a drop. To compare masses we need a preparation at rest and a separate measure of the work done by the flip.</p>
 <p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/SWEEP.md">The reversal</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/RECOIL.md">The centre experiment</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/ORDER.md">Why changing the scale cannot fix it</a></p>
 </section>
 
 <section class="ow-part" id="selector">
 <h2>Can observers pick the lowest cost without weighing the body?</h2>
 <p>They ask whether an electric reading is odd or even, then compare later readings with trials that skipped the first question. On this guide, the largest response singles out the preparation with the lowest cost per sweep. Its neutral version has a <strong>positive outer rim</strong>. The negative rim above belongs to a different preparation.</p>
-<p>What if the last neighbour exchanges charge with the group? After a randomized wait, <strong>over 98% of charge changes</strong> miss the lowest cost for the new charge. The observers can compare that extra cost within each group. They still need a common zero to say which isolated body is heavier.</p>
+<p>What if the last neighbour exchanges charge with the group? After a randomized wait, <strong>over 98% of charge changes</strong> miss the lowest cost for the new charge. The observers can compare that extra cost within each group. They need a common zero to say which isolated body is heavier.</p>
 <p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/SELECTOR.md">The odd or even test</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/BRIDGE.md">The last contact</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/accepted_transfer.md">The bound after selection</a></p>
 </section>
 
@@ -273,13 +273,13 @@
 
 <section class="ow-part" id="standing">
 <div class="ow-open">
-<h2>v5 local grade · Partial</h2>
+<h2>Local grade · Partial</h2>
 <p><strong>Forecast ⚠️ Partial credit · Submission on hold pending review.</strong> <a href="https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L116">OpenWave asks for a heavier neutron and a positive core with a negative shell.</a> The first preparation has a positive rim. A separate flat launch gives a positive core and negative outer shell on this guide. The experiment leaves a three-dimensional radius and the identification of a free neutron or proton open.</p>
-<p>On the earlier preparation, two N minus P readings disagree in sign. The duration measurement gives +0.189704 radians per sweep and the short phase gives −0.012761. A mass comparison still needs a common rest-energy reference that accounts separately for the held companion and its link.</p>
-<p>OpenWave has yet to review this v5 result. Its <a href="https://github.com/openwave-labs/openwave/blob/main/MODELS.md#oph-m10">official M10 assessment</a> concerns Interval Echo and gives no credit on this row.</p>
+<p>On the first preparation, two N minus P readings disagree in sign. The duration measurement gives +0.189704 radians per sweep and the short phase gives −0.012761. A mass comparison needs a common rest-energy reference that accounts separately for the held companion and its link.</p>
+<p>OpenWave has not reviewed this result. Its <a href="https://github.com/openwave-labs/openwave/blob/main/MODELS.md#oph-m10">official M10 assessment</a> concerns Interval Echo and gives no credit on this row.</p>
 </div>
 <p><strong>Inside the holographic world.</strong> For each receiver, subtract the earliest count among the nine places. All 63 shell assignments agree with the later comparison from both ends. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md">Check all four charts</a> · <a href="https://ldc.floatingpragma.ai/v5/?mode=world">Open the Collider</a></p>
-<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/14/v5">Held v5 package and replay</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/REVIEW.md">Independent review</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md#release-and-detection">v5 release rule</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf">Observer construction paper</a> · <a href="reciprocal-seam-v5-openwave-13.html">Row 13 · three pairs</a></p>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/openwave/14/v5">Held package and replay</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/REVIEW.md">Independent review</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md#release-and-detection">Release rule</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf">Observer construction paper</a> · <a href="reciprocal-seam-v5-openwave-13.html">Row 13 · three pairs</a></p>
 </section>
 </article>
 </main>
@@ -404,7 +404,7 @@
     });
     byId('explain').textContent = n < 3 ? 'All three means agree. Neither centre link has taken a turn yet.' :
       n === 3 ? 'Only the right bit changes the centre. ' + (key === 'N' ? 'Its mean charge flips sign.' : 'The mean stays positive.') :
-      'Both links have now taken a turn. The two recorded bits give different outcomes on separate copies.';
+      'Both links have taken a turn. The two recorded bits give different outcomes on separate copies.';
   }
   show(Number(step.value));
   document.querySelectorAll('.measure,.ow-controls').forEach(el => el.hidden = false);

@@ -96,7 +96,7 @@
 <h2 id="play-title">Keep the answers from the same trial together</h2>
 <p>The two neighbours sit on either side of seat 4. At a chosen stop, each checks one link for a particular electric reading. For question <strong class="run">X</strong>, seat 3 checks its outer link and seat 5 checks its inner link. For <strong class="check">Y</strong>, they swap roles on a fresh set of trials.</p>
 <div class="dotline" role="img" aria-label="Seats 0 through 8 along the guide. The two neighbours at seats 3 and 5 each sit one contact from the centre, seat 4."><span>0</span><span>1</span><span>2</span><span class="here">3</span><span>4</span><span class="here">5</span><span>6</span><span>7</span><span>8</span></div>
-<p>Follow one cycle, then try <strong>Shuffled</strong>. This pairs each neighbour’s answer with one from an independent trial at the same stop. Each person’s odds stay the same. Can they still tell the stops apart?</p>
+<p>Follow one cycle, then try <strong>Shuffled</strong>. This pairs each neighbour’s answer with one from an independent trial at the same stop. Each person’s odds stay the same. Can the stops be told apart after shuffling?</p>
 <figure class="experiment">
 <div class="panel-top"><span>Both answer yes · % of all trials</span><span>Simulated follow-up · fresh copies</span></div>
 <div class="measure" hidden>
@@ -281,9 +281,9 @@
       'Keep these two rates as the starting reference. They return at stop 4.',
       'Only X changes. Its new value matches the one at stop 2.',
       'Y changes too. This is the second reference for predicting the cycle.',
-      'X returns to its starting value. Y still matches stop 2.',
-      'Y returns to its starting value. The two rates now match stop 0.'
-    ][n] : 'The two answers now come from different trials. Each rate is constant, so the pair gives no timing information.';
+      'X returns to its starting value. Y matches stop 2.',
+      'Y returns to its starting value. The two rates match stop 0.'
+    ][n] : 'The two answers come from different trials. Each rate is constant, so the pair gives no timing information.';
   }
   show(Number(step.value));
   document.querySelectorAll('.measure,.ow-controls').forEach(el => el.hidden = false);
