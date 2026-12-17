@@ -1,4 +1,8 @@
-"""Publish the OpenWave explainers that use the shared visual format.
+"""Publish the OpenWave explainers of the earlier v3 law that use the shared visual format.
+
+The v3 table lives at reciprocal-seam-v3-openwave.html. The OpenWave tab itself,
+reciprocal-seam-openwave.html, grades the reciprocal seam law and is written by
+tools/build-v5-openwave.py.
 
 A lesson written as an object in data/openwave/lessons.json renders the common explainer: the everyday picture,
 three numbered steps with their diagram and step player, what the steps show with an optional chart, what is open,
@@ -16,6 +20,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
+INDEX = "reciprocal-seam-v3-openwave.html"
 LOCAL_EVALUATION = ROOT.parent / "reverse-engineering-reality/model/candidate_laws/reciprocal_seam/EVALUATION.json"
 RESEARCH = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/"
 M10 = "https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10"
@@ -148,8 +153,8 @@ def status_line(number, grade, audit_revision):
     official = "Partial" if number == 4 else "Not yet tested"
     return (
         f'<p class="test-links" data-row-standing="{number}">'
-        f'<a href="reciprocal-seam-openwave.html#row-{number}">OpenWave row {number}</a>'
-        f'<span class="test-grade" data-grade="{grade}">{grade} on Reciprocal Seam</span>'
+        f'<a href="{INDEX}#row-{number}">OpenWave row {number}</a>'
+        f'<span class="test-grade" data-grade="{grade}">{grade} on Reciprocal Seam v3 · earlier law</span>'
         f'<a href="{M10}">Official M10 · {official} on Interval Echo</a>'
         f'<a href="{audit_link(number, audit_revision)}">Audited evidence and open steps</a>'
         + (f'<a href="{PACKAGES}{number}">Submission package · on hold</a>' if number in PACKAGE_ROWS else "")
@@ -716,7 +721,7 @@ def main():
                         default=LOCAL_EVALUATION if LOCAL_EVALUATION.is_file() else None,
                         help="Compare grades with this law evaluation. By default use the adjacent research checkout when available.")
     args = parser.parse_args()
-    index_path = ROOT / "reciprocal-seam-openwave.html"
+    index_path = ROOT / INDEX
     index = index_path.read_text()
     tests = Tests()
     tests.feed(index)
