@@ -129,6 +129,7 @@ def render_row(row, models):
         15: ("baryons/REVERSE", "An independent return test"),
         23: ("action/return_kernel", "Reading three distances"),
         26: ("world/rim", "The boundary detector"),
+        27: ("row_27/exterior_clocks", "A clock and a light ray"),
     }
     if n in followups:
         path, label = followups[n]
