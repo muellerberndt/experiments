@@ -1,4 +1,4 @@
-"""Build and check the Atlas v5 downloads. Python 3.10+.
+"""Build and check the downloads of the reciprocal seam runs. Python 3.10+.
 
 From experiment-atlas with the OPH checkout alongside as reverse-engineering-reality, run
 python3 tools/build-v5-data.py --write
@@ -132,7 +132,7 @@ def row(name, run):
         entries.append("</ul></div>")
     listing = "\n".join(entries)
     return f"""<tbody id="v5-{name}"><tr>
-<th scope="row" id="reciprocal-seam-v5-{name}"><strong><a href="?law=v5&amp;run={name}#v5-{name}">Level {run["level"]}</a></strong>{caption}<small>{s["core"]:,} homes</small></th>
+<th scope="row" id="reciprocal-seam-v5-{name}"><strong><a href="?run={name}#v5-{name}">Level {run["level"]}</a></strong>{caption}<small>{s["core"]:,} homes</small></th>
 <td data-label="Observer 0">{journal["origin_count"]:,} homes<small>{stamp} · {version:,}</small></td>
 <td data-label="Odd totals">{s["ties"]:,} pairs<small>{s["group_counts"]["tie_exchange"]:,} swaps</small></td>
 <td data-label="Strict pairs">{s["strict"]:,} repaired<small>{s["residual_strict"]:,} at end</small></td>

@@ -10,9 +10,17 @@ In OPH the starting facts are each observer’s own records and the comparisons 
 
 **OPH has no global clock, universal time zero or observer-independent spacetime state.** On the Level 202 history page, observer 0 is the central receiver, and its first home record is zero on its own history. This is its view of the initialized network. Never call a scheduler step, repair rank or journal round a reading of a global clock. Label conversions to seconds as conditional unless the named observer's clock supplies them. Keep OPH's reconstructed relationships between observers distinct from the cosmic time of the idealized comoving clocks in ΛCDM.
 
-## Current Reciprocal Seam downloads
+## What this site tells
 
-The active simulation release is `20261216-recorded-seam-v5`, campaign `20261216-v5-r13952-02`, of the reciprocal seam law (`reciprocal_seam_v5` in RER). Verify that the download manifest identifies that release. [Run and replay guide](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/README.md). The indexed API serves the earlier v3 release `20261203-electric-seams-v1`. Use it for individual v3 readings and My Passport for whole arrays or journals. [Local archive and Collider instructions](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/RUNS.md#local-data-and-collider)
+This site is the evidence column of one story in five parts: layer 1 computes the laws, a patch of the surface is a history, the patches hold one shared spacetime with gravity, layer 2 grows in that world, the loop closes (T(U) = U). `index.html` tells the parts in that order. Each part has a table of experiments and proofs with their kind of support (Proved, Recorded, Prepared, Compared, Hypothesis) and names the next measurement once. Use the words of the [README of the theory repository](https://github.com/FloatingPragma/observer-patch-holography). The law is "the reciprocal seam law" in all visible text, without a version and without an account of other laws. File names, release names in `code` and URLs keep their spelling.
+
+## Runs and downloads
+
+The simulation release is `20261216-recorded-seam-v5`, campaign `20261216-v5-r13952-02`, of the reciprocal seam law (`reciprocal_seam_v5` in the theory repository). Verify that the download manifest identifies that release. [Run and replay guide](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/README.md). `tools/build-v5-data.py --check` compares the download table with the campaign receipts.
+
+## Archived pages
+
+Pages of other laws are archived: `overview-archive.html`, `lss202-data-archive.html` (with the query console), every `reciprocal-seam-row-*.html`, `reciprocal-seam-v3-openwave.html`, `reciprocal-seam-v4-openwave-*.html` and the pages `-history`, `-gravity`, `-forces`, `-holography`, `-defects`, `-experiments`, `-particles` and `-particle-catalogue`. Each carries `noindex` and one line at the top that links the current experiments. They stay reachable for published links and receive no new text. Never link them from a current page, a menu, a sitemap or an llms.txt. Unknown anchors on `index.html` and `lss202-data.html` open the matching archived page.
 
 Publish a particle exclusion with its independent check and its scope. Show tied candidates together whenever the measurements have the same predicted outcome.
 
@@ -76,10 +84,12 @@ one-cell tests for each declared construction. Choose the construction that can
 carry the wider OPH premise chain through its own observer records. Interval
 Echo remains the OpenWave pin pending review of the joined evidence.
 
-The public entry point is `index.html`, the Reciprocal Seam overview. Keep the
-main tabs to Overview, Universe History, Gravity and Dark Matter, and OpenWave.
-Use the same masthead, typography and page width for
-Simulation Data. Mark Collider links as external and open them in a new tab.
+The public entry point is `index.html`. The tabs are Overview, Simulation data
+and OpenWave. Copy the masthead and the tabs from `index.html` to a new page.
+Mark Collider links as external and open them in a new tab. The figure
+"The argument in eight pictures" comes from the theory repository
+(`assets/oph-argument.svg`). After an update copy it to `data/story/` and run
+`tools/split-argument-figure.py data/story/oph-argument.svg`.
 Keep a plain-language visual on the main path and place technical measurements
 and controls under clearly labelled details where needed. Start an explanation
 with the question a reader can picture and name who measures what. When an
@@ -88,15 +98,14 @@ numbers separately from recorded runs. Give charts units, readable labels and
 a caption explaining what changes in the control. Keep the result and its
 scope readable with scripts off. Link the pertinent primary paper and the
 actual data or control next to the result. For an open test, describe the
-measurement still needed. Run
-`python3 tools/build-openwave-lessons.py` after editing the shared OpenWave
-lesson data or navigation.
+measurement that is needed. Run `python3 tools/build-v5-openwave.py --write`
+after a change of the evaluation or of the OpenWave navigation.
 
-The Simulation Data page (`lss202-data.html`) owns the archived run table, public
-download links, the interactive query console (`#query`) and the API
-examples. Preserve its run anchors and keep newly published records in the
-corresponding table rows. `reciprocal-seam.html`, `lss202-files.html` and
-`v3-query.html` are redirect stubs for published links; keep them. The Structural,
+The Simulation data page (`lss202-data.html`) owns the run table, the public
+download links and the check of a download. Preserve its run anchors and keep
+newly published records in the corresponding table rows. `reciprocal-seam.html`,
+`reciprocal-seam-v5-openwave.html`, `lss202-files.html` and `v3-query.html` are
+redirect stubs for published links. Keep them. The Structural,
 Smart and Showy programme and its exporter belong to the sibling
 `reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/observer_atlas/`
 research workspace. Export those planning pages to their own research

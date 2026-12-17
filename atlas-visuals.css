@@ -63,7 +63,7 @@
   .atlas-page .visual-hero, .atlas-page .visual-split, .atlas-page .causal-pair { grid-template-columns: 1fr; }
   .atlas-page .visual-hero h1 { max-width: none; }
   .atlas-page .visual-deck, .atlas-page .visual-trio, .atlas-page .visual-steps { grid-template-columns: 1fr; }
-  .atlas-page .rs3-tabs a { flex: 1 0 43%; }
+  .atlas-page .rs3-tabs a { flex: 1 1 auto; }
 }
 a.external-link::after { content: "↗"; display: inline-block; margin-inline-start: .26em; font-size: .86em; }
 .atlas-page .rs3-tabs a[aria-current="location"] { color: var(--accent); border-bottom-color: currentColor; background: var(--tint); }

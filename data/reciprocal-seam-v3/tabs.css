@@ -29,7 +29,7 @@
 .rs3-tabs a:hover { background: var(--surface); color: var(--ink); }
 @media (max-width: 43rem) {
   .atlas-page nav.rs3-tabs { display:flex; flex-wrap:wrap }
-  .rs3-tabs a { flex:1 0 23%; min-width:0; justify-content:center; padding-inline:.25rem; text-align:center }
+  .rs3-tabs a { flex:1 1 auto; min-width:0; justify-content:center; padding-inline:.25rem; text-align:center }
 }
 .atlas-page nav.rs3-moved-sections {display:contents}
 .rs3-moved-sections a {display:none}

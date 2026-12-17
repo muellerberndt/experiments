@@ -1,9 +1,9 @@
 """Render the OpenWave tab for the reciprocal seam law from the public RER evaluation.
 
-The reciprocal seam is registered in RER as reciprocal_seam_v5. The tab lives at
-reciprocal-seam-openwave.html. The earlier address reciprocal-seam-v5-openwave.html
-is a redirect stub written by the same script. The v3 table is kept at
-reciprocal-seam-v3-openwave.html and is maintained by tools/build-openwave-lessons.py.
+The law is registered in RER as reciprocal_seam_v5. The tab lives at
+reciprocal-seam-openwave.html. The address reciprocal-seam-v5-openwave.html
+is a redirect stub written by the same script. Visible text says "the reciprocal
+seam law", without a version and without links to archived pages.
 
 Python 3.10+, standard library. From experiment-atlas run
     python3 tools/build-v5-openwave.py --write
@@ -23,7 +23,6 @@ LAW = "model/candidate_laws/reciprocal_seam_v5"
 SOURCE = ATLAS.parent / "reverse-engineering-reality" / LAW / "EVALUATION.json"
 OUTPUT = ATLAS / "reciprocal-seam-openwave.html"
 ALIAS = ATLAS / "reciprocal-seam-v5-openwave.html"
-EARLIER = "reciprocal-seam-v3-openwave.html"
 REPO = "https://github.com/FloatingPragma/observer-patch-holography"
 BLOB = REPO + "/blob/main/"
 V5 = BLOB + LAW
@@ -207,18 +206,18 @@ def render(rows, revision):
 </head>
 <body class="atlas-page">
 <main>
-<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
-<nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html" aria-current="page">OpenWave</a></nav>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg class="atlas-mark" viewBox="0 0 15 14" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"/></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Related sites"><a href="https://floatingpragma.ai/oph/">About OPH</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Sections"><a href="index.html">Overview</a><a href="lss202-data.html">Simulation data</a><a href="reciprocal-seam-openwave.html" aria-current="page">OpenWave</a></nav>
 <article class="benchmark-overview" aria-labelledby="v5-title">
 <header class="atlas-intro"><h1 id="v5-title">OpenWave</h1>
-<p class="benchmark-lead">We grade the 31 OpenWave tests on the reciprocal seam law. The 3+1D field under study is the world observers reconstruct holographically from their records on the settled sphere. Explore it in {collider("LDC Holographic world", "?mode=world")}.</p>
+<p class="benchmark-lead">OpenWave holds every model of fundamental physics to the same 31 tests. We grade them on the <a href="index.html">reciprocal seam law</a>. The fields under study are those that observers reconstruct from their records on the settled sphere. Explore them in {collider("the Collider’s holographic world", "?mode=world")}.</p>
 <p>A detector tells an observer which outcomes it can distinguish. Each observer keeps its own <a href="{CLOCK}">clock</a>. Shared spacetime describes the events they can compare. The <a href="{V5}/openwave/world/README.md">evidence</a> distinguishes archived observations from fresh experiments at reconstructed locations.</p>
 <aside class="openwave-notice" role="note" aria-labelledby="openwave-notice-title">
 <p class="notice-title" id="openwave-notice-title">Internal evaluation, not the official OpenWave assessment</p>
 <p>We graded <a href="{OW}">OpenWave’s criteria</a> ourselves on the <a href="{V5}/README.md">reciprocal seam law</a>. The OpenWave team has not reviewed or verified these grades or forecasts. OpenWave’s official assessment of OPH is its M10 column, on Interval Echo.</p>
 <p class="notice-links"><a href="{OW}/blob/main/MODELS.md#oph-m10">Official OPH (M10) assessment</a> · <a href="{OW}/blob/main/MODELS.md">OpenWave model comparison table</a> · <a href="{OW}/blob/main/openwave/xperiments/m10_oph/__M10_model_briefing.md">M10 model briefing</a></p>
 </aside></header>
-<nav class="openwave-sections" aria-label="Benchmark groups">{" ".join(nav)} <a href="#row-26">Gravity tests (26–27)</a> <a href="#earlier-laws">Earlier laws</a></nav>
+<nav class="openwave-sections" aria-label="Benchmark groups">{" ".join(nav)} <a href="#row-26">Gravity tests (26–27)</a></nav>
 <div class="visual-controls" role="group" data-bench-filter hidden aria-label="Filter by local grade"><span class="filter-label">Show local grades</span>
 {" ".join(buttons)}
 <output class="for-reader" data-filter-status aria-live="polite"></output></div>
@@ -230,7 +229,6 @@ def render(rows, revision):
 {tables}
 <footer class="openwave-intro">
 <p><a href="{V5}/EVALUATION.json">Evaluation data</a> · <a href="{V5}/SCORECARD.md#openwave-empirical-criteria">Research scorecard</a> · <a href="{V5}/SPEC.md">The reciprocal seam law</a></p>
-<p id="earlier-laws"><strong>Earlier laws.</strong> <a href="{EARLIER}">OpenWave table for v3</a> · <a href="{BLOB}model/candidate_laws/reciprocal_seam_v4/SCORECARD.md#openwave-empirical-criteria">v4 scorecard</a></p>
 <p><small>Criteria adapted from <a href="{models}#simplest-test-per-criterion">OpenWave</a> © 2025 The OpenWave Authors. <a href="data/openwave/LICENSE">Apache License 2.0</a> · <a href="data/openwave/NOTICE">Attribution notice</a>.</small></p>
 </footer>
 </article>
@@ -263,7 +261,7 @@ ALIAS_PAGE = """<!doctype html>
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     action = parser.add_mutually_exclusive_group(required=True)
-    action.add_argument("--write", action="store_true", help="generate the v5 table")
+    action.add_argument("--write", action="store_true", help="generate the table")
     action.add_argument(
         "--check", action="store_true", help="verify the generated page is current"
     )
@@ -272,8 +270,6 @@ def main():
     content = render(*read(args.evaluation)).encode("utf-8")
     if not (ATLAS / CLOCK).is_file():
         parser.error(f"Missing {CLOCK}")
-    if not (ATLAS / EARLIER).is_file():
-        parser.error(f"Missing {EARLIER}")
     alias = ALIAS_PAGE.encode("utf-8")
     if args.write:
         OUTPUT.write_bytes(content)
