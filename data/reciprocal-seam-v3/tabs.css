@@ -34,3 +34,15 @@
 .atlas-page nav.rs3-moved-sections {display:contents}
 .rs3-moved-sections a {display:none}
 .rs3-moved-sections a:target {display:block;padding:.75rem;border:1px solid var(--line)}
+.atlas-page .earlier-law {
+  margin: 0 0 1.1rem;
+  padding: .55rem .9rem;
+  max-width: none;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--muted);
+  border-radius: .25rem;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: .92rem;
+}
+.atlas-page .earlier-law strong { color: var(--ink); }

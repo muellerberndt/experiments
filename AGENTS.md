@@ -12,7 +12,7 @@ In OPH the starting facts are each observer’s own records and the comparisons 
 
 ## Current Reciprocal Seam downloads
 
-The active simulation release is `20261203-electric-seams-v1`. Verify both the download manifest and the API response identify that release. Use the indexed API for individual readings and My Passport for whole arrays or journals. [Local archive and Collider instructions](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/RUNS.md#local-data-and-collider)
+The active simulation release is `20261216-recorded-seam-v5`, campaign `20261216-v5-r13952-02`, of the reciprocal seam law (`reciprocal_seam_v5` in RER). Verify that the download manifest identifies that release. [Run and replay guide](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/README.md). The indexed API serves the earlier v3 release `20261203-electric-seams-v1`. Use it for individual v3 readings and My Passport for whole arrays or journals. [Local archive and Collider instructions](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/RUNS.md#local-data-and-collider)
 
 Publish a particle exclusion with its independent check and its scope. Show tied candidates together whenever the measurements have the same predicted outcome.
 

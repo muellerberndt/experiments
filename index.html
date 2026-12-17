@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Observer Patch Holography experiments</title>
-<meta name="description" content="How simulated observers keep their own clocks, agree on one history, predict their next reading and record charge, light and gravity on the complete small spheres of the Reciprocal Seam law.">
+<meta name="description" content="The reciprocal seam law: simulated observers on the Level 202 screen rebuild a three-dimensional view from their own records. Data, gravity results at their scope, OpenWave grades and the Collider.">
 <link rel="canonical" href="https://floatingpragma.ai/experiments/">
 <link rel="cite-as" href="reciprocal-seam.html">
 <link rel="stylesheet" href="atlas-theme.css">
@@ -18,13 +18,108 @@
 <script type="module" src="atlas-small-universe.js"></script>
 <link rel="stylesheet" href="openwave-lessons.css">
 <script defer src="openwave-lessons.js"></script>
+<style>
+.overview-page .rs-lead h2{margin-top:0}
+.overview-page .rs-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(14rem,100%),1fr));gap:1px;margin:1.2rem 0;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.overview-page .rs-metrics>div{padding:.85rem 1.1rem;background:var(--surface);color:var(--muted);font-size:.9rem;line-height:1.45}
+.overview-page .rs-metrics strong{display:block;margin-bottom:.15rem;font:600 clamp(1.2rem,2.6vw,1.75rem)/1.3 var(--mono);letter-spacing:-.03em;color:var(--accent)}
+.overview-page .rs-scope{color:var(--muted)}
+.overview-page .rs-lead .test-links{margin:1rem 0 0}
+.overview-page .rs-cards{margin-top:1rem}
+.overview-page .earlier-laws{padding-bottom:.4rem}
+.overview-page .rs-split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1.25rem,4vw,3.5rem);align-items:center}
+.overview-page .rs-split .rs-metrics{grid-template-columns:1fr;margin:0}
+.overview-page .rs-figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.overview-page .rs-figure svg{display:block;width:100%;height:auto}
+.overview-page .rs-figure figcaption{margin:0;padding:.7rem 1.1rem .8rem;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+@media (max-width:52rem){.overview-page .rs-split{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body class="atlas-page overview-page">
 <main>
 <header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Atlas resources"><a href="lss202-data.html">Simulation Data</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
 <nav class="rs3-tabs" aria-label="Atlas sections"><a href="index.html" aria-current="page">Overview</a><a href="reciprocal-seam-history.html">Universe History</a><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a><a href="reciprocal-seam-openwave.html">OpenWave</a></nav>
 <header class="atlas-intro"><h1>Observer Patch Holography experiments</h1>
-<p class="rs3-subtitle">Reciprocal Seam Law</p></header>
+<p class="rs3-subtitle">The reciprocal seam law</p></header>
+
+<section class="overview-section rs-lead" id="reciprocal-seam" aria-labelledby="law-title">
+<div class="rs-split">
+<div class="section-copy">
+<h2 id="law-title">What does the reciprocal seam law do?</h2>
+<p>Each triangle of the simulated screen holds one observer, and each shared edge, a <strong>seam</strong>, joins two neighbours. When both neighbours enroll a seam they meet there once, and both record the two incoming loads. A pair with loads 0 and 2 is repaired to 1 and 1. When two placements balance the loads equally well, a fair bit kept in the seam chooses one. A required exchange moves the whole stock with its charge and writes opposite electric changes at the two ends. Each observer also copies the home records of others from its enrolled neighbours, so its journal grows outward from its own first record. Its clock is its own count of records. No clock runs for the whole sphere.</p>
+</div>
+<div class="rs-metrics" role="group" aria-label="Recorded runs of the reciprocal seam law">
+<div><strong>292,008,385</strong>reporting observers in the Level 202 cut of radius 13,952</div>
+<div><strong>6</strong>whole spheres, Levels 1, 2, 3, 4, 8 and 10</div>
+<div><strong>7</strong>named receivers with published Level 202 journals</div>
+</div>
+</div>
+<p class="test-links"><a href="lss202-data.html">Download the runs and checksums</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md">The law</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md">Run counts and manifest digests</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SCORECARD.md">Scorecard</a></p>
+</section>
+
+<section class="overview-section rs-lead" id="holographic-world" aria-labelledby="world-title">
+<div class="rs-split">
+<div class="section-copy">
+<h2 id="world-title">Each observer rebuilds a 3D view from the screen</h2>
+<p>On the settled Level 202 screen, seven named receivers compare the first reports they received about the same homes. From these surface records alone each receiver keeps one count and three relative coordinates per home, and from them it recovers the counts of all seven receivers. The change from one receiver’s view to another’s is exact. The homes a receiver can place within count <i>r</i> form nested balls around it, so each home gets a distance and two angles: a three-dimensional view from the inside, ordered by that receiver’s own records.</p>
+</div>
+<figure class="rs-figure">
+<svg class="hw-figure" viewBox="0 0 560 300" role="img" aria-labelledby="hw-svg-title hw-svg-desc">
+<title id="hw-svg-title">From first reports on the screen to a view from the inside</title>
+<desc id="hw-svg-desc">Left: a patch of triangular cells. Arrows carry first reports from distant homes to the receiver's cell. Right: the receiver at the centre of three nested hexagons labelled count 1, 2 and 3. One home sits on the outer hexagon, located by its count and its direction.</desc>
+<defs><marker id="hw-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4af1f2"/></marker></defs>
+<style>.hw-figure .cell{fill:#0d2026;stroke:#27434a;stroke-width:1}.hw-figure .rx{fill:#ffb547;stroke:#27434a}.hw-figure .report{stroke:#4af1f2;stroke-width:1.4;opacity:.85}.hw-figure .home{fill:#4af1f2}.hw-figure .shell{fill:none;stroke:#4af1f2;stroke-width:1.2;opacity:.55}.hw-figure text{fill:#9bbfc1;font:12px ui-monospace,Menlo,Consolas,monospace}.hw-figure .label{fill:#c9fbfb;font-size:13px}.hw-figure .ray{stroke:#c9fbfb;stroke-width:1.2;stroke-dasharray:4 3}.hw-figure .step{stroke:#9bbfc1;stroke-width:1.4}</style>
+<text class="label" x="18" y="40">Screen patch · first reports</text>
+<polygon class="cell" points="18.0,108.1 40.0,70.0 62.0,108.1"/><polygon class="cell" points="40.0,70.0 84.0,70.0 62.0,108.1"/><polygon class="cell" points="62.0,108.1 84.0,70.0 106.0,108.1"/><polygon class="cell" points="84.0,70.0 128.0,70.0 106.0,108.1"/><polygon class="cell" points="106.0,108.1 128.0,70.0 150.0,108.1"/><polygon class="cell" points="128.0,70.0 172.0,70.0 150.0,108.1"/><polygon class="cell" points="150.0,108.1 172.0,70.0 194.0,108.1"/><polygon class="cell" points="172.0,70.0 216.0,70.0 194.0,108.1"/><polygon class="cell" points="194.0,108.1 216.0,70.0 238.0,108.1"/><polygon class="cell" points="18.0,108.1 62.0,108.1 40.0,146.2"/><polygon class="cell" points="40.0,146.2 62.0,108.1 84.0,146.2"/><polygon class="cell" points="62.0,108.1 106.0,108.1 84.0,146.2"/><polygon class="cell" points="84.0,146.2 106.0,108.1 128.0,146.2"/><polygon class="rx" points="106.0,108.1 150.0,108.1 128.0,146.2"/><polygon class="cell" points="128.0,146.2 150.0,108.1 172.0,146.2"/><polygon class="cell" points="150.0,108.1 194.0,108.1 172.0,146.2"/><polygon class="cell" points="172.0,146.2 194.0,108.1 216.0,146.2"/><polygon class="cell" points="194.0,108.1 238.0,108.1 216.0,146.2"/><polygon class="cell" points="18.0,184.3 40.0,146.2 62.0,184.3"/><polygon class="cell" points="40.0,146.2 84.0,146.2 62.0,184.3"/><polygon class="cell" points="62.0,184.3 84.0,146.2 106.0,184.3"/><polygon class="cell" points="84.0,146.2 128.0,146.2 106.0,184.3"/><polygon class="cell" points="106.0,184.3 128.0,146.2 150.0,184.3"/><polygon class="cell" points="128.0,146.2 172.0,146.2 150.0,184.3"/><polygon class="cell" points="150.0,184.3 172.0,146.2 194.0,184.3"/><polygon class="cell" points="172.0,146.2 216.0,146.2 194.0,184.3"/><polygon class="cell" points="194.0,184.3 216.0,146.2 238.0,184.3"/><polygon class="cell" points="18.0,184.3 62.0,184.3 40.0,222.4"/><polygon class="cell" points="40.0,222.4 62.0,184.3 84.0,222.4"/><polygon class="cell" points="62.0,184.3 106.0,184.3 84.0,222.4"/><polygon class="cell" points="84.0,222.4 106.0,184.3 128.0,222.4"/><polygon class="cell" points="106.0,184.3 150.0,184.3 128.0,222.4"/><polygon class="cell" points="128.0,222.4 150.0,184.3 172.0,222.4"/><polygon class="cell" points="150.0,184.3 194.0,184.3 172.0,222.4"/><polygon class="cell" points="172.0,222.4 194.0,184.3 216.0,222.4"/><polygon class="cell" points="194.0,184.3 238.0,184.3 216.0,222.4"/>
+<line class="report" x1="40.0" y1="95.4" x2="116.5" y2="117.5" marker-end="url(#hw-arrow)"/><circle class="home" cx="40.0" cy="95.4" r="3.5"/><line class="report" x1="62.0" y1="209.7" x2="120.8" y2="130.4" marker-end="url(#hw-arrow)"/><circle class="home" cx="62.0" cy="209.7" r="3.5"/><line class="report" x1="216.0" y1="197.0" x2="137.1" y2="128.7" marker-end="url(#hw-arrow)"/><circle class="home" cx="216.0" cy="197.0" r="3.5"/><line class="report" x1="216.0" y1="95.4" x2="139.5" y2="117.5" marker-end="url(#hw-arrow)"/><circle class="home" cx="216.0" cy="95.4" r="3.5"/>
+<text x="18" y="262">Receiver in amber, homes in teal</text>
+<line class="step" x1="246" y1="150" x2="290" y2="150" marker-end="url(#hw-arrow)"/>
+<text class="label" x="330" y="40">View from the inside</text>
+<polygon class="shell" points="528.0,150.0 474.0,243.5 366.0,243.5 312.0,150.0 366.0,56.5 474.0,56.5"/><polygon class="shell" points="492.0,150.0 456.0,212.4 384.0,212.4 348.0,150.0 384.0,87.6 456.0,87.6"/><polygon class="shell" points="456.0,150.0 438.0,181.2 402.0,181.2 384.0,150.0 402.0,118.8 438.0,118.8"/>
+<text x="416" y="177">1</text><text x="416" y="208">2</text><text x="416" y="240">3</text>
+<line class="ray" x1="420" y1="150" x2="496.9" y2="96.1"/>
+<circle class="home" cx="496.9" cy="96.1" r="5"/>
+<path d="M452,150 A32,32 0 0 0 446.2,131.6" fill="none" stroke="#c9fbfb" stroke-width="1.2"/>
+<circle cx="420" cy="150" r="6" fill="#ffb547"/>
+<text x="330" y="272">count <tspan font-style="italic">r</tspan> = distance</text><text x="330" y="289">two angles = direction</text>
+</svg>
+<figcaption>Illustration. First reports reach a receiver across the screen (left). The receiver places each home within count <i>r</i> on nested balls around itself (right). The balls of the reconstruction are polyhedra, and a plane through the receiver cuts them in hexagons.</figcaption>
+</figure>
+</div>
+<div class="rs-metrics" role="group" aria-label="Level 202 reconstruction">
+<div><strong>1,594,628,602</strong>journal entries of the seven receivers, all recovered from surface records</div>
+<div><strong>152,773,440</strong>homes heard by all seven receivers</div>
+<div><strong>4</strong>numbers per home, the proved minimum for one fixed distance rule</div>
+</div>
+<div class="section-copy">
+<p>In a follow-up on one Level 202 fork, an observer’s angular survey, its paired clock and its optical distance fit together exactly as a static de Sitter patch about that observer, under the stated calibrations of ruler and clock. Choosing a common offset direction leaves three coordinates per home, and the counts alone do not single out which direction is time.</p>
+<p class="rs-scope">The remaining link is a physical ruler and clock. The same first reports allow the distance between two fixed receivers to lie anywhere from 2 to 837 local units, and one calibrated two-way light comparison could fix it. Independent clocks, light returns and free motion on the same events decide whether the geometry about each observer is de Sitter.</p>
+</div>
+<p class="test-links"><a href="https://ldc.floatingpragma.ai/v5/?mode=world" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Explore Holographic World</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/README.md">Reconstruction and its limits</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/PREFIX.md">All seven histories</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/InsideOut.lean">Proof of the change of observer</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/FourReadings.lean">Proof of the four-number minimum</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/sky/METRIC.md">Angular survey and static de Sitter form</a><a href="reciprocal-seam-v5-field-clock.html">Two neighbours read a clock</a></p>
+</section>
+
+<section class="overview-section rs-lead" id="gravity" aria-labelledby="gravity-v5-title">
+<div class="section-copy">
+<h2 id="gravity-v5-title">What do the records say about gravity?</h2>
+<p>OPH derives Einstein’s equation from entropy that is stationary when the volume is held fixed. On the reciprocal seam three pieces of that argument hold on recorded runs and their follow-ups. In a Level 10 experiment a finite proof shows that the entropy of a measured source and the capacity of a message channel two contacts away have an exactly stationary sum at the native reference. On a Level 202 fork the observers’ local records satisfy OPH’s finite first law, and a short proof shows that an area budget which holds the remaining exterior records and is tight at the reference gives the first variation that the Einstein implication needs. In the angular survey of the same fork, a specified reader’s entropy balances the change of the surveyed area exactly at the reference, and at equal volume that area contracts as the source moves.</p>
+<p class="rs-scope">These results hold for the stated readers and calibrations. The scorecard rates a common geometry (G1) and an entropy measure of matter stress (G2) as Partial and the other four premises as Open. The remaining links are a calibrated proper area at fixed volume, a conserved regional stress, ten timelike observers and one universal coupling. A proved implication from those calibrated readings would establish the attraction even where it lies below direct resolution.</p>
+</div>
+<p class="test-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/README.md">Level 10 source and capacity</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/Boundary.lean">Stationarity proof</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/README.md">Level 202 entropy and the first law</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/relay/CAPACITY.md">From exterior capacity to Einstein</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/sky/STATIONARITY.md">Fixed-volume contraction</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SCORECARD.md#einstein-realization-on-one-physical-source">Einstein premises G1 to G6</a></p>
+</section>
+
+<section class="overview-section rs-lead" id="explore" aria-labelledby="explore-title">
+<h2 id="explore-title">Data, OpenWave and the Collider</h2>
+<div class="visual-deck rs-cards">
+<article class="visual-card"><h3><a href="lss202-data.html">Simulation data</a></h3><p>The six whole spheres and the Level 202 cut, with manifests and SHA-256 checksums for every file.</p></article>
+<article class="visual-card"><h3><a href="reciprocal-seam-openwave.html">OpenWave</a></h3><p>Our internal grades and forecasts for the 31 OpenWave tests on the reciprocal seam law, with the evidence for each row.</p></article>
+<article class="visual-card"><h3><a href="https://ldc.floatingpragma.ai/v5/?mode=world" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Holographic World</a></h3><p>Walk the reconstructed world from any of the seven receivers and replay the named experiments in the Large Defect Collider.</p></article>
+</div>
+</section>
+
+<section class="overview-section earlier-laws" id="earlier-laws" aria-labelledby="earlier-title">
+<h2 id="earlier-title">Earlier laws</h2>
+<p class="earlier-law" role="note"><strong>Earlier law (v3).</strong> The explainers below introduce observers, seams, journals and the Level 202 screen with the recorded runs of release <code>20261203-electric-seams-v1</code>, an earlier law of the reciprocal seam. On the whole spheres of Levels 1 to 4 the reciprocal seam reuses their enrollment and home records. Its repair writes different material and electric records, so the recorded numbers below belong to v3. <a href="reciprocal-seam-v3-openwave.html">v3 OpenWave table</a> · <a href="lss202-data.html?law=v3">v3 data and query console</a> · <a href="lss202-data.html?law=v4">v4 data</a></p>
+</section>
 
 <section class="overview-hero" id="architecture" aria-labelledby="architecture-title">
 <div class="hero-copy">
@@ -262,13 +357,13 @@
 </section>
 
 <section class="visual-section" aria-labelledby="readouts-title">
-<h2 id="readouts-title">Explore the experiments</h2>
+<h2 id="readouts-title">Explore the v3 experiments</h2>
 <div class="visual-deck">
-<article class="visual-card"><span class="visual-symbol" aria-hidden="true">0</span><h3><a href="reciprocal-seam-history.html">Universe History</a></h3><p>Whose clock is it, and how does one observer’s view grow? Follow the records from the small complete spheres to the Level 202 slice and the sky.</p></article>
-<article class="visual-card"><span class="visual-symbol" aria-hidden="true">↻</span><h3><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a></h3><p>Why do stars far from a galaxy’s centre orbit so quickly? Try an orbit, then <a href="reciprocal-seam-gravity.html#moving-observer">see a moving observer measure the curvature predicted from counted matter</a> in the spherical-dust experiment.</p></article>
-<article class="visual-card"><span class="visual-symbol" aria-hidden="true">31</span><h3><a href="reciprocal-seam-openwave.html">OpenWave</a></h3><p>Step through each benchmark and check what observers have measured.</p></article>
+<article class="visual-card"><span class="visual-symbol" aria-hidden="true">0</span><h3><a href="reciprocal-seam-history.html">Universe History</a></h3><p>Earlier law (v3). Whose clock is it, and how does one observer’s view grow? Follow the records from the small complete spheres to the Level 202 slice and the sky.</p></article>
+<article class="visual-card"><span class="visual-symbol" aria-hidden="true">↻</span><h3><a href="reciprocal-seam-gravity.html">Gravity and Dark Matter</a></h3><p>Earlier law (v3). Why do stars far from a galaxy’s centre orbit so quickly? Try an orbit, then <a href="reciprocal-seam-gravity.html#moving-observer">see a moving observer measure the curvature predicted from counted matter</a> in the spherical-dust experiment.</p></article>
+<article class="visual-card"><span class="visual-symbol" aria-hidden="true">31</span><h3><a href="reciprocal-seam-v3-openwave.html">OpenWave on v3</a></h3><p>Earlier law (v3). Step through each benchmark and check what observers measured on v3.</p></article>
 </div>
-<details class="explain explore-readings"><summary>Follow an individual measurement</summary>
+<details class="explain explore-readings"><summary>Follow an individual v3 measurement</summary>
 <ul>
 <li><a href="reciprocal-seam-experiments.html">Follow a handoff from preparation to receipt.</a></li>
 <li><a href="reciprocal-seam-defects.html">See which neighbours agreed that a pair formed.</a></li>
