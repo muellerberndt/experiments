@@ -9,6 +9,18 @@
 .argument-panels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem}
 .argument-panels img{display:block;width:100%;height:auto;background:#fff;border-radius:8px}
 .argument figcaption{margin-top:.6rem;color:var(--muted);font-size:.9rem}
+.overview-page .schematic{margin:1.6rem 0 1.2rem}
+.schematic img{display:block;width:100%;height:auto;background:#fff;border-radius:8px}
+.schematic figcaption{margin-top:.6rem;color:var(--muted);font-size:.9rem;max-width:90ch}
+.overview-page .claim{margin:1.4rem 0 2rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.claim h2{margin:0 0 .7rem;font-size:clamp(1.2rem,2.6vw,1.5rem)}
+.claim p,.claim li{max-width:90ch;line-height:1.55}
+.claim ul{margin:.4rem 0 0;padding-left:1.2rem}
+.claim li+li{margin-top:.45rem}
+.overview-page .chain{margin:1.3rem 0 0}
+.chain-panels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem}
+.chain-panels img{display:block;width:100%;height:auto;border-radius:10px}
+.chain figcaption{margin-top:.6rem;color:var(--muted);font-size:.9rem}
 .support-key{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem 1.4rem;margin:0 0 2rem;padding:.9rem 1rem;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
 .support-key dt,.support-key dd{margin:0}
 .support-key dd{margin-top:.35rem;color:var(--muted);font-size:.88rem;line-height:1.45}
@@ -37,7 +49,7 @@
 .overview-page .next-step{max-width:80ch;margin:1rem 0 0;padding:.6rem .95rem;border-inline-start:3px solid var(--warning);background:var(--warning-surface)}
 .overview-page .equation{margin:.2rem 0 .8rem;font:600 clamp(1.6rem,4vw,2.3rem)/1.3 var(--mono);color:var(--accent);text-shadow:0 0 14px var(--glow)}
 .overview-page .su-figure{margin-block:1.3rem}
-@media (max-width:64rem){.argument-panels{grid-template-columns:repeat(2,minmax(0,1fr))}.support-key{grid-template-columns:repeat(2,minmax(0,1fr))}.atlas-page nav.part-nav{grid-template-columns:1fr}.part-nav a{flex-direction:row;align-items:baseline}}
+@media (max-width:64rem){.argument-panels,.chain-panels{grid-template-columns:repeat(2,minmax(0,1fr))}.support-key{grid-template-columns:repeat(2,minmax(0,1fr))}.atlas-page nav.part-nav{grid-template-columns:1fr}.part-nav a{flex-direction:row;align-items:baseline}}
 @media (max-width:52rem){
   .overview-page .rs-split{grid-template-columns:minmax(0,1fr)}
   .evidence,.evidence tbody,.evidence tr,.evidence th,.evidence td{display:block;width:auto!important}
@@ -51,7 +63,7 @@
   .evidence .open-cell a{margin:0}
 }
 @media (max-width:40rem){
-  .argument-panels{grid-auto-flow:column;grid-auto-columns:min(80vw,18rem);grid-template-columns:none;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:.6rem}
-  .argument-panels img{scroll-snap-align:start}
+  .argument-panels,.chain-panels{grid-auto-flow:column;grid-auto-columns:min(80vw,18rem);grid-template-columns:none;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:.6rem}
+  .argument-panels img,.chain-panels img{scroll-snap-align:start}
   .support-key{grid-template-columns:1fr}
 }
