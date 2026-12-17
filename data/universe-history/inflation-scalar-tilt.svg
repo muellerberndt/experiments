@@ -12,7 +12,7 @@
     <dc:date>2026-12-04</dc:date>
     <dc:description>At the usual pivot 0.05 inverse megaparsecs, Planck 2018 gives 0.9649 ± 0.0042 (68 percent confidence). The ACT DR6 joint fit with Planck, CMB lensing and DESI Year 1 BAO gives 0.97425824 ± 0.00337750 (weighted posterior mean and one standard deviation). The conditional OPH value 0.9660214956 is a dashed vertical line and has no observational error bar. The fits share data.</dc:description>
     <dc:format>image/svg+xml</dc:format>
-    <dc:source>Planck 2018 X: https://arxiv.org/abs/1807.06211; ACT DR6 P-ACT-LB: https://arxiv.org/abs/2503.14452; weighted chain audit: https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/tilt_posterior/README.md; conditional OPH frozen branch: https://github.com/FloatingPragma/observer-patch-holography/blob/main/evidence/custody/falsification/frozen_targets/fz15_2026-10-04/target.md</dc:source>
+    <dc:source>Planck 2018 X: https://arxiv.org/abs/1807.06211; ACT DR6 P-ACT-LB: https://arxiv.org/abs/2503.14452; weighted chain audit: https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/cosmology/tilt_posterior/README.md; conditional OPH frozen branch: https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/evidence/custody/falsification/frozen_targets/fz15_2026-10-04/target.md</dc:source>
     <dc:creator>
      <cc:Agent>
       <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
