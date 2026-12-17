@@ -32,11 +32,11 @@ GRADES = {"demonstrated": "Demonstrated", "partial": "Partial", "open": "Open"}
 MARKS = {"⚠️": "Partial credit", "🚧": "No credit", "✅": "Full credit"}
 # Only these four scoped replays have a reviewed v5 packet and an Atlas page.
 # The local grade and forecast always come from the input, including on these rows.
-REPLAYS = {
-    4: ("Central contact", "?pass=central&contact=4791453344"),
+EXPLAINERS = {4, 13, 14, 30}
+REGISTRATIONS = {
+    4: ("Archived contact", "?pass=central&contact=4791453344"),
     13: ("World reader", "?mode=world&view=sky&origin=1597151118"),
     14: ("World reader", "?mode=world&view=sky&origin=1597151118"),
-    30: ("Wave guide", "propagation.html"),
 }
 CLOCK = "reciprocal-seam-v5-field-clock.html"
 
@@ -74,10 +74,9 @@ def read(path):
             and ".." not in PurePosixPath(src).parts
         ):
             raise ValueError(f"Missing or inconsistent v5 review for row {n}")
-        if (
-            path == SOURCE
-            and not (path.parent / PurePosixPath(src).relative_to(LAW)).is_file()
-        ):
+        # A section link points directly to one test in a shared review.
+        source_file = PurePosixPath(src.partition("#")[0]).relative_to(LAW)
+        if path == SOURCE and not (path.parent / source_file).is_file():
             raise ValueError(f"Missing evidence file for {row['id']}: {src}")
     return rows, group["source_revision"]
 
@@ -101,16 +100,19 @@ def render_row(row, models):
     test = models + "#" + escape(test.split("#")[-1])
     destination = source
     links = [f'<a href="{source}">Evidence for {row["id"]}</a>']
-    if n in REPLAYS and grade in ("Partial", "Demonstrated") and mark in ("⚠️", "✅"):
+    if experiment := review.get("ldc_experiment"):
+        url = experiment["url"]
+        root = "https://ldc.floatingpragma.ai/v5/"
+        if not url.startswith(root) or not ("#" in url or "?" in url):
+            raise ValueError(f"Expected a stored v5 experiment for {row['id']}")
+        links.insert(0, collider(escape(experiment["label"]), url.removeprefix(root)))
+    if n in EXPLAINERS and grade in ("Partial", "Demonstrated") and mark in ("⚠️", "✅"):
         destination = f"reciprocal-seam-v5-openwave-{n:02d}.html"
         if not (ATLAS / destination).is_file():
             raise ValueError(f"Missing explainer for {row['id']}")
-        links.extend(
-            [
-                f'<a href="{REPO}/tree/main/openwave/{n}/v5">Held v5 package</a>',
-                collider(*REPLAYS[n]),
-            ]
-        )
+        links.append(f'<a href="{REPO}/tree/main/openwave/{n}/v5">Held v5 package</a>')
+        if n in REGISTRATIONS:
+            links.append(collider(*REGISTRATIONS[n]))
     if n in (3, 14, 15):
         links.append(f'<a href="{CLOCK}">Two-neighbour clock</a>')
     followups = {
