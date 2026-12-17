@@ -204,15 +204,15 @@
 
 <section class="ow-part" id="flat-launch">
 <h2>Can a negative rim form from a flat start?</h2>
-<p>Try a new preparation on the same nine holders. Choose among all 252 charge arrangements with equal probability, so each holder starts with zero mean charge. Give the six positive colours two groups of three. After release, wait a random number of complete cycles and ask each holder for its charge. Repeat on fresh copies.</p>
+<p>Try a new neutral preparation on the same nine holders. Choose among all 252 charge arrangements with equal probability, so each holder starts with zero mean charge. Give the six positive colours two groups of three. After release, wait a random number of complete sweeps and ask each holder for its charge. One sweep takes four local rounds, including waits. Repeat on fresh copies.</p>
 <figure class="experiment">
 <div class="measure"><label>Starting arrangement <select id="profile-kind"><option value="0">Random layout</option><option value="1">Coherent layouts</option><option value="2">Mixed colour control</option></select></label></div>
 <div id="profile-bars" aria-hidden="true"></div>
-<figcaption><strong id="profile-verdict" aria-live="polite">The five inner means turn positive and the four outer means turn negative.</strong> Bars show each holder’s predicted mean charge in units of <i>e</i>, in order from one end to the other. The middle holder is at distance zero. Upper bars are positive, lower bars negative. The finite waiting procedure changes each prediction by less than 0.00013.</figcaption>
+<figcaption><strong id="profile-verdict" aria-live="polite">The five inner means turn positive and the four outer means turn negative.</strong> Bars show each holder’s predicted mean charge in units of <i>e</i>, in guide order. Numbers below count contacts from the middle holder. Positive bars rise, negative bars fall and a dash on the line means zero. The finite waiting procedure changes each prediction by less than 0.00013 <i>e</i>.</figcaption>
 <details class="ow-measure"><summary>See the nine signed values</summary><ol id="profile-values"></ol></details>
 </figure>
 <p>The first two choices have exactly the same initial charge probabilities. Allowing the alternatives to interfere reverses the centre and rim. Mixing the colours removes the profile. The way the observers prepare their comparisons matters.</p>
-<p>For this preparation the neutral group’s extra cost above its mixed reference is higher by 0.193286 radians per cycle. The raw costs give the opposite ordering. Converting either result to rest mass needs an independent energy reference.</p>
+<p>For the random layouts, subtract each group’s mixed reference cost. The neutral group then costs about 0.193286 radians more per sweep than the positive group. The raw costs give the opposite ordering. Converting either result to rest mass needs an independent energy reference.</p>
 <script>
 (() => {
   const homes = [1557806147, 1557806144, 1557804672, 1557804864, 1557804352, 1557806464, 1557806848, 1557806851, 1557806850], readings = [[-2014570, -252178, 600672, 1058274, 1215605, 1058274, 600672, -252178, -2014570], [2067958, -227762, -571984, -908651, -719122, -908651, -571984, -227762, 2067958], [0, 0, 0, 0, 0, 0, 0, 0, 0]];
@@ -233,9 +233,15 @@
       const column = document.createElement('div');
       column.title = label;
       const bar = document.createElement('span');
-      bar.style.height = q === 0 ? '2px' : (Math.abs(q) * 2000) + '%';
-      bar.style[q > 0 ? 'bottom' : 'top'] = '50%';
-      bar.style.background = q < 0 ? 'var(--ink)' : 'var(--accent)';
+      if (q === 0) {
+        bar.style.top = 'calc(50% - 1px)';
+        bar.style.height = '2px';
+        bar.style.background = 'var(--ink)';
+      } else {
+        bar.style.height = (Math.abs(q) * 2000) + '%';
+        bar.style[q > 0 ? 'bottom' : 'top'] = '50%';
+        bar.style.background = q < 0 ? 'var(--ink)' : 'var(--accent)';
+      }
       const distance = document.createElement('b');
       distance.textContent = Math.abs(4-i);
       column.append(bar, distance);
@@ -252,7 +258,7 @@
 
 <section class="ow-part" id="price-order">
 <h2>Can the charge pattern tell us which body is heavier?</h2>
-<p>Try the random layout above and read the nine holders at two fixed counts. The neutral centre stays positive and the rim stays negative. Yet the cost of one cycle, measured against the same reference in each arm, switches order. The neutral excess minus the positive excess is <strong>+0.011019 at count 28 and −0.005935 at count 56</strong>, in radians per cycle.</p>
+<p>Try the random layouts above without the random wait. At counts 28 and 56 the neutral centre is positive and the rim negative. Yet the cost of the sweep starting at each count, measured against each group’s mixed reference, switches order. The neutral excess minus the positive excess is about <strong>+0.011019 at count 28 and −0.005935 at count 56</strong>, in radians per sweep.</p>
 <p>There is another cost that stays constant during free motion. On fresh trials, flip the phase whenever the centre carries a positive charge. The conserved cost falls in both preparations. Every increasing conversion of that cost gives a drop. To compare masses we need a preparation at rest and a separate measure of the work done by the flip.</p>
 <p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/SWEEP.md">The reversal</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/RECOIL.md">The centre experiment</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/ORDER.md">Why changing the scale cannot fix it</a></p>
 </section>
@@ -266,9 +272,16 @@
 
 <section class="ow-part" id="internal-clock">
 <h2>Can one clock compare both groups?</h2>
-<p>One observer compares how often a charge arrives at the start, after four rounds and after twenty. The first two readings help predict the last for both prepared groups. The rate at which the signal repeats tells us about an internal change.</p>
-<p>Can one conversion turn both measured exchange costs into those rates? Within the tested range, every conversion misses at least one rate by more than 0.35 radians per round. A common rest-energy reference for the two groups is open.</p>
+<p>In a separate test, combine two repeating wave patterns at four relative phases for each group. On fresh copies, holder 1557806464 checks for positive charge at launch, after one sweep (four rounds) or after five sweeps (twenty rounds). The first two sets of readings predict the last. At the setting with the highest launch rate, the predicted five-sweep rates are about 67.25% for the neutral group and 62.71% for the positive group.</p>
+<p>Can one factor convert the cost difference between the two patterns into the measured phase change for each group? The cost includes both electric and exchange terms. Every factor from 0 to 18.6 misses at least one phase change by <strong>more than 0.35 radians per four-round sweep</strong>, even allowing whole turns. A common rest-energy reference for the two groups remains open.</p>
 <p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/LINE_CLOCKS.md">Which conversions were tested?</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/line_clocks.json">Charge readings</a></p>
+</section>
+
+<section class="ow-part" id="shell-check">
+<h2>Which shell is negative?</h2>
+<p>In a separate check, the observers use an electric measurement and two colour comparisons to select the preparation. They keep the tenth holder aside and read the charge on fresh copies after a randomly chosen wait. From the centre outward, the neutral signs are <strong>positive, negative, negative, positive, positive</strong>. The two nearest shells are negative even though the outermost rim is positive.</p>
+<p>The electric cost is lower for the neutral group. The cost of exchange is higher. Adding them puts the neutral preparation above the charged one by more than 0.121 radians per sweep. That sum includes the comparison with a held companion. We still need to separate its contribution before assigning a rest mass.</p>
+<p class="ow-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_13/fragment_floor.md">How the signs were predicted</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_13/fragment_floor.json">Thresholds and controls</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/baryons/REACTION.md">What the companion contributes</a></p>
 </section>
 
 <section class="ow-part" id="standing">
