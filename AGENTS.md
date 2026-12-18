@@ -12,15 +12,17 @@ In OPH the starting facts are each observer’s own records and the comparisons 
 
 ## What this site tells
 
-This site is the evidence column of one story in five parts: layer 1 computes the laws, a patch of the surface is a history, the patches hold one shared spacetime with gravity, layer 2 grows in that world, the loop closes (T(U) = U). `index.html` tells the parts in that order. Each part has a table of experiments and proofs with their kind of support (Proved, Recorded, Prepared, Compared, Hypothesis) and names the next measurement once. Use the words of the [README of the theory repository](https://github.com/FloatingPragma/observer-patch-holography). The law is "the reciprocal seam law" in all visible text, without a version and without an account of other laws. File names, release names in `code` and URLs keep their spelling.
+The reference law is Unison Arc (`model/candidate_laws/unison/round_screen/` in the [theory repository](https://github.com/FloatingPragma/observer-patch-holography)). `index.html` is a short overview and `lss202-data.html` the downloads.
+
+**Owner rule of 18 December 2026.** Publish only simulations in which the law's own repair settled the sphere and in which every field or geometry reading is computed from the delivered records of named homes on that settled sphere. The simulator state is an audit file and never a reading. Everything else stays off this site.
 
 ## Runs and downloads
 
-The simulation release is `20261216-recorded-seam-v5`, campaign `20261216-v5-r13952-02`, of the reciprocal seam law (`reciprocal_seam_v5` in the theory repository). Verify that the download manifest identifies that release. [Run and replay guide](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/README.md). `tools/build-v5-data.py --check` compares the download table with the campaign receipts.
+Unison Arc release `20261218-spectra-v1` (Codex): twenty spheres, Levels 0 to 4, seeds 1801+L, 2801+L, 3801+L and 41001+L, each with `home.json`, `pass.npz`, `versions.npz`, `result.json` and a manifest. A Level 202 region of the same law is in preparation (Claude). Coordinate edits of `lss202-data.html` through `oph-meta/docs/coordination.md`.
 
-## Archived pages
+## Withdrawn pages
 
-Pages of other laws are archived: `overview-archive.html`, `lss202-data-archive.html` (with the query console), every `reciprocal-seam-row-*.html`, `reciprocal-seam-v3-openwave.html`, `reciprocal-seam-v4-openwave-*.html` and the pages `-history`, `-gravity`, `-forces`, `-holography`, `-defects`, `-experiments`, `-particles` and `-particle-catalogue`. Each carries `noindex` and one line at the top that links the current experiments. They stay reachable for published links and receive no new text. Never link them from a current page, a menu, a sitemap or an llms.txt. Unknown anchors on `index.html` and `lss202-data.html` open the matching archived page.
+Pages and data of the earlier laws (reciprocal seam, Interval Echo, the v3 query console and every OpenWave row page) were removed on 18 December 2026. Git tag `archive-reciprocal-seam-2026-12-18` holds them. Do not restore them to the site.
 
 Publish a particle exclusion with its independent check and its scope. Show tied candidates together whenever the measurements have the same predicted outcome.
 
