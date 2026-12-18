@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simulation data · Observer Patch Holography experiments</title>
-<meta name="description" content="Download 20 pairs of Unison Arc simulations, 8 Weave runs, 16 Tide runs and 56 Dwell runs, with observer records, checksums and replay code.">
+<meta name="description" content="Download 20 pairs of Unison Arc simulations, 8 Loom runs, 8 Weave runs, 16 Tide runs and 56 Dwell runs, with observer records, checksums and replay code.">
 <link rel="canonical" href="https://floatingpragma.ai/experiments/lss202-data.html">
 <link rel="stylesheet" href="atlas-theme.css">
 <style>
@@ -89,7 +89,7 @@
 
 <header class="atlas-intro">
 <h1>Simulation Data</h1>
-<nav class="test-links" aria-label="Download by law"><a href="#data-arc">Arc · 20 pairs</a><a href="#data-weave">Weave · 8 runs</a><a href="#data-tide">Tide · 16 runs</a><a href="#data-dwell">Dwell · 56 runs</a><a href="#compare-check">Verify Tide or Dwell</a></nav>
+<nav class="test-links" aria-label="Download by law"><a href="#data-arc">Arc · 20 pairs</a><a href="#data-loom">Loom · 8 runs</a><a href="#data-weave">Weave · 8 runs</a><a href="#data-tide">Tide · 16 runs</a><a href="#data-dwell">Dwell · 56 runs</a><a href="#compare-check">Verify Tide or Dwell</a></nav>
 </header>
 <!-- BEGIN data-arc -->
 <section class="visual-section" id="data-arc" aria-labelledby="arc-title">
@@ -283,6 +283,42 @@
 <!-- END arc-unforced -->
 </section>
 <!-- END data-arc -->
+<!-- BEGIN Loom -->
+<section class="visual-section candidate" id="data-loom" aria-labelledby="loom-title">
+<h2 id="loom-title">Unison Loom · 8 settled spheres</h2>
+<div class="visual-split">
+<div>
+<p class="plain-lead">Can a transfer change what a neighbour measures even when nothing crossed that neighbour’s own loop? Loom lets each shared edge remember a turn. The same turn affects the next loop reading and the clock hand that crosses the edge.</p>
+<p>On four spheres with 320 homes each, observers made 552 measurements on loops with no prior transfer along their edges. Including transfers elsewhere improved predictions on every sphere. The same rule also predicted 5,272 binary hand readings better than a plain exchange.</p>
+<p>These are simulated measurements with a specified interaction. The forecasts use the first 24 repair writes or fewer. The electric balance check uses all 420 writes across the eight runs. A write records an event on a home’s own clock. No duration in seconds has been derived.</p>
+<p><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/">Replay Loom</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/RESULTS.md">Compare forecasts</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/BALANCE.md">Test electric balance</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/CUT.md">Check the entropy result</a></p>
+</div>
+<div><article class="visual-card release" id="bundle-loom">
+<h3>Loom · Levels 1 and 2</h3>
+<p>8 runs · 420 active writes · 213 strict repairs</p>
+<p><a class="query-link" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-loom-v1/loom.zip" aria-label="Download Loom · Levels 1 and 2, ZIP 6.29 MB">Download ZIP · 6.29 MB</a></p>
+<details><summary>Runs, individual files and checksum</summary>
+<p class="release-line">SHA-256 of loom.zip<br><code>45f671f45674f173cc054560a32be6a80721e8540d6d48406c480ef98f6d625c</code></p>
+<table class="run-table"><caption>Choose a run for its three files on GitHub.</caption>
+<thead><tr><th scope="col">Run</th><th scope="col">Rule</th><th scope="col">Homes</th><th scope="col">Active writes</th><th scope="col">Strict repairs</th></tr></thead>
+<tbody>
+<tr id="run-L1-6092"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/records/L1-6092" aria-label="Files for Loom L1-6092">L1-6092</a></th><td data-label="Rule">Loom</td><td data-label="Homes">80</td><td data-label="Active writes">25</td><td data-label="Strict repairs">9</td></tr>
+<tr id="run-L1-7092"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/records/L1-7092" aria-label="Files for Loom L1-7092">L1-7092</a></th><td data-label="Rule">Loom</td><td data-label="Homes">80</td><td data-label="Active writes">6</td><td data-label="Strict repairs">9</td></tr>
+<tr id="run-L1-8092"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/records/L1-8092" aria-label="Files for Loom L1-8092">L1-8092</a></th><td data-label="Rule">Loom</td><td data-label="Homes">80</td><td data-label="Active writes">18</td><td data-label="Strict repairs">13</td></tr>
+<tr id="run-L1-9092"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/records/L1-9092" aria-label="Files for Loom L1-9092">L1-9092</a></th><td data-label="Rule">Loom</td><td data-label="Homes">80</td><td data-label="Active writes">9</td><td data-label="Strict repairs">11</td></tr>
+<tr id="run-L2-6093"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/records/L2-6093" aria-label="Files for Loom L2-6093">L2-6093</a></th><td data-label="Rule">Loom</td><td data-label="Homes">320</td><td data-label="Active writes">165</td><td data-label="Strict repairs">46</td></tr>
+<tr id="run-L2-7093"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/records/L2-7093" aria-label="Files for Loom L2-7093">L2-7093</a></th><td data-label="Rule">Loom</td><td data-label="Homes">320</td><td data-label="Active writes">87</td><td data-label="Strict repairs">44</td></tr>
+<tr id="run-L2-8093"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/records/L2-8093" aria-label="Files for Loom L2-8093">L2-8093</a></th><td data-label="Rule">Loom</td><td data-label="Homes">320</td><td data-label="Active writes">66</td><td data-label="Strict repairs">40</td></tr>
+<tr id="run-L2-9093"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom/records/L2-9093" aria-label="Files for Loom L2-9093">L2-9093</a></th><td data-label="Rule">Loom</td><td data-label="Homes">320</td><td data-label="Active writes">44</td><td data-label="Strict repairs">41</td></tr>
+</tbody></table></details>
+</article>
+<details><summary>Verify the Loom files</summary>
+<p>Save the <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-loom-v1/inventory.json">Loom inventory</a> and the ZIP together. Compare both published hashes and check each run’s three files against the inventory.</p>
+<pre><code>openssl dgst -sha256 inventory.json loom.zip</code></pre>
+<p class="release-line">SHA-256 of the Loom inventory<br><code>85cf4c93bb98f315767f8912f0277c38acd5234fe0d45ead877d74c3df441eb2</code></p></details>
+</div></div>
+</section>
+<!-- END Loom -->
 <!-- BEGIN Weave -->
 <section class="visual-section candidate" id="data-weave" aria-labelledby="weave-title">
 <h2 id="weave-title">Unison Weave · 8 settled spheres</h2>
