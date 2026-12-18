@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simulation data · Observer Patch Holography experiments</title>
-<meta name="description" content="Download 20 pairs of Unison Arc simulations, 16 Tide runs and 56 Dwell runs, with observer records, checksums and replay code.">
+<meta name="description" content="Download 20 pairs of Unison Arc simulations, 8 Weave runs, 16 Tide runs and 56 Dwell runs, with observer records, checksums and replay code.">
 <link rel="canonical" href="https://floatingpragma.ai/experiments/lss202-data.html">
 <link rel="stylesheet" href="atlas-theme.css">
 <style>
@@ -81,7 +81,7 @@
 .candidate .run-table :is(th,td) {padding:.28rem;width:auto}
 }
 </style>
-<link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
+<link rel="stylesheet" href="tabs.css">
 <link rel="stylesheet" href="atlas-visuals.css">
 </head><body class="atlas-page data-page"><main>
 <header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Related sites"><a href="https://floatingpragma.ai/oph/">About OPH</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
@@ -89,7 +89,7 @@
 
 <header class="atlas-intro">
 <h1>Simulation Data</h1>
-<nav class="test-links" aria-label="Download by law"><a href="#data-arc">Arc · 20 pairs</a><a href="#data-tide">Tide · 16 runs</a><a href="#data-dwell">Dwell · 56 runs</a><a href="#compare-check">Verify a comparison</a></nav>
+<nav class="test-links" aria-label="Download by law"><a href="#data-arc">Arc · 20 pairs</a><a href="#data-weave">Weave · 8 runs</a><a href="#data-tide">Tide · 16 runs</a><a href="#data-dwell">Dwell · 56 runs</a><a href="#compare-check">Verify Tide or Dwell</a></nav>
 </header>
 <!-- BEGIN data-arc -->
 <section class="visual-section" id="data-arc" aria-labelledby="arc-title">
@@ -283,6 +283,42 @@
 <!-- END arc-unforced -->
 </section>
 <!-- END data-arc -->
+<!-- BEGIN Weave -->
+<section class="visual-section candidate" id="data-weave" aria-labelledby="weave-title">
+<h2 id="weave-title">Unison Weave · 8 settled spheres</h2>
+<div class="visual-split">
+<div>
+<p class="plain-lead">Can a neighbour read the effect of an earlier turn? Each comparison balances a load and turns a clock hand. When a single load difference moves, the two homes exchange hands. The next sign marks a push on the field meter.</p>
+<p>On four 320-home spheres, 4,187 signs followed at least four writes without a reset. With the specified detector, later readings could distinguish changes in all twelve port directions. The signs favoured keeping each port’s phase over erasing it. The recorded turns failed a separate test of how a gauge field would evolve.</p>
+<p>Each run stopped on its own without a launch. Homes 0 and 79 or 319 received matching active records. Writes count versions at the originating home. The records give no absolute duration.</p>
+<p><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/">Replay the law</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/RESPONSES.md">Check the sign test</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/TRANSPORT.md">Trace the signal</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/DIAMONDS.md">Compare causal intervals</a></p>
+</div>
+<div><article class="visual-card release" id="bundle-weave">
+<h3>Weave · Levels 1 and 2</h3>
+<p>8 runs · 1,175 active writes · 214 strict repairs</p>
+<p><a class="query-link" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-weave-v1/weave.zip" aria-label="Download Weave · Levels 1 and 2, ZIP 17.16 MB">Download ZIP · 17.16 MB</a></p>
+<details><summary>Runs, individual files and checksum</summary>
+<p class="release-line">SHA-256 of weave.zip<br><code>3447c5a9a6d91dd23ee0ad23e53aad3ba1c11b8a86d60da6d4a946afe932bc15</code></p>
+<table class="run-table"><caption>Choose a run for its three files on GitHub.</caption>
+<thead><tr><th scope="col">Run</th><th scope="col">Rule</th><th scope="col">Homes</th><th scope="col">Active writes</th><th scope="col">Strict repairs</th></tr></thead>
+<tbody>
+<tr id="run-L1-7302"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/records/L1-7302" aria-label="Files for Weave L1-7302">L1-7302</a></th><td data-label="Rule">Weave</td><td data-label="Homes">80</td><td data-label="Active writes">24</td><td data-label="Strict repairs">13</td></tr>
+<tr id="run-L1-8302"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/records/L1-8302" aria-label="Files for Weave L1-8302">L1-8302</a></th><td data-label="Rule">Weave</td><td data-label="Homes">80</td><td data-label="Active writes">7</td><td data-label="Strict repairs">10</td></tr>
+<tr id="run-L1-9302"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/records/L1-9302" aria-label="Files for Weave L1-9302">L1-9302</a></th><td data-label="Rule">Weave</td><td data-label="Homes">80</td><td data-label="Active writes">7</td><td data-label="Strict repairs">6</td></tr>
+<tr id="run-L1-17302"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/records/L1-17302" aria-label="Files for Weave L1-17302">L1-17302</a></th><td data-label="Rule">Weave</td><td data-label="Homes">80</td><td data-label="Active writes">26</td><td data-label="Strict repairs">13</td></tr>
+<tr id="run-L2-7303"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/records/L2-7303" aria-label="Files for Weave L2-7303">L2-7303</a></th><td data-label="Rule">Weave</td><td data-label="Homes">320</td><td data-label="Active writes">46</td><td data-label="Strict repairs">37</td></tr>
+<tr id="run-L2-8303"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/records/L2-8303" aria-label="Files for Weave L2-8303">L2-8303</a></th><td data-label="Rule">Weave</td><td data-label="Homes">320</td><td data-label="Active writes">934</td><td data-label="Strict repairs">50</td></tr>
+<tr id="run-L2-9303"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/records/L2-9303" aria-label="Files for Weave L2-9303">L2-9303</a></th><td data-label="Rule">Weave</td><td data-label="Homes">320</td><td data-label="Active writes">110</td><td data-label="Strict repairs">44</td></tr>
+<tr id="run-L2-17303"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_weave/records/L2-17303" aria-label="Files for Weave L2-17303">L2-17303</a></th><td data-label="Rule">Weave</td><td data-label="Homes">320</td><td data-label="Active writes">21</td><td data-label="Strict repairs">41</td></tr>
+</tbody></table></details>
+</article>
+<details><summary>Verify the Weave files</summary>
+<p>Download the <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-weave-v1/inventory.json">Weave inventory</a> and the ZIP to the same folder. Compare the hashes, then check the three files per run against this inventory.</p>
+<pre><code>openssl dgst -sha256 inventory.json weave.zip</code></pre>
+<p class="release-line">SHA-256 of the Weave inventory<br><code>04eeb98fd6c610d69e8d3d201bb712c4c3f87bbea58da8a24ae22fe5547eff27</code></p></details>
+</div></div>
+</section>
+<!-- END Weave -->
 <!-- BEGIN active comparisons -->
 <section class="visual-section candidate" id="data-tide" aria-labelledby="tide-title">
 <h2 id="tide-title">Unison Tide · 16 settled spheres</h2>
