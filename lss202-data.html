@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simulation data · Observer Patch Holography experiments</title>
-<meta name="description" content="Download 20 paired Unison Arc simulations with and without a pulse, observer records and spectral fits.">
+<meta name="description" content="Download 20 pairs of Unison Arc simulations, 16 Tide runs and 56 Dwell runs, with observer records, checksums and replay code.">
 <link rel="canonical" href="https://floatingpragma.ai/experiments/lss202-data.html">
 <link rel="stylesheet" href="atlas-theme.css">
 <style>
@@ -63,6 +63,23 @@
   #data-arc .run-table tbody td:last-child {grid-column:1/-1}
   #data-arc .arc-links a {padding:.2rem 0}
 }
+ .candidate summary {cursor:pointer;color:var(--accent);font-weight:600}
+.candidate .release {min-width:0}
+.candidate .release h3,.candidate figure h3 {margin-top:0}
+.candidate .release p {margin:.5rem 0 1rem}
+.candidate .run-table {width:100%;font-size:.88rem;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.candidate .run-table :is(th,td) {text-align:left;padding:.45rem .3rem;width:auto;border-bottom:1px solid var(--line)}
+.candidate caption {text-align:left;color:var(--muted);margin:.65rem 0}
+.candidate svg {width:100%;max-width:30rem;margin:auto;display:block}
+.candidate code {overflow-wrap:anywhere}
+.candidate .release-line {max-width:100%!important}
+.candidate tr:target {background:var(--tint)}
+@media(max-width:64rem){.candidate .visual-split{grid-template-columns:1fr}}
+@media(max-width:51rem){
+.candidate .run-table tbody tr {display:grid;grid-template-columns:1fr 1fr}
+.candidate .run-table tbody tr th {grid-column:1/-1}
+.candidate .run-table :is(th,td) {padding:.28rem;width:auto}
+}
 </style>
 <link rel="stylesheet" href="data/reciprocal-seam-v3/tabs.css">
 <link rel="stylesheet" href="atlas-visuals.css">
@@ -72,6 +89,7 @@
 
 <header class="atlas-intro">
 <h1>Simulation Data</h1>
+<nav class="test-links" aria-label="Download by law"><a href="#data-arc">Arc · 20 pairs</a><a href="#data-tide">Tide · 16 runs</a><a href="#data-dwell">Dwell · 56 runs</a><a href="#compare-check">Verify a comparison</a></nav>
 </header>
 <!-- BEGIN data-arc -->
 <section class="visual-section" id="data-arc" aria-labelledby="arc-title">
@@ -265,5 +283,163 @@
 <!-- END arc-unforced -->
 </section>
 <!-- END data-arc -->
+<!-- BEGIN active comparisons -->
+<section class="visual-section candidate" id="data-tide" aria-labelledby="tide-title">
+<h2 id="tide-title">Unison Tide · 16 settled spheres</h2>
+<div class="visual-split">
+<div>
+<p class="plain-lead">Do changes in the local clock also change what moves? Each home starts with a load. Tide averages the initial imbalance over neighbouring corners and uses that memory to adjust the clock and the field detector.</p>
+<p>In all eight repeat runs, the position readings favoured a locally varying response over a uniform one. Solitary load differences showed no preference for the slower clock. A direct test of the simplest common clock and field interpretation failed at the stated detector calibration.</p>
+<p class="test-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/">Rule and replay</a><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/MOTION.md">Load transfers</a><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/METRIC.md">Clock comparison</a></p>
+</div>
+<figure class="visual-card">
+<h3>Which end keeps the difference?</h3>
+<svg viewBox="0 0 408 178" role="img" aria-labelledby="tide-caption">
+<g stroke="currentColor" stroke-opacity=".2"><path d="M100 26V130 M200 26V130 M300 26V130 M380 26V130"/></g>
+<path d="M240 18V130" stroke="currentColor" stroke-dasharray="4 4"/>
+<g fill="currentColor" font-size="15"><text x="5" y="55">First 8</text><text x="5" y="111">Next 8</text>
+<g text-anchor="middle"><text x="100" y="150">43%</text><text x="240" y="150">50%</text><text x="380" y="150">57%</text></g></g>
+<g stroke="var(--accent)" stroke-width="3" fill="var(--accent)">
+<path d="M206.71 50H274.83 M206.71 44V56 M274.83 44V56 M201.46 106H253.21 M201.46 100V112 M253.21 100V112"/>
+<circle cx="240.77" cy="50" r="4"/><circle cx="227.33" cy="106" r="4"/></g>
+<g fill="currentColor" font-size="15"><text x="285" y="55">50.04%</text><text x="264" y="111">49.37%</text></g>
+</svg>
+<figcaption id="tide-caption">Share ending at the slower home, among contacts with one difference and unequal hand settings. Both 95% intervals include the fair 50% prediction. The panels contain 12,928 and 23,285 such comparisons.</figcaption>
+</figure></div>
+<div class="visual-split">
+<article class="visual-card release" id="bundle-tide">
+<h3>Tide · Levels 1 and 2</h3>
+<p>8 runs · 400 active writes · 203 strict repairs</p>
+<p><a class="query-link" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-candidates-v1/tide.zip" aria-label="Download Tide · Levels 1 and 2, ZIP 5.40 MB">Download ZIP · 5.40 MB</a></p>
+<details><summary>Runs, individual files and checksum</summary>
+<p class="release-line">SHA-256 of tide.zip<br><code>cbc46e7889e0e0bbb8b0883214429cb147d5f46942b084a14563077c9af8c9cf</code></p>
+<table class="run-table"><caption>Choose a run for its three files on GitHub.</caption>
+<thead><tr><th scope="col">Run</th><th scope="col">Rule</th><th scope="col">Homes</th><th scope="col">Active writes</th><th scope="col">Strict repairs</th></tr></thead>
+<tbody>
+<tr id="run-L1-2502"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/records/L1-2502" aria-label="Files for Tide L1-2502">L1-2502</a></th><td data-label="Rule">Tide</td><td data-label="Homes">80</td><td data-label="Active writes">35</td><td data-label="Strict repairs">7</td></tr>
+<tr id="run-L1-3502"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/records/L1-3502" aria-label="Files for Tide L1-3502">L1-3502</a></th><td data-label="Rule">Tide</td><td data-label="Homes">80</td><td data-label="Active writes">7</td><td data-label="Strict repairs">8</td></tr>
+<tr id="run-L1-4502"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/records/L1-4502" aria-label="Files for Tide L1-4502">L1-4502</a></th><td data-label="Rule">Tide</td><td data-label="Homes">80</td><td data-label="Active writes">16</td><td data-label="Strict repairs">10</td></tr>
+<tr id="run-L1-41702"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/records/L1-41702" aria-label="Files for Tide L1-41702">L1-41702</a></th><td data-label="Rule">Tide</td><td data-label="Homes">80</td><td data-label="Active writes">16</td><td data-label="Strict repairs">8</td></tr>
+<tr id="run-L2-2503"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/records/L2-2503" aria-label="Files for Tide L2-2503">L2-2503</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">118</td><td data-label="Strict repairs">46</td></tr>
+<tr id="run-L2-3503"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/records/L2-3503" aria-label="Files for Tide L2-3503">L2-3503</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">27</td><td data-label="Strict repairs">37</td></tr>
+<tr id="run-L2-4503"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/records/L2-4503" aria-label="Files for Tide L2-4503">L2-4503</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">81</td><td data-label="Strict repairs">42</td></tr>
+<tr id="run-L2-41703"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/records/L2-41703" aria-label="Files for Tide L2-41703">L2-41703</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">100</td><td data-label="Strict repairs">45</td></tr>
+</tbody></table></details>
+</article>
+<article class="visual-card release" id="bundle-tide-repeat">
+<h3>Tide repeat · Level 2</h3>
+<p>8 runs · 944 active writes · 332 strict repairs</p>
+<p><a class="query-link" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-candidates-v1/tide-repeat.zip" aria-label="Download Tide repeat · Level 2, ZIP 14.55 MB">Download ZIP · 14.55 MB</a></p>
+<details><summary>Runs, individual files and checksum</summary>
+<p class="release-line">SHA-256 of tide-repeat.zip<br><code>fe2490cfb678d1b12ee0eba286527ef30128152ec31d5d2f56a49fd2c9651cda</code></p>
+<table class="run-table"><caption>Choose a run for its three files on GitHub.</caption>
+<thead><tr><th scope="col">Run</th><th scope="col">Rule</th><th scope="col">Homes</th><th scope="col">Active writes</th><th scope="col">Strict repairs</th></tr></thead>
+<tbody>
+<tr id="run-L2-861251"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/repeat/L2-861251" aria-label="Files for Tide L2-861251">L2-861251</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">169</td><td data-label="Strict repairs">41</td></tr>
+<tr id="run-L2-861252"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/repeat/L2-861252" aria-label="Files for Tide L2-861252">L2-861252</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">220</td><td data-label="Strict repairs">39</td></tr>
+<tr id="run-L2-861253"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/repeat/L2-861253" aria-label="Files for Tide L2-861253">L2-861253</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">92</td><td data-label="Strict repairs">39</td></tr>
+<tr id="run-L2-861254"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/repeat/L2-861254" aria-label="Files for Tide L2-861254">L2-861254</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">45</td><td data-label="Strict repairs">46</td></tr>
+<tr id="run-L2-861255"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/repeat/L2-861255" aria-label="Files for Tide L2-861255">L2-861255</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">91</td><td data-label="Strict repairs">43</td></tr>
+<tr id="run-L2-861256"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/repeat/L2-861256" aria-label="Files for Tide L2-861256">L2-861256</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">63</td><td data-label="Strict repairs">45</td></tr>
+<tr id="run-L2-861257"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/repeat/L2-861257" aria-label="Files for Tide L2-861257">L2-861257</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">247</td><td data-label="Strict repairs">43</td></tr>
+<tr id="run-L2-861258"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_tide/repeat/L2-861258" aria-label="Files for Tide L2-861258">L2-861258</a></th><td data-label="Rule">Tide</td><td data-label="Homes">320</td><td data-label="Active writes">17</td><td data-label="Strict repairs">36</td></tr>
+</tbody></table></details>
+</article>
+</div>
+</section>
+<section class="visual-section candidate" id="data-dwell" aria-labelledby="dwell-title">
+<h2 id="dwell-title">Unison Dwell · 56 settled spheres</h2>
+<p>Can earlier detector readings predict a change in a later one? Compare the same type of reading under six rules. The first collection has eight runs each of Dwell, the fixed control, Action, Conformal, Reserve and Counter. The second tests Counter on eight new openings.</p>
+<p class="test-links"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/">Rules and replay</a><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/BOUNDARY.md">Counter measurements</a><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/SATURATION.md">What changes on larger spheres</a></p>
+<div class="visual-split">
+<article class="visual-card release" id="bundle-dwell">
+<h3>Six rules · Levels 1 and 2</h3>
+<p>48 runs · 2,171 active writes · 1,275 strict repairs</p>
+<p><a class="query-link" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-candidates-v1/dwell.zip" aria-label="Download Six rules · Levels 1 and 2, ZIP 29.47 MB">Download ZIP · 29.47 MB</a></p>
+<details><summary>Runs, individual files and checksum</summary>
+<p class="release-line">SHA-256 of dwell.zip<br><code>ea888564dfa7200bd5d56218f1180e97c954583120efeef1916d882b1e9edb5a</code></p>
+<table class="run-table"><caption>Choose a run for its three files on GitHub.</caption>
+<thead><tr><th scope="col">Run</th><th scope="col">Rule</th><th scope="col">Homes</th><th scope="col">Active writes</th><th scope="col">Strict repairs</th></tr></thead>
+<tbody>
+<tr id="run-L1-1802"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-1802" aria-label="Files for Dwell L1-1802">L1-1802</a></th><td data-label="Rule">Dwell</td><td data-label="Homes">80</td><td data-label="Active writes">61</td><td data-label="Strict repairs">12</td></tr>
+<tr id="run-L1-2802"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-2802" aria-label="Files for Dwell L1-2802">L1-2802</a></th><td data-label="Rule">Dwell</td><td data-label="Homes">80</td><td data-label="Active writes">3</td><td data-label="Strict repairs">10</td></tr>
+<tr id="run-L1-3802"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-3802" aria-label="Files for Dwell L1-3802">L1-3802</a></th><td data-label="Rule">Dwell</td><td data-label="Homes">80</td><td data-label="Active writes">5</td><td data-label="Strict repairs">3</td></tr>
+<tr id="run-L1-41002"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-41002" aria-label="Files for Dwell L1-41002">L1-41002</a></th><td data-label="Rule">Dwell</td><td data-label="Homes">80</td><td data-label="Active writes">7</td><td data-label="Strict repairs">5</td></tr>
+<tr id="run-L2-1803"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-1803" aria-label="Files for Dwell L2-1803">L2-1803</a></th><td data-label="Rule">Dwell</td><td data-label="Homes">320</td><td data-label="Active writes">65</td><td data-label="Strict repairs">47</td></tr>
+<tr id="run-L2-2803"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-2803" aria-label="Files for Dwell L2-2803">L2-2803</a></th><td data-label="Rule">Dwell</td><td data-label="Homes">320</td><td data-label="Active writes">65</td><td data-label="Strict repairs">42</td></tr>
+<tr id="run-L2-3803"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-3803" aria-label="Files for Dwell L2-3803">L2-3803</a></th><td data-label="Rule">Dwell</td><td data-label="Homes">320</td><td data-label="Active writes">134</td><td data-label="Strict repairs">43</td></tr>
+<tr id="run-L2-41003"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-41003" aria-label="Files for Dwell L2-41003">L2-41003</a></th><td data-label="Rule">Dwell</td><td data-label="Homes">320</td><td data-label="Active writes">93</td><td data-label="Strict repairs">54</td></tr>
+<tr id="run-L1-1902"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-1902" aria-label="Files for Fixed control L1-1902">L1-1902</a></th><td data-label="Rule">Fixed control</td><td data-label="Homes">80</td><td data-label="Active writes">11</td><td data-label="Strict repairs">4</td></tr>
+<tr id="run-L1-2902"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-2902" aria-label="Files for Fixed control L1-2902">L1-2902</a></th><td data-label="Rule">Fixed control</td><td data-label="Homes">80</td><td data-label="Active writes">9</td><td data-label="Strict repairs">6</td></tr>
+<tr id="run-L1-3902"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-3902" aria-label="Files for Fixed control L1-3902">L1-3902</a></th><td data-label="Rule">Fixed control</td><td data-label="Homes">80</td><td data-label="Active writes">4</td><td data-label="Strict repairs">7</td></tr>
+<tr id="run-L1-41102"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-41102" aria-label="Files for Fixed control L1-41102">L1-41102</a></th><td data-label="Rule">Fixed control</td><td data-label="Homes">80</td><td data-label="Active writes">19</td><td data-label="Strict repairs">12</td></tr>
+<tr id="run-L2-1903"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-1903" aria-label="Files for Fixed control L2-1903">L2-1903</a></th><td data-label="Rule">Fixed control</td><td data-label="Homes">320</td><td data-label="Active writes">94</td><td data-label="Strict repairs">45</td></tr>
+<tr id="run-L2-2903"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-2903" aria-label="Files for Fixed control L2-2903">L2-2903</a></th><td data-label="Rule">Fixed control</td><td data-label="Homes">320</td><td data-label="Active writes">86</td><td data-label="Strict repairs">43</td></tr>
+<tr id="run-L2-3903"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-3903" aria-label="Files for Fixed control L2-3903">L2-3903</a></th><td data-label="Rule">Fixed control</td><td data-label="Homes">320</td><td data-label="Active writes">158</td><td data-label="Strict repairs">46</td></tr>
+<tr id="run-L2-41103"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-41103" aria-label="Files for Fixed control L2-41103">L2-41103</a></th><td data-label="Rule">Fixed control</td><td data-label="Homes">320</td><td data-label="Active writes">45</td><td data-label="Strict repairs">48</td></tr>
+<tr id="run-L1-2002"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-2002" aria-label="Files for Action L1-2002">L1-2002</a></th><td data-label="Rule">Action</td><td data-label="Homes">80</td><td data-label="Active writes">30</td><td data-label="Strict repairs">14</td></tr>
+<tr id="run-L1-3002"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-3002" aria-label="Files for Action L1-3002">L1-3002</a></th><td data-label="Rule">Action</td><td data-label="Homes">80</td><td data-label="Active writes">21</td><td data-label="Strict repairs">10</td></tr>
+<tr id="run-L1-4002"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-4002" aria-label="Files for Action L1-4002">L1-4002</a></th><td data-label="Rule">Action</td><td data-label="Homes">80</td><td data-label="Active writes">15</td><td data-label="Strict repairs">9</td></tr>
+<tr id="run-L1-41202"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-41202" aria-label="Files for Action L1-41202">L1-41202</a></th><td data-label="Rule">Action</td><td data-label="Homes">80</td><td data-label="Active writes">36</td><td data-label="Strict repairs">12</td></tr>
+<tr id="run-L2-2003"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-2003" aria-label="Files for Action L2-2003">L2-2003</a></th><td data-label="Rule">Action</td><td data-label="Homes">320</td><td data-label="Active writes">38</td><td data-label="Strict repairs">45</td></tr>
+<tr id="run-L2-3003"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-3003" aria-label="Files for Action L2-3003">L2-3003</a></th><td data-label="Rule">Action</td><td data-label="Homes">320</td><td data-label="Active writes">60</td><td data-label="Strict repairs">39</td></tr>
+<tr id="run-L2-4003"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-4003" aria-label="Files for Action L2-4003">L2-4003</a></th><td data-label="Rule">Action</td><td data-label="Homes">320</td><td data-label="Active writes">19</td><td data-label="Strict repairs">46</td></tr>
+<tr id="run-L2-41203"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-41203" aria-label="Files for Action L2-41203">L2-41203</a></th><td data-label="Rule">Action</td><td data-label="Homes">320</td><td data-label="Active writes">86</td><td data-label="Strict repairs">50</td></tr>
+<tr id="run-L1-2102"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-2102" aria-label="Files for Conformal L1-2102">L1-2102</a></th><td data-label="Rule">Conformal</td><td data-label="Homes">80</td><td data-label="Active writes">23</td><td data-label="Strict repairs">10</td></tr>
+<tr id="run-L1-3102"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-3102" aria-label="Files for Conformal L1-3102">L1-3102</a></th><td data-label="Rule">Conformal</td><td data-label="Homes">80</td><td data-label="Active writes">6</td><td data-label="Strict repairs">11</td></tr>
+<tr id="run-L1-4102"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-4102" aria-label="Files for Conformal L1-4102">L1-4102</a></th><td data-label="Rule">Conformal</td><td data-label="Homes">80</td><td data-label="Active writes">31</td><td data-label="Strict repairs">9</td></tr>
+<tr id="run-L1-41302"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-41302" aria-label="Files for Conformal L1-41302">L1-41302</a></th><td data-label="Rule">Conformal</td><td data-label="Homes">80</td><td data-label="Active writes">4</td><td data-label="Strict repairs">8</td></tr>
+<tr id="run-L2-2103"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-2103" aria-label="Files for Conformal L2-2103">L2-2103</a></th><td data-label="Rule">Conformal</td><td data-label="Homes">320</td><td data-label="Active writes">122</td><td data-label="Strict repairs">44</td></tr>
+<tr id="run-L2-3103"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-3103" aria-label="Files for Conformal L2-3103">L2-3103</a></th><td data-label="Rule">Conformal</td><td data-label="Homes">320</td><td data-label="Active writes">34</td><td data-label="Strict repairs">51</td></tr>
+<tr id="run-L2-4103"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-4103" aria-label="Files for Conformal L2-4103">L2-4103</a></th><td data-label="Rule">Conformal</td><td data-label="Homes">320</td><td data-label="Active writes">60</td><td data-label="Strict repairs">49</td></tr>
+<tr id="run-L2-41303"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-41303" aria-label="Files for Conformal L2-41303">L2-41303</a></th><td data-label="Rule">Conformal</td><td data-label="Homes">320</td><td data-label="Active writes">142</td><td data-label="Strict repairs">45</td></tr>
+<tr id="run-L1-2202"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-2202" aria-label="Files for Reserve L1-2202">L1-2202</a></th><td data-label="Rule">Reserve</td><td data-label="Homes">80</td><td data-label="Active writes">43</td><td data-label="Strict repairs">7</td></tr>
+<tr id="run-L1-3202"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-3202" aria-label="Files for Reserve L1-3202">L1-3202</a></th><td data-label="Rule">Reserve</td><td data-label="Homes">80</td><td data-label="Active writes">18</td><td data-label="Strict repairs">11</td></tr>
+<tr id="run-L1-4202"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-4202" aria-label="Files for Reserve L1-4202">L1-4202</a></th><td data-label="Rule">Reserve</td><td data-label="Homes">80</td><td data-label="Active writes">9</td><td data-label="Strict repairs">9</td></tr>
+<tr id="run-L1-41402"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-41402" aria-label="Files for Reserve L1-41402">L1-41402</a></th><td data-label="Rule">Reserve</td><td data-label="Homes">80</td><td data-label="Active writes">8</td><td data-label="Strict repairs">8</td></tr>
+<tr id="run-L2-2203"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-2203" aria-label="Files for Reserve L2-2203">L2-2203</a></th><td data-label="Rule">Reserve</td><td data-label="Homes">320</td><td data-label="Active writes">71</td><td data-label="Strict repairs">42</td></tr>
+<tr id="run-L2-3203"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-3203" aria-label="Files for Reserve L2-3203">L2-3203</a></th><td data-label="Rule">Reserve</td><td data-label="Homes">320</td><td data-label="Active writes">38</td><td data-label="Strict repairs">35</td></tr>
+<tr id="run-L2-4203"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-4203" aria-label="Files for Reserve L2-4203">L2-4203</a></th><td data-label="Rule">Reserve</td><td data-label="Homes">320</td><td data-label="Active writes">87</td><td data-label="Strict repairs">42</td></tr>
+<tr id="run-L2-41403"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-41403" aria-label="Files for Reserve L2-41403">L2-41403</a></th><td data-label="Rule">Reserve</td><td data-label="Homes">320</td><td data-label="Active writes">21</td><td data-label="Strict repairs">35</td></tr>
+<tr id="run-L1-2302"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-2302" aria-label="Files for Counter L1-2302">L1-2302</a></th><td data-label="Rule">Counter</td><td data-label="Homes">80</td><td data-label="Active writes">12</td><td data-label="Strict repairs">8</td></tr>
+<tr id="run-L1-3302"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-3302" aria-label="Files for Counter L1-3302">L1-3302</a></th><td data-label="Rule">Counter</td><td data-label="Homes">80</td><td data-label="Active writes">10</td><td data-label="Strict repairs">10</td></tr>
+<tr id="run-L1-4302"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-4302" aria-label="Files for Counter L1-4302">L1-4302</a></th><td data-label="Rule">Counter</td><td data-label="Homes">80</td><td data-label="Active writes">16</td><td data-label="Strict repairs">10</td></tr>
+<tr id="run-L1-41502"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L1-41502" aria-label="Files for Counter L1-41502">L1-41502</a></th><td data-label="Rule">Counter</td><td data-label="Homes">80</td><td data-label="Active writes">23</td><td data-label="Strict repairs">10</td></tr>
+<tr id="run-L2-2303"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-2303" aria-label="Files for Counter L2-2303">L2-2303</a></th><td data-label="Rule">Counter</td><td data-label="Homes">320</td><td data-label="Active writes">20</td><td data-label="Strict repairs">38</td></tr>
+<tr id="run-L2-3303"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-3303" aria-label="Files for Counter L2-3303">L2-3303</a></th><td data-label="Rule">Counter</td><td data-label="Homes">320</td><td data-label="Active writes">30</td><td data-label="Strict repairs">39</td></tr>
+<tr id="run-L2-4303"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-4303" aria-label="Files for Counter L2-4303">L2-4303</a></th><td data-label="Rule">Counter</td><td data-label="Homes">320</td><td data-label="Active writes">41</td><td data-label="Strict repairs">44</td></tr>
+<tr id="run-L2-41503"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/records/L2-41503" aria-label="Files for Counter L2-41503">L2-41503</a></th><td data-label="Rule">Counter</td><td data-label="Homes">320</td><td data-label="Active writes">138</td><td data-label="Strict repairs">48</td></tr>
+</tbody></table></details>
+</article>
+<article class="visual-card release" id="bundle-counter-repeat">
+<h3>Counter repeat · Levels 1 and 2</h3>
+<p>8 runs · 322 active writes · 209 strict repairs</p>
+<p><a class="query-link" href="https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-candidates-v1/counter-repeat.zip" aria-label="Download Counter repeat · Levels 1 and 2, ZIP 4.43 MB">Download ZIP · 4.43 MB</a></p>
+<details><summary>Runs, individual files and checksum</summary>
+<p class="release-line">SHA-256 of counter-repeat.zip<br><code>e7aa9ff19f1a70a4ae0eca4bbad4c7890ff6bdbd1fa98bc31f9ec88dd6a8f2c2</code></p>
+<table class="run-table"><caption>Choose a run for its three files on GitHub.</caption>
+<thead><tr><th scope="col">Run</th><th scope="col">Rule</th><th scope="col">Homes</th><th scope="col">Active writes</th><th scope="col">Strict repairs</th></tr></thead>
+<tbody>
+<tr id="run-L1-2402"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/repeat/L1-2402" aria-label="Files for Counter L1-2402">L1-2402</a></th><td data-label="Rule">Counter</td><td data-label="Homes">80</td><td data-label="Active writes">25</td><td data-label="Strict repairs">10</td></tr>
+<tr id="run-L1-3402"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/repeat/L1-3402" aria-label="Files for Counter L1-3402">L1-3402</a></th><td data-label="Rule">Counter</td><td data-label="Homes">80</td><td data-label="Active writes">10</td><td data-label="Strict repairs">11</td></tr>
+<tr id="run-L1-4402"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/repeat/L1-4402" aria-label="Files for Counter L1-4402">L1-4402</a></th><td data-label="Rule">Counter</td><td data-label="Homes">80</td><td data-label="Active writes">10</td><td data-label="Strict repairs">12</td></tr>
+<tr id="run-L1-41602"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/repeat/L1-41602" aria-label="Files for Counter L1-41602">L1-41602</a></th><td data-label="Rule">Counter</td><td data-label="Homes">80</td><td data-label="Active writes">15</td><td data-label="Strict repairs">10</td></tr>
+<tr id="run-L2-2403"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/repeat/L2-2403" aria-label="Files for Counter L2-2403">L2-2403</a></th><td data-label="Rule">Counter</td><td data-label="Homes">320</td><td data-label="Active writes">104</td><td data-label="Strict repairs">43</td></tr>
+<tr id="run-L2-3403"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/repeat/L2-3403" aria-label="Files for Counter L2-3403">L2-3403</a></th><td data-label="Rule">Counter</td><td data-label="Homes">320</td><td data-label="Active writes">60</td><td data-label="Strict repairs">47</td></tr>
+<tr id="run-L2-4403"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/repeat/L2-4403" aria-label="Files for Counter L2-4403">L2-4403</a></th><td data-label="Rule">Counter</td><td data-label="Homes">320</td><td data-label="Active writes">42</td><td data-label="Strict repairs">34</td></tr>
+<tr id="run-L2-41603"><th scope="row"><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_dwell/repeat/L2-41603" aria-label="Files for Counter L2-41603">L2-41603</a></th><td data-label="Rule">Counter</td><td data-label="Homes">320</td><td data-label="Active writes">56</td><td data-label="Strict repairs">42</td></tr>
+</tbody></table></details>
+</article>
+</div>
+</section>
+<section class="visual-section candidate" id="compare-check" aria-labelledby="compare-title">
+<h2 id="compare-title">Verify a Tide or Dwell download</h2>
+<p>All 72 runs started without a pulse and ended at the repair rule’s own stop. At Level 1, homes 0 and 79 compare their deliveries. At Level 2, homes 0 and 319 do. They agree on the active records and keep separate receipt histories. Each count follows one origin’s active writes through settlement. A write is not a shared second.</p>
+<p>Download the <a href="https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-candidates-v1/inventory.json">file inventory</a> and a ZIP. Compare the first hash with the one below and the second with the checksum inside the run list. Substitute your ZIP name in the example.</p>
+<pre><code>openssl dgst -sha256 inventory.json tide.zip</code></pre>
+<p class="release-line">SHA-256 of inventory.json<br><code>3be67a199525eac387699ed3c10e3c11e17608108d435c7cbdf5c2bef169dc15</code></p>
+<p>After extraction, each run has an opening and repair log in <code>home.json</code>, detector readings in <code>pass.npz</code> and versioned journals in <code>versions.npz</code>. Check their hashes against the inventory. Use the linked replay code for each rule to reconstruct both deliveries. These are small-sphere comparisons. They do not identify a particle species or establish a physical de Sitter geometry.</p>
+</section>
+<!-- END active comparisons -->
 </main>
 </body></html>
