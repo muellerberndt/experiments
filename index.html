@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Observer Patch Holography experiments</title>
-<meta name="description" content="Simulations of the Unison Arc repair law: every sphere was settled by the law's own repair, and every field reading comes from the records that named observers received on it.">
+<meta name="description" content="Simulations of the Unison Spindle repair law and its control, Unison Loom: every sphere was settled by the law's own repair, and every field reading comes from the records that named observers received on it.">
 <link rel="canonical" href="https://floatingpragma.ai/experiments/">
 <link rel="stylesheet" href="atlas-theme.css">
 <link rel="stylesheet" href="atlas-visuals.css">
@@ -18,21 +18,24 @@
 <nav class="rs3-tabs" aria-label="Sections"><a href="index.html" aria-current="page">Overview</a><a href="lss202-data.html">Simulation data</a></nav>
 <header class="atlas-intro">
 <h1>Observer Patch Holography experiments</h1>
-<p class="plain-lead">The reference law is <strong>Unison Arc</strong>. Neighbouring homes on a sphere compare two noisy readings of the same seam, balance their loads and write one version of their history per pass. The repair stops by itself when the loads have settled.</p>
+<p class="plain-lead">The reference law is <strong>Unison Spindle</strong>, and <strong>Unison Loom</strong> is its control. Neighbouring homes on a sphere compare two noisy readings of the field on their shared seam, balance their loads and write one version of their history per pass. The repair stops by itself when the loads have settled. The two laws differ only in how each home&rsquo;s five-level clock hand turns between writes: Spindle turns the whole hand at two rates, so its signs can show extra whole turns of a home&rsquo;s clock, and Loom turns two levels by one phase. The final law, the one that unifies the theory and discharges all premises, has not been found.</p>
 </header>
 <section class="visual-section" aria-labelledby="rule-title">
 <h2 id="rule-title">What is published here</h2>
 <p class="rule">Only simulations in which the law's own repair settled the sphere, and in which every field reading is computed from the records that named homes received on that settled sphere. The simulator's internal state is kept for audit and is never read as a measurement.</p>
 <ul>
+<li>Count possible clock turns in <a href="lss202-data.html#data-spindle">8 Unison Spindle runs</a>, the reference law.</li>
+<li>Test whether a transfer affects a neighbouring loop in <a href="lss202-data.html#data-loom">8 Unison Loom runs</a>, its control.</li>
+<li>The <a href="lss202-data.html#archive">archive</a> keeps the runs of earlier members of the Unison family with their checksums.
+<ul>
 <li><a href="lss202-data.html#data-arc">Unison Arc</a> has twenty pairs of complete spheres on Levels 0 to 4, with and without an opening pulse.</li>
-<li>Count possible clock turns in <a href="lss202-data.html#data-spindle">8 Unison Spindle runs</a>.</li>
-<li>Test whether a transfer affects a neighbouring loop in <a href="lss202-data.html#data-loom">8 Unison Loom runs</a>.</li>
 <li>Follow a hand across homes in <a href="lss202-data.html#data-weave">8 Unison Weave runs</a> and compare the recorded signs with the twelve port responses.</li>
 <li>Compare <a href="lss202-data.html#data-tide">16 Tide runs</a> and <a href="lss202-data.html#data-dwell">56 Dwell runs</a> on Levels 1 and 2. Each includes the records needed to check both deliveries.</li>
-<li><a href="https://ldc.floatingpragma.ai/" target="_blank" rel="noopener">Large Defect Collider</a> runs the Arc kernel and its replays.</li>
-<li><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison/round_screen" target="_blank" rel="noopener">Law, runs and analysis code</a> in the public repository.</li>
+</ul></li>
+<li><a href="https://ldc.floatingpragma.ai/" target="_blank" rel="noopener">Large Defect Collider</a>, the simulator of the Unison Spindle law, with Unison Loom as its control, and its replays.</li>
+<li><a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle" target="_blank" rel="noopener">Law, runs and analysis code</a> of Unison Spindle in the public repository, beside those of <a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom" target="_blank" rel="noopener">Unison Loom</a>.</li>
 </ul>
-<p>A region of the Level 202 sphere settled by the same law is being prepared. Earlier laws and their runs have been withdrawn from these pages.</p>
+<p>A region of the Level 202 sphere settled by the Unison Spindle law is work in progress.</p>
 </section>
 </main>
 </body></html>
