@@ -12,13 +12,13 @@ In OPH the starting facts are each observer’s own records and the comparisons 
 
 ## What this site tells
 
-The reference law is Unison Arc (`model/candidate_laws/unison/round_screen/` in the [theory repository](https://github.com/FloatingPragma/observer-patch-holography)). `index.html` is a short overview and `lss202-data.html` the downloads.
+Owner rule of 19 December 2026: the site lists only the simulation data, with the shortest possible text. `index.html` is the data page; there is no overview page. `lss202-data.html` redirects to it and keeps its anchors. The reference law is Unison Spindle and its control Unison Loom (`model/candidate_laws/unison_spindle/` and `unison_loom/` in the [theory repository](https://github.com/FloatingPragma/observer-patch-holography)). Earlier Unison laws sit under Archive.
 
 **Owner rule of 18 December 2026.** Publish only simulations in which the law's own repair settled the sphere and in which every field or geometry reading is computed from the delivered records of named homes on that settled sphere. The simulator state is an audit file and never a reading. Everything else stays off this site.
 
 ## Runs and downloads
 
-Unison Arc release `20261218-spectra-v1` (Codex): twenty spheres, Levels 0 to 4, seeds 1801+L, 2801+L, 3801+L and 41001+L, each with `home.json`, `pass.npz`, `versions.npz`, `result.json` and a manifest. A Level 202 region of the same law is in preparation (Claude). Coordinate edits of `lss202-data.html` through `oph-meta/docs/coordination.md`.
+Newest first. Each law section has one line (counts and a link to the law folder), a download card (ZIP, SHA-256, run table in a closed details) and a closed Verify block. No analysis prose on the page; results live in the law folders. Coordinate edits through `oph-meta/docs/coordination.md`.
 
 ## Withdrawn pages
 
@@ -86,28 +86,11 @@ one-cell tests for each declared construction. Choose the construction that can
 carry the wider OPH premise chain through its own observer records. Interval
 Echo remains the OpenWave pin pending review of the joined evidence.
 
-The public entry point is `index.html`. The tabs are Overview, Simulation data
-and OpenWave. Copy the masthead and the tabs from `index.html` to a new page.
-Mark Collider links as external and open them in a new tab. The figure
-"The argument in eight pictures" comes from the theory repository
-(`assets/oph-argument.svg`). After an update copy it to `data/story/` and run
-`tools/split-argument-figure.py data/story/oph-argument.svg`.
-Keep a plain-language visual on the main path and place technical measurements
-and controls under clearly labelled details where needed. Start an explanation
-with the question a reader can picture and name who measures what. When an
-everyday comparison helps, map it to the specific reading. Label illustrated
-numbers separately from recorded runs. Give charts units, readable labels and
-a caption explaining what changes in the control. Keep the result and its
-scope readable with scripts off. Link the pertinent primary paper and the
-actual data or control next to the result. For an open test, describe the
-measurement that is needed. Run `python3 tools/build-v5-openwave.py --write`
-after a change of the evaluation or of the OpenWave navigation.
-
-The Simulation data page (`lss202-data.html`) owns the run table, the public
-download links and the check of a download. Preserve its run anchors and keep
-newly published records in the corresponding table rows. `reciprocal-seam.html`,
-`reciprocal-seam-v5-openwave.html`, `lss202-files.html` and `v3-query.html` are
-redirect stubs for published links. Keep them. The Structural,
+Keep the masthead (brand, About OPH, Large Defect Collider) and no tabs.
+`index.html` owns the run tables, the public download links and the check of
+a download. Preserve its run anchors and keep
+newly published records in the corresponding table rows. `lss202-data.html` is a redirect stub for published links. Keep it.
+`spindle-shell.html` is reached only from the Spindle law folder. The Structural,
 Smart and Showy programme and its exporter belong to the sibling
 `reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/observer_atlas/`
 research workspace. Export those planning pages to their own research
