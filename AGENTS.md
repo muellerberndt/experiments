@@ -12,17 +12,19 @@ In OPH the starting facts are each observer’s own records and the comparisons 
 
 ## What this site tells
 
-Owner rule of 19 December 2026: the site lists only the simulation data, with the shortest possible text. `index.html` is the data page; there is no overview page. `lss202-data.html` redirects to it and keeps its anchors. The reference law is Unison Spindle and its control Unison Loom (`model/candidate_laws/unison_spindle/` and `unison_loom/` in the [theory repository](https://github.com/FloatingPragma/observer-patch-holography)). Earlier Unison laws sit under Archive.
+Owner rule of 19 December 2026: the site lists only the simulation data, with the shortest possible text. `index.html` is the data page; there is no overview page. `lss202-data.html` redirects to it.
 
-**Owner rule of 18 December 2026.** Publish only simulations in which the law's own repair settled the sphere and in which every field or geometry reading is computed from the delivered records of named homes on that settled sphere. The simulator state is an audit file and never a reading. Everything else stays off this site.
+**Owner rule of 24 December 2026.** The site offers Janus simulations only. Janus v1 is a research candidate (`model/candidate_laws/janus/` in the [theory repository](https://github.com/FloatingPragma/observer-patch-holography)); the final law has not been found, and the page says so. The specification installs the law on 20 and 80 homes. Larger spheres and the Level 202 slice carry the same moves to further subdivisions of the same screen, and the page and the release README state that.
+
+**Owner rule of 18 December 2026.** Publish only simulations in which the law's own repair ran, and in which every field or geometry reading is computed from the delivered records of named homes. The simulator state is an audit file and never a reading. A slice of the Level 202 screen is never settled; say so wherever one is offered.
 
 ## Runs and downloads
 
-Newest first. Each law section has one line (counts and a link to the law folder), a download card (ZIP, SHA-256, run table in a closed details) and a closed Verify block. No analysis prose on the page; results live in the law folders. Coordinate edits through `oph-meta/docs/coordination.md`.
+`tools/janus_release.py --write` builds the section between the release markers of `index.html` from `release.json` and `manifest.json` of the release. It refuses a release whose manifest does not match, whose delivery checks did not pass, or which does not name its checks against the law's own code. The section has the law's lines (standing, scope, links), one download card with a closed group of runs per kind, and a closed Verify block. No analysis prose on the page; results live in the law folder. Coordinate edits through `oph-meta/docs/coordination.md`.
 
 ## Withdrawn pages
 
-Pages and data of the earlier laws (reciprocal seam, Interval Echo, the v3 query console and every OpenWave row page) were removed on 18 December 2026. Git tag `archive-reciprocal-seam-2026-12-18` holds them. Do not restore them to the site.
+Pages and data links of the Unison laws (Spindle, Loom, Arc, Weave, Tide, Dwell), `download.py`, `tools/settled_release.py`, `spindle-shell.html` and `tabs.css` were removed on 24 December 2026. Git tag `archive-unison-2026-12-24` holds them. Pages and data of the earlier laws (reciprocal seam, Interval Echo, the v3 query console and every OpenWave row page) were removed on 18 December 2026. Git tag `archive-reciprocal-seam-2026-12-18` holds them. Do not restore either to the site.
 
 Publish a particle exclusion with its independent check and its scope. Show tied candidates together whenever the measurements have the same predicted outcome.
 
@@ -90,7 +92,7 @@ Keep the masthead (brand, About OPH, Large Defect Collider) and no tabs.
 `index.html` owns the run tables, the public download links and the check of
 a download. Preserve its run anchors and keep
 newly published records in the corresponding table rows. `lss202-data.html` is a redirect stub for published links. Keep it.
-`spindle-shell.html` is reached only from the Spindle law folder. The Structural,
+The Structural,
 Smart and Showy programme and its exporter belong to the sibling
 `reverse-engineering-reality/model/candidate_laws/mamenas_visser/openwave/observer_atlas/`
 research workspace. Export those planning pages to their own research
