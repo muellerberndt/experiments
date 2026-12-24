@@ -20,11 +20,11 @@ Owner rule of 19 December 2026: the site lists only the simulation data, with th
 
 ## Runs and downloads
 
-`tools/janus_release.py --write` builds the section between the release markers of `index.html` from `release.json` and `manifest.json` of the release. It refuses a release whose manifest does not match, whose delivery checks did not pass, or which does not name its checks against the law's own code. The section has the law's lines (standing, scope, links), one download card with a closed group of runs per kind, and a closed Verify block. No analysis prose on the page; results live in the law folder. Coordinate edits through `oph-meta/docs/coordination.md`.
+`tools/janus_release.py --write` builds the section between the release markers of `index.html` from `release.json` and `manifest.json` of the release. It refuses a release whose manifest does not match, whose delivery checks did not pass, or which does not name its checks against the law's own code. The section has the law's lines (standing, scope, links), one download card with a closed group of runs per kind, and a closed Verify block. No analysis prose on the page; results live in the law folder. The generator also asks the records API (`GET /janus` on the public HTTP API, a read-only Lambda over the same files) for its manifest hash and refuses to write the page while the API serves another release. Coordinate edits through `oph-meta/docs/coordination.md`.
 
 ## Withdrawn pages
 
-Pages and data links of the Unison laws (Spindle, Loom, Arc, Weave, Tide, Dwell), `download.py`, `tools/settled_release.py`, `spindle-shell.html` and `tabs.css` were removed on 24 December 2026. Git tag `archive-unison-2026-12-24` holds them. Pages and data of the earlier laws (reciprocal seam, Interval Echo, the v3 query console and every OpenWave row page) were removed on 18 December 2026. Git tag `archive-reciprocal-seam-2026-12-18` holds them. Do not restore either to the site.
+Pages, data links and tools of earlier laws were removed on 18 and 24 December 2026. The git tags `archive-reciprocal-seam-2026-12-18` and `archive-unison-2026-12-24` hold them. Do not restore them to the site, and do not name an earlier law on it.
 
 Publish a particle exclusion with its independent check and its scope. Show tied candidates together whenever the measurements have the same predicted outcome.
 

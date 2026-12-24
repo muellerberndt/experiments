@@ -22,6 +22,7 @@ BASE = f"https://dovybzrnzxfo1.cloudfront.net/local-replays/janus/{RELEASE}/"
 BEGIN = f"<!-- {RELEASE} -->"
 END = f"<!-- end {RELEASE} -->"
 COLLIDER = "https://ldc.floatingpragma.ai/"
+API = "https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/janus"
 
 
 def check(ok, message):
@@ -53,6 +54,12 @@ def metadata(folder):
         if run["settled"]:
             check(c["homes_checked"] == c["digests_equal"] == c["last_versions_equal"] == run["homes_in_this_run"],
                   f"{run['run']}: not every home was checked")
+    if not folder:  # the records API must serve this very release
+        with urlopen(API, timeout=60) as response:
+            served = json.loads(response.read())
+        check(served["release"] == RELEASE and served["manifest"]["sha256"] == release["manifest"]["sha256"]
+              and [r["run"] for r in served["runs"]] == [r["run"] for r in manifest["runs"]],
+              "The records API does not serve this manifest yet; it rereads the release every two minutes")
     return release, manifest
 
 
@@ -121,7 +128,7 @@ def section(release, manifest):
     return f"""{BEGIN}
 <section class="visual-section candidate" id="data-janus" aria-labelledby="janus-title">
 <h2 id="janus-title">Janus v1 · reference repair law</h2>
-<p class="law-line"><a href="{law['url']}/">Law, analysis and scorecard</a> · <a href="{BASE}README.md">README</a> · <a href="{COLLIDER}">Replay in the Collider</a></p>
+<p class="law-line"><a href="{law['url']}/">Law, analysis and scorecard</a> · <a href="{BASE}README.md">README</a> · <a href="{COLLIDER}">Replay in the Collider</a> · <a href="{API}">Records API</a></p>
 <p class="law-line">{line}. The law is specified on 20 and 80 homes. Larger screens carry the same moves to further subdivisions of the same screen.</p>
 <article class="visual-card release" id="janus-downloads">
 <h3>Downloads and SHA-256</h3>
