@@ -120,8 +120,8 @@ def section(release, manifest):
     m = release["manifest"]
     return f"""{BEGIN}
 <section class="visual-section candidate" id="data-janus" aria-labelledby="janus-title">
-<h2 id="janus-title">Janus · research candidate</h2>
-<p class="law-line">The final law has not been found. · <a href="{law['url']}/">Law and analysis</a> · <a href="{BASE}README.md">README</a> · <a href="{COLLIDER}">Replay in the Collider</a></p>
+<h2 id="janus-title">Janus v1 · reference repair law</h2>
+<p class="law-line"><a href="{law['url']}/">Law, analysis and scorecard</a> · <a href="{BASE}README.md">README</a> · <a href="{COLLIDER}">Replay in the Collider</a></p>
 <p class="law-line">{line}. The law is specified on 20 and 80 homes. Larger screens carry the same moves to further subdivisions of the same screen.</p>
 <article class="visual-card release" id="janus-downloads">
 <h3>Downloads and SHA-256</h3>

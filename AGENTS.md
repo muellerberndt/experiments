@@ -14,7 +14,7 @@ In OPH the starting facts are each observer’s own records and the comparisons 
 
 Owner rule of 19 December 2026: the site lists only the simulation data, with the shortest possible text. `index.html` is the data page; there is no overview page. `lss202-data.html` redirects to it.
 
-**Owner rule of 24 December 2026.** The site offers Janus simulations only. Janus v1 is a research candidate (`model/candidate_laws/janus/` in the [theory repository](https://github.com/FloatingPragma/observer-patch-holography)); the final law has not been found, and the page says so. The specification installs the law on 20 and 80 homes. Larger spheres and the Level 202 slice carry the same moves to further subdivisions of the same screen, and the page and the release README state that.
+**Owner rule of 24 December 2026.** The site offers Janus simulations only. Janus v1 is the repair law (`model/candidate_laws/janus/` in the [theory repository](https://github.com/FloatingPragma/observer-patch-holography)), and no other law is mentioned. The specification installs the law on 20 and 80 homes. Larger spheres and the Level 202 slice carry the same moves to further subdivisions of the same screen, and the page and the release README state that.
 
 **Owner rule of 18 December 2026.** Publish only simulations in which the law's own repair ran, and in which every field or geometry reading is computed from the delivered records of named homes. The simulator state is an audit file and never a reading. A slice of the Level 202 screen is never settled; say so wherever one is offered.
 
