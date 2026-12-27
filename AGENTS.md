@@ -14,17 +14,17 @@ In OPH the starting facts are each observer’s own records and the comparisons 
 
 Owner rule of 19 December 2026: the site lists only the simulation data, with the shortest possible text. `index.html` is the data page; there is no overview page. `lss202-data.html` redirects to it.
 
-**Owner rule of 24 December 2026.** The site offers Janus simulations only. Janus v1 is the repair law (`model/candidate_laws/janus/` in the [theory repository](https://github.com/FloatingPragma/observer-patch-holography)), and no other law is mentioned. The specification installs the law on 20 and 80 homes. Larger spheres and the Level 202 slice carry the same moves to further subdivisions of the same screen, and the page and the release README state that.
+**Owner rule of 27 December 2026.** The site offers the run records of the repair law, level-indexed repair, in place of the earlier law's runs, and no other law is mentioned. Every run that a paper cites is downloadable here, from S3 and through the records API. Each run lists the pieces it supplies, and a comparison with published measurements cites the outside data by address and stores none of it. Under this law a bounded region of the sphere of size 202 settles with its boundary as collector; the page says so and never presents a region as the settled sphere.
 
 **Owner rule of 18 December 2026.** Publish only simulations in which the law's own repair ran, and in which every field or geometry reading is computed from the delivered records of named homes. The simulator state is an audit file and never a reading. A slice of the Level 202 screen is never settled; say so wherever one is offered.
 
 ## Runs and downloads
 
-`tools/janus_release.py --write` builds the section between the release markers of `index.html` from `release.json` and `manifest.json` of the release. It refuses a release whose manifest does not match, whose delivery checks did not pass, or which does not name its checks against the law's own code. The section has the law's lines (standing, scope, links), one download card with a closed group of runs per kind, and a closed Verify block. No analysis prose on the page; results live in the law folder. The generator also asks the records API (`GET /janus` on the public HTTP API, a read-only Lambda over the same files) for its manifest hash and refuses to write the page while the API serves another release. Coordinate edits through `oph-meta/docs/coordination.md`.
+`tools/lir_release.py --write` builds the section between the release markers of `index.html` from `release.json` and `manifest.json` of the release `20261227-lir-v1` (`s3://oph-model-sim-universe-20261123/local-replays/level-indexed-repair/20261227-lir-v1/`, served by the CDN). It refuses a release whose manifest does not match, a run without a passed check and a file without size and SHA-256. Each run shows its run sheet's title, screen, supplied pieces, check, ZIP, files, S3 path, records API link and, for the native archives, the Collider replay. No analysis prose on the page; results live with the law. The generator also asks the records API (`GET /lir` on the public HTTP API, a read-only Lambda over the same files) for its manifest and refuses to write the page while the API serves another release. Coordinate edits through `oph-meta/docs/coordination.md`.
 
 ## Withdrawn pages
 
-Pages, data links and tools of earlier laws were removed on 18 and 24 December 2026. The git tags `archive-reciprocal-seam-2026-12-18` and `archive-unison-2026-12-24` hold them. Do not restore them to the site, and do not name an earlier law on it.
+Pages, data links and tools of earlier laws were removed on 18, 24 and 27 December 2026. The git tags `archive-reciprocal-seam-2026-12-18`, `archive-unison-2026-12-24` and `archive-janus-2026-12-27` hold them. Do not restore them to the site, and do not name an earlier law on it.
 
 Publish a particle exclusion with its independent check and its scope. Show tied candidates together whenever the measurements have the same predicted outcome.
 
