@@ -18,7 +18,8 @@ section written from the CDN once the CDN serves the same manifest.
 Each run shows its identifier, the title of its run sheet, its screen, the pieces its run sheet calls
 supplied, its check, the ZIP and every file with size, SHA-256 and link, the S3 path, the records API
 and, for the native archives that the Collider replays, the Collider. A run that cites measurements
-published on Earth is marked as a comparison and lists them by address; the release stores none of them.
+published on Earth is marked as a comparison and lists them by address; it quotes only the published
+numbers that the comparison scores, and the release stores no laboratory data file.
 """
 import argparse
 import json
@@ -38,9 +39,12 @@ BEGIN, END = f"<!-- {RELEASE} -->", f"<!-- end {RELEASE} -->"
 # The native archives in the replay view of the Collider (docs/kernel/level-indexed/replay-data.json there).
 REPLAYED = ("LIR-01-WHOLE-L0", "LIR-01-WHOLE-L1", "LIR-01-WHOLE-L2", "LIR-01-WHOLE-L3", "LIR-01-WHOLE-L4", "LIR-01-WHOLE-L5",
             "LIR-01-PATCH-202", "LIR-01-PATCH-202-MUTE-FIFTH", "LIR-01-WHOLE-L4-REVERSE-PRIORITY", "LIR-01-WHOLE-L0-PLACEMENT-12")
+# The Collider settles nine of them in the browser; it offers the archive of the sphere of size 5 as a download only.
+DOWNLOAD_ONLY = ("LIR-01-WHOLE-L5",)
 HEX = re.compile(r"[0-9a-f]{64}\Z")
 IDENTIFIER = re.compile(r"[A-Z0-9][A-Z0-9-]{0,95}\Z")
-FORM_OF_GROUP = {"rule-whole": "rule", "rule-patch": "rule", "rule-instrument": "rule", "sketch": "sketch", "earth-reference": "earth-reference"}
+FORM_OF_GROUP = {"rule-whole": "rule", "rule-patch": "rule", "rule-instrument": "rule", "sketch": "sketch", "earth-reference": "earth-reference",
+                 "check": "check"}
 # Words that the text rules of the page exclude. Run sheets are quoted as they are; a hit is reported.
 BANNED = re.compile(r"\b(now|still|already|not yet|currently|latest)\b|\u2014|\u2013", re.I)
 
@@ -188,7 +192,7 @@ def row(r, by_id):
     z = r["zip"]
     links = [a(f"{API}/{rid}", "Records API"), a(f"{BASE}runs/{rid}/run.json", "run.json")]
     if rid in REPLAYED:
-        links.append(a(REPLAY, "Collider replay"))
+        links.append(a(REPLAY, "Collider (download only)" if rid in DOWNLOAD_ONLY else "Collider replay"))
     get = (f'{a(BASE + z["path"], z["path"].split("/")[-1])} · {size(z["bytes"])}<br><code>{z["sha256"]}</code>'
            f'<p>{" · ".join(links)}</p>{files_block(r, by_id)}')
     return (f'<tr id="lir-run-{rid}"><th scope="row">{head}</th>'
@@ -261,7 +265,7 @@ def section(release, manifest, digest):
 <h2 id="lir-title">The repair law · {escape(law["name"])} v{escape(law["version"])}</h2>
 <p class="law-line">{a(BASE + "README.md", "README")} · {a(API, "Records API")} · {a(REPLAY, "Replay in the Collider")} · {a(BASE + "manifest.json", "manifest.json")}</p>
 <p class="law-line">Release {RELEASE}, revision {manifest["revision"]}: {fmt(len(runs))} runs, {fmt(c["histories"])} complete histories, {size(manifest["bytes"])} of record files. {histories_sentence(runs)} Every run lists the pieces it supplies.</p>
-<p class="law-line">Three kinds of readings stay apart on this page. The readings of a run rest on the pieces that its entry lists as supplied. An outcome that a run infers for another apparatus is an inference of that run, on the same pieces. Measurements published by laboratories and surveys on Earth appear only in the comparisons, which cite them by address; the release stores none of them.</p>
+<p class="law-line">Three kinds of readings stay apart on this page. The readings of a run rest on the pieces that its entry lists as supplied. An outcome that a run infers for another apparatus is an inference of that run, on the same pieces. Measurements published by laboratories and surveys on Earth appear only in the comparisons, which cite them by address and quote only the published numbers they score; the release stores no laboratory data file.</p>
 <p class="law-line">A count of credits is a register's own clock reading and no duration. A count of homes is no volume.</p>
 <article class="visual-card release" id="lir-downloads">
 <h3>Downloads and SHA-256</h3>
